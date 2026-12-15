@@ -5,11 +5,11 @@ Tiers are estimates from the signal rubric in `src/rarity/rubric.ts` until real 
 
 ## LIFE-0001: Name a piece of Dartmouth slang
 
-Status **sourced**, 42 answers. Prospie 4, Tour Guide 1, Trippee 19, Croo 8, Rauner Regular 9, Lone Pine 1.
+Status **sourced**, 42 answers. Prospie 4, Tour Guide 1, Trippee 19, UGA 8, Croo 9, Lone Pine 1.
 
 Scope: Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.
 
-Lint: 0 error(s), 3 warning(s).
+Lint: 0 error(s), 2 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
@@ -37,28 +37,28 @@ Lint: 0 error(s), 3 warning(s).
 | the Sklodj | Trippee | 4 | orientation, glossary | verified | fyt-faq, adm-halsey-trips, adm-johnson-trips | Trips name for the Dartmouth Skiway lodge, where half of trips end. |
 | TL | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips | Trip leader. |
 | trippee | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips, fyt-faq | A first-year on Trips. Also the name of a Dartillion tier. |
-| A-side / B-side | Croo, not featured | 1 | glossary | verified | d-2017-dictionary, d-2018-lingo | Defined in two student guides; confirm the exact meaning before featuring it in a reveal. |
-| Blobby | Croo | 1 | glossary | verified | adm-ballard-blobby, d-2021-freshman-issue | Baker plus lobby, the first floor of Baker. |
-| crooling | Croo | 1 | glossary | verified | adm-halsey-trips | One member of a Croo; a step deeper than knowing "Croo". |
-| fritz | Croo | 1 | glossary | verified | adm-ballard-terminology, d-2021-freshman-issue | A friendly blitz. Documented, but far less used than flitz. |
-| layup | Croo | 1 | glossary | verified | folklore-fa21-slang | Listed in the folklore archive's slang collection. |
-| light side | Croo | 1 | glossary | verified | d-2017-dictionary, d-2022-tab | The bright half of FoCo; mentioned mostly as dark side's counterpart. |
-| LNC | Croo | 1 | glossary | verified | d-2016-vocab | Late Night Collis. Appears in passing in one guide. |
-| Robo | Croo | 1 | glossary | verified | d-2016-vocab | Robinson Hall, next to Collis. |
-| 'shmob | Rauner Regular | 0 | glossary, niche | verified | folklore-slang-2016 | A mob of first-years moving together. One folklore entry. |
-| Big Green | Rauner Regular | 0 | campus_famous, off_prompt | verified | sportslogos-lone-pine | The teams' nickname; a valid answer most players won't think of as slang. |
-| Colly P | Rauner Regular | 0 | glossary, niche | verified | folklore-fa21-slang | Collis pasta, shortened further. Folklore archive only. |
-| golden tree'd | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
-| Keggy the Keg | Rauner Regular, not featured | 0 | campus_famous, subculture | verified | d-2026-lone-pine | Unofficial mascot. Valid, never featured (it's a keg). |
-| MDF | Rauner Regular | -1 | glossary, dated | verified | d-2016-vocab | A 2010s policy plan; faded from conversation. |
-| ship | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-1999-slang | Drinking-game name from a 1999 guide. Exact-only; it's an ordinary word. |
-| silver tree'd | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
-| the Bema | Rauner Regular | -1 | glossary, off_prompt | verified | folklore-fa21-slang, d-2026-lone-pine | The amphitheater in College Park; listed as campus slang in the folklore archive. |
+| A-side / B-side | UGA, not featured | 1 | glossary | verified | d-2017-dictionary, d-2018-lingo | Defined in two student guides; confirm the exact meaning before featuring it in a reveal. |
+| Blobby | UGA | 1 | glossary | verified | adm-ballard-blobby, d-2021-freshman-issue | Baker plus lobby, the first floor of Baker. |
+| crooling | UGA | 1 | glossary | verified | adm-halsey-trips | One member of a Croo; a step deeper than knowing "Croo". |
+| fritz | UGA | 1 | glossary | verified | adm-ballard-terminology, d-2021-freshman-issue | A friendly blitz. Documented, but far less used than flitz. |
+| layup | UGA | 1 | glossary | verified | folklore-fa21-slang | Listed in the folklore archive's slang collection. |
+| light side | UGA | 1 | glossary | verified | d-2017-dictionary, d-2022-tab | The bright half of FoCo; mentioned mostly as dark side's counterpart. |
+| LNC | UGA | 1 | glossary | verified | d-2016-vocab | Late Night Collis. Appears in passing in one guide. |
+| Robo | UGA | 1 | glossary | verified | d-2016-vocab | Robinson Hall, next to Collis. |
+| 'shmob | Croo | 0 | glossary, niche | verified | folklore-slang-2016 | A mob of first-years moving together. One folklore entry. |
+| Big Green | Croo | 0 | campus_famous, off_prompt | verified | sportslogos-lone-pine | The teams' nickname; a valid answer most players won't think of as slang. |
+| Colly P | Croo | 0 | glossary, niche | verified | folklore-fa21-slang | Collis pasta, shortened further. Folklore archive only. |
+| golden tree'd | Croo, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
+| Keggy the Keg | Croo, not featured | 0 | campus_famous, subculture | verified | d-2026-lone-pine | Unofficial mascot. Valid, never featured (it's a keg). |
+| MDF | Croo | -1 | glossary, dated | verified | d-2016-vocab | A 2010s policy plan; faded from conversation. |
+| ship | Croo, not featured | -1 | glossary, subculture | verified | d-1999-slang | Drinking-game name from a 1999 guide. Exact-only; it's an ordinary word. |
+| silver tree'd | Croo, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
+| the Bema | Croo | -1 | glossary, off_prompt | verified | folklore-fa21-slang, d-2026-lone-pine | The amphitheater in College Park; listed as campus slang in the folklore archive. |
 | 'shmenu | Lone Pine | -4 | glossary, dated, archival | verified | d-1993-glossary, d-2000-dictionary | The printed first-year photo book. Gone, but documented across a decade of guides. |
 
 ## OUT-0001: Name a peak, trail or building on Mount Moosilauke
 
-Status **draft**, 10 answers. Prospie 1, Tour Guide 0, Trippee 1, Croo 1, Rauner Regular 6, Lone Pine 1.
+Status **draft**, 10 answers. Prospie 1, Tour Guide 0, Trippee 1, UGA 1, Croo 6, Lone Pine 1.
 
 Scope: Anything on Dartmouth's mountain, past or present.
 
@@ -68,22 +68,22 @@ Lint: 0 error(s), 2 warning(s).
 |---|---|--:|---|---|---|---|
 | Moosilauke Ravine Lodge | Prospie | 9 | signature, orientation, campus_famous | verified | outdoors-moosilauke, fyt-faq, library-moosilauke |  |
 | Appalachian Trail | Trippee | 4 | known_outside, campus_famous | verified | dn-2012-at |  |
-| South Peak | Croo | 1 | media_staple | verified | vnews-gorge-brook, wiki-moosilauke |  |
-| Carriage Road | Rauner Regular | -1 | niche | needs_check | wiki-moosilauke |  |
-| Class of 1965 Bunkhouse | Rauner Regular | -3 | niche, hard_to_spot | verified | dam-campus-2015 |  |
-| East Peak | Rauner Regular | -1 | niche | verified | adm-fyt-photos |  |
-| Glencliff Trail | Rauner Regular | -1 | niche | needs_check | wiki-moosilauke |  |
-| Mount Blue | Rauner Regular | -3 | niche, hard_to_spot | needs_check | wiki-moosilauke |  |
-| Ravine Camp | Rauner Regular | -3 | archival | needs_check | wiki-ravine-lodge |  |
+| South Peak | UGA | 1 | media_staple | verified | vnews-gorge-brook, wiki-moosilauke |  |
+| Carriage Road | Croo | -1 | niche | needs_check | wiki-moosilauke |  |
+| Class of 1965 Bunkhouse | Croo | -3 | niche, hard_to_spot | verified | dam-campus-2015 |  |
+| East Peak | Croo | -1 | niche | verified | adm-fyt-photos |  |
+| Glencliff Trail | Croo | -1 | niche | needs_check | wiki-moosilauke |  |
+| Mount Blue | Croo | -3 | niche, hard_to_spot | needs_check | wiki-moosilauke |  |
+| Ravine Camp | Croo | -3 | archival | needs_check | wiki-ravine-lodge |  |
 | Summit Camp | Lone Pine | -3 | archival | verified | dam-greenest-mountain |  |
 
 ## PEOP-0001: Name a notable person who attended Dartmouth
 
-Status **sourced**, 52 answers. Prospie 4, Tour Guide 3, Trippee 6, Croo 16, Rauner Regular 22, Lone Pine 1.
+Status **sourced**, 811 answers. Prospie 4, Tour Guide 3, Trippee 6, UGA 387, Croo 410, Lone Pine 1.
 
 Scope: Graduated or not. Faculty and presidents count only if they were also students.
 
-Lint: 0 error(s), 1 warning(s).
+Lint: 0 error(s), 10 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
@@ -100,49 +100,808 @@ Lint: 0 error(s), 1 warning(s).
 | Jake Tapper | Trippee | 4 | famous_outside | verified | adm-notable-network |  |
 | Nelson Rockefeller | Trippee | 4 | famous_outside | verified | dam-25-influential |  |
 | Rachel Dratch | Trippee | 4 | famous_outside | verified | dam-show-business, dn-hop-alumni-artists |  |
-| Alexi Pappas | Croo | 2 | known_outside | verified | dn-hop-alumni-artists |  |
-| Andrew Shue | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
-| Ann McLane Kuster | Croo | 1 | regional | verified | dn-2021-trips |  |
-| Annette Gordon-Reed | Croo | 2 | known_outside | verified | dam-25-influential |  |
-| C. Everett Koop | Croo | 2 | known_outside | verified | dam-25-influential |  |
-| David Benioff | Croo | 2 | known_outside | verified | dam-show-business |  |
-| Dinesh D'Souza | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
-| Greg Maffei | Croo | 2 | known_outside | verified | dn-vac-video |  |
-| Henry Paulson | Croo | 2 | known_outside | verified | adm-notable-alumni |  |
-| Kirsten Gillibrand | Croo | 2 | known_outside | verified | dam-3129 |  |
-| Leon Black | Croo, not featured | 2 | known_outside | verified | dn-black-vac-naming | Valid answer. His name on the arts center is under review over his Epstein ties, so he is never featured. |
-| Louise Erdrich | Croo | 2 | known_outside | verified | dam-3129 |  |
-| Michael Arad | Croo | 2 | known_outside | verified | dam-25-influential |  |
-| Michael Moriarty | Croo | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
-| Neal Katyal | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
-| Phil Lord | Croo | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
-| Albert Bickmore | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Basil O’Connor | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Buck Henry | Rauner Regular | 0 | known_outside, dated | verified | dn-2012-igniting |  |
-| Charles Starrett | Rauner Regular | -3 | archival | needs_check | wiki-casque-gauntlet |  |
-| E.E. Just | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Edward Lorenz | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
-| George Bissell | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| George Perkins Marsh | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| George Snell | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Grant Tinker | Rauner Regular | -3 | archival | verified | dam-25-influential |  |
-| James Nachtwey | Rauner Regular | 0 | known_outside, hard_to_spot | verified | dam-25-influential |  |
-| Kabir Sehgal | Rauner Regular | -1 | niche | verified | dn-hop-alumni-artists |  |
-| Owen Chamberlain | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Pennington Haile | Rauner Regular | -3 | archival | verified | outdoors-moosilauke, library-moosilauke | Credited with Dartmouth's Moosilauke holdings. |
-| Rob Watson | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Robert Smith | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Rukmini Callimachi | Rauner Regular | 0 | known_outside, hard_to_spot | needs_check | wiki-casque-gauntlet |  |
-| Salmon P. Chase | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
-| Samuel Katz | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
-| Sharon Washington | Rauner Regular | -1 | niche | verified | dam-show-business |  |
-| Sylvanus Thayer | Rauner Regular | -1 | campus_famous, archival | verified | dam-25-influential |  |
-| Thaddeus Stevens | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
+| Abdul Kallon | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1990. |
+| Adam Nelson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1997. |
+| Alan D. Taylor | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| Alan Trefler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Alex Azar | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Alex Kapp Horner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Alexander Cutler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| Alexander O. Smith | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| Alexi Pappas | UGA | 2 | known_outside | verified | dn-hop-alumni-artists |  |
+| Alfred H. Moses | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1951. |
+| Alison Fanelli | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Allen E. Ertel | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1958. |
+| András Gerevich | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Andrea Higgins | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1992. |
+| Andrew Goldstein | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Andrew Shue | UGA | 2 | known_outside | needs_check | list-famouspeople |  |
+| Angus King | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1966. |
+| Ann McLane Kuster | UGA | 1 | regional | verified | dn-2021-trips |  |
+| Anna Schuleit | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Annette Gordon-Reed | UGA | 2 | known_outside | verified | dam-25-influential |  |
+| Anthony M. Frank | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1953. |
+| Anthony Pritzker | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Arnold Resnicoff | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Arunas Rudvalis | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| Austin Beutner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Barbara Krauthamer | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1989. |
+| Becca Heller | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Ben Koldyke | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Ben Lovejoy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2007. |
+| Benjamin Wagner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Beth Robinson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1986. |
+| Bianca Smith | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2012. |
+| Bill Beutel | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1953. |
+| Bill Frenzel | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Bill Stromberg | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1986. |
+| Bill Yellowtail | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Bob DuPuy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Bob Rafelson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1954. |
+| Bob Varsha | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Brad Ausmus | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Brett Haber | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Brian Goldner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Brian Mann | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Brock Brower | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1953. |
+| Bruce Ducker | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Bruce Judson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Bruce Rauner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Bud Konheim | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Buddy Teevens | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| C. Everett Koop | UGA | 2 | known_outside | verified | dam-25-influential |  |
+| C. Michael Armstrong | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Calvin C.J. Sia | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Cammy Myler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| Carey Wilson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Carl J. Nichols | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1992. |
+| Carl McCall | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1958. |
+| Carlos Rodríguez-Pastor | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Carolyn Treacy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2006. |
+| Casey Cramer | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2004. |
+| Charles B. Schudson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| Charles Bass | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Charles C. Adams Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Charles E. Haldeman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Cherie Piper | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2006. |
+| Chip Reese | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Chris Meledandri | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Chris Miller | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Christopher A. Sinclair | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Chuck Seelbach | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Colin Kenny | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Craig Henderson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2009. |
+| Dan Baum | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Dan Fagin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Dan Gilroy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Daniel Runde | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Daniel S. Papp | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Dave Gavitt | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Dave Shula | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Dave Winters | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| David Benioff | UGA | 2 | known_outside | verified | dam-show-business |  |
+| David Birney | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| David E. Stern | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| David Jones | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2008. |
+| David K. Shipler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1964. |
+| David M. Kreps | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| David R. Brown | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| David Rosenbaum | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| David Spindler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1989. |
+| David T. McLaughlin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1954. |
+| David Viscott | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Dean C. Allard | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1955. |
+| Diana Taylor | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Dick Levy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Dinesh D'Souza | UGA | 2 | known_outside | needs_check | list-famouspeople |  |
+| Dominic Seiterle | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Dominic W. Lanza | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Don M. Wilson III | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Don Sherwood | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Donald C. Pogue | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Donald D. Belcher | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Donald J. Hall Sr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Doug Walgren | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Douglas M. Hodge | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Dylan Mohan Gray | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Ed Clark | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1952. |
+| Edmund Sim | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Edward Klima | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1953. |
+| Edward Luck | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Edward P. Stritter | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Elad Levy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Elyse Allan | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Enrique Salem | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Eric Dezenhall | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Erich Kunzel | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Evan X Hyde | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Everett Ellis Briggs | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1956. |
+| Flinder Boyd | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Francis J. Ricciardone Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Frank G. Mahady | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| Frank Gilroy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Frederick Schauer | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| Frida E. Polli | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Gail Koziara Boudreaux | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Geoff Ralston | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| George S. Bullerjahn | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Gerry Ashworth | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Gillian Apps | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2006. |
+| Glenn Britt | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Gordon Campbell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Gordon J. MacDonald | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Greg Jensen | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1996. |
+| Greg Maffei | UGA | 2 | known_outside | verified | dn-vac-video |  |
+| Gregg Costa | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Gregory Fossedal | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Gregory G. Garre | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| H. Allen Brooks | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Harry Enten | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2011. |
+| Henry Lee Clarke | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Henry N. Tisdale | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Henry Paulson | UGA | 2 | known_outside | verified | adm-notable-alumni |  |
+| Herbert Franklin Solow | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1953. |
+| Howard Hampton | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Hugh Jessiman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2006. |
+| Ira Michael Heyman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1951. |
+| Jack K. Farris | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Jack Kornfield | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| Jack Ryan | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Jacques Steinberg | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Jake Hooker | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| James Blackwell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| James Cason | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1966. |
+| James Coulter | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| James F. Moriarty | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| James H. Newman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| James Panero | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Janet L. Robinson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1996. |
+| Jarrod Shoemaker | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2004. |
+| Jason E. Klein | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Jay Fiedler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Jean Passanante | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Jeff Crowe | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Jeff Kemp | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Jeffrey Garten | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Jeffrey Gundlach | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Jeffrey Hart | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1951. |
+| Jeffrey R. Immelt | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Jeffrey Weeks | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Jeremy Howick | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1992. |
+| Jerry Zaks | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| Jim Beattie | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Jim Chasey | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Jimmie Lee Solomon | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Joel Hyatt | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| Johan H. Andresen Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| John A. Rich | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| John Bello | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| John Carney | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| John Donahoe | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| John F. Lundgren | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| John Francis Eisold | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| John Gunderson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1965. |
+| John H. Caldwell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| John H. Hinderaker | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| John Hagelin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| John Hoeven | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| John Kitzhaber | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| John R. McKernan Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Jonathan Agronsky | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Jonathan Wolken | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Joseph Rago | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Josh B. Stein | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| Josh Stein | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Juan Carlos Navarro | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Julia Whitworth | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Julie Davis | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1990. |
+| Kamran Pasha | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Karen Loeffler | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Karl Barry Sharpless | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Katie Blackburn | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1986. |
+| Katie Weatherston | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2006. |
+| Keith Boykin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Ken Novack | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Ken Wlaschin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1956. |
+| Kenneth Hecht | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1956. |
+| Kenneth M. Golden | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Kevin McGrath | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Kevin V. Ryan | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Kirsten Gillibrand | UGA | 2 | known_outside | verified | dam-3129 |  |
+| Kristin King | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Kyle Hendricks | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2013. |
+| Langley Steinert | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Laura Ingraham | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Laura Stacey | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Laurence H. Silberman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Leah D. Daughtry | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Lee Stempniak | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Leon Black | UGA, not featured | 2 | known_outside | verified | dn-black-vac-naming | Valid answer. His name on the arts center is under review over his Epstein ties, so he is never featured. |
+| Lew Cirne | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Lillian Guerra | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1992. |
+| Lloyd L. Weinreb | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Lloyd Lee | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Lori Arviso Alvord | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Louis V. Gerstner Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Louise Erdrich | UGA | 2 | known_outside | verified | dam-3129 |  |
+| Lynne H. Walling | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Madison Hughes | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2015. |
+| Maggie Shnayerson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2003. |
+| Manuel Buchwald | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Mario Torroella | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Mark Brzezinski | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Martha E. Pollack | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Martin J. Sherwin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Marye Anne Fox | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Matt Calkins | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Matt Klentak | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Mel Robbins | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1990. |
+| Melissa Lafsky | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2000. |
+| Michael A. Wolff | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1967. |
+| Michael Arad | UGA | 2 | known_outside | verified | dam-25-influential |  |
+| Michael Beckley | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1996. |
+| Michael Gazzaniga | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| Michael L. Bender | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1964. |
+| Michael Moriarty | UGA | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
+| Michael P. Drescher | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Michael Slive | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Michael Weiss | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2002. |
+| Michelle Khare | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2014. |
+| Mike Brown | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Mike Capuano | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Mike Melvoin | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Mike Remlinger | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Mira Murati | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2012. |
+| Moriah Wilson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2019. |
+| Mort Kondracke | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Murry Bowden | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Nathaniel Fick | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1999. |
+| Nathaniel M. Gorton | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Naval Ravikant | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| Neal Katyal | UGA | 2 | known_outside | needs_check | list-famouspeople |  |
+| Nicholas Carr | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Nick Kotz | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1955. |
+| Nick Lowery | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Nigel Jaquiss | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Nit Phibunsongkhram | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Norman Bay | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Odette Harris | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Owen M. Fiss | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Patrick Byrne | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Paul Binder | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Paul Gambaccini | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Paul Gigot | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Paul Hodes | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| Paul Mirengoff | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Paul Mott | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Paul Tsongas | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Pete Burnside | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1952. |
+| Peter B. Freund | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Peter Barris | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Peter Darbee | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| Peter Fitzgerald | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Peter Heller | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Peter Hutchinson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Peter J. Allen | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Peter Parnell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Peter R. Dolan | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Peter Robinson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Phil Klay | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2005. |
+| Phil Lord | UGA | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
+| Philip J. Hanlon | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Rand Beers | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1964. |
+| Reggie Williams | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Reyn Guyer | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1957. |
+| Ric Bucher | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Ric Lewis | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Richard Kenney | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Richard Kimball | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Richard W. Bailey | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| Rick White | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| Rob Portman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1979. |
+| Robert A. Jarrow | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Robert B. Sturges | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Robert Christgau | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Robert Clark Corrente | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Robert Hager | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1960. |
+| Robert J. Cordy | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Robert K. Watson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Robert L. Barry | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1956. |
+| Robert Reich | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Robert Witt | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1965. |
+| Roger Goodman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Roger L. Simon | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1964. |
+| Roger Lynch | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1995. |
+| Roger McNamee | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Ronald Chen | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Ronald Grant | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Ronald I. Spiers | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1950. |
+| Rudy LaRusso | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Russ Granik | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Russell Carson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1965. |
+| Ruth Chang | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Sam Means | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2003. |
+| Sandy Alderson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Sarah Irving | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2010. |
+| Sarah Parsons | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2010. |
+| Sarah Wayne Callies | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1999. |
+| Scott Smith | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1987. |
+| Scott Straus | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1993. |
+| Scott W. Johnson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| Seth Abramson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Seth Swirsky | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| Sherwood Guernsey | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1975. |
+| Sophie Caldwell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2011. |
+| Spencer Reiss | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1974. |
+| Stan Brakhage | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1955. |
+| Stephen Geller | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1962. |
+| Stephen Macht | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Stephen Mandel | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1978. |
+| Stephen W. Bosworth | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| Stephen Wizner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1959. |
+| Steve Adams | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1969. |
+| Steve Kelley | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Steve Russell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1958. |
+| Steven Menashi | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2001. |
+| Steven Roth | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Stuart Kauffman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1961. |
+| Stuart O. Simms | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| Susan Huang | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Sydney Towle | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2022. |
+| T. J. Rodgers | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1970. |
+| Tanguy Nef | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2020. |
+| Tanner Glass | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2007. |
+| Tara Bray Smith | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1992. |
+| Tench Coxe | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Terry McGuire | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1977. |
+| Terry Plank | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1985. |
+| Thatcher Wine | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Thomas D. Waterman | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1981. |
+| Thomas Kean Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1990. |
+| Thomas Penfield Jackson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1958. |
+| Thomas W. Wolf | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| Tim Caldwell | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| Timothy Geithner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1983. |
+| Timothy Kraft | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1963. |
+| Tina Smith | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1984. |
+| Todd Stern | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Todd Zywicki | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1988. |
+| Tom McArdle | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1991. |
+| Tom Zoellner | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2012. |
+| Trevor Burgess | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1994. |
+| Trevor Rees-Jones | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| Ty Burr | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1980. |
+| Vilhjálmur Einarsson | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1956. |
+| W. D. Richter | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1968. |
+| Walter Bush | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1951. |
+| Walter Palmer | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1990. |
+| Wes Sheridan | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1982. |
+| William C. Dowling | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1966. |
+| William C. Kirby | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| William E. Conway Jr. | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1971. |
+| William H. Schlesinger | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1972. |
+| William H. Walls | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1954. |
+| William Horlick Neukom | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1964. |
+| William J. Lynn III | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1976. |
+| William McDonough | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1973. |
+| William Padula | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 2008. |
+| Zach Walz | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1998. |
+| Zdeněk Bakala | UGA | 2 | known_outside | needs_check | wiki-alumni-list | Class of 1989. |
+| A. J. Liebling | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1924. |
+| Abel Underwood | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1824. |
+| Abijah Bigelow | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| Abner Dean | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1931. |
+| Albert Bickmore | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Albert C. Perkins | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1859. |
+| Albert O. Brown | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1878. |
+| Albion K. Parris | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1806. |
+| Alden Partridge | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1806. |
+| Ambrose Ranney | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1844. |
+| Amos Foster | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1904. |
+| Amos Kendall | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1812. |
+| Amos T. Akerman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1842. |
+| Amos Tuck | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1835. |
+| Andrew Tracy | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1821. |
+| Andy Barrie | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Artemas Wyman Sawyer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1847. |
+| Arthur D. Healey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1913. |
+| Arthur Emerson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1914. |
+| Arthur Shaw | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1908. |
+| Arthur Whipple Jenks | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1884. |
+| Asa Dodge Smith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1830. |
+| Asa Fowler | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1833. |
+| Asa Lyon | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1790. |
+| Asahel Farr | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1846. |
+| Aud Brindley | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1946. |
+| Augustus Washington | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Basil O’Connor | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Beardsley Ruml | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1915. |
+| Benjamin Abbot | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1811. |
+| Benjamin Dean | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1845. |
+| Benjamin F. Prescott | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1856. |
+| Benjamin Flanders | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1842. |
+| Benjamin H. Steele | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1857. |
+| Benjamin Labaree | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1828. |
+| Benjamin Orr | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1798. |
+| Benjamin W. Dean | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1848. |
+| Bill Morton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1932. |
+| Bill Roberts | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Bob MacLeod | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1939. |
+| Bradford N. Stevens | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1835. |
+| Brian J. White | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Broughton Harris | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1845. |
+| Buck Henry | Croo | 0 | known_outside, dated | verified | dn-2012-igniting |  |
+| Budd Schulberg | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1936. |
+| Caleb Mills | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1833. |
+| Caleb Sprague Henry | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1825. |
+| Calvin Goddard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1786. |
+| Carl Bridenbaugh | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1925. |
+| Carlos Baker | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1932. |
+| Carroll Edson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1914. |
+| Cecil Bancroft | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1860. |
+| Channing H. Cox | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1901. |
+| Charles Alfred Pillsbury | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1863. |
+| Charles Augustus Aiken | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1846. |
+| Charles Augustus Young | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1853. |
+| Charles Donahue | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1899. |
+| Charles Eastman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1887. |
+| Charles H. Bell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1844. |
+| Charles H. Peaslee | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1824. |
+| Charles H. Treat | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1863. |
+| Charles Knowlton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1824. |
+| Charles Marsh | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1786. |
+| Charles Q. Tirrell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1866. |
+| Charles S. Murkland | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1903. |
+| Charles Starrett | Croo | -3 | archival | needs_check | wiki-casque-gauntlet |  |
+| Charles W. Willard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1851. |
+| Chick Maynard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1920. |
+| Clarence Spears | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1917. |
+| Clarence V. Opper | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1918. |
+| Clark MacGregor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1944. |
+| Cyrus Pitt Grosvenor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1815. |
+| Dan Milisavljevic | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Daniel Adams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1779. |
+| Daniel Azro Ashley Buck | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1823. |
+| Daniel Breck | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1812. |
+| Daniel Chipman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1788. |
+| Daniel Clark | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1834. |
+| Daniel Dana | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1788. |
+| Daniel Meserve Durell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1794. |
+| Daniel W. Gooch | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1843. |
+| David Bronson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1819. |
+| David J. Foster | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1880. |
+| David Silbersweig | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| David Thomas Martin | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1929. |
+| David Todd | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1934. |
+| David Zarling | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Dick Durrance | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1939. |
+| Dudley Chase | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1791. |
+| E.E. Just | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Earl Thomson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1917. |
+| Ebenezer Adams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1791. |
+| Ebenezer Allen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1826. |
+| Ebenezer Mattoon | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1776. |
+| Ed Healey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1919. |
+| Ed Victor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Edgar W. Hiestand | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1910. |
+| Edmund Ezra Day | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1905. |
+| Edward A. Lawrence Sr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1834. |
+| Edward C. Reed | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1812. |
+| Edward Lamb | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1924. |
+| Edward Lorenz | Croo | -1 | known_outside, archival | verified | dam-25-influential |  |
+| Edward Norton Lorenz | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1938. |
+| Edward Tuck | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1862. |
+| Edwin B. Dooley | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Edwin Myers | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1920. |
+| Elaine Chao | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Elderkin Potter | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1802. |
+| Eleazer Wheelock Ripley | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1800. |
+| Elihu Palmer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1787. |
+| Elijah Brigham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1778. |
+| Elisha Ticknor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1783. |
+| Ellsworth B. Buck | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1914. |
+| Enoch Chase | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1831. |
+| Erastus Root | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1793. |
+| Eri D. Woodbury | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1863. |
+| Eric P. Kelly | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1906. |
+| Ernest Martin Hopkins | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1901. |
+| Ether Shepley | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1811. |
+| Evarts Worcester Farr | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1863. |
+| Fletcher Hale | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1905. |
+| Francis B. Brewer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1843. |
+| Frank A. Haskell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1854. |
+| Frank Cavanaugh | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1898. |
+| Frank Gay Clarke | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1873. |
+| Frank Joseph Guarini | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1946. |
+| Frank Nesmith Parsons | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1874. |
+| Frank S. Black | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1875. |
+| Fred A. Howland | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1887. |
+| Fred H. Brown | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1903. |
+| Fred J. Douglas | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1895. |
+| Fred Lewis Pattee | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1888. |
+| Fred Wesley Wentworth | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1889. |
+| Frederick Douglass Stubbs | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Frederick W. Adams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1822. |
+| Gardiner Greene Hubbard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1841. |
+| George A. Simmons | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1816. |
+| George Augustus Gates | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1873. |
+| George Bissell | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| George Bush | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1818. |
+| George Davis Snell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| George F. Williams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1872. |
+| George G. Fogg | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1839. |
+| George Grennell Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1808. |
+| George H. Moses | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1890. |
+| George Herman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1941. |
+| George Hutchins Bingham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1887. |
+| George L. Engel | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1934. |
+| George P. Estey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| George Perkins Marsh | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| George Snell | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| George Ticknor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1807. |
+| George Tully | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| George Washington Nesmith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1820. |
+| Gilman Marston | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1837. |
+| Gordon Rule | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Grant Tinker | Croo | -3 | archival | verified | dam-25-influential |  |
+| Gregory Rabassa | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1944. |
+| Gus Sonnenberg | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1920. |
+| H. Wiley Hitchcock | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1944. |
+| Harold G. Mosier | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1912. |
+| Harold J. Berman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1938. |
+| Harrie B. Chase | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1909. |
+| Harry Ackerman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1935. |
+| Harry Amey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1894. |
+| Harry Bates Thayer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1879. |
+| Harry Hibbard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1835. |
+| Heman Allen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| Henry E. Burnham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1865. |
+| Henry Hubbard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1803. |
+| Henry Moore Baker | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1863. |
+| Henry Moses Pollard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1857. |
+| Henry P. Smith III | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1933. |
+| Henry Ruthven Monteith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1869. |
+| Herbert Levine | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1937. |
+| Herman T. Schneebeli | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Hezekiah Williams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1820. |
+| Howard Gilman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1943. |
+| Hugh H. Henry | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1833. |
+| Hugh Mitchell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Ian Smith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Ichabod Bartlett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1808. |
+| Ira Allen Eastman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1829. |
+| Irving W. Drew | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1870. |
+| Irwin Freedberg | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Isaac Fletcher | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1808. |
+| Isaac Joslin Cox | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Isaac Newton Carleton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1859. |
+| Jack Durrance | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1936. |
+| James C. Alvord | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1827. |
+| James Forrestal | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1915. |
+| James Hodge Codding | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1871. |
+| James L. McConaughy | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1915. |
+| James Nachtwey | Croo | 0 | known_outside, hard_to_spot | verified | dam-25-influential |  |
+| James Pulliam | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| James Stuart Holden | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1935. |
+| James W. Grimes | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1836. |
+| James W. Patterson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1848. |
+| Jason Downer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1838. |
+| Jay Le Fevre | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1918. |
+| Jeremiah Nelson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1790. |
+| Jesse Appleton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1792. |
+| Jim Butterworth | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Jim Newton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Joel Barlow | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1778. |
+| John A. McGuire | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1928. |
+| John Ball | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1820. |
+| John Blanchard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1812. |
+| John C. Ewers | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1931. |
+| John C. Lilly | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| John C. Meyer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| John Gilroy | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| John H. Bartlett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1894. |
+| John Humphrey Noyes | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1830. |
+| John L. Rand | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1883. |
+| John L. Sullivan | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1921. |
+| John Ledyard | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1776. |
+| John Lippman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| John Locke | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1792. |
+| John Lord | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1833. |
+| John Noble Goodwin | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1844. |
+| John Noyes | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| John Ordronaux | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1850. |
+| John S. Monagan | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1933. |
+| John Samuel Sherburne | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1776. |
+| John Sloan Dickey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1929. |
+| John Tallmadge | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| John Wentworth | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1836. |
+| John Wheelock | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1771. |
+| Jonathan Clarkson Gibbs | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1852. |
+| Jonathan Hunt | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1807. |
+| Jonathan Ross | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1851. |
+| Joseph Buffum Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1807. |
+| Joseph Campbell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Joseph D. Hatch | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1830. |
+| Joseph E. Talbot | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1922. |
+| Joseph McKeen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1774. |
+| Joseph Richardson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1802. |
+| Joseph S. Lyman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1805. |
+| Joseph Tracy | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1814. |
+| Josh Taylor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Joshua Coffin | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1817. |
+| Joshua G. Hall | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1851. |
+| Joshua James Guppey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1843. |
+| Josiah Dunham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1789. |
+| Judah Dana | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| Justin Harvey Smith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1877. |
+| Kabir Sehgal | Croo | -1 | niche | verified | dn-hop-alumni-artists |  |
+| Kenneth N. Ogle | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Kristina Klebe | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Kwan-Ichi Asakawa | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1899. |
+| L. William Seidman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1943. |
+| Lane Dwinell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1928. |
+| Lauren Jortberg | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Lawrence Whitney | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1915. |
+| Lemuel H. Arnold | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1811. |
+| Leonard Wilcox | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1817. |
+| Lester Granger | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1918. |
+| Levi L. Conant | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1879. |
+| Levi Woodbury | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1809. |
+| Linda Behnken | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Lisa Richardson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Louis T. Benezet | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1936. |
+| Luther Jewett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| Marc Wright | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1913. |
+| Marissa Giustina | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Martin Chittenden | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1789. |
+| Mateo Romero | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Matthew Harvey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1806. |
+| Michael Shnayerson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Milo Parker Jewett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1828. |
+| Moody Currier | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1834. |
+| Morton D. May | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1936. |
+| Moses Norris Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1828. |
+| Moses Robinson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1790. |
+| Moses T. Stevens | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1846. |
+| Myles Lane | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1928. |
+| Myron E. Witham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1904. |
+| Nathan Appleton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Nathan Brackett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1864. |
+| Nathan Cutler | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1798. |
+| Nathaniel Sherman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1910. |
+| Nathaniel Terry | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1786. |
+| Ned Skinner | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1942. |
+| Nelson Dingley Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1855. |
+| Nicholas Baylies | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1794. |
+| Noah Martin | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1824. |
+| Norman Maclean | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1924. |
+| Norman Weissman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Oren B. Cheney | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1839. |
+| Orvil Dryfoos | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1934. |
+| Owen Chamberlain | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Paavo Lipponen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Page Smith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1940. |
+| Pat Weaver | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Paul Weston | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1933. |
+| Paul Zamecnik | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1934. |
+| Peleg Sprague | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1783. |
+| Pennington Haile | Croo | -3 | archival | verified | outdoors-moosilauke, library-moosilauke | Credited with Dartmouth's Moosilauke holdings. |
+| Perkins Bass | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1934. |
+| Peter Viertel | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1941. |
+| Philander Chase | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1795. |
+| Philip Babcock Gove | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1922. |
+| Philip Booth | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1947. |
+| Phineas White | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1797. |
+| Quentin L. Kopp | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1949. |
+| Ralph Glaze | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1906. |
+| Ralph Metcalf | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1823. |
+| Red Rolfe | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1931. |
+| Redfield Proctor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1851. |
+| Reuel Denney | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1932. |
+| Richard Anthony Parker | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Richard Eberhart | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Richard Fletcher | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1806. |
+| Richard Hovey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1885. |
+| Richard S. Molony | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1832. |
+| Richard W. Mallary | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1949. |
+| Richmond Lattimore | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Rob Watson | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Robert Allen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1929. |
+| Robert Burns | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1811. |
+| Robert C. Hill | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1942. |
+| Robert J. Dixon | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1941. |
+| Robert L. May | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Robert M. Leach | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1902. |
+| Robert McClory | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1930. |
+| Robert O. Blood | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1913. |
+| Robert Oelman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1931. |
+| Robert Ryan | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1932. |
+| Robert Smith | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Robert W. Straub | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1943. |
+| Rosandra N. Kaplan | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Rudi Blesh | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Rufus Choate | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1819. |
+| Rufus McIntire | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1809. |
+| Rufus William Bailey | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1812. |
+| Rukmini Callimachi | Croo | 0 | known_outside, hard_to_spot | needs_check | wiki-casque-gauntlet |  |
+| Russell Pinkston | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Rusty Yarnall | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| Safiya Songhai | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Salmon P. Chase | Croo | -1 | known_outside, archival | verified | dam-25-influential |  |
+| Samuel Bell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1793. |
+| Samuel Clesson Allen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1794. |
+| Samuel Colcord Bartlett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1836. |
+| Samuel Dinsmoor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1789. |
+| Samuel E. Pingree | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1857. |
+| Samuel Katz | Croo | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Samuel L. Powers | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1874. |
+| Samuel Locke Sawyer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1833. |
+| Samuel Newell Bell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1847. |
+| Samuel Taggart | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1774. |
+| Samuel Thurston | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1843. |
+| Samuel W. McCall | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1874. |
+| Sharon Washington | Croo | -1 | niche | verified | dam-show-business |  |
+| Sherman Adams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1920. |
+| Sherman Everett Burroughs | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1894. |
+| Sherman R. Moulton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1898. |
+| Silas Betton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1787. |
+| Slade Gorton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1949. |
+| Solomon Spalding | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1785. |
+| Stan Waterman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1946. |
+| Stanley Elroy Qua | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1901. |
+| Stanwood Cobb | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1903. |
+| Stephen Harriman Long | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1809. |
+| Stephen S. Cushing | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1906. |
+| Sterry R. Waterman | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1922. |
+| Steve Salbu | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Steven Rogel | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Stuart Krohn | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Swede Youngstrom | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1919. |
+| Sylvanus Thayer | Croo | -1 | campus_famous, archival | verified | dam-25-influential |  |
+| Sylvester Gilbert | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1775. |
+| Thaddeus Stevens | Croo | -1 | known_outside, archival | verified | dam-25-influential |  |
+| Theodore Foster | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1786. |
+| Thomas B. Curtis | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1932. |
+| Thomas B. Kyle | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1881. |
+| Thomas Braden | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1940. |
+| Thomas J. McIntyre | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1937. |
+| Thomas M. Edwards | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1813. |
+| Thomas N. Schroth | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1942. |
+| Thomas Whipple Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1814. |
+| Thorne Smith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Tiffany George Sylvester | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1830. |
+| Vincent Canby | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| Walbridge A. Field | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1855. |
+| Walter Ashbel Sellew | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1866. |
+| Walter Bernstein | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1940. |
+| Walter R. Peterson Jr. | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1947. |
+| Walter Sydney Adams | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1898. |
+| Walter Tenney Carleton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1891. |
+| Warren E. Preece | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1943. |
+| Webster Thayer | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1879. |
+| Wendy E. Long | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| William A. Ketcham | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1867. |
+| William Bronk | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1938. |
+| William Cogswell | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1859. |
+| William Eaton | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1790. |
+| William Emerson Barrett | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1880. |
+| William H. Taylor | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1886. |
+| William H. Timbers | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1937. |
+| William J. Galbraith | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1857. |
+| William Jewett Tucker | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1861. |
+| William N. Cohen | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1879. |
+| William Nathaniel Rogers | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1915. |
+| William Palmer Ladd | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Listed alumnus. |
+| William Remington | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1939. |
+| William W. Stickney | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1926. |
+| William Wilson | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1797. |
+| Winfield Scott Hammond | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1884. |
+| Zephaniah Swift Moore | Croo | -1 | known_outside, archival | needs_check | wiki-alumni-list | Class of 1793. |
 | Fred Harris | Lone Pine | -1 | media_staple, subculture | verified | d-2019-carnival, d-2008-carnival, d-2006-carnival | Mentioned in Carnival coverage, unknown to most students otherwise. |
 
 ## TRAD-0001: Name a Winter Carnival event or tradition
 
-Status **draft**, 30 answers. Prospie 2, Tour Guide 1, Trippee 1, Croo 5, Rauner Regular 20, Lone Pine 1.
+Status **sourced**, 30 answers. Prospie 2, Tour Guide 1, Trippee 1, UGA 5, Croo 20, Lone Pine 1.
 
 Scope: Past or present both count. Parties and general winter activities don't.
 
@@ -154,36 +913,36 @@ Lint: 0 error(s), 2 warning(s).
 | snow sculpture | Prospie | 7 | signature, campus_famous, media_staple | verified | dn-2014-carnival, d-2003-carnival, d-2019-carnival | The Carnival centerpiece; the first, in 1925, was a medieval castle. |
 | human dogsled race | Tour Guide | 3 | campus_famous, media_staple, fun_fact | verified | d-2009-carnival, d-2005-carnival, ne-carnival | The quirky event every Carnival explainer mentions. The obvious "clever" pick. |
 | ski races | Trippee | 3 | campus_famous, media_staple | verified | d-2003-carnival, d-2026-carnival, d-2009-carnival | Carnival began as a ski and snowshoe meet; racing remains part of it. |
-| figure skating show | Croo | 1 | media_staple | verified | d-2019-carnival, d-2026-carnival | Elaborate shows in the past; an exhibition in recent programs. |
-| Frost Lights | Croo | 1 | media_staple | verified | d-2026-carnival | A recent light and sound installation. |
-| ice sculpture contest | Croo | 1 | media_staple | verified | d-2019-carnival, d-2026-carnival | Separate from the big snow sculpture. |
-| Occom Pond Party | Croo | 2 | regional, media_staple | verified | d-2001-carnival, dn-2014-carnival | The community celebration Hanover residents started alongside Carnival. |
-| ski jump | Croo | 1 | media_staple | verified | d-2026-carnival, d-2006-carnival | A historic Carnival image; fewer current students name it. |
-| a cappella concert | Rauner Regular | -2 | off_prompt | needs_check | wiki-carnival | Wikipedia only so far. |
-| Aca-lympics | Rauner Regular | -1 | niche | verified | d-2026-carnival | A recent a cappella event. |
-| Carnival ball | Rauner Regular | -2 | dated | verified | dn-2014-carnival, d-2026-carnival | A formal dance that is no longer held. |
-| downhill canoe race | Rauner Regular | -2 | hard_to_spot | needs_check | ne-carnival | One magazine mentions it; confirm in student press. |
-| drag ball | Rauner Regular | -1 | niche | needs_check | wiki-carnival | Wikipedia only so far. |
-| film showings | Rauner Regular | -2 | off_prompt | verified | d-2026-carnival | In recent programs; few think of it. |
-| fireworks | Rauner Regular | -2 | dated | verified | d-2008-carnival | Part of the defunct Outdoor Evening. |
-| hockey game | Rauner Regular | -2 | off_prompt | verified | d-2003-carnival, d-2006-carnival | Part of the very first meet; rarely thought of as Carnival now. |
-| ice palace | Rauner Regular | -3 | archival | verified | d-2026-carnival | Mentioned in 1920s coverage. |
-| jazz concert | Rauner Regular | -2 | off_prompt | needs_check | wiki-carnival | Wikipedia only so far. |
-| keg jump | Rauner Regular, not featured | -4 | dated, subculture | verified | d-2005-carnival, d-2006-carnival | Discontinued fraternity event. Valid, never featured. |
-| luge run | Rauner Regular, not featured | -4 | dated, subculture | verified | d-2006-carnival | Discontinued fraternity event. Valid, never featured. |
-| Outdoor Evening | Rauner Regular | -3 | archival | verified | d-2008-carnival | A defunct evening event at Occom Pond. |
-| OzDust ball | Rauner Regular | -1 | niche | verified | d-2026-carnival | A recent dance at the Hop. |
-| skijoring | Rauner Regular | -4 | dated, hard_to_spot | verified | d-2019-carnival | Listed among traditions that came and went. |
-| sledding | Rauner Regular | -1 | media_staple, off_prompt | verified | d-2009-carnival | Listed among Carnival's winter activities in 2009 coverage. |
-| snowshoe races | Rauner Regular | -3 | archival | verified | d-2003-carnival | Also from the first meet. |
-| The Dancing Princess | Rauner Regular | -5 | archival, hard_to_spot | verified | d-2026-carnival | A play performed at 1920s Carnivals. |
-| toboggan slide | Rauner Regular | -3 | archival | verified | d-2026-carnival | A long slide on Occom Pond in 1920s coverage. |
-| Winter Meet | Rauner Regular | -3 | archival | verified | d-2003-carnival, d-2006-carnival | The original 1910 name for the event. |
+| figure skating show | UGA | 1 | media_staple | verified | d-2019-carnival, d-2026-carnival | Elaborate shows in the past; an exhibition in recent programs. |
+| Frost Lights | UGA | 1 | media_staple | verified | d-2026-carnival | A recent light and sound installation. |
+| ice sculpture contest | UGA | 1 | media_staple | verified | d-2019-carnival, d-2026-carnival | Separate from the big snow sculpture. |
+| Occom Pond Party | UGA | 2 | regional, media_staple | verified | d-2001-carnival, dn-2014-carnival | The community celebration Hanover residents started alongside Carnival. |
+| ski jump | UGA | 1 | media_staple | verified | d-2026-carnival, d-2006-carnival | A historic Carnival image; fewer current students name it. |
+| a cappella concert | Croo | -2 | off_prompt | needs_check | wiki-carnival | Wikipedia only so far. |
+| Aca-lympics | Croo | -1 | niche | verified | d-2026-carnival | A recent a cappella event. |
+| Carnival ball | Croo | -2 | dated | verified | dn-2014-carnival, d-2026-carnival | A formal dance that is no longer held. |
+| downhill canoe race | Croo | -2 | hard_to_spot | needs_check | ne-carnival | One magazine mentions it; confirm in student press. |
+| drag ball | Croo | -1 | niche | needs_check | wiki-carnival | Wikipedia only so far. |
+| film showings | Croo | -2 | off_prompt | verified | d-2026-carnival | In recent programs; few think of it. |
+| fireworks | Croo | -2 | dated | verified | d-2008-carnival | Part of the defunct Outdoor Evening. |
+| hockey game | Croo | -2 | off_prompt | verified | d-2003-carnival, d-2006-carnival | Part of the very first meet; rarely thought of as Carnival now. |
+| ice palace | Croo | -3 | archival | verified | d-2026-carnival | Mentioned in 1920s coverage. |
+| jazz concert | Croo | -2 | off_prompt | needs_check | wiki-carnival | Wikipedia only so far. |
+| keg jump | Croo, not featured | -4 | dated, subculture | verified | d-2005-carnival, d-2006-carnival | Discontinued fraternity event. Valid, never featured. |
+| luge run | Croo, not featured | -4 | dated, subculture | verified | d-2006-carnival | Discontinued fraternity event. Valid, never featured. |
+| Outdoor Evening | Croo | -3 | archival | verified | d-2008-carnival | A defunct evening event at Occom Pond. |
+| OzDust ball | Croo | -1 | niche | verified | d-2026-carnival | A recent dance at the Hop. |
+| skijoring | Croo | -4 | dated, hard_to_spot | verified | d-2019-carnival | Listed among traditions that came and went. |
+| sledding | Croo | -1 | media_staple, off_prompt | verified | d-2009-carnival | Listed among Carnival's winter activities in 2009 coverage. |
+| snowshoe races | Croo | -3 | archival | verified | d-2003-carnival | Also from the first meet. |
+| The Dancing Princess | Croo | -5 | archival, hard_to_spot | verified | d-2026-carnival | A play performed at 1920s Carnivals. |
+| toboggan slide | Croo | -3 | archival | verified | d-2026-carnival | A long slide on Occom Pond in 1920s coverage. |
+| Winter Meet | Croo | -3 | archival | verified | d-2003-carnival, d-2006-carnival | The original 1910 name for the event. |
 | Queen of the Snows | Lone Pine | -1 | dated, media_staple | verified | d-1994-carnival, d-1996-carnival, d-2003-carnival | A pageant from the 1920s until coeducation. Surprising, sourced three ways. |
 
 ## UV-0001: Name a town or village in the Upper Valley
 
-Status **sourced**, 44 answers. Prospie 2, Tour Guide 0, Trippee 3, Croo 20, Rauner Regular 18, Lone Pine 1.
+Status **sourced**, 44 answers. Prospie 2, Tour Guide 0, Trippee 3, UGA 20, Croo 18, Lone Pine 1.
 
 Scope: Either side of the Connecticut River. Hanover itself doesn't count; you're already there.
 
@@ -196,53 +955,53 @@ Lint: 0 error(s), 1 warning(s).
 | West Lebanon | Trippee | 3 | campus_famous, regional | verified | dartmouth-archives-uv, tuck-surrounding-towns |  |
 | White River Junction | Trippee | 3 | campus_famous, regional | verified | dartmouth-archives-uv, tuck-surrounding-towns | Well known, but thought of after Lebanon and Norwich. |
 | Woodstock | Trippee | 3 | known_outside, regional | verified | vt-leg-uv-housing, hartford-plan-2019 | Known to visitors; on the western edge of the region. |
-| Bradford | Croo | 1 | regional | verified | crjc-upper-valley, dartmouth-archives-uv |  |
-| Canaan | Croo | 1 | regional | verified | nh-dhhs-regions, uvba-two-states, dartmouth-archives-uv |  |
-| Claremont | Croo | 1 | regional | verified | vt-leg-uv-housing |  |
-| Cornish | Croo | 1 | regional | verified | ne-upper-valley |  |
-| Enfield | Croo | 1 | regional | verified | nh-dhhs-regions, tuck-surrounding-towns, uvba-two-states |  |
-| Fairlee | Croo | 1 | regional | verified | crjc-upper-valley, greater-uv-charms, dartmouth-archives-uv |  |
-| Grantham | Croo | 1 | regional | verified | nh-dhhs-regions, uvba-two-states |  |
-| Hartford | Croo | 1 | regional | verified | crjc-upper-valley, hartford-plan-2019, uv-community-guide | A core town; students usually say White River Junction instead. |
-| Hartland | Croo | 1 | regional | verified | dartmouth-archives-uv, hartford-plan-2019 |  |
-| Lyme | Croo | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
-| Orford | Croo | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
-| Piermont | Croo | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
-| Plainfield | Croo | 1 | regional | verified | nh-dhhs-regions, uvba-two-states |  |
-| Quechee | Croo | 1 | regional | verified | dartmouth-archives-uv |  |
-| Royalton | Croo | 1 | regional | verified | dartmouth-archives-uv |  |
-| Sharon | Croo | 1 | regional | verified | dartmouth-archives-uv, hartford-plan-2019 |  |
-| Strafford | Croo | 1 | regional | verified | dartmouth-archives-uv |  |
-| Thetford | Croo | 1 | regional | verified | crjc-upper-valley, tuck-surrounding-towns, dartmouth-archives-uv |  |
-| Wilder | Croo | 1 | regional | verified | tuck-surrounding-towns, dartmouth-archives-uv |  |
-| Windsor | Croo | 1 | regional | verified | ne-upper-valley, vt-leg-uv-housing |  |
-| Ascutney | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Bath | Rauner Regular | -3 | niche, hard_to_spot | verified | greater-uv-charms | Northern edge of the broadest definition. |
-| Charlestown | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Dorchester | Rauner Regular | -1 | niche | verified | nh-dhhs-regions |  |
-| East Thetford | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Etna | Rauner Regular | -1 | niche | needs_check | dh-vnh-service-area | A village within Hanover; the scope excludes the town of Hanover, not its villages. Confirm with a town source. |
-| Grafton | Rauner Regular | -1 | niche | verified | nh-dhhs-regions |  |
-| Lyme Center | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Meriden | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| New London | Rauner Regular | -1 | regional, off_prompt | verified | vt-leg-uv-housing | Listed with Upper Valley housing markets; on the region's edge. |
-| Pompanoosuc | Rauner Regular | -3 | niche, hard_to_spot | verified | dartmouth-archives-uv |  |
-| Post Mills | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Ryegate | Rauner Regular | -3 | niche, hard_to_spot | verified | greater-uv-charms | Northern edge of the broadest definition. |
-| South Royalton | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Union Village | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
-| Walpole | Rauner Regular | -3 | niche, hard_to_spot | verified | greater-uv-charms | Southern edge of the broadest definition. |
-| West Fairlee | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv, greater-uv-charms |  |
-| Westminster | Rauner Regular | -3 | niche, hard_to_spot | verified | greater-uv-charms | Southern edge of the broadest definition. |
+| Bradford | UGA | 1 | regional | verified | crjc-upper-valley, dartmouth-archives-uv |  |
+| Canaan | UGA | 1 | regional | verified | nh-dhhs-regions, uvba-two-states, dartmouth-archives-uv |  |
+| Claremont | UGA | 1 | regional | verified | vt-leg-uv-housing |  |
+| Cornish | UGA | 1 | regional | verified | ne-upper-valley |  |
+| Enfield | UGA | 1 | regional | verified | nh-dhhs-regions, tuck-surrounding-towns, uvba-two-states |  |
+| Fairlee | UGA | 1 | regional | verified | crjc-upper-valley, greater-uv-charms, dartmouth-archives-uv |  |
+| Grantham | UGA | 1 | regional | verified | nh-dhhs-regions, uvba-two-states |  |
+| Hartford | UGA | 1 | regional | verified | crjc-upper-valley, hartford-plan-2019, uv-community-guide | A core town; students usually say White River Junction instead. |
+| Hartland | UGA | 1 | regional | verified | dartmouth-archives-uv, hartford-plan-2019 |  |
+| Lyme | UGA | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
+| Orford | UGA | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
+| Piermont | UGA | 1 | regional | verified | crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv |  |
+| Plainfield | UGA | 1 | regional | verified | nh-dhhs-regions, uvba-two-states |  |
+| Quechee | UGA | 1 | regional | verified | dartmouth-archives-uv |  |
+| Royalton | UGA | 1 | regional | verified | dartmouth-archives-uv |  |
+| Sharon | UGA | 1 | regional | verified | dartmouth-archives-uv, hartford-plan-2019 |  |
+| Strafford | UGA | 1 | regional | verified | dartmouth-archives-uv |  |
+| Thetford | UGA | 1 | regional | verified | crjc-upper-valley, tuck-surrounding-towns, dartmouth-archives-uv |  |
+| Wilder | UGA | 1 | regional | verified | tuck-surrounding-towns, dartmouth-archives-uv |  |
+| Windsor | UGA | 1 | regional | verified | ne-upper-valley, vt-leg-uv-housing |  |
+| Ascutney | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Bath | Croo | -3 | niche, hard_to_spot | verified | greater-uv-charms | Northern edge of the broadest definition. |
+| Charlestown | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Dorchester | Croo | -1 | niche | verified | nh-dhhs-regions |  |
+| East Thetford | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Etna | Croo | -1 | niche | needs_check | dh-vnh-service-area | A village within Hanover; the scope excludes the town of Hanover, not its villages. Confirm with a town source. |
+| Grafton | Croo | -1 | niche | verified | nh-dhhs-regions |  |
+| Lyme Center | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Meriden | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| New London | Croo | -1 | regional, off_prompt | verified | vt-leg-uv-housing | Listed with Upper Valley housing markets; on the region's edge. |
+| Pompanoosuc | Croo | -3 | niche, hard_to_spot | verified | dartmouth-archives-uv |  |
+| Post Mills | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Ryegate | Croo | -3 | niche, hard_to_spot | verified | greater-uv-charms | Northern edge of the broadest definition. |
+| South Royalton | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Union Village | Croo | -1 | niche | verified | dartmouth-archives-uv |  |
+| Walpole | Croo | -3 | niche, hard_to_spot | verified | greater-uv-charms | Southern edge of the broadest definition. |
+| West Fairlee | Croo | -1 | niche | verified | dartmouth-archives-uv, greater-uv-charms |  |
+| Westminster | Croo | -3 | niche, hard_to_spot | verified | greater-uv-charms | Southern edge of the broadest definition. |
 | Orange | Lone Pine | -2 | regional, niche, hard_to_spot | verified | nh-dhhs-regions | A small town most students never visit, with a name nobody expects. |
 
 ## WORD-0001: Name a word you can spell with the letters in MOOSILAUKE
 
-Status **draft**, 162 answers. Prospie 1, Tour Guide 0, Trippee 146, Croo 11, Rauner Regular 3, Lone Pine 1.
+Status **sourced**, 162 answers. Prospie 1, Tour Guide 0, Trippee 146, UGA 11, Croo 3, Lone Pine 1.
 
 Scope: Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.
 
-Lint: 0 error(s), 2 warning(s).
+Lint: 0 error(s), 1 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
@@ -393,18 +1152,18 @@ Lint: 0 error(s), 2 warning(s).
 | ulema | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | umiak | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | umiaks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
-| aisle | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| aloe | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| amuse | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| kale | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| kilo | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| maul | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| mule | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| sake | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| silo | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| soak | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| sumo | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| louse | Rauner Regular | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| slake | Rauner Regular | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| souk | Rauner Regular | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
-| muesli | Lone Pine | -3 | hard_to_spot, niche | needs_check | letters-check, mw-dictionary |  |
+| aisle | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| aloe | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| amuse | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| kale | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| kilo | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| maul | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| mule | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| sake | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| silo | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| soak | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| sumo | UGA | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| louse | Croo | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| slake | Croo | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| souk | Croo | -2 | hard_to_spot | needs_check | letters-check, mw-dictionary |  |
+| muesli | Lone Pine | -3 | hard_to_spot, niche | verified | letters-check, hunspell-en-us | Confirmed in the Hunspell en_US dictionary; letters checked by the build. |

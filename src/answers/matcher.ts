@@ -22,7 +22,7 @@ export interface MatchIndex {
   fuzzyKeys: Array<[string, string]>;
 }
 
-export type MatchStage = 'exact' | 'compact' | 'sorted' | 'fuzzy';
+export type MatchStage = 'exact' | 'compact' | 'sorted' | 'fuzzy' | 'sounds';
 
 export type MatchResult =
   | { kind: 'match'; answerId: string; stage: MatchStage; distance: number }
@@ -126,7 +126,53 @@ export function matchInput(index: MatchIndex, input: string): MatchResult {
     return { kind: 'match', answerId: [...candidates][0]!, stage: 'fuzzy', distance: best };
   }
   if (candidates.size > 1) return { kind: 'ambiguous', candidates: [...candidates].sort() };
+  return soundsLike(index, key);
+}
+
+/**
+ * Last resort for multi-word names: every word matches exactly except one,
+ * and that one sounds the same (Soundex, same first letter). "kyle hendrix"
+ * finds "Kyle Hendricks"; "rupert reich" doesn't find "Robert Reich".
+ */
+function soundsLike(index: MatchIndex, key: string): MatchResult {
+  const words = key.split(' ');
+  if (words.length < 2) return { kind: 'miss' };
+  const found = new Set<string>();
+  for (const [name, ids] of Object.entries(index.exact)) {
+    const other = name.split(' ');
+    if (other.length !== words.length) continue;
+    let differing = 0;
+    let ok = true;
+    for (let i = 0; i < words.length && ok; i++) {
+      if (words[i] === other[i]) continue;
+      differing += 1;
+      const a = words[i]!;
+      const b = other[i]!;
+      ok = differing === 1 && a.length >= 4 && b.length >= 4 && a[0] === b[0] && soundex(a) === soundex(b);
+    }
+    if (ok && differing === 1) ids.forEach((id) => found.add(id));
+  }
+  // Answers opted out of typo tolerance are excluded here too.
+  const allowed = new Set(index.fuzzyKeys.map(([, id]) => id));
+  const hits = [...found].filter((id) => allowed.has(id));
+  if (hits.length === 1) return { kind: 'match', answerId: hits[0]!, stage: 'sounds', distance: 0 };
+  if (hits.length > 1) return { kind: 'ambiguous', candidates: hits.sort() };
   return { kind: 'miss' };
+}
+
+export function soundex(word: string): string {
+  const codes: Record<string, string> = { b: '1', f: '1', p: '1', v: '1', c: '2', g: '2', j: '2', k: '2', q: '2', s: '2', x: '2', z: '2', d: '3', t: '3', l: '4', m: '5', n: '5', r: '6' };
+  const w = word.toLowerCase().replace(/[^a-z]/g, '');
+  if (!w) return '';
+  let out = w[0]!.toUpperCase();
+  let prev = codes[w[0]!] ?? '';
+  for (const ch of w.slice(1)) {
+    const c = codes[ch] ?? '';
+    if (c && c !== prev) out += c;
+    if (ch !== 'h' && ch !== 'w') prev = c;
+    if (out.length === 4) break;
+  }
+  return out.padEnd(4, '0');
 }
 
 /** Pairs of answers whose keys sit within typo distance of each other. */

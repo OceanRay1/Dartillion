@@ -17,7 +17,7 @@ export const RUN = [
   { input: 'flitz', tier: 'Tour Guide' },
   { input: 'polar plunge', tier: 'Prospie' },
   { input: 'dr suess', tier: 'Prospie' },
-  { input: 'pompanoosic', tier: 'Rauner Regular' },
+  { input: 'pompanoosic', tier: 'Croo' },
   { input: 'muesli', tier: 'Lone Pine' },
 ];
 

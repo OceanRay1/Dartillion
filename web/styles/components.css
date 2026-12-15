@@ -169,7 +169,7 @@
   color: var(--slate);
   white-space: nowrap;
 }
-.tier-chip[data-tier='rauner'], .tier-chip[data-tier='croo'] { color: var(--snow); }
+.tier-chip[data-tier='croo'], .tier-chip[data-tier='uga'] { color: var(--snow); }
 
 /* ---------- Toast ---------- */
 .toast {

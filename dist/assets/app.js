@@ -182,7 +182,7 @@ var GAME_CONFIG = Object.freeze({
 });
 
 // src/engine/tiers.ts
-var TIER_IDS = ["prospie", "tour_guide", "trippee", "croo", "rauner", "lone_pine"];
+var TIER_IDS = ["prospie", "tour_guide", "trippee", "uga", "croo", "lone_pine"];
 var TIERS = Object.freeze({
   prospie: {
     id: "prospie",
@@ -208,21 +208,21 @@ var TIERS = Object.freeze({
     blurb: "A first-year a few weeks in. Past the obvious, still common.",
     stamp: "Now you\u2019re on the trail."
   },
+  uga: {
+    id: "uga",
+    label: "UGA",
+    points: 60,
+    glyph: "\u2585",
+    blurb: "Your floor\u2019s Undergraduate Advisor. Knows where everything is.",
+    stamp: "UGA-level. Respect."
+  },
   croo: {
     id: "croo",
     label: "Croo",
-    points: 60,
-    glyph: "\u2585",
-    blurb: "The upperclass insiders who run Trips. Real knowledge.",
-    stamp: "Croo-level. Respect."
-  },
-  rauner: {
-    id: "rauner",
-    label: "Rauner Regular",
     points: 85,
     glyph: "\u2587",
-    blurb: "Someone who reads in the archives for fun.",
-    stamp: "Pulled from the stacks."
+    blurb: "The upperclass insiders who run Trips. True deep cuts.",
+    stamp: "Croo-level. Almost nobody knows that."
   },
   lone_pine: {
     id: "lone_pine",
@@ -1147,8 +1147,8 @@ var TIER_HEX = {
   prospie: "#8fa39a",
   tour_guide: "#b9a27a",
   trippee: "#6fa77f",
-  croo: "#3f8f86",
-  rauner: "#7b6bb0",
+  uga: "#3f8f86",
+  croo: "#7b6bb0",
   lone_pine: "#d9a93e",
   timeout: "#4a5a50"
 };
@@ -1247,8 +1247,8 @@ var FLAVOR = [
   [0.1, "Trippees stop for gorp"],
   [0.28, "Prospies turn back"],
   [0.43, "Tour guides stop walking backwards"],
-  [0.57, "Croo-only from here"],
-  [0.82, "Rauner Regulars only"]
+  [0.57, "Only UGAs know this trail"],
+  [0.82, "Croo-only from here"]
 ];
 var ft = (fraction) => Math.round(fraction * GAME_CONFIG.summitFt);
 var LANDMARKS = [
@@ -2411,8 +2411,8 @@ var TIER_NOTES = {
   prospie: [392],
   tour_guide: [392, 330],
   trippee: [440, 587],
-  croo: [523, 659, 784],
-  rauner: [587, 740, 880, 1175],
+  uga: [523, 659, 784],
+  croo: [587, 740, 880, 1175],
   lone_pine: [784, 988, 1175, 1568]
 };
 var Sound = class {

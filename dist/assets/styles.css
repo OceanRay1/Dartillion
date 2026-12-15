@@ -20,8 +20,8 @@
   --tier-prospie: #8fa39a;
   --tier-tour_guide: #b9a27a;
   --tier-trippee: #6fa77f;
-  --tier-croo: #3f8f86;
-  --tier-rauner: #7b6bb0;
+  --tier-uga: #3f8f86;
+  --tier-croo: #7b6bb0;
   --tier-lone_pine: #d9a93e;
   --tier-timeout: #4a5a50;
   --font-display:
@@ -380,8 +380,8 @@ a {
   color: var(--slate);
   white-space: nowrap;
 }
-.tier-chip[data-tier=rauner],
-.tier-chip[data-tier=croo] {
+.tier-chip[data-tier=croo],
+.tier-chip[data-tier=uga] {
   color: var(--snow);
 }
 .toast {
@@ -966,8 +966,8 @@ a {
   box-shadow: 0 0 0 var(--px) var(--slate), 6px 6px 0 var(--px) rgba(0, 0, 0, 0.3);
   animation: stamp-in 420ms steps(4, end) both;
 }
+.stamp__badge[data-tier=uga],
 .stamp__badge[data-tier=croo],
-.stamp__badge[data-tier=rauner],
 .stamp__badge[data-tier=timeout] {
   color: var(--snow);
 }

@@ -254,7 +254,7 @@ export async function generatePrompts(o: DailyOptions, families: Family[]): Prom
         const verification = reliabilityFor(a.source.url) === 'tertiary' ? ('needs_check' as const) : ('verified' as const);
         return { id: aid, canonical: a.canonical, aliases: a.aliases, sources: [sid(a.source)], signals: a.signals.length ? a.signals : ['glossary'], verification, ...(a.note ? { note: a.note } : {}) };
       });
-      const deepEnough = (a: (typeof answers)[number]) => a.verification === 'verified' && ['croo', 'rauner'].includes(estimateTier(a.signals as SignalId[]).tier);
+      const deepEnough = (a: (typeof answers)[number]) => a.verification === 'verified' && ['uga', 'croo'].includes(estimateTier(a.signals as SignalId[]).tier);
       const picked = answers.find((a) => a.canonical.toLowerCase() === draft.lonePine.toLowerCase());
       // If the model's pick isn't deep or well-sourced enough, use the deepest verified answer.
       const lone = picked && deepEnough(picked)

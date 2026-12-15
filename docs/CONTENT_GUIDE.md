@@ -11,7 +11,7 @@ An open category with many valid answers: “Name a piece of Dartmouth slang.”
 A prompt can be scheduled only when it passes all of these. The build checks the ones marked ✓.
 
 1. ✓ **Pool size:** at least 30 answers. Aim for 40+.
-2. ✓ **Distribution:** at least 1 Prospie (everyone needs a way in), 2 Trippee, and 3 Croo or Rauner Regular besides the Lone Pine.
+2. ✓ **Distribution:** at least 1 Prospie (everyone needs a way in), 2 Trippee, and 3 UGA or Croo besides the Lone Pine.
 3. **Defensible:** a source, not taste, settles whether an answer counts. Use the scope note to close the edges.
 4. **Stable:** the set won’t change month to month. No restaurants or businesses.
 5. **Fun:** the distance between the obvious and the deep answers should be funny or surprising.
@@ -63,19 +63,19 @@ A prompt can be scheduled only when it passes all of these. The build checks the
 | `dated` | −2 | No longer held, standing or in use |
 | `archival` | −3 | Mostly documented in archives or old student press |
 
-Score to tier: `fun_fact` with score ≥ 2 → **Tour Guide**; ≥ 6 → **Prospie**; ≥ 3 → **Trippee**; ≥ 1 → **Croo**; below → **Rauner Regular**.
+Score to tier: `fun_fact` with score ≥ 2 → **Tour Guide**; ≥ 6 → **Prospie**; ≥ 3 → **Trippee**; ≥ 1 → **UGA**; below → **Croo**.
 
 Only pick signals you could defend to a skeptical student. If an estimate still feels wrong, use an override:
 
 ```yaml
-override: { tier: croo, reason: Every Croo member says this, but almost nobody else does. }
+override: { tier: uga, reason: Every UGA says this, but almost nobody else does. }
 ```
 
 Overrides move one rung at most and can’t create Tour Guides. The tier report flags them.
 
 ## The Lone Pine
 
-One per prompt, set with `lonePine:`. It must estimate as Croo or Rauner Regular, be verified and featurable, and carry a `fact` (under 220 characters, sourced). Pick the answer that’s most satisfying to land on, not just the most obscure. It should be findable.
+One per prompt, set with `lonePine:`. It must estimate as UGA or Croo, be verified and featurable, and carry a `fact` (under 220 characters, sourced). Pick the answer that’s most satisfying to land on, not just the most obscure. It should be findable.
 
 ## Matching
 

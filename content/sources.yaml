@@ -492,3 +492,426 @@ hunspell-en-us:
   url: http://wordlist.aspell.net/
   accessed: 2026-12-15
   reliability: secondary
+
+wiki-alumni-list:
+  title: "List of Dartmouth College alumni"
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_Dartmouth_College_alumni
+  accessed: 2026-12-15
+  reliability: tertiary
+
+
+# ============================================================
+# INSTITUTIONAL HISTORY & COLLEGE IDENTITY
+# ============================================================
+
+history-traditions:
+  title: History and Traditions
+  publisher: Dartmouth Admissions
+  url: https://admissions.dartmouth.edu/dartmouth-values/history-traditions
+  accessed: 2026-12-15
+  reliability: primary
+
+history-research-guide:
+  title: History of Dartmouth College research guide
+  publisher: Dartmouth Library
+  url: https://researchguides.dartmouth.edu/darthist
+  accessed: 2026-12-15
+  reliability: primary
+
+rauner-archives:
+  title: Rauner Special Collections and Dartmouth College Archives
+  publisher: Dartmouth Libraries
+  url: https://www.library.dartmouth.edu/rauner
+  accessed: 2026-12-15
+  reliability: primary
+
+rauner-collections:
+  title: Rauner Special Collections archival collections
+  publisher: Dartmouth Libraries
+  url: https://www.library.dartmouth.edu/rauner/collections
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-college-history:
+  title: Dartmouth College history research resources
+  publisher: Dartmouth Libraries
+  url: https://researchguides.dartmouth.edu/darthist/start
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-campus-history:
+  title: Dartmouth campus historical resources
+  publisher: Dartmouth Libraries
+  url: https://www.library.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# CAMPUS BUILDINGS, LANDMARKS & GEOGRAPHY
+# ============================================================
+
+campus-map:
+  title: Official Dartmouth campus map
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/about/campus-map
+  accessed: 2026-12-15
+  reliability: primary
+
+campus-map-pdf:
+  title: Dartmouth campus map 2025
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/sites/home/files/2025-07/Dartmouth-Campus-Map-7-14-2025.pdf
+  accessed: 2026-12-15
+  reliability: primary
+
+campus-planning-maps:
+  title: Dartmouth Campus Planning maps and mapping resources
+  publisher: Dartmouth Campus Planning
+  url: https://www.dartmouth.edu/campus-planning/mapping/mapping.php
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-campus-planning:
+  title: Dartmouth Campus Planning
+  publisher: Dartmouth College
+  url: https://www.dartmouth.edu/campus-planning/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# ATHLETICS & SPORTS HISTORY
+# ============================================================
+
+athletics-main:
+  title: Dartmouth Big Green Athletics
+  publisher: Dartmouth Athletics
+  url: https://dartmouthsports.com/
+  accessed: 2026-12-15
+  reliability: primary
+
+athletics-record-books:
+  title: Dartmouth Athletics record books and historical records
+  publisher: Dartmouth Athletics
+  url: https://dartmouthsports.com/sports/2018/7/25/recordbook
+  accessed: 2026-12-15
+  reliability: primary
+
+athletics-history-archives:
+  title: Dartmouth Athletics historical records and archives
+  publisher: Dartmouth Athletics
+  url: https://dartmouthsports.com/sports/2010/9/22/204998811
+  accessed: 2026-12-15
+  reliability: primary
+
+athletics-facilities:
+  title: Dartmouth Athletics facilities
+  publisher: Dartmouth Athletics
+  url: https://dartmouthsports.com/facilities
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# ACADEMICS, DEPARTMENTS & RESEARCH
+# ============================================================
+
+academic-departments:
+  title: Dartmouth academic departments and programs
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/academics/departments-programs
+  accessed: 2026-12-15
+  reliability: primary
+
+academic-programs:
+  title: Dartmouth academics and degree programs
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/academics
+  accessed: 2026-12-15
+  reliability: primary
+
+academic-advising-departments:
+  title: Academic departments and programs directory
+  publisher: Dartmouth Academic Advising
+  url: https://acad.dartmouth.edu/about/academic-departments-programs
+  accessed: 2026-12-15
+  reliability: primary
+
+academic-centers-institutes:
+  title: Dartmouth centers and institutes
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/academics/centers-institutes
+  accessed: 2026-12-15
+  reliability: primary
+
+fas-centers-institutes:
+  title: Faculty of Arts and Sciences centers and institutes
+  publisher: Dartmouth Faculty of Arts and Sciences
+  url: https://fas.dartmouth.edu/academic-units/centers-and-institutes
+  accessed: 2026-12-15
+  reliability: primary
+
+academic-digital-collections:
+  title: Academic schools, departments, and programs collections
+  publisher: Dartmouth Digital Commons
+  url: https://digitalcommons.dartmouth.edu/academic_departments/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# STUDENT LIFE, ORGANIZATIONS & GOVERNANCE
+# ============================================================
+
+student-life:
+  title: Dartmouth undergraduate student life
+  publisher: Dartmouth Undergraduate Student Affairs
+  url: https://student-affairs.dartmouth.edu/departments-programs/units-student-affairs/student-life
+  accessed: 2026-12-15
+  reliability: primary
+
+student-groups:
+  title: Dartmouth student groups and activities
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/campus-life/student-groups-activities
+  accessed: 2026-12-15
+  reliability: primary
+
+student-organizations:
+  title: Recognized Dartmouth student organizations
+  publisher: Dartmouth Student Organizations
+  url: https://sites.dartmouth.edu/studentorganizations/organizations/
+  accessed: 2026-12-15
+  reliability: primary
+
+student-governance:
+  title: Dartmouth student governance and committees
+  publisher: Dartmouth Office of Student Life
+  url: https://student-life.dartmouth.edu/student-committees-governance/student-governance
+  accessed: 2026-12-15
+  reliability: primary
+
+student-life-office:
+  title: Dartmouth Office of Student Life
+  publisher: Dartmouth College
+  url: https://student-life.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+greek-life-history:
+  title: History and overview of Dartmouth Greek life and societies
+  publisher: Dartmouth Greek Life and Societies
+  url: https://students.dartmouth.edu/greek-life/about/about-greek-life-dartmouth
+  accessed: 2026-12-15
+  reliability: primary
+
+greek-life-societies:
+  title: Dartmouth undergraduate societies
+  publisher: Dartmouth Greek Life and Societies
+  url: https://students.dartmouth.edu/greek-life/councils/undergraduate-societies
+  accessed: 2026-12-15
+  reliability: primary
+
+greek-life-faq:
+  title: Dartmouth Greek life frequently asked questions
+  publisher: Dartmouth Greek Life and Societies
+  url: https://students.dartmouth.edu/greek-life/about/frequently-asked-questions
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# DARTMOUTH STUDENT PRESS & HISTORICAL CAMPUS CULTURE
+# ============================================================
+
+dartmouth-newspaper:
+  title: The Dartmouth student newspaper
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/
+  accessed: 2026-12-15
+  reliability: student_press
+
+dartmouth-through-ages:
+  title: The Dartmouth through the ages
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/
+  accessed: 2026-12-15
+  reliability: student_press
+
+dartmouth-greek-history:
+  title: A history of Greek life at Dartmouth
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2025/09/friel-a-history-of-greek-life-at-dartmouth
+  accessed: 2026-12-15
+  reliability: student_press
+
+# ============================================================
+# ARTS, CULTURE & ENTERTAINMENT
+# ============================================================
+
+hopkins-center:
+  title: Hopkins Center for the Arts
+  publisher: Dartmouth College
+  url: https://hop.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+hood-museum:
+  title: Hood Museum of Art
+  publisher: Dartmouth College
+  url: https://hoodmuseum.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-arts:
+  title: Arts at Dartmouth
+  publisher: Dartmouth College
+  url: https://home.dartmouth.edu/campus-life/arts
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-libraries:
+  title: Dartmouth Libraries
+  publisher: Dartmouth Libraries
+  url: https://www.library.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# OUTDOORS, RECREATION & CAMPUS ACTIVITIES
+# ============================================================
+
+dartmouth-outing-club:
+  title: Dartmouth Outing Club
+  publisher: Dartmouth Outdoor Programs
+  url: https://outdoors.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-outdoor-programs:
+  title: Dartmouth Outdoor Programs
+  publisher: Dartmouth Outdoor Programs
+  url: https://outdoors.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-skiway:
+  title: Dartmouth Skiway
+  publisher: Dartmouth Outdoor Programs
+  url: https://outdoors.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# HANOVER & UPPER VALLEY
+# ============================================================
+
+hanover-town:
+  title: Town of Hanover official website
+  publisher: Town of Hanover
+  url: https://www.hanovernh.org/
+  accessed: 2026-12-15
+  reliability: primary
+
+hanover-history:
+  title: Hanover town history and historical resources
+  publisher: Town of Hanover
+  url: https://www.hanovernh.org/
+  accessed: 2026-12-15
+  reliability: primary
+
+upper-valley-community:
+  title: Upper Valley Business Alliance
+  publisher: Upper Valley Business Alliance
+  url: https://uppervalleybusinessalliance.com/
+  accessed: 2026-12-15
+  reliability: secondary
+
+upper-valley-towns:
+  title: Upper Valley regional geography and community resources
+  publisher: Connecticut River Joint Commissions
+  url: https://crjc.org/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# ALUMNI, FACULTY & NOTABLE PEOPLE
+# ============================================================
+
+dartmouth-alumni-magazine:
+  title: Dartmouth Alumni Magazine
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-alumni:
+  title: Dartmouth Alumni Relations
+  publisher: Dartmouth College
+  url: https://alumni.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-presidents:
+  title: Dartmouth Office of the President
+  publisher: Dartmouth College
+  url: https://president.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-honorary-degrees:
+  title: Dartmouth honorary degree recipients
+  publisher: Dartmouth Office of the President
+  url: https://president.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+# ============================================================
+# CURRENT CAMPUS SERVICES & STUDENT INFRASTRUCTURE
+# ============================================================
+
+dartmouth-dining:
+  title: Dartmouth Dining
+  publisher: Dartmouth College
+  url: https://dining.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-residential-life:
+  title: Dartmouth Residential Life
+  publisher: Dartmouth College
+  url: https://students.dartmouth.edu/residential-life/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-house-communities:
+  title: Dartmouth house communities
+  publisher: Dartmouth Residential Life
+  url: https://students.dartmouth.edu/house-communities/
+  accessed: 2026-12-15
+  reliability: primary
+
+dartmouth-student-affairs:
+  title: Dartmouth Undergraduate Student Affairs
+  publisher: Dartmouth College
+  url: https://student-affairs.dartmouth.edu/
+  accessed: 2026-12-15
+  reliability: primary
+
+wiki-alumni-category:
+  title: "Category: Dartmouth College alumni"
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category:Dartmouth_College_alumni
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wikidata-dartmouth-alumni:
+  title: "Wikidata: people educated at Dartmouth College"
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wikidata-upper-valley-places:
+  title: "Wikidata: settlements within 35 km of Hanover, NH"
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: 2026-12-15
+  reliability: tertiary

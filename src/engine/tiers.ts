@@ -2,7 +2,7 @@
  * Answer tiers describe who would say your answer.
  * Climb ranks describe how far up Moosilauke your day got you.
  */
-export const TIER_IDS = ['prospie', 'tour_guide', 'trippee', 'croo', 'rauner', 'lone_pine'] as const;
+export const TIER_IDS = ['prospie', 'tour_guide', 'trippee', 'uga', 'croo', 'lone_pine'] as const;
 export type TierId = (typeof TIER_IDS)[number];
 
 /** Tiers an answer can get from the rubric. Lone Pine is designated, never scored. */
@@ -36,15 +36,15 @@ export const TIERS: Readonly<Record<TierId, TierDef>> = Object.freeze({
     blurb: 'A first-year a few weeks in. Past the obvious, still common.',
     stamp: 'Now you’re on the trail.',
   },
-  croo: {
-    id: 'croo', label: 'Croo', points: 60, glyph: '▅',
-    blurb: 'The upperclass insiders who run Trips. Real knowledge.',
-    stamp: 'Croo-level. Respect.',
+  uga: {
+    id: 'uga', label: 'UGA', points: 60, glyph: '▅',
+    blurb: 'Your floor’s Undergraduate Advisor. Knows where everything is.',
+    stamp: 'UGA-level. Respect.',
   },
-  rauner: {
-    id: 'rauner', label: 'Rauner Regular', points: 85, glyph: '▇',
-    blurb: 'Someone who reads in the archives for fun.',
-    stamp: 'Pulled from the stacks.',
+  croo: {
+    id: 'croo', label: 'Croo', points: 85, glyph: '▇',
+    blurb: 'The upperclass insiders who run Trips. True deep cuts.',
+    stamp: 'Croo-level. Almost nobody knows that.',
   },
   lone_pine: {
     id: 'lone_pine', label: 'Lone Pine', points: 100, glyph: '█',
@@ -61,7 +61,7 @@ export const MAX_TIER_POINTS = TIERS.lone_pine.points;
  * The rarity ladder used for overrides and comparisons.
  * Tour Guide sits beside Prospie: it's common, just mistaken for rare.
  */
-export const LADDER: readonly ScoredTierId[] = ['prospie', 'trippee', 'croo', 'rauner'];
+export const LADDER: readonly ScoredTierId[] = ['prospie', 'trippee', 'uga', 'croo'];
 
 export function tierPoints(tier: TierId): number {
   return TIERS[tier].points;

@@ -21,7 +21,8 @@
     "play": "tsx scripts/play.ts",
     "check": "npm run lint && npm test && npm run build",
     "content:letters": "tsx scripts/letters-from-dictionary.ts",
-    "daily": "tsx scripts/daily.ts"
+    "daily": "tsx scripts/daily.ts",
+    "content:scrape": "tsx scripts/scrape-dartmouth.ts"
   },
   "dependencies": {
     "yaml": "^2.6.0",

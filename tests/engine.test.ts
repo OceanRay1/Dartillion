@@ -16,10 +16,10 @@ const result = (tier: TierId | null, id: string = 'p'): PromptResult => ({
 
 test('tier ladder points and glyphs', () => {
   assert.deepEqual(
-    (['prospie', 'tour_guide', 'trippee', 'croo', 'rauner', 'lone_pine'] as const).map((t) => TIERS[t].points),
+    (['prospie', 'tour_guide', 'trippee', 'uga', 'croo', 'lone_pine'] as const).map((t) => TIERS[t].points),
     [10, 15, 30, 60, 85, 100],
   );
-  assert.deepEqual(rarerTiers('croo'), ['rauner', 'lone_pine']);
+  assert.deepEqual(rarerTiers('uga'), ['croo', 'lone_pine']);
   assert.equal(rarerTiers(null).length, 6);
 });
 
@@ -43,7 +43,7 @@ test('climb ranks by share of max', () => {
 });
 
 test('summary and share text', () => {
-  const results = [result('trippee'), result('croo'), result('lone_pine'), result('prospie'), result('rauner')];
+  const results = [result('trippee'), result('uga'), result('lone_pine'), result('prospie'), result('croo')];
   const s = summarize(results);
   assert.equal(s.total, 285);
   assert.equal(s.lonePines, 1);
@@ -62,7 +62,7 @@ test('full climb: read-in, misses, accept, next, summit', () => {
   let s: GameState = game.reduce(game.initial, { type: 'START', now: 0 });
   assert.equal(s.phase, 'read_in');
   // Submits during read-in are ignored.
-  assert.equal(game.reduce(s, { type: 'SUBMIT', now: 500, verdict: accept('croo') }), s);
+  assert.equal(game.reduce(s, { type: 'SUBMIT', now: 500, verdict: accept('uga') }), s);
   s = game.reduce(s, { type: 'TICK', now: 2100 });
   assert.equal(s.phase, 'answering');
   if (s.phase !== 'answering') throw new Error();
@@ -77,12 +77,12 @@ test('full climb: read-in, misses, accept, next, summit', () => {
   assert.equal(s.ambiguous, 1);
   assert.equal(s.feedback, 'ambiguous');
 
-  s = game.reduce(s, { type: 'SUBMIT', now: 9000, verdict: accept('croo') });
+  s = game.reduce(s, { type: 'SUBMIT', now: 9000, verdict: accept('uga') });
   assert.equal(s.phase, 'stamp');
   if (s.phase !== 'stamp') throw new Error();
   assert.deepEqual(s.results[0], {
     promptId: 'A',
-    outcome: { kind: 'accepted', answerId: 'croo', canonical: 'croo', tier: 'croo', points: 60 },
+    outcome: { kind: 'accepted', answerId: 'uga', canonical: 'uga', tier: 'uga', points: 60 },
     misses: 1,
     ambiguous: 1,
     msToAnswer: 7000,

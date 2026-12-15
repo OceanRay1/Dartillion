@@ -23,8 +23,8 @@ const FLAVOR: Array<[number, string]> = [
   [0.1, 'Trippees stop for gorp'],
   [0.28, 'Prospies turn back'],
   [0.43, 'Tour guides stop walking backwards'],
-  [0.57, 'Croo-only from here'],
-  [0.82, 'Rauner Regulars only'],
+  [0.57, 'Only UGAs know this trail'],
+  [0.82, 'Croo-only from here'],
 ];
 
 const ft = (fraction: number) => Math.round(fraction * GAME_CONFIG.summitFt);

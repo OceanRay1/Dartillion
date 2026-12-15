@@ -9,7 +9,7 @@ import { FAMILIES, SHAPES, STATUSES } from '../schedule/select';
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase letters, digits and single hyphens');
 const dateKey = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'YYYY-MM-DD');
-const scoredTier = z.enum(['prospie', 'tour_guide', 'trippee', 'croo', 'rauner']);
+const scoredTier = z.enum(['prospie', 'tour_guide', 'trippee', 'uga', 'croo']);
 const signal = z.enum(SIGNAL_IDS as [SignalId, ...SignalId[]]);
 
 export const RELIABILITY = ['primary', 'student_press', 'secondary', 'tertiary', 'internal'] as const;

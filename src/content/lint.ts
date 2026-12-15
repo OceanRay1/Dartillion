@@ -94,7 +94,7 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
     at('error', 'lone-pine-missing', `Lone Pine "${prompt.lonePine}" is not an answer.`);
   } else {
     const estimate = estimateTier(lone.signals).tier;
-    if (estimate !== 'croo' && estimate !== 'rauner') gate('lone-pine-tier', `Lone Pine must estimate as Croo or Rauner Regular, not ${estimate}.`, lone.id);
+    if (estimate !== 'uga' && estimate !== 'croo') gate('lone-pine-tier', `Lone Pine must estimate as UGA or Croo, not ${estimate}.`, lone.id);
     if (!lone.fact) gate('lone-pine-fact', 'Lone Pine needs a sourced fact for the reveal.', lone.id);
     if (!lone.featurable) at('error', 'lone-pine-featurable', 'Lone Pine must be featurable.', lone.id);
     if (lone.verification !== 'verified') gate('lone-pine-unverified', 'Lone Pine must be verified.', lone.id);
@@ -112,11 +112,11 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
     resolveTier({ signals: a.signals, override: a.override, isLonePine: a.id === prompt.lonePine }).final,
   );
   const tally = (t: string) => tiers.filter((x) => x === t).length;
-  const deep = tally('croo') + tally('rauner');
+  const deep = tally('uga') + tally('croo');
   const distLevel = prompt.status === 'verified' ? 'error' : 'warn';
   if (tally('prospie') < 1) at(distLevel, 'no-floor', 'Needs at least one Prospie answer so everyone has a way in.');
   if (tally('trippee') < 2) at(distLevel, 'thin-middle', 'Needs at least two Trippee answers.');
-  if (deep < 3) at(distLevel, 'thin-deep', 'Needs at least three Croo or Rauner Regular answers besides the Lone Pine.');
+  if (deep < 3) at(distLevel, 'thin-deep', 'Needs at least three UGA or Croo answers besides the Lone Pine.');
   if (prompt.status === 'verified' && prompt.reviewers.length === 0) at('error', 'no-reviewer', 'Verified prompts need a named reviewer.');
 
   // Matching: collisions, near neighbors, must-miss and must-match tests.

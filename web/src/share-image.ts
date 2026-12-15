@@ -11,7 +11,7 @@ const H = 1350;
 const PX = 6; // scene pixel size on the card
 
 const TIER_HEX: Record<TierId | 'timeout', string> = {
-  prospie: '#8fa39a', tour_guide: '#b9a27a', trippee: '#6fa77f', croo: '#3f8f86', rauner: '#7b6bb0', lone_pine: '#d9a93e', timeout: '#4a5a50',
+  prospie: '#8fa39a', tour_guide: '#b9a27a', trippee: '#6fa77f', uga: '#3f8f86', croo: '#7b6bb0', lone_pine: '#d9a93e', timeout: '#4a5a50',
 };
 
 async function fontsReady(): Promise<void> {

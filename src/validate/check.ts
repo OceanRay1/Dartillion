@@ -43,7 +43,7 @@ export function checkAnswer(prompt: BankPrompt, input: string, maxLength = GAME_
         tier: answer.tier,
         points: tierPoints(answer.tier),
         matchedBy: result.stage,
-        corrected: result.stage === 'fuzzy',
+        corrected: result.stage === 'fuzzy' || result.stage === 'sounds',
       };
     }
   }

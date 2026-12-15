@@ -8,8 +8,8 @@ const TIER_NOTES: Record<TierId, number[]> = {
   prospie: [392],
   tour_guide: [392, 330],
   trippee: [440, 587],
-  croo: [523, 659, 784],
-  rauner: [587, 740, 880, 1175],
+  uga: [523, 659, 784],
+  croo: [587, 740, 880, 1175],
   lone_pine: [784, 988, 1175, 1568],
 };
 

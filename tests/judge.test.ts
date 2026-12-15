@@ -24,7 +24,7 @@ test('parseJudgment: confidence gate, signal whitelist, tier from the rubric, ne
   const ok = parseJudgment('{"valid":true,"canonical":"Hartford Village","confidence":0.95,"signals":["regional","bogus","dictionary"],"rationale":"A village in Hartford, VT."}', 'hartford village', 'm', now);
   assert.equal(ok.valid, true);
   assert.deepEqual(ok.signals, ['regional']);
-  assert.equal(ok.tier, 'croo');
+  assert.equal(ok.tier, 'uga');
   assert.equal(ok.answerId, 'ai-hartford-village');
   const unsure = parseJudgment(`{"valid":true,"canonical":"X","confidence":${MIN_CONFIDENCE - 0.01},"signals":[]}`, 'x', 'm', now);
   assert.equal(unsure.valid, false);
@@ -59,7 +59,7 @@ test('a valid answer the bank lacks is judged, accepted, and stored', async () =
   const token = await h.start(3); // UV-0001
   h.advance(3_000);
   const res = (await h.call('POST', '/api/answer', { token, input: 'hartford village' })).body as AnswerResponse;
-  assert.deepEqual(res, { kind: 'accepted', answerId: 'ai-hartford-village', canonical: 'Hartford Village', tier: 'rauner', points: 85, corrected: false, judged: true });
+  assert.deepEqual(res, { kind: 'accepted', answerId: 'ai-hartford-village', canonical: 'Hartford Village', tier: 'croo', points: 85, corrected: false, judged: true });
   assert.equal(h.llm.calls.length, 1);
   assert.match(h.llm.calls[0]!.user, /town or village in the Upper Valley/);
 

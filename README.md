@@ -34,6 +34,7 @@ Content changes need a dev-server restart. Client code rebuilds on save; reload 
 | `npm run content:build` | Writes `generated/public-catalog.json` and `generated/answer-bank.server.json` |
 | `npm run content:report` | Writes `reports/tier-report.md`, the per-answer rarity rationale |
 | `npm run content:letters -- WORD-0001` | Adds every dictionary word that fits a wordplay prompt’s letters (Hunspell `en_US`; `--dict` for another list, `--dry` to preview) |
+| `npm run content:scrape` | Free, keyless answer seeding from Wikipedia and Wikidata (see “Growing the answer lists”) |
 | `npm run play` | Terminal version of the game on the real engine |
 | `npm run daily` | The nightly autopilot (normally run by GitHub Actions; see below) |
 
@@ -84,6 +85,21 @@ The client is framework-free TypeScript bundled with esbuild. The blueprint call
 - The server uses `content/schedule.yaml` when it lists the date. Otherwise it picks deterministically: same date and content, same five prompts, on every server.
 - The fallback respects slots, distinct families and a 180-day rerun cooldown. When the bank is too small for that, it reuses the least recently used prompts instead of failing.
 
+## Growing the answer lists (free, no API key)
+
+`npm run content:scrape` pulls real answers from public, keyless sources and appends them to the existing prompt YAML, the same way `content:letters` does for the word puzzle:
+
+| Source | Feeds | Rarity from |
+|---|---|---|
+| Wikipedia “List of Dartmouth College alumni” (MediaWiki API, wikitext) | PEOP-0001 | Class year (pre-1950 counts as archival) |
+| Wikipedia `Category:Dartmouth College alumni` (MediaWiki API) | PEOP-0001 | Listed alumnus |
+| Wikidata SPARQL: people “educated at” Dartmouth College | PEOP-0001 | Number of Wikipedia language editions (60+ famous, 25+ known, fewer niche) |
+| Wikidata SPARQL: human settlements within 35 km of Hanover | UV-0001 | Wikipedia editions |
+
+It adds the spellings people type (middle names dropped, Tim/Timothy-style nicknames, no initial-only forms), skips anything a prompt already accepts or blocks, and never lets one person’s shortened name take another person’s exact name. Reruns only add new names. Everything it adds is `verification: needs_check` because Wikipedia is a tertiary source. Options: `--only list,wikidata`, `--dry`, and `--input <file>` for a saved snapshot. This repo includes `scripts/data/wikipedia-alumni-2026-12-15.tsv`, a copy of the alumni list used to seed PEOP-0001 offline.
+
+The matcher also accepts sound-alike spellings of multi-word names (“kyle hendrix” → Kyle Hendricks): every word but one must match exactly, and that one must sound the same and start with the same letter.
+
 ## How answers are judged
 
 Like Krillion, three layers:
@@ -125,7 +141,7 @@ Shared results end with a link like `/?vs=2113&c=14`. Opening it shows “A frie
 
 ## Scoring
 
-Each accepted answer has a tier: Prospie 10, Tour Guide 15, Trippee 30, Croo 60, Rauner Regular 85, Lone Pine 100. A timeout scores 0. Elevation is `round(total / 500 × 4,802)` feet; climb ranks run from Lodj Lounger to Summit. Tiers are estimated from documented signals (see `docs/CONTENT_GUIDE.md`), and the numbers live only in `src/engine/config.ts` and `src/engine/tiers.ts`.
+Each accepted answer has a tier: Prospie 10, Tour Guide 15, Trippee 30, UGA 60, Croo 85, Lone Pine 100. A timeout scores 0. Elevation is `round(total / 500 × 4,802)` feet; climb ranks run from Lodj Lounger to Summit. Tiers are estimated from documented signals (see `docs/CONTENT_GUIDE.md`), and the numbers live only in `src/engine/config.ts` and `src/engine/tiers.ts`.
 
 ## Adding questions
 
@@ -151,14 +167,14 @@ This configuration has **not** been deployed or tested on Vercel. The handlers a
 
 ## Tests
 
-- `npm test`: 114 tests. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
+- `npm test`: 134 tests, including `tests/answer-coverage.test.ts`, which plays the checker like a person: real answers, typos and nicknames that must be accepted and read correctly, famous non-alumni that must be rejected, and 3,000 random strings that must almost never score. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
 - `npm run test:e2e`: 12 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, AI-judged answers (offline fixture judge) and their stored scores, the marquee on short laptop screens, the post-answer climb (counter, landmark, altimeter), sharing (copied text and a 1080×1350 PNG), friend challenge links, refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
 
 The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts. They use a fixture judge (`tests/e2e/judge-fixture.json`, via `DARTILLION_FAKE_JUDGE`); the real Anthropic calls are covered by unit tests with a fake `fetch`, and haven’t been run against the live API from this repo’s build environment.
 
 ## Not done yet
 
-- **Content.** Six prompts; five are `sourced`, none human-`verified`. With `DARTILLION_MIN_STATUS=sourced` and the autopilot, the site fills itself; without them, production serves nothing until five verified prompts exist.
+- **Content.** Six prompts; five are `sourced`, none human-`verified`. The people prompt has about 810 answers after the Wikipedia import. With `DARTILLION_MIN_STATUS=sourced` and the autopilot, the site fills itself; without them, production serves nothing until five verified prompts exist.
 - **A schedule generator** to pre-fill `schedule.yaml` within the cooldown is not written; days are scheduled by hand or by the fallback.
 - **Rate limiting** is per prompt (40 guesses) and per server instance only; there’s no IP-level or cross-instance limit.
 - **Open Graph image.** `index.html` references `/og.png`, which doesn’t exist yet.

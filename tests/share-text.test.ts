@@ -26,7 +26,7 @@ test('landmarks: ordered, ranks at rank thresholds, summit at 4,802', () => {
 });
 
 test('share text tells a story and links a challenge, never answers', () => {
-  const text = resultText(rec(['tour_guide', 'prospie', 'prospie', 'rauner', 'lone_pine']), { baseUrl: 'https://dartillion.example/?date=x', streak: 3 });
+  const text = resultText(rec(['tour_guide', 'prospie', 'prospie', 'croo', 'lone_pine']), { baseUrl: 'https://dartillion.example/?date=x', streak: 3 });
   assert.equal(text, [
     'Dartillion #14 · 2,113 ft',
     '▂▁▁▇█',

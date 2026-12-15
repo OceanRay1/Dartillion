@@ -260,7 +260,7 @@ test('answers the bank lacks are judged on the spot and keep their score', async
       await answer(p2, a);
       await p2.waitForSelector('.screen--stamp');
       if (a === 'Hartford Village') {
-        assert.equal(await p2.locator('.stamp__tier').innerText(), 'RAUNER REGULAR', `run ${run}`);
+        assert.equal(await p2.locator('.stamp__tier').innerText(), 'CROO', `run ${run}`);
         assert.match(await p2.locator('.stamp__judged').innerText(), /trail judge checked it/);
       }
       await p2.locator('.screen--stamp .btn').click();

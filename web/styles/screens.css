@@ -164,7 +164,7 @@
   box-shadow: 0 0 0 var(--px) var(--slate), 6px 6px 0 var(--px) rgba(0, 0, 0, 0.3);
   animation: stamp-in 420ms steps(4, end) both;
 }
-.stamp__badge[data-tier='croo'], .stamp__badge[data-tier='rauner'], .stamp__badge[data-tier='timeout'] { color: var(--snow); }
+.stamp__badge[data-tier='uga'], .stamp__badge[data-tier='croo'], .stamp__badge[data-tier='timeout'] { color: var(--snow); }
 .stamp__tier { font-family: var(--font-pixel); font-weight: 600; font-size: var(--step-3); line-height: 1; text-transform: uppercase; letter-spacing: 0.04em; }
 .stamp__points { font-family: var(--font-display); font-size: var(--step-2); line-height: 1.1; }
 .stamp__badge--lone { animation: stamp-in 420ms steps(4, end) both, lone-glow 1.2s steps(3, end) 420ms 3; }

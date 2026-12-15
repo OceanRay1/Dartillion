@@ -10,8 +10,8 @@ export const PRIOR_SHARE: Readonly<Record<TierId, number>> = Object.freeze({
   prospie: 0.15,
   tour_guide: 0.06,
   trippee: 0.05,
-  croo: 0.015,
-  rauner: 0.004,
+  uga: 0.015,
+  croo: 0.004,
   lone_pine: 0.004,
 });
 
@@ -22,7 +22,7 @@ export const EMPIRICAL = Object.freeze({
   minResponses: 300,
   prospie: 0.12,
   trippee: 0.03,
-  croo: 0.008,
+  uga: 0.008,
   tourGuide: 0.04,
 });
 
@@ -49,8 +49,8 @@ export function empiricalTier(share: number, hasFunFact: boolean): ScoredTierId 
   if (hasFunFact && share >= EMPIRICAL.tourGuide) return 'tour_guide';
   if (share >= EMPIRICAL.prospie) return 'prospie';
   if (share >= EMPIRICAL.trippee) return 'trippee';
-  if (share >= EMPIRICAL.croo) return 'croo';
-  return 'rauner';
+  if (share >= EMPIRICAL.uga) return 'uga';
+  return 'croo';
 }
 
 export interface RetierProposal {

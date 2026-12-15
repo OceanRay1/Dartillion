@@ -81,7 +81,7 @@ test('store: no storage, or a full one, keeps working in memory', () => {
 test('stats: trail days count consecutive days, and survive until a day is missed', () => {
   const records = {
     '2027-01-01': record('2027-01-01', ['prospie']),
-    '2027-01-02': record('2027-01-02', ['croo']),
+    '2027-01-02': record('2027-01-02', ['uga']),
     '2027-01-03': record('2027-01-03', ['lone_pine', null]),
     '2027-01-05': record('2027-01-05', ['trippee']),
   };

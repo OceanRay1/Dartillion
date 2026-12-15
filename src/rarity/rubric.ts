@@ -36,8 +36,8 @@ export const SIGNALS = {
 export type SignalId = keyof typeof SIGNALS;
 export const SIGNAL_IDS = Object.keys(SIGNALS) as SignalId[];
 
-/** Score thresholds, checked top-down. Below `croo` is Rauner Regular. */
-export const TIER_THRESHOLDS = Object.freeze({ prospie: 6, trippee: 3, croo: 1 });
+/** Score thresholds, checked top-down. Below `uga` is Croo. */
+export const TIER_THRESHOLDS = Object.freeze({ prospie: 6, trippee: 3, uga: 1 });
 /** A fun_fact answer becomes Tour Guide once it's at least this common. */
 export const TOUR_GUIDE_MIN_SCORE = 2;
 
@@ -66,8 +66,8 @@ export function estimateTier(signals: readonly SignalId[]): TierEstimate {
   }
   if (score >= TIER_THRESHOLDS.prospie) return explain('prospie', `≥ ${TIER_THRESHOLDS.prospie}`);
   if (score >= TIER_THRESHOLDS.trippee) return explain('trippee', `≥ ${TIER_THRESHOLDS.trippee}`);
-  if (score >= TIER_THRESHOLDS.croo) return explain('croo', `≥ ${TIER_THRESHOLDS.croo}`);
-  return explain('rauner', `< ${TIER_THRESHOLDS.croo}`);
+  if (score >= TIER_THRESHOLDS.uga) return explain('uga', `≥ ${TIER_THRESHOLDS.uga}`);
+  return explain('croo', `< ${TIER_THRESHOLDS.uga}`);
 }
 
 export interface TierOverride {
