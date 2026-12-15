@@ -53,7 +53,10 @@ export function checkComposition(
   let nonRecall = 0;
   promptIds.forEach((id, i) => {
     const meta = metas.get(id);
-    if (!meta) return err('unknown', `Unknown prompt ${id}.`);
+    if (!meta) {
+      err('unknown', `Unknown prompt ${id}.`);
+      return;
+    }
     const slot = i + 1;
     if (!meta.slots.includes(slot)) err('slot', `${id} is in slot ${slot} but fits slots ${meta.slots.join(', ')}.`);
     const clash = families.get(meta.family);

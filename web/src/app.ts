@@ -1,0 +1,371 @@
+/**
+ * Wires the controller, storage, screens and effects together. All game
+ * rules live in the engine and the Climb controller; this file only decides
+ * what to show.
+ */
+import type { TodayResponse } from '../../server/protocol';
+import { ApiError, type Api } from './api';
+import { Climb, requestReveal, type ClimbEvent } from './climb';
+import type { Effects } from './effects';
+import { renderShareImage } from './share-image';
+import { copyText, canNativeShare, resultText, shareResult } from './share';
+import { howToBody, settingsBody, statsBody } from './sheets';
+import type { Topbar } from './shell';
+import type { ClimbRecord, Settings, Store, StoredProgress } from './storage';
+import { errorScreen, loadingScreen } from './screens/status';
+import { promptScreen } from './screens/prompt';
+import { stampScreen } from './screens/stamp';
+import { summitScreen } from './screens/summit';
+import { trailheadScreen } from './screens/trailhead';
+import type { Screen } from './screens/types';
+import { prefersReducedMotion } from './ui/dom';
+import type { Sheet } from './ui/sheet';
+import { toast } from './ui/toast';
+
+export interface AppDeps {
+  api: Api;
+  store: Store;
+  stage: HTMLElement;
+  root: HTMLElement;
+  sheet: Sheet;
+  topbar: Topbar;
+  effects: Effects;
+  now?: () => number;
+  /** ?date= for local previews; the server ignores it in production. */
+  previewDate?: string | null;
+}
+
+export class App {
+  private today: TodayResponse | null = null;
+  private climb: Climb | null = null;
+  /** A finished climb being shown (just now, or earlier today). */
+  private record: ClimbRecord | null = null;
+  private revealLoading = false;
+  private revealError: string | null = null;
+  private screen: Screen | null = null;
+  private raf = 0;
+  private lastLowSecond = -1;
+  private readonly now: () => number;
+
+  constructor(private readonly d: AppDeps) {
+    this.now = d.now ?? Date.now;
+    this.applyMotion(d.store.data.settings);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') this.climb?.tick();
+    });
+    // A slow interval keeps the clock honest when animation frames are throttled.
+    setInterval(() => this.climb?.tick(), 250);
+  }
+
+  async boot(): Promise<void> {
+    this.show(loadingScreen());
+    this.climb = null;
+    this.record = null;
+    try {
+      this.today = await this.d.api.today(this.d.previewDate ?? undefined);
+    } catch (e) {
+      const err = e instanceof ApiError ? e : null;
+      if (err?.code === 'no_climb') {
+        this.show(errorScreen('No climb yet', err.message, { label: 'Check again', run: () => void this.boot() }));
+      } else {
+        this.show(errorScreen('Today’s climb didn’t load', err?.message ?? 'Check your connection and try again.', { label: 'Try again', run: () => void this.boot() }));
+      }
+      return;
+    }
+    const today = this.today;
+
+    const done = this.d.store.data.records[today.dateKey];
+    if (done) {
+      this.record = done;
+      this.updateMeta(done.elevationFt);
+      this.d.effects.setElevation(done.elevationFt, false);
+      this.d.effects.setMood('summit');
+      this.render();
+      if (!done.reveals) void this.loadStoredReveal(done);
+      this.startLoop();
+      return;
+    }
+
+    const progress = this.d.store.data.progress;
+    // Only a climb that actually began keeps its own timer setting.
+    const started = (p: StoredProgress) => p.saved.results.length > 0 || p.saved.inFlight !== null || p.tokens.some(Boolean);
+    const resumeFrom = progress && progress.dateKey === today.dateKey && started(progress) ? progress : null;
+    this.climb = this.createClimb(today, resumeFrom?.relaxed ?? this.d.store.data.settings.relaxed, resumeFrom);
+    this.d.effects.setElevation(this.climb.summary.elevationFt, false);
+    this.updateMeta(this.climb.summary.elevationFt);
+    await this.climb.settle();
+    this.render();
+    this.startLoop();
+    if (!this.d.store.data.settings.seenHowTo && this.climb.phase === 'trailhead') {
+      // First visit: the trailhead explains the basics inline; mark it seen.
+      this.d.store.update((s) => (s.settings.seenHowTo = true));
+    }
+  }
+
+  private createClimb(today: TodayResponse, relaxed: boolean, resumeFrom: StoredProgress | null): Climb {
+    return new Climb(
+      {
+        api: this.d.api,
+        now: this.now,
+        persist: (p) => this.d.store.update((s) => (s.progress = p)),
+        saveRecord: (r) => this.d.store.update((s) => (s.records[r.dateKey] = r)),
+        emit: (e) => this.onClimbEvent(e),
+      },
+      { today, deviceId: this.d.store.data.deviceId, relaxed, resumeFrom },
+    );
+  }
+
+  private onClimbEvent(e: ClimbEvent): void {
+    const fx = this.d.effects;
+    switch (e.type) {
+      case 'accepted':
+        if (e.result.outcome.kind === 'accepted') fx.accepted(e.result.outcome.tier, this.climb!.summary.elevationFt);
+        this.updateMeta(this.climb!.summary.elevationFt);
+        this.announce(e.result.outcome.kind === 'accepted' ? `${e.result.outcome.canonical}. ${this.tierLabel(e.result.outcome.tier)}, plus ${e.result.outcome.points}.` : '');
+        break;
+      case 'miss':
+      case 'ambiguous':
+        fx.miss();
+        break;
+      case 'timeout':
+        fx.timeout();
+        this.announce('Out of time.');
+        break;
+      case 'summit':
+        this.record = e.record;
+        fx.summit(e.record.rankId, e.record.elevationFt);
+        break;
+      case 'revealed':
+        this.record = e.record;
+        break;
+      case 'error':
+      case 'change':
+        break;
+    }
+    this.render();
+  }
+
+  private updateMeta(ft: number): void {
+    const n = this.today?.climbNumber;
+    this.d.topbar.setMeta(n ? (ft > 0 ? `#${n} · ${ft.toLocaleString('en-US')} ft` : `Climb #${n}`) : '');
+  }
+
+  private tierLabel(tier: string): string {
+    return tier.replace('_', ' ');
+  }
+
+  private announce(text: string): void {
+    const live = document.getElementById('live');
+    if (live) live.textContent = text;
+  }
+
+  private render(): void {
+    const today = this.today;
+    if (!today) return;
+    const climb = this.climb;
+    const phase = this.record ? 'summit' : climb?.phase ?? 'trailhead';
+    this.d.root.dataset.phase = phase;
+    this.d.effects.setMood(phase === 'answering' || phase === 'read_in' ? 'focus' : phase === 'summit' ? 'summit' : 'idle');
+
+    const key = this.record
+      ? `summit:${this.record.dateKey}`
+      : climb!.phase === 'trailhead'
+        ? 'trailhead'
+        : climb!.phase === 'stamp'
+          ? `stamp:${climb!.index}`
+          : `prompt:${climb!.index}`;
+
+    if (this.screen?.key === key) {
+      this.screen.refresh?.();
+      return;
+    }
+    this.show(this.buildScreen(key));
+  }
+
+  private buildScreen(key: string): Screen {
+    const today = this.today!;
+    const climb = this.climb;
+    if (this.record) {
+      const record = this.record;
+      return summitScreen({
+        record,
+        nextResetAt: Date.parse(today.nextResetAt),
+        canNativeShare: canNativeShare(),
+        revealState: () => {
+          const r = this.record;
+          if (climb && climb.record) return { loading: climb.busy === 'revealing', error: climb.error, reveals: r?.reveals ?? null };
+          return { loading: this.revealLoading, error: this.revealError, reveals: r?.reveals ?? null };
+        },
+        onRetryReveal: () => (climb?.record ? void climb.retryReveal() : void this.loadStoredReveal(record)),
+        onShare: () => void this.share(),
+        onCopy: () => void this.copy(),
+        onSaveImage: () => void this.saveImage(),
+        onStats: () => this.openStats(),
+        onNewDay: () => void this.boot(),
+      });
+    }
+    if (key === 'trailhead') {
+      return trailheadScreen({
+        climbNumber: today.climbNumber,
+        promptCount: today.prompts.length,
+        answerSeconds: Math.round(climb!.answerMs / 1000),
+        firstVisit: !this.d.store.data.settings.seenHowTo,
+        relaxed: climb!.relaxed,
+        persistent: this.d.store.persistent,
+        status: () => ({ busy: climb!.busy === 'starting', error: climb!.error }),
+        onStart: () => {
+          this.d.effects.tap();
+          void climb!.begin();
+        },
+        onHowTo: () => this.openHowTo(),
+      });
+    }
+    if (key.startsWith('stamp:')) {
+      return stampScreen(climb!, {
+        autoAdvance: !prefersReducedMotion(),
+        onNext: () => void climb!.next(),
+      });
+    }
+    this.lastLowSecond = -1;
+    return promptScreen(climb!, (input) => {
+      this.d.effects.tap();
+      void climb!.submit(input);
+    });
+  }
+
+  private show(screen: Screen): void {
+    this.screen?.destroy?.();
+    this.screen = screen;
+    const stage = this.d.stage;
+    stage.dataset.screen = screen.key.split(':')[0]!;
+    screen.el.classList.add('screen--enter');
+    stage.replaceChildren(screen.el);
+    const target = screen.focusTarget?.();
+    // Don't yank focus out of an open dialog.
+    if (target && !this.d.sheet.isOpen) requestAnimationFrame(() => target.focus({ preventScroll: true }));
+    if (screen.key.startsWith('summit')) window.scrollTo({ top: 0 });
+  }
+
+  private startLoop(): void {
+    cancelAnimationFrame(this.raf);
+    const loop = () => {
+      const now = this.now();
+      const climb = this.climb;
+      climb?.tick();
+      if (climb?.phase === 'answering') {
+        const s = Math.ceil(climb.timeLeft(now) / 1000);
+        if (s <= 5 && s > 0 && s !== this.lastLowSecond) {
+          this.lastLowSecond = s;
+          this.d.effects.lowTime(s);
+        }
+      }
+      this.screen?.frame?.(now);
+      this.raf = requestAnimationFrame(loop);
+    };
+    this.raf = requestAnimationFrame(loop);
+  }
+
+  private async loadStoredReveal(record: ClimbRecord): Promise<void> {
+    this.revealLoading = true;
+    this.revealError = null;
+    this.render();
+    try {
+      const reveals = await requestReveal(this.d.api, record);
+      const updated = { ...record, reveals };
+      this.d.store.update((s) => (s.records[record.dateKey] = updated));
+      this.record = updated;
+    } catch (e) {
+      this.revealError = e instanceof Error ? e.message : 'The reveal didn’t load.';
+    } finally {
+      this.revealLoading = false;
+      this.render();
+    }
+  }
+
+  private async share(): Promise<void> {
+    if (!this.record) return;
+    const outcome = await shareResult(this.record);
+    if (outcome === 'copied') toast('Result copied');
+    if (outcome === 'failed') toast('Couldn’t copy. Long-press to select instead.');
+  }
+
+  private async copy(): Promise<void> {
+    if (!this.record) return;
+    toast((await copyText(resultText(this.record))) ? 'Result copied' : 'Couldn’t copy on this browser');
+  }
+
+  private async saveImage(): Promise<void> {
+    if (!this.record) return;
+    try {
+      const blob = await renderShareImage(this.record);
+      const file = new File([blob], `dartillion-${this.record.climbNumber}.png`, { type: 'image/png' });
+      if (canNativeShare() && navigator.canShare?.({ files: [file] })) {
+        try {
+          await navigator.share({ files: [file], text: resultText(this.record) });
+          return;
+        } catch (e) {
+          if ((e as DOMException).name === 'AbortError') return;
+        }
+      }
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = file.name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 5_000);
+      toast('Image saved');
+    } catch {
+      toast('Couldn’t make the image on this browser');
+    }
+  }
+
+  openHowTo(): void {
+    const t = this.today;
+    const seconds = Math.round((t?.config.answerMs ?? 25_000) / 1000);
+    this.d.sheet.open('How to play', howToBody(seconds, t?.prompts.length ?? 5), () => this.refocus());
+    this.d.store.update((s) => (s.settings.seenHowTo = true));
+  }
+
+  openStats(): void {
+    const key = this.today?.dateKey ?? new Date().toISOString().slice(0, 10);
+    this.d.sheet.open('Your stats', statsBody(this.d.store, key), () => this.refocus());
+  }
+
+  openSettings(): void {
+    const climb = this.climb;
+    const locked = Boolean(this.record) || Boolean(climb && climb.phase !== 'trailhead');
+    const body = settingsBody(this.d.store.data.settings, {
+      relaxedLocked: locked,
+      onChange: (patch) => this.updateSettings(patch),
+    });
+    this.d.sheet.open('Settings', body, () => this.refocus());
+  }
+
+  toggleSound(): void {
+    this.updateSettings({ sound: !this.d.store.data.settings.sound });
+  }
+
+  private updateSettings(patch: Partial<Settings>): void {
+    this.d.store.update((s) => Object.assign(s.settings, patch));
+    const settings = this.d.store.data.settings;
+    this.d.topbar.setSound(settings.sound);
+    this.applyMotion(settings);
+    // Relaxed timer applies immediately only if today's climb hasn't started.
+    if ('relaxed' in patch && this.today && this.climb?.phase === 'trailhead' && !this.record) {
+      this.climb = this.createClimb(this.today, settings.relaxed, null);
+      this.screen = null;
+      void this.climb.settle();
+      this.render();
+    }
+  }
+
+  private applyMotion(settings: Settings): void {
+    document.documentElement.classList.toggle('reduce-motion', settings.motion === 'reduce');
+  }
+
+  private refocus(): void {
+    this.screen?.focusTarget?.()?.focus({ preventScroll: true });
+  }
+}

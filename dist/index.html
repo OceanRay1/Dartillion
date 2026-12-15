@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Dartillion · the daily climb</title>
+  <meta name="description" content="A daily Dartmouth trivia climb. Five prompts, twenty-five seconds each. The rarer your answer, the higher you climb Moosilauke.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#08170f">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Dartillion · the daily climb">
+  <meta property="og:description" content="Five Dartmouth prompts. Twenty-five seconds each. Rarer answers climb higher.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Graduate&family=Pixelify+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="stage" id="stage" tabindex="-1">
+      <noscript><p>Dartillion needs JavaScript to run.</p></noscript>
+    </main>
+    <div class="marquee" id="marquee" aria-hidden="true"></div>
+  </div>
+  <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="sheet"></dialog>
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>

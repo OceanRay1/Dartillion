@@ -1,0 +1,207 @@
+/**
+ * The mountain, trail and backdrop as pure functions of the canvas size, so
+ * the live scene and the share image draw the same Moosilauke.
+ */
+import { LODJ, LODJ_PALETTE, PINE, drawSprite } from './sprites';
+
+export interface Layout {
+  w: number;
+  h: number;
+  cx: number;
+  summitY: number;
+  baseY: number;
+  halfBase: number;
+  snowLine: number;
+  treeLine: number;
+  top: Int16Array;
+  trail: Array<[number, number]>;
+  lengths: number[];
+  total: number;
+}
+
+/** Deterministic pseudo-random numbers, so the mountain never reshuffles. */
+export function rng(seed: number): () => number {
+  let s = seed >>> 0 || 1;
+  return () => {
+    s ^= s << 13;
+    s ^= s >>> 17;
+    s ^= s << 5;
+    return ((s >>> 0) % 10_000) / 10_000;
+  };
+}
+
+export function layoutFor(w: number, h: number): Layout {
+  const portrait = h > w * 1.1;
+  const cx = Math.round(w * 0.5);
+  const summitY = Math.round(h * (portrait ? 0.5 : 0.5));
+  const baseY = h - 2;
+  const rise = baseY - summitY;
+  const halfBase = Math.max(rise * 1.15, Math.min(w * 0.62, rise * 2.2));
+  const r = rng(4802);
+  const top = new Int16Array(w);
+  for (let x = 0; x < w; x++) {
+    const d = Math.abs(x - cx) / halfBase;
+    // A shoulder on the left (South Peak, roughly) and small steps for texture.
+    const shoulder = x < cx ? Math.max(0, 0.08 - Math.abs(d - 0.42) * 0.5) * rise : 0;
+    let y = summitY + Math.pow(d, 0.92) * rise - shoulder;
+    y += Math.floor(r() * 2);
+    top[x] = Math.round(Math.min(baseY, y) / 2) * 2;
+  }
+  top[cx] = summitY;
+
+  const halfWidthAt = (y: number) => {
+    const frac = (y - summitY) / rise;
+    return Math.max(2, frac * halfBase * 0.5);
+  };
+  const turns = Math.max(4, Math.min(7, Math.round(rise / 18)));
+  const trail: Array<[number, number]> = [];
+  const startY = baseY - 6;
+  for (let k = 0; k < turns; k++) {
+    const y = Math.round(startY - (k * (startY - summitY - 6)) / turns);
+    const side = k % 2 === 0 ? -1 : 1;
+    trail.push([Math.round(cx + side * halfWidthAt(y) * 0.75), y]);
+  }
+  trail.push([cx, summitY + 1]);
+  const lengths = [0];
+  for (let i = 1; i < trail.length; i++) {
+    const [x0, y0] = trail[i - 1]!;
+    const [x1, y1] = trail[i]!;
+    lengths.push(lengths[i - 1]! + Math.hypot(x1 - x0, y1 - y0));
+  }
+  return {
+    w, h, cx, summitY, baseY, halfBase, top, trail, lengths,
+    total: lengths[lengths.length - 1]!,
+    snowLine: summitY + rise * 0.22,
+    treeLine: summitY + rise * 0.48,
+  };
+}
+
+/** Point on the trail at fraction t in [0, 1], plus which way it's heading. */
+export function trailPoint(l: Layout, t: number): { x: number; y: number; dir: 1 | -1 } {
+  const target = Math.min(1, Math.max(0, t)) * l.total;
+  for (let i = 1; i < l.trail.length; i++) {
+    if (l.lengths[i]! >= target || i === l.trail.length - 1) {
+      const [x0, y0] = l.trail[i - 1]!;
+      const [x1, y1] = l.trail[i]!;
+      const seg = l.lengths[i]! - l.lengths[i - 1]! || 1;
+      const f = Math.min(1, (target - l.lengths[i - 1]!) / seg);
+      return { x: Math.round(x0 + (x1 - x0) * f), y: Math.round(y0 + (y1 - y0) * f), dir: x1 >= x0 ? 1 : -1 };
+    }
+  }
+  return { x: l.cx, y: l.summitY, dir: 1 };
+}
+
+const SKY = ['#040d08', '#06120b', '#08170f', '#0b1e14', '#0e2419'];
+
+export function paintBackdrop(ctx: CanvasRenderingContext2D, l: Layout): void {
+  const { w, h } = l;
+  // Sky bands with a one-row checker dither between them.
+  const band = Math.ceil(l.summitY / SKY.length) + 2;
+  for (let i = 0; i < SKY.length; i++) {
+    ctx.fillStyle = SKY[i]!;
+    ctx.fillRect(0, i * band, w, band);
+    if (i + 1 < SKY.length) {
+      ctx.fillStyle = SKY[i + 1]!;
+      for (let x = (i % 2); x < w; x += 2) ctx.fillRect(x, (i + 1) * band - 1, 1, 1);
+    }
+  }
+  ctx.fillStyle = SKY[SKY.length - 1]!;
+  ctx.fillRect(0, SKY.length * band, w, h);
+
+  // Moon.
+  const mx = Math.round(w * 0.2);
+  const my = Math.round(h * 0.13);
+  ctx.fillStyle = '#e6dab8';
+  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26) ctx.fillRect(mx + x, my + y, 1, 1);
+  ctx.fillStyle = '#cfc19b';
+  ctx.fillRect(mx - 2, my - 1, 2, 2);
+  ctx.fillRect(mx + 2, my + 2, 1, 1);
+
+  // Far ridges.
+  const r = rng(1769);
+  const ridge = (base: number, amp: number, color: string, freq: number) => {
+    ctx.fillStyle = color;
+    let phase = r() * 6;
+    for (let x = 0; x < w; x++) {
+      const y = Math.round((base + Math.sin(x * freq + phase) * amp + Math.sin(x * freq * 2.7) * amp * 0.4) / 2) * 2;
+      ctx.fillRect(x, y, 1, h - y);
+    }
+    phase += 1;
+  };
+  ridge(l.summitY + (l.baseY - l.summitY) * 0.35, 6, '#0f2a1d', 0.045);
+  ridge(l.summitY + (l.baseY - l.summitY) * 0.6, 5, '#12301f', 0.06);
+
+  // Moosilauke.
+  for (let x = 0; x < w; x++) {
+    const y = l.top[x]!;
+    ctx.fillStyle = '#1b3f2c';
+    ctx.fillRect(x, y, 1, h - y);
+    // Lit edge on the moon side.
+    if (x < l.cx) {
+      ctx.fillStyle = '#24513a';
+      ctx.fillRect(x, y, 1, 1);
+    }
+    // Snow cap with a jagged lower edge.
+    if (y < l.snowLine) {
+      const jag = ((x * 7) % 5) - 2;
+      ctx.fillStyle = x < l.cx ? '#f4eedd' : '#cfd6cc';
+      ctx.fillRect(x, y, 1, Math.max(1, Math.round(l.snowLine + jag - y)));
+    }
+  }
+
+  // Trees below the treeline.
+  const tr = rng(1911);
+  const count = Math.round(w * 0.9);
+  for (let i = 0; i < count; i++) {
+    const x = Math.floor(tr() * w);
+    const yTop = l.top[x] ?? h;
+    const y = Math.round(Math.max(yTop + 2, l.treeLine) + tr() * (h - Math.max(yTop, l.treeLine)));
+    if (y < yTop + 2 || y > h - 4) continue;
+    drawSprite(ctx, PINE, x - 2, y - 6, { g: tr() > 0.5 ? '#0f2a1c' : '#123522', t: '#0a1d13' });
+  }
+  // Foreground forest along the bottom.
+  for (let x = -2; x < w; x += 4) {
+    drawSprite(ctx, PINE, x, h - 6 - ((x * 3) % 3), { g: '#08170f', t: '#06120b' });
+  }
+
+  // Trail: dotted switchbacks.
+  ctx.fillStyle = '#3f8a5f';
+  for (let i = 1; i < l.trail.length; i++) {
+    const [x0, y0] = l.trail[i - 1]!;
+    const [x1, y1] = l.trail[i]!;
+    const steps = Math.ceil(Math.hypot(x1 - x0, y1 - y0));
+    for (let s = 0; s < steps; s += 2) {
+      ctx.fillRect(Math.round(x0 + ((x1 - x0) * s) / steps), Math.round(y0 + ((y1 - y0) * s) / steps), 1, 1);
+    }
+  }
+  // Rank markers along the trail.
+  for (const t of [0.2, 0.36, 0.5, 0.64]) {
+    const p = trailPoint(l, t);
+    ctx.fillStyle = '#a97c1f';
+    ctx.fillRect(p.x + 2, p.y - 3, 1, 3);
+    ctx.fillStyle = '#d9a93e';
+    ctx.fillRect(p.x + 2, p.y - 4, 2, 1);
+  }
+  // The Lodj at the trailhead.
+  const [lx, ly] = l.trail[0]!;
+  drawSprite(ctx, LODJ, lx - 12, ly - 6, LODJ_PALETTE);
+  // Summit sign.
+  ctx.fillStyle = '#4a321d';
+  ctx.fillRect(l.cx + 2, l.summitY - 6, 1, 6);
+  ctx.fillStyle = '#d9a93e';
+  ctx.fillRect(l.cx + 3, l.summitY - 6, 4, 2);
+}
+
+/** Stars in the sky region, deterministic. */
+export function starField(l: Layout): Array<{ x: number; y: number; twinkle: number }> {
+  const r = rng(1895);
+  const n = Math.round((l.w * l.summitY) / 90);
+  const stars: Array<{ x: number; y: number; twinkle: number }> = [];
+  for (let i = 0; i < n; i++) {
+    const x = Math.floor(r() * l.w);
+    const y = Math.floor(r() * l.summitY * 0.95);
+    if (y >= (l.top[x] ?? l.h) - 2) continue;
+    stars.push({ x, y, twinkle: r() < 0.25 ? r() * Math.PI * 2 : -1 });
+  }
+  return stars;
+}

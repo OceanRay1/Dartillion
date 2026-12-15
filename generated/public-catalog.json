@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "contentHash": "89d9390958b2c98f",
+  "prompts": {
+    "LIFE-0001": {
+      "id": "LIFE-0001",
+      "text": "Name a piece of Dartmouth slang",
+      "scope": "Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.",
+      "family": "life",
+      "shape": "recall"
+    },
+    "OUT-0001": {
+      "id": "OUT-0001",
+      "text": "Name a peak, trail or building on Mount Moosilauke",
+      "scope": "Anything on Dartmouth's mountain, past or present.",
+      "family": "out",
+      "shape": "recall"
+    },
+    "PEOP-0001": {
+      "id": "PEOP-0001",
+      "text": "Name a notable person who attended Dartmouth",
+      "scope": "Graduated or not. Faculty and presidents count only if they were also students.",
+      "family": "people",
+      "shape": "recall"
+    },
+    "TRAD-0001": {
+      "id": "TRAD-0001",
+      "text": "Name a Winter Carnival event or tradition",
+      "scope": "Past or present both count. Parties and general winter activities don't.",
+      "family": "trad",
+      "shape": "recall"
+    },
+    "UV-0001": {
+      "id": "UV-0001",
+      "text": "Name a town or village in the Upper Valley",
+      "scope": "Either side of the Connecticut River. Hanover itself doesn't count; you're already there.",
+      "family": "hanover",
+      "shape": "recall"
+    },
+    "WORD-0001": {
+      "id": "WORD-0001",
+      "text": "Name a word you can spell with the letters in MOOSILAUKE",
+      "scope": "Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.",
+      "family": "word",
+      "shape": "wordplay"
+    }
+  }
+}

@@ -1,74 +1,126 @@
 # Dartillion
 
-A daily Dartmouth rare-answer game. Five open prompts, 25 seconds each, and the rarer your valid answer, the higher you climb Mount Moosilauke. A perfect day lands on the 4,802-foot summit.
+A daily Dartmouth rare-answer game. Five open prompts, 25 seconds each. Any valid answer climbs Mount Moosilauke; rarer answers climb higher, and a perfect day lands on the 4,802-foot summit.
 
-This repo is at **Milestone 1: the game engine and content pipeline**. There is no UI yet. Everything here is pure TypeScript that the Next.js app (Milestone 3–4) will import.
+## Requirements
+
+- Node 20.11 or later
+- For browser tests: Playwright’s Chromium (`npx playwright install chromium`)
 
 ## Quick start
 
 ```sh
 npm install
-npm run check          # typecheck + tests + content build
-npm run play           # play today's climb in the terminal
-npm run play -- --date 2027-01-04 --answers "flitz|polar plunge|dr suess|orange|muesli"
+npm run dev
 ```
 
-Requires Node 20.11 or later.
+Open http://localhost:5173. The dev server builds content, watches the client, and serves draft prompts. Preview any day with `?date=YYYY-MM-DD`, for example http://localhost:5173/?date=2027-01-04 (the one hand-scheduled day).
+
+Content changes need a dev-server restart. Client code rebuilds on save; reload the page.
 
 ## Scripts
 
 | Script | What it does |
 |---|---|
-| `npm test` | Unit and content tests (`node:test`) |
+| `npm run dev` | Content build, client watch, local server with dev rules |
+| `npm run build` | Content build (fails on content errors), then production client bundle into `dist/` |
+| `npm start` | Serves `dist/` and the API with production rules; add `-- --dev` for dev rules |
+| `npm test` | Unit and integration tests (engine, content, server handlers, client controller, storage) |
+| `npm run test:e2e` | Browser tests in headless Chromium; run `npm run build` first |
 | `npm run typecheck` | `tsc --noEmit` |
-| `npm run content:lint` | Lint all content; `-- --production` applies launch rules |
-| `npm run content:build` | Lint, then write `generated/public-catalog.json` and `generated/answer-bank.server.json` |
-| `npm run content:report` | Write `reports/tier-report.md`, the per-answer rarity rationale |
-| `npm run play` | Terminal climb on the real engine and content |
+| `npm run lint` | Strict TypeScript (unused code, missing returns) plus the content linter |
+| `npm run check` | lint, unit tests and build |
+| `npm run content:lint` | Content rules; `-- --production` applies launch rules |
+| `npm run content:build` | Writes `generated/public-catalog.json` and `generated/answer-bank.server.json` |
+| `npm run content:report` | Writes `reports/tier-report.md`, the per-answer rarity rationale |
+| `npm run play` | Terminal version of the game on the real engine |
 
-## Layout
+## Dev rules vs production rules
+
+| | `npm run dev`, `npm start -- --dev` | `npm start`, Vercel |
+|---|---|---|
+| Prompts served | verified, sourced and draft | verified only |
+| `?date=` previews | yes | ignored |
+
+With today’s content (no verified prompts), production rules respond to `/api/today` with `503 no_climb`, and the game shows “No climb yet.” That is intentional. To run a beta anyway, set `DARTILLION_ALLOW_UNVERIFIED=1`.
+
+## Environment variables
+
+| Variable | Purpose |
+|---|---|
+| `DARTILLION_SECRET` | HMAC secret for start tokens. **Set this in production.** A dev default is used otherwise. |
+| `DARTILLION_ALLOW_UNVERIFIED` | `1` serves sourced and draft prompts |
+| `DARTILLION_ALLOW_DATE_OVERRIDE` | `1` honors `?date=` |
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Optional answer counting for later rarity tuning. Without them nothing is counted. |
+| `PORT` | Local server port (default 5173) |
+
+## How it fits together
 
 ```
-src/
-  engine/     config, tiers and climb ranks, scoring, share text, the state machine
-  answers/    normalization, edit distance, match index and matcher
-  rarity/     the launch-time signal rubric; offline empirical retiering
-  schedule/   Eastern-time date keys, daily resets, challenge selection
-  validate/   bundle types, checkAnswer, the summit reveal, timing checks
-  content/    Node-only build code: schema, loader, lint, compiler
-content/
-  prompts/    one YAML file per prompt
-  sources.yaml
-  schedule.yaml
-scripts/      lint, build, report, play
-tests/
-docs/         CONTENT_GUIDE.md (how to write prompts), ENGINE.md (how it works)
+content/*.yaml ──content:build──▶ generated/answer-bank.server.json   (server only)
+                               └▶ generated/public-catalog.json       (prompt text)
+web/ ──esbuild──▶ dist/  (static client)
+server/ handlers ◀── scripts/serve.ts (local)  or  api/*.ts (Vercel Functions)
 ```
 
-Everything under `src/` except `src/content/` is free of Node APIs, so it runs in the browser, on the server, or at the edge. `src/index.ts` re-exports it.
+- **`src/`**: the engine (state machine, scoring, matching, rarity rubric, dates, selection) and the content pipeline. Pure TypeScript.
+- **`server/`**: four endpoints as pure functions. `GET /api/today` (date, climb number, prompt text), `POST /api/start` (signed start token for one prompt), `POST /api/answer` (checks one input), `POST /api/reveal` (Lone Pines and examples, only with a token for every prompt). Answer data never reaches the browser beyond the result of each guess, and counts are never returned.
+- **`web/src/climb.ts`**: the client controller around the engine. One answer in flight at a time; the clock holds briefly for an on-time answer still in flight; each prompt’s token is fetched before it appears; progress is saved on every change, and a refresh mid-prompt counts that prompt as a timeout.
+- **`web/src/`** otherwise: screens, the pixel scene (`scene/`), synthesized sound (`audio.ts`), sharing (`share.ts`, `share-image.ts`), local storage and stats.
 
-## The two bundles
+The client is framework-free TypeScript bundled with esbuild. The blueprint called for Next.js; it wasn’t installable in the build environment, and nothing here needs it.
 
-`content:build` produces:
+## The daily challenge
 
-- **`public-catalog.json`**: prompt IDs, text and scope notes. Safe to ship to browsers.
-- **`answer-bank.server.json`**: the match index, each answer's canonical name and tier, and pre-chosen reveal samples. Import it only from server code (in Next.js, behind `import 'server-only'`).
+- A day is a calendar date in Hanover (America/New_York). It resets at midnight Eastern; yesterday’s climb can still be finished just after midnight.
+- The server uses `content/schedule.yaml` when it lists the date. Otherwise it picks deterministically: same date and content, same five prompts, on every server.
+- The fallback respects slots, distinct families and a 180-day rerun cooldown. When the bank is too small for that, it reuses the least recently used prompts instead of failing.
 
-Signals, sources and editorial notes never leave the repo. Answer counts are never in either bundle.
+## Scoring
 
-## Content status today
+Each accepted answer has a tier: Prospie 10, Tour Guide 15, Trippee 30, Croo 60, Rauner Regular 85, Lone Pine 100. A timeout scores 0. Elevation is `round(total / 500 × 4,802)` feet; climb ranks run from Lodj Lounger to Summit. Tiers are estimated from documented signals (see `docs/CONTENT_GUIDE.md`), and the numbers live only in `src/engine/config.ts` and `src/engine/tiers.ts`.
 
-| Prompt | Status | Answers | Notes |
-|---|---|--:|---|
-| LIFE-0001 Dartmouth slang | sourced | 36 | Needs a human review to become verified |
-| UV-0001 Upper Valley towns | sourced | 43 | One answer (Etna) needs a town source |
-| TRAD-0001 Winter Carnival | draft | 29 | One short of the pool gate; three Wikipedia-only answers |
-| PEOP-0001 Notable people | draft | 25 | Many answers need Dartmouth-sourced class years |
-| WORD-0001 MOOSILAUKE words | draft | 35 | Every word needs a dictionary check |
-| OUT-0001 Moosilauke places | draft | 10 | Fails the pool gate on purpose; fold into a wider prompt |
+## Adding questions
 
-Production builds refuse to schedule anything that isn't `verified`. Dev builds warn.
+1. Copy a file in `content/prompts/` to `FAMILY-NNNN.yaml` and follow `docs/CONTENT_GUIDE.md`.
+2. Add every source to `content/sources.yaml`.
+3. `npm run content:lint` until it has no errors, then `npm run content:report` and read your prompt’s table.
+4. Play it: add a day to `content/schedule.yaml` and run `npm run dev` with `?date=` for that day.
+5. A reviewer adds their name to `reviewers`, sets each answer to `verification: verified` after checking it, and sets `status: verified`.
 
-## Settled design
+## Player data
 
-The full blueprint, including tier names, the rubric, category strategy and the Night Climb visual spec, is the published blueprint page. The numbers that matter live in `src/engine/config.ts` and `src/engine/tiers.ts`, and nowhere else.
+Stored in one `localStorage` entry (`dartillion:v1`): an anonymous device id, settings, finished climbs and the in-progress climb. No accounts. If storage is unavailable the game runs in memory and says streaks won’t be saved.
+
+## Deploying to Vercel
+
+`vercel.json` sets the build command (`npm run build`), the output directory (`dist`), and includes `generated/**` in the `api/*.ts` functions.
+
+1. Import the repo in Vercel; leave the framework preset as “Other.”
+2. Set `DARTILLION_SECRET` (a long random string), plus optional Upstash variables.
+3. Deploy.
+
+This configuration has **not** been deployed or tested on Vercel. The handlers are tested through the local server and directly. Things to check on the first deploy: that `api/*.ts` functions find `generated/` (via `includeFiles`), and that requests reach `/api/today` and friends.
+
+## Tests
+
+- `npm test`: 94 tests. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
+- `npm run test:e2e`: 8 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, sharing (copied text and a 1080×1350 PNG), refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
+
+The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts.
+
+## Not done yet
+
+- **Content.** Six prompts, none verified; see “Launch checklist.” Production serves nothing until at least five verified prompts from different families exist.
+- **A schedule generator** to pre-fill `schedule.yaml` within the cooldown is not written; days are scheduled by hand or by the fallback.
+- **Rate limiting** on the API.
+- **Open Graph image.** `index.html` references `/og.png`, which doesn’t exist yet.
+
+## Launch checklist
+
+1. Write and verify prompts: at least 30 answers each, every answer sourced, a named reviewer. One climb needs 5 prompts from 5 families; 30 days without repeats needs about 150.
+2. Today’s drafts: LIFE-0001 and UV-0001 are sourced and need review. TRAD-0001 needs one more answer and three Wikipedia-only items checked. PEOP-0001 needs Dartmouth sources for many class years. WORD-0001 needs a dictionary check. OUT-0001 is too small to schedule.
+3. Pick a launch date and set `launch:` in `content/schedule.yaml`.
+4. `npm run content:lint -- --production` with no errors.
+5. Set `DARTILLION_SECRET` and deploy; play a climb on the live site on a phone.
+6. Add `/og.png`.

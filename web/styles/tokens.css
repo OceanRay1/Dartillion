@@ -1,0 +1,68 @@
+/* Night Climb design tokens. Dark-only by design: the game is a night scene. */
+:root {
+  color-scheme: dark;
+
+  /* Palette */
+  --night: #0e2419;
+  --night-deep: #08170f;
+  --ridge: #1b3f2c;
+  --ridge-light: #24513a;
+  --green: #2e6b4a;
+  --green-bright: #3f8a5f;
+  --snow: #f4eedd;
+  --parchment: #e6dab8;
+  --parchment-deep: #d7c89f;
+  --gold: #d9a93e;
+  --gold-deep: #a97c1f;
+  --slate: #24272a;
+  --slate-soft: #4a4f52;
+  --ember: #c8553d;
+  --ember-bright: #e07a5f;
+  --mist: #a9b5a6;
+
+  /* Tiers */
+  --tier-prospie: #8fa39a;
+  --tier-tour_guide: #b9a27a;
+  --tier-trippee: #6fa77f;
+  --tier-croo: #3f8f86;
+  --tier-rauner: #7b6bb0;
+  --tier-lone_pine: #d9a93e;
+  --tier-timeout: #4a5a50;
+
+  /* Type */
+  --font-display: 'Graduate', 'Rockwell', 'Roboto Slab', Georgia, serif;
+  --font-pixel: 'Pixelify Sans', 'Silkscreen', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --step--1: clamp(0.84rem, 0.8rem + 0.2vw, 0.92rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.08rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.4rem);
+  --step-2: clamp(1.45rem, 1.25rem + 1vw, 1.9rem);
+  --step-3: clamp(1.8rem, 1.4rem + 2vw, 2.8rem);
+  --step-4: clamp(2.6rem, 1.8rem + 4.5vw, 5rem);
+
+  /* Space (4px pixel grid) */
+  --px: 4px;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+
+  --stage-max: 34rem;
+  --wide-max: 44rem;
+
+  /* Motion */
+  --ease-step: steps(4, end);
+  --dur-fast: 120ms;
+  --dur: 220ms;
+  --dur-slow: 480ms;
+
+  /* Viewport height that follows the on-screen keyboard (set from JS). */
+  --vvh: 100dvh;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
