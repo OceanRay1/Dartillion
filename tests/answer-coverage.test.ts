@@ -50,6 +50,8 @@ const ACCEPT: Record<string, Record<string, string>> = {
   'LIFE-0001': {
     'blitz': 'blitz', 'foco': 'FoCo', 'food court': 'FoCo', 'sophomore summer': 'sophomore summer', 'soph summer': 'sophomore summer',
     'dplan': 'D-Plan', 'the hop': 'the Hop', 'keggy': 'Keggy the Keg', 'flitz': 'flitz', 'Lodj': 'the Lodj',
+    // Harvested from the glossaries the prompt already cited.
+    'woccom': 'Woccom', 'Woccom': 'Woccom', 'sunsike': 'sunsike', 'winterim': 'winterim', 'bvac': 'BVAC', 'foco cookies': 'FoCo cookie',
   },
   'TRAD-0001': {
     'polar bear swim': 'Polar Bear Swim', 'polar plunge': 'Polar Bear Swim', 'snow sculpture': 'snow sculpture',
@@ -58,7 +60,25 @@ const ACCEPT: Record<string, Record<string, string>> = {
   'WORD-0001': { moose: 'moose', soil: 'soil', sail: 'sail', isle: 'isle', muesli: 'muesli', 'MOUSE': 'mouse' },
 };
 
+// The new prompts, from the player simulation: everyday answers and nicknames.
+Object.assign(ACCEPT, {
+  'PLACE-0001': { foco: 'FoCo', collis: 'Collis Café', lous: 'Lou’s Restaurant', murphys: 'Murphy’s on the Green', novack: 'Novack Café', 'the courtyard cafe': 'Courtyard Café' },
+  'ATH-0001': { hockey: 'ice hockey', crew: 'rowing', ultimate: 'ultimate frisbee', track: 'track and field', swimming: 'swimming and diving' },
+  'OUT-0002': { occom: 'Occom Pond', 'the connecticut': 'Connecticut River', mascoma: 'Mascoma Lake', 'storrs pond': 'Storrs Pond' },
+  'LIFE-0002': { econ: 'Economics', gov: 'Government', cs: 'Computer Science', psych: 'Psychology', neuro: 'Neuroscience', qss: 'Quantitative Social Science' },
+  'OUT-0005': { 'the skiway': 'Dartmouth Skiway', killington: 'Killington', sunapee: 'Mount Sunapee' },
+  'OUT-0007': { gile: 'Gile Mountain', 'mt cardigan': 'Mount Cardigan', 'the at': 'Appalachian Trail' },
+  'UV-0008': { bu: 'Boston University', mit: 'MIT', uvm: 'UVM', harvard: 'Harvard' },
+  'LIFE-0008': { pe: 'PE requirement', distribs: 'distributive requirements', 'swim test': 'swim test' },
+  'WORD-0003': { evergreen: 'evergreen', greenhouse: 'greenhouse' },
+  'WORD-0004': { snowball: 'snowball', snowflake: 'snowflake' },
+});
 const REJECT: Record<string, string[]> = {
+  'UV-0003': ['montreal', 'nyc', 'hanover'],
+  'UV-0008': ['dartmouth'],
+  'ATH-0004': ['dartmouth'],
+  'WORD-0003': ['green'],
+  'WORD-0004': ['snow'],
   // Famous people who did not attend Dartmouth, and people scoped out.
   'PEOP-0001': ['barack obama', 'taylor swift', 'tom brady', 'mark zuckerberg', 'eleazar wheelock', 'harvard', 'dartmouth', 'john'],
   'UV-0001': ['hanover', 'boston', 'burlington', 'new york', 'concord', 'dartmouth'],

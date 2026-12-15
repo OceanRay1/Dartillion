@@ -1,0 +1,51 @@
+id: PLACE-0005
+text: "Name a place on campus to work out or play sports"
+scope: "Gyms, fields, rinks, courts, pools and trails that Dartmouth students use."
+family: place
+shape: recall
+slots: [1]
+status: sourced
+lonePine: all-news
+notAnswers: []
+aliasRules: { stripSuffixes: [" Center", " Field", " Arena", " Pool", " Gym"], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Alumni Gym", "Zimmerman Fitness Center", "Memorial Field", "Thompson Arena", "Leede Arena", "Karl Michael Pool", "Spaulding Pool", "Scully-Fahey Field", "Burnham Field", "Chase Field", "Red Rolfe Field", "Boss Tennis Center", "Floren Varsity House", "Davis Varsity House", "Leverone Field House", "Berry Sports Center", "Hanover Country Club", "Dartmouth Skiway", "Occom Pond", "Corey Ford Rugby Clubhouse", "Dartmouth Golf Course", "Friends of Dartmouth Rowing Boathouse", "Fuller Boathouse", "Sachem Fields", "Kresge Fitness Center", "Gile Mountain", "Ledyard Canoe Club"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "athletics-facilities", kind: "page", pick: "links", maxWords: 6, url: "https://dartmouthsports.com/facilities" }
+  - { source: "adm-athletics-rec", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/student-groups-activities/athletics-recreation" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: all-news, canonical: "All News", aliases: ["All New"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "All News is listed in Dartmouth Athletics facilities.", sources: [athletics-facilities] } }
+  - { id: alumni-gym, canonical: "Alumni Gym", aliases: ["Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: zimmerman-fitness-center, canonical: "Zimmerman Fitness Center", aliases: ["Zimmerman Fitness Centre", "Zimmerman Fitness Centers", "Zimmerman Fitness"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: memorial-field, canonical: "Memorial Field", aliases: ["Memorial Fields", "Memorial", "Memorials"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thompson-arena, canonical: "Thompson Arena", aliases: ["Thompson Arenas", "Thompson", "Thompsons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: leede-arena, canonical: "Leede Arena", aliases: ["Leede Arenas", "Leede", "Leedes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: karl-michael-pool, canonical: "Karl Michael Pool", aliases: ["Karl Michael Pools", "Karl Michael", "Karl Michaels"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spaulding-pool, canonical: "Spaulding Pool", aliases: ["Spaulding Pools", "Spaulding", "Spauldings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: scully-fahey-field, canonical: "Scully-Fahey Field", aliases: ["Scully-Fahey Fields", "Scully-Fahey"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burnham-field, canonical: "Burnham Field", aliases: ["Burnham Fields", "Burnham", "Burnhams"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chase-field, canonical: "Chase Field", aliases: ["Chase Fields", "Chase", "Chases"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-rolfe-field, canonical: "Red Rolfe Field", aliases: ["Red Rolfe Fields", "Red Rolfe", "Red Rolfes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boss-tennis-center, canonical: "Boss Tennis Center", aliases: ["Boss Tennis Centre", "Boss Tennis Centers", "Boss Tennis", "Boss Tenni"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: floren-varsity-house, canonical: "Floren Varsity House", aliases: ["Floren Varsity Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: davis-varsity-house, canonical: "Davis Varsity House", aliases: ["Davis Varsity Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: leverone-field-house, canonical: "Leverone Field House", aliases: ["Leverone Field Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berry-sports-center, canonical: "Berry Sports Center", aliases: ["Berry Sports Centre", "Berry Sports Centers", "Berry Sports", "Berry Sport"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-country-club, canonical: "Hanover Country Club", aliases: ["Hanover Country Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: occom-pond, canonical: "Occom Pond", aliases: ["Occom Ponds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: corey-ford-rugby-clubhouse, canonical: "Corey Ford Rugby Clubhouse", aliases: ["Corey Ford Rugby Clubhouses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-golf-course, canonical: "Dartmouth Golf Course", aliases: ["Dartmouth Golf Courses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: friends-of-dartmouth-rowing-boathouse, canonical: "Friends of Dartmouth Rowing Boathouse", aliases: ["Friends of Dartmouth Rowing Boathouses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fuller-boathouse, canonical: "Fuller Boathouse", aliases: ["Fuller Boathouses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sachem-fields, canonical: "Sachem Fields", aliases: ["Sachem Field"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kresge-fitness-center, canonical: "Kresge Fitness Center", aliases: ["Kresge Fitness Centre", "Kresge Fitness Centers", "Kresge Fitness"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gile-mountain, canonical: "Gile Mountain", aliases: ["Gile Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: all-videos, canonical: "All Videos", aliases: ["All Video"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: berry-squash-courts, canonical: "Berry Squash Courts", aliases: ["Berry Squash Court"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lewinstein-athletic-center, canonical: "Lewinstein Athletic Center", aliases: ["Lewinstein Athletic Centre", "Lewinstein Athletic Centers", "Lewinstein Athletic", "Lewinstein Athletics"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: skip-ad, canonical: "Skip Ad", aliases: [], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tim-and-barbara-michels-family-boathouse, canonical: "Tim and Barbara Michels Family Boathouse", aliases: ["Tim and Barbara Michels Family Boathouses"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

@@ -1,0 +1,56 @@
+id: OUT-0009
+text: "Name a winter activity you can do near Hanover"
+scope: "Outdoor things to do in the snow and cold around the Upper Valley."
+family: out
+shape: recall
+slots: [3]
+status: sourced
+lonePine: moosilauke-ravine-lodge
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["skiing", "snowboarding", "ice skating", "sledding", "snowshoeing", "cross-country skiing", "ice fishing", "snowball fight", "building a snowman", "Polar Bear Swim", "skate skiing", "winter hiking", "ice climbing", "pond hockey", "tubing", "skijoring", "snow sculpture", "fat biking", "backcountry skiing", "skinning", "broomball", "curling", "winter camping", "sugaring", "snow angels", "igloo building", "dog sledding", "snowmobiling", "Nordic skiing", "downhill skiing"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "dartmouth-outing-club", kind: "page", pick: "links", maxWords: 4, url: "https://outdoors.dartmouth.edu/" }
+  - { source: "wiki-doc", kind: "wikipedia", page: "Dartmouth Outing Club", pick: "links", keep: "ski|snow|ice|winter|sled|skat" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["Moosilauke Ravine Lodges"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Moosilauke Ravine Lodge is listed in Dartmouth Outing Club.", sources: [dartmouth-outing-club] } }
+  - { id: skiing, canonical: "skiing", aliases: ["skiings"], sources: [wiki-doc, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: snowboarding, canonical: "snowboarding", aliases: ["snowboardings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ice-skating, canonical: "ice skating", aliases: ["ice skatings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sledding, canonical: "sledding", aliases: ["sleddings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snowshoeing, canonical: "snowshoeing", aliases: ["snowshoeings"], sources: [wiki-doc, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cross-country-skiing, canonical: "cross-country skiing", aliases: ["cross-country skiings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ice-fishing, canonical: "ice fishing", aliases: ["ice fishings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snowball-fight, canonical: "snowball fight", aliases: ["snowball fights"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: building-a-snowman, canonical: "building a snowman", aliases: ["building a snowmans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: polar-bear-swim, canonical: "Polar Bear Swim", aliases: ["Polar Bear Swims"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: skate-skiing, canonical: "skate skiing", aliases: ["skate skiings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-hiking, canonical: "winter hiking", aliases: ["winter hikings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ice-climbing, canonical: "ice climbing", aliases: ["ice climbings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pond-hockey, canonical: "pond hockey", aliases: ["pond hockeys"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tubing, canonical: "tubing", aliases: ["tubings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: skijoring, canonical: "skijoring", aliases: ["skijorings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snow-sculpture, canonical: "snow sculpture", aliases: ["snow sculptures"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fat-biking, canonical: "fat biking", aliases: ["fat bikings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: backcountry-skiing, canonical: "backcountry skiing", aliases: ["backcountry skiings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: skinning, canonical: "skinning", aliases: ["skinnings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: broomball, canonical: "broomball", aliases: ["broomballs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: curling, canonical: "curling", aliases: ["curlings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-camping, canonical: "winter camping", aliases: ["winter campings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sugaring, canonical: "sugaring", aliases: ["sugarings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snow-angels, canonical: "snow angels", aliases: ["snow angel"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: igloo-building, canonical: "igloo building", aliases: ["igloo buildings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dog-sledding, canonical: "dog sledding", aliases: ["dog sleddings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snowmobiling, canonical: "snowmobiling", aliases: ["snowmobilings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nordic-skiing, canonical: "Nordic skiing", aliases: ["Nordic skiings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: downhill-skiing, canonical: "downhill skiing", aliases: ["downhill skiings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-ski-team, canonical: "Dartmouth Ski Team", aliases: ["Dartmouth Ski Teams"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: reserve-a-cabin, canonical: "Reserve a Cabin", aliases: ["Reserve a Cabins"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trailhead, canonical: "Trailhead", aliases: ["Trailheads"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: watch-video-watch-video, canonical: "Watch Video Watch Video", aliases: ["Watch Video Watch Videos"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-sport, canonical: "winter sport", aliases: ["winter sports"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

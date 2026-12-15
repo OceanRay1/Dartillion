@@ -1,0 +1,313 @@
+{{Short description|None}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+[[File:University of Vermont Old Mill.jpg|thumb|University of Vermont]]
+[[File:Old chapel wiki.jpg|thumb|right|Middlebury College]]There are 12 colleges and universities in the [[U.S. state]] of [[Vermont]] that are listed under the [[Carnegie Classification of Institutions of Higher Education]].<ref>{{Cite web |title=Institutions Search - CARNEGIE CLASSIFICATION OF INSTITUTIONS OF HIGHER EDUCATION |url=https://carnegieclassifications.acenet.edu/institutions/?inst=&stabbr%5B%5D=VT |access-date=2025-06-19 |website=carnegieclassifications.acenet.edu}}</ref> These include one [[research university]], four [[master's universities]], four primarily [[baccalaureate college]]s, a [[law school]], a [[community college]] and an [[art school]] that operates exclusively online. 
+
+There are three public institutions in Vermont, including the state's flagship public university is the [[University of Vermont]] (UVM).<ref>{{cite book |url=https://books.google.com/books?id=PrBZAAAAYAAJ |title=Campus tensions in Connecticut: Searching for Solutions in the Nineties |publisher=U.S. Commission on Civil Rights |year=1994 |pages=1}}</ref> The other two public institutions are organized as the [[Vermont State Colleges]] system, comprising the multi-campus [[Vermont State University]] and [[Community College of Vermont]]. Colleges in Vermont range in size from UVM, with 14,476 students as of 2024, to Vermont College of Fine Arts, a [[Private college|private]] online-only [[Art school|art school]] with 190 students. All 12 institutions are [[Higher education accreditation in the United States|accredited]] by the [[New England Commission of Higher Education]].<ref>{{cite web|title=Vermont Institutions|work=NECHE |publisher=New England Commission of Higher Education|url=https://www.neche.org/institutions/vt/|access-date=2021-04-06}}</ref>
+
+Three schools claim to be the oldest college in Vermont. UVM was chartered in 1791 but did not begin instruction until 1800 or grant a degree until 1804. Middlebury College was chartered in 1800 and was Vermont's first college to grant an academic degree in 1802. Castleton University, which today is a campus of Vermont State University, was considered to be the oldest institution of higher learning in Vermont, having been originally chartered as a grammar school in 1787.<ref>{{Cite web |title=Castleton State College {{!}} Liberal Arts, Education, Vermont {{!}} Britannica |url=https://www.britannica.com/topic/Castleton-State-College |access-date=2025-01-13 |website=www.britannica.com |language=en}}</ref><ref>{{Cite web |title='Vermont's First College' Historical Marker |url=https://www.hmdb.org/m.asp?m=78184 |access-date=2025-01-13 |website=www.hmdb.org |language=en}}</ref><ref>{{Cite web |title=information-history-index |url=https://castletonsports.com/sports/2020/6/17/information-history-index.aspx |access-date=2025-01-13 |website=Vermont State University Castleton |language=en}}</ref> Vermont's newest college not formed from existing institutions is Landmark College, founded in 1984 to serve students with [[Learning disability|learning disabilities]].
+
+==Institutions==
+{| class="wikitable sortable" style="text-align:left;"
+|-
+! School
+! Location(s)
+! Control
+! Type<ref>School types are based on the [[Carnegie Classification]]:<br>{{cite web|title=Institution Lookup|publisher=The Carnegie Classification of Institutions of Higher Education|url=https://carnegieclassifications.iu.edu/lookup/lookup.php|access-date=2021-04-06}}</ref>
+! Enrollment<br><small>(Fall 2024)</small><ref>Enrollment is the total enrollment as reported by IPEDS for Fall 2024.</ref>
+! Founded<ref>{{cite web|url=https://www.usnews.com/usnews/edu/college/tools/search.php|title=America's Best Colleges 2008|author=U.S. News & World Report|access-date=2007-09-05}}</ref>
+|-
+|[[Bennington College]]
+|align="center"|[[Bennington, Vermont|Bennington]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|927
+|align="center"|1932
+|-
+|[[Champlain College]]
+|align="center"|[[Burlington, Vermont|Burlington]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|3,259
+|align="center"|1878
+|-
+|[[Community College of Vermont]]
+|align="center"|12 locations
+|Public
+|[[Junior college|Associate's college]]
+|align="center"|5,028
+|align="center"|1970<ref>{{cite web|title=Facts at a Glance|author=Community College of Vermont|url=http://www.ccv.edu/about/facts/index.html|access-date=2007-09-05|archive-date=2012-10-18|archive-url=https://web.archive.org/web/20121018083048/http://www.ccv.edu/about/facts/index.html|url-status=dead}}</ref>
+|-
+|[[Landmark College]]
+|align="center"|[[Putney, Vermont|Putney]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate/associate's college]]
+|align="center"|672
+|align="center"|1984<ref>{{cite web|title=The Landmark College Story|author=Landmark College|url=http://www.landmark.edu/about/landmark_story.html|access-date=2007-09-05}}</ref>
+|-
+|[[Middlebury College]]
+|align="center"|[[Middlebury, Vermont|Middlebury]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|2,803
+|align="center"|1800
+|-
+|[[Norwich University]]
+|align="center"|[[Northfield, Vermont|Northfield]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|3,149
+|align="center"|1819
+|-
+|[[Saint Michael's College]]
+|align="center"|[[Colchester, Vermont|Colchester]]
+|Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1,323
+|align="center"|1904
+|-
+|[[School for International Training]]
+|align="center"|[[Brattleboro, Vermont|Brattleboro]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|644
+|align="center"|1965<ref>{{cite web|title=Virtual Campus Tour|author=School for International Training|url=http://www.sit.edu/virtual/voh_facts.html|access-date=2007-09-05|url-status=dead|archive-url=https://web.archive.org/web/20070927230019/http://www.sit.edu/virtual/voh_facts.html|archive-date=2007-09-27}}</ref>
+|-
+|[[University of Vermont]]
+|align="center"|[[Burlington, Vermont|Burlington]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]
+|align="center"|14,476
+|align="center"|1791
+|-
+|[[Vermont College of Fine Arts]]
+|align="center"|headquartered in [[Montpelier, Vermont|Montpelier]];<br /><small>courses are online with residencies in [[Valencia, California]]</small><ref>{{Cite web |date=2026-01-05 |title=About VCFA {{!}} The Only All-Graduate Fine Arts College {{!}} A CalArts Affiliate |url=https://www.vcfa.edu/resources/about-us-ccf7c7fd |access-date=2026-09-05 |website=VCFA |language=en}}</ref>
+|Private
+|[[Art school#Art and design schools in the United States|Art school]]
+|align="center"|190
+|align="center"|1831<ref>{{cite web|title=Vermont College of Fine Arts Progress Report January 2007—January 2008|author=Vermont College of Fine Arts|url=http://www.tui.edu/pdf/VCFABrochure.pdf|access-date=2008-06-16|archive-url=https://web.archive.org/web/20120923113210/http://www.myunion.edu/|archive-date=2012-09-23|url-status=dead}}</ref>
+|-
+|[[Vermont Law School|Vermont Law and Graduate School]]
+|align="center"|[[South Royalton, Vermont|South Royalton]]
+|Private
+|[[Law school in the United States|Law school]]
+|align="center"|722
+|align="center"|1972<ref>{{cite web|title=VLS Press Kit |author=Vermont Law School |url=http://www.vermontlaw.edu/media/index.cfm?doc_id=235 |access-date=2007-09-05 |archive-url=https://web.archive.org/web/20070808110808/http://www.vermontlaw.edu/media/index.cfm?doc_id=235 |archive-date=2007-08-08 |url-status=dead }}</ref>
+|-
+|[[Vermont State University]]
+|align="center"|5 locations
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|4,775
+|align="center"|2023
+|}
+
+==Out-of-state institutions==
+Out-of-state colleges may offer degree programs in Vermont with approval of the [[Vermont State Board of Education]], with input from the Vermont Higher Education Council, whose members include all the colleges and universities in Vermont.<ref>{{cite web|author=Vermont Higher Education Council|title=Certification|url=https://www.vermonthec.org/certification|access-date=2021-04-06}}</ref><ref>{{cite web|title=Postsecondary Programs|author=Vermont Agency of Education|url=https://education.vermont.gov/vermont-schools/school-operations/post-secondary-programs#out-of-state-colleges|access-date=2021-04-06}}</ref>
+
+As of 2024, the only out-of-state institution offering degrees in Vermont was [[Southern New Hampshire University]], which offered graduate degrees in education at the former [[Trinity College of Vermont|Trinity College]] campus in [[Colchester, Vermont|Colchester]].<ref>{{cite web |title=SNHU Vermont |url=https://snhuvt.org/vermont |access-date=2021-04-06 |publisher=Southern New Hampshire University}}</ref>
+
+==Unaccredited institutions==
+Two institutions are authorized by the state to offer degrees but are not [[Higher education accreditation in the United States|accredited]]:
+* The [[Center for Cartoon Studies]] in [[White River Junction, Vermont|White River Junction]] offers a [[Master of Fine Arts|Masters of Fine Arts]] program and was founded in 2004.<ref>{{cite web|title=Programs|publisher=Center for Cartoon Studies|url=https://www.cartoonstudies.org/programs/|access-date=2021-04-06}}</ref><ref>{{cite web|title=The Accreditation Question|publisher=Center for Cartoon Studies|url=https://www.cartoonstudies.org/wp-content/uploads/2020/03/CCS_Accreditation_Comic.pdf|access-date=2021-04-06}}</ref>
+* [[Northeastern Baptist College]] in Bennington offers bachelor's degrees and was founded in 2013.<ref>{{cite news|title=Baptist college gains Vermont accreditation|newspaper=Baptist Press|author=Art Toalston|date=September 17, 2014|url=http://www.bpnews.net/43380/baptist-college-gains-vermont-accreditation|access-date=2016-08-12}}</ref>
+
+==Defunct institutions==
+{| class="wikitable sortable"
+|-
+! School
+! Location
+! Control
+! Type
+! Founded
+! Closed
+! Notes
+|-
+|[[Albany College of Pharmacy and Health Sciences]]
+|align="center"|[[Colchester, Vermont|Colchester]]
+|Private
+|[[Pharmacy school]]
+|align="center"|1881 (main campus in Albany, NY)
+|align="center"|2021
+|Satellite campus only<ref>{{Cite web |title=Pharmacy college will close Vermont campus in June 2021 {{!}} Vermont Business Magazine |url=https://vermontbiz.com/news/2020/november/16/pharmacy-college-will-close-vermont-campus-june-2021 |access-date=2026-01-05 |website=vermontbiz.com}}</ref>
+|-
+|[[Burlington College]]
+|align="center"|[[Burlington, Vermont|Burlington]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1972
+|align="center"|2016
+|<ref>{{cite web|title=Burlington College Closes Academic Programs|first=Coralee|last=Holm|date=2016-05-16|access-date=2016-07-03|url=http://blog.burlington.edu/burlington360/burlington-college-closes-academic-programs-|url-status=dead|archive-url=https://web.archive.org/web/20160712154408/http://blog.burlington.edu/burlington360/burlington-college-closes-academic-programs-|archive-date=2016-07-12}}</ref>
+|-
+|[[Castleton University]]
+|align="center"|[[Castleton, Vermont|Castleton]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1787
+|align="center"|2023
+|Merged into [[Vermont State University]]
+|-
+|[[Castleton Medical College Building|Castleton Medical College]]
+|align="center"|[[Castleton, Vermont|Castleton]]
+|Private
+|[[Medical school in the United States|Medical school]]
+|align="center"|1818
+|align="center"|1862
+|<ref>{{cite web|title=Castleton Medical College Chapel|author=Castleton Historical Society|url=http://www.bsi-vt.com/castleton/chs/med.html|access-date=2011-10-04|url-status=dead|archive-url=https://web.archive.org/web/20120415142221/http://www.bsi-vt.com/castleton/chs/med.html|archive-date=2012-04-15}}</ref>
+|-
+|[[College of St. Joseph]]
+|align="center"|[[Rutland (city), Vermont|Rutland]]
+|Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|1956
+|align="center"|2019
+|-
+|[[Goddard College]]
+| align="center" |[[Plainfield, Vermont|Plainfield]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1938
+| align="center" |2024
+|
+|-
+|[[Green Mountain College]]
+|align="center"|[[Poultney, Vermont|Poultney]]
+|Private<br /><small>([[United Methodist Church|Methodist]])</small>
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1834
+|align="center"|2019
+|
+|-
+|[[Johnson State College]]
+|align="center"|[[Johnson, Vermont|Johnson]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1828
+|align="center"|2018
+|Merged with Lyndon State College to form [[Northern Vermont University]]<ref name="auto">{{cite web|url=https://www.vpr.org/post/how-rival-state-colleges-are-merging-become-northern-vermont-university|title=How Rival State Colleges Are Merging To Become Northern Vermont University|first=Amy Kolb|last=Noyes|website=www.vpr.org|date=22 September 2017}}</ref>
+|-
+|[[Lyndon State College]]
+|align="center"|[[Lyndonville, Vermont|Lyndonville]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1911
+|align="center"|2018
+|Merged with Johnson State College to form [[Northern Vermont University]]<ref name="auto"/>
+|-
+|[[Walter F. Hendricks#Mark Hopkins College (1964-1972)|Mark Hopkins College]]
+|align="center"|[[Brattleboro, Vermont|Brattleboro]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1964
+|align="center"|1978
+|<ref>{{cite book|last=Ohles|first=John F.|title=Private colleges and universities, Volume 1|year=1982|publisher=Greenwood Press|isbn=0-313-23323-3|pages=736|url=https://books.google.com/books?id=YhecAAAAMAAJ}}</ref>
+|-
+|[[Marlboro College]]
+|align="center"|[[Marlboro, Vermont|Marlboro]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1946
+|align="center"|2020
+|Donated endowment to [[Emerson College]] to create Marlboro Institute for Liberal Arts and Interdisciplinary Studies<ref>{{Cite web |title=Marlboro Institute for Liberal Arts & Interdisciplinary Studies, Emerson College |url=https://emerson.edu/academics/schools-labs-and-centers/marlboro-institute |access-date=2025-01-18 |website=www.emerson.edu |language=en}}</ref>
+|-
+|[[New England Culinary Institute]]
+|align="center"|[[Montpelier, Vermont|Montpelier]]
+|Private<br /><small>([[For-profit university|for-profit]])</small>
+|[[Culinary school]]
+|align="center"|1980
+|align="center"|2021
+|
+|-
+|[[Northern Vermont University]]
+|align="center"|[[Lyndon, Vermont|Lyndon]] and [[Johnson, Vermont|Johnson]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|2018
+|align="center"|2023
+|Merged into [[Vermont State University]]
+|-
+|[[Anthony Doria#Royalton College|Royalton College]]
+|align="center"|[[South Royalton, Vermont|South Royalton]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1965
+|align="center"|1981
+|<ref>{{cite book|title=The College Blue Book: Narrative descriptions|year=1987|publisher=Macmillan|isbn=0-02-695880-5|pages=709|url=https://books.google.com/books?id=butKAAAAYAAJ}}</ref><ref>{{Cite news|url=https://www.ourherald.com/articles/law-school-founder-doria-is-dead/|title=Law School Founder Doria Is Dead|last=Drysdale|first=M.D.|date=October 17, 2013|work=The Herald|access-date=June 19, 2019}}</ref>
+|-
+|[[Southern Vermont College]]
+|align="center"|[[Bennington, Vermont|Bennington]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1926
+|align="center"|2019
+|-
+|[[Sterling College (Vermont)|Sterling College]]
+|align="center"|[[Craftsbury, Vermont|Craftsbury Common]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1958
+|align="center"|2026
+|<ref>{{Cite web |last=Duffort |first=Lola |date=2025-11-13 |title=Sterling College announces it will close this spring |url=https://www.vermontpublic.org/local-news/2025-11-13/sterling-college-announces-close-spring |access-date=2025-11-21 |website=Vermont Public |language=en}}</ref>
+|-
+|[[Trinity College (Vermont)|Trinity College of Vermont]]
+|align="center"|[[Burlington, Vermont|Burlington]]
+|Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+|[[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+|align="center"|1925
+|align="center"|2001
+|<ref>{{cite web|title=History of Trinity College of Vermont|author=Trinity College of Vermont Association of Alumni and Friends|url=http://www.tcvt.org/about/history.shtml|access-date=2007-09-05|url-status=dead|archive-url=https://web.archive.org/web/20070929122627/http://www.tcvt.org/about/history.shtml|archive-date=2007-09-29}}</ref>
+|-
+|Vermont Medical College
+|align="center"|[[Woodstock, Vermont|Woodstock]]
+|Private
+|[[Medical school in the United States|Medical school]]
+|align="center"|1827
+|align="center"|1856
+|<ref>{{cite book|author=Council on Medical Education of the American Medical Association|title=Medical Colleges of the United States and of Foreign Countries|year=1918|publisher=American Medical Association|pages=16|url=https://books.google.com/books?id=s5tt2WdD2e8C&pg=PA16}}</ref>
+|-
+|[[Vermont Technical College]]
+|align="center"|[[Randolph, Vermont|Randolph]] and [[Williston, Vermont|Williston]]
+|Public
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1866
+|align="center"|2023
+|Merged into [[Vermont State University]]
+|-
+|[[Woodbury College]]
+|align="center"|[[Montpelier, Vermont|Montpelier]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1975
+|align="center"|2008
+|Merged into [[Champlain College]]
+|-
+|[[Windham College]]
+|align="center"|[[Putney, Vermont|Putney]]
+|Private
+|[[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+|align="center"|1951
+|align="center"|1978
+|<ref>{{cite web|title=History Timeline 1500s-2004|author=Putney Historical Society|url=http://www.putneyvt.org/history_time.php|access-date=2007-09-05|archive-url=https://web.archive.org/web/20120716220801/http://www.putneyvt.org/history_time.php|archive-date=2012-07-16|url-status=usurped}}</ref>
+|}
+
+==See also==
+* [[Higher education in the United States]]
+* [[List of American institutions of higher education]]
+* [[List of college athletic programs in Vermont]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.vtcolleges.org/ Consortium of Vermont Colleges]
+*[https://nces.ed.gov/collegenavigator/?s=VT Department of Education listing of accredited institutions in Vermont]
+
+{{Lists of colleges and universities in the United States}}
+{{Colleges and universities in Vermont}}
+
+{{featured list}}
+
+[[Category:Universities and colleges in Vermont| ]]
+[[Category:Lists of universities and colleges in the United States by state or territory|Vermont]]
+[[Category:Vermont education-related lists|Colleges and universities]]

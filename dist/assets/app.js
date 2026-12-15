@@ -177,7 +177,8 @@ var GAME_CONFIG = Object.freeze({
   minSubmitIntervalMs: 250,
   summitFt: 4802,
   timeZone: "America/New_York",
-  rerunCooldownDays: 180,
+  rerunCooldownDays: 2,
+  // was 180; raise again once the bank has ~75+ prompts
   minPoolSize: 30
 });
 

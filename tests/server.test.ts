@@ -50,7 +50,7 @@ test('today returns prompt text only, for the Hanover date', async () => {
   assert.equal(res.status, 200);
   const body = res.body as TodayResponse;
   assert.equal(body.dateKey, '2027-01-04');
-  assert.equal(body.climbNumber, 1);
+  assert.equal(body.climbNumber, 21, 'launch is 2026-12-15, so Jan 4 is Climb #21');
   assert.equal(body.prompts.length, 5);
   assert.equal(body.nextResetAt, '2027-01-05T05:00:00.000Z');
   assert.equal(body.config.answerMs, 25_000);

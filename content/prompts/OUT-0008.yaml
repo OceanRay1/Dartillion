@@ -1,0 +1,65 @@
+id: OUT-0008
+text: "Name a kind of tree you’d see around campus"
+scope: "Trees growing in Hanover and the Upper Valley. Common names are fine."
+family: out
+shape: recall
+slots: [5]
+status: draft
+lonePine: lilac
+notAnswers: ["tree", "pine tree"]
+aliasRules: { stripSuffixes: [], stripPrefixes: ["American ", "Eastern ", "Northern "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["white pine", "maple", "sugar maple", "red maple", "oak", "red oak", "birch", "white birch", "paper birch", "elm", "American elm", "hemlock", "spruce", "fir", "balsam fir", "beech", "ash", "white ash", "cherry", "black cherry", "apple", "aspen", "poplar", "cedar", "larch", "tamarack", "basswood", "linden", "hickory", "butternut", "walnut", "chestnut", "willow", "sycamore", "honey locust", "red pine", "pitch pine", "yellow birch", "gray birch", "ironwood", "hophornbeam", "striped maple", "silver maple", "Norway maple", "ginkgo", "magnolia", "dogwood", "crabapple", "lilac"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest: []
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: lilac, canonical: "lilac", aliases: ["lilacs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "lilac is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: white-pine, canonical: "white pine", aliases: ["white pines"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maple, canonical: "maple", aliases: ["maples"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sugar-maple, canonical: "sugar maple", aliases: ["sugar maples"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-maple, canonical: "red maple", aliases: ["red maples"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oak, canonical: "oak", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-oak, canonical: "red oak", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: birch, canonical: "birch", aliases: ["birchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-birch, canonical: "white birch", aliases: ["white birchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paper-birch, canonical: "paper birch", aliases: ["paper birchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: elm, canonical: "elm", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: american-elm, canonical: "American elm", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hemlock, canonical: "hemlock", aliases: ["hemlocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spruce, canonical: "spruce", aliases: ["spruces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fir, canonical: "fir", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: balsam-fir, canonical: "balsam fir", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beech, canonical: "beech", aliases: ["beechs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ash, canonical: "ash", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-ash, canonical: "white ash", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cherry, canonical: "cherry", aliases: ["cherries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: black-cherry, canonical: "black cherry", aliases: ["black cherries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: apple, canonical: "apple", aliases: ["apples"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aspen, canonical: "aspen", aliases: ["aspens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: poplar, canonical: "poplar", aliases: ["poplars"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cedar, canonical: "cedar", aliases: ["cedars"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: larch, canonical: "larch", aliases: ["larchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tamarack, canonical: "tamarack", aliases: ["tamaracks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: basswood, canonical: "basswood", aliases: ["basswoods"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: linden, canonical: "linden", aliases: ["lindens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hickory, canonical: "hickory", aliases: ["hickories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: butternut, canonical: "butternut", aliases: ["butternuts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: walnut, canonical: "walnut", aliases: ["walnuts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chestnut, canonical: "chestnut", aliases: ["chestnuts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: willow, canonical: "willow", aliases: ["willows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sycamore, canonical: "sycamore", aliases: ["sycamores"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: honey-locust, canonical: "honey locust", aliases: ["honey locusts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-pine, canonical: "red pine", aliases: ["red pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pitch-pine, canonical: "pitch pine", aliases: ["pitch pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yellow-birch, canonical: "yellow birch", aliases: ["yellow birchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gray-birch, canonical: "gray birch", aliases: ["gray birchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ironwood, canonical: "ironwood", aliases: ["ironwoods"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hophornbeam, canonical: "hophornbeam", aliases: ["hophornbeams"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: striped-maple, canonical: "striped maple", aliases: ["striped maples"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: silver-maple, canonical: "silver maple", aliases: ["silver maples"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: norway-maple, canonical: "Norway maple", aliases: ["Norway maples"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ginkgo, canonical: "ginkgo", aliases: ["ginkgos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: magnolia, canonical: "magnolia", aliases: ["magnolias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dogwood, canonical: "dogwood", aliases: ["dogwoods"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: crabapple, canonical: "crabapple", aliases: ["crabapples"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

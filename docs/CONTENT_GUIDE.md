@@ -93,6 +93,10 @@ The build fails on alias collisions, a `notAnswer` that matches, or a typo test 
 
 A rare-answer game lives or dies on accepting real answers. If a player types something true and it misses, the game feels broken. Before review, try 25 answers a real student would type and make sure the true ones are accepted. For wordplay prompts, `npm run content:letters -- <ID>` fills in every dictionary word mechanically.
 
+## Prompts that populate themselves
+
+New prompts use `seed`, `harvest` and `aliasRules` (see README, “Answer banks”) instead of hand-typed answer lists. Write the hand-curated answers you care about above the marker line; `npm run content:populate` regenerates everything below it. Seeds are suggestions from the editors and count as a tertiary source: they make an answer valid, never verified. Verification comes from a harvested non-Wikipedia source.
+
 ## What the autopilot writes
 
 The nightly job (README, “The nightly autopilot”) appends answers players taught the AI judge, each with a web source it found and `verification: needs_check`, and adds new prompt files marked `status: sourced` with a header comment saying they were researched automatically. Review them like any other content; to remove one, delete the lines and commit.

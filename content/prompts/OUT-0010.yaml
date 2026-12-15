@@ -1,0 +1,58 @@
+id: OUT-0010
+text: "Name a DOC club, cabin or trip"
+scope: "Clubs under the Dartmouth Outing Club, its cabins and lodges, and its signature trips."
+family: out
+shape: recall
+slots: [3]
+status: sourced
+lonePine: click-here-to-read-the-report
+notAnswers: []
+aliasRules: { stripSuffixes: [" Cabin", " Club", " Shelter"], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Cabin and Trail | C&T | Cabin & Trail", "Ledyard Canoe Club | Ledyard", "Dartmouth Mountaineering Club | DMC", "Ski Patrol", "Bait and Bullet", "Women in the Wilderness", "Winter Sports Club", "Environmental Studies Division", "First-Year Trips | Trips", "Moosilauke Ravine Lodge | the Lodj | Lodj | MRL", "Smarts Mountain fire tower", "the Fifty", "Dartmouth Outdoor Programs", "Ravine Lodge", "the Fifty", "Organic Farm Club"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wiki-doc", kind: "wikipedia", page: "Dartmouth Outing Club", pick: "links" }
+  - { source: "wiki-doc", kind: "wikipedia", page: "Dartmouth Outing Club", sections: ["Cabins", "Clubs", "Subclubs"], pick: "bullets" }
+  - { source: "dartmouth-outing-club", kind: "page", pick: "links", maxWords: 6, url: "https://outdoors.dartmouth.edu/" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: click-here-to-read-the-report, canonical: "Click here to read the report!", aliases: [], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Click here to read the report! is listed in Dartmouth Outing Club.", sources: [dartmouth-outing-club] } }
+  - { id: cabin-and-trail, canonical: "Cabin and Trail", aliases: ["C&T", "Cabin and Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard", "Ledyard Canoe Clubs", "Ledyard Canoe", "Ledyard Canoes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-mountaineering-club, canonical: "Dartmouth Mountaineering Club", aliases: ["DMC", "Dartmouth Mountaineering Clubs", "Dartmouth Mountaineering", "Dartmouth Mountaineerings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ski-patrol, canonical: "Ski Patrol", aliases: ["Ski Patrols"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bait-and-bullet, canonical: "Bait and Bullet", aliases: ["Bait and Bullets"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: women-in-the-wilderness, canonical: "Women in the Wilderness", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-sports-club, canonical: "Winter Sports Club", aliases: ["Winter Sports Clubs", "Winter Sports"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: environmental-studies-division, canonical: "Environmental Studies Division", aliases: ["Environmental Studies Divisions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["Trips", "First-Year Trip"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["the Lodj", "Lodj", "MRL", "Moosilauke Ravine Lodges"], sources: [wiki-doc, dartmouth-outing-club, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: smarts-mountain-fire-tower, canonical: "Smarts Mountain fire tower", aliases: ["Smarts Mountain fire towers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-fifty, canonical: "the Fifty", aliases: ["the Fifties", "Fifties"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-outdoor-programs, canonical: "Dartmouth Outdoor Programs", aliases: ["Dartmouth Outdoor Program"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ravine-lodge, canonical: "Ravine Lodge", aliases: ["Ravine Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: organic-farm-club, canonical: "Organic Farm Club", aliases: ["Organic Farm Clubs", "Organic Farm", "Organic Farms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: appalachian-trail, canonical: "Appalachian Trail", aliases: ["Appalachian Trails"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-college-student-groups, canonical: "Dartmouth College student groups", aliases: ["Dartmouth College student group"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-ski-team, canonical: "Dartmouth Ski Team", aliases: ["Dartmouth Ski Teams"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: freshman-trips, canonical: "Freshman Trips", aliases: ["Freshman Trip"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hanover, canonical: "Hanover", aliases: ["Hanovers"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: log-cabin, canonical: "log cabin", aliases: ["log cabins", "log"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mount-moosilauke, canonical: "Mount Moosilauke", aliases: ["Mt Moosilauke", "Mount Moosilaukes"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: national-geographic-magazine, canonical: "National Geographic Magazine", aliases: ["National Geographic Magazines"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: national-outdoor-leadership-school, canonical: "National Outdoor Leadership School", aliases: ["National Outdoor Leadership Schools"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: outdoor-recreation, canonical: "outdoor recreation", aliases: ["outdoor recreations"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: outing-club, canonical: "outing club", aliases: ["outing clubs", "outing", "outings"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: outward-bound, canonical: "Outward Bound", aliases: ["Outward Bounds"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: reserve-a-cabin, canonical: "Reserve a Cabin", aliases: ["Reserve a Cabins", "Reserve a"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: skiing, canonical: "skiing", aliases: ["skiings"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: snowshoeing, canonical: "snowshoeing", aliases: ["snowshoeings"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trailhead, canonical: "Trailhead", aliases: ["Trailheads"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: usa-climbing, canonical: "USA Climbing", aliases: ["USA Climbings"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: watch-video-watch-video, canonical: "Watch Video Watch Video", aliases: ["Watch Video Watch Videos"], sources: [dartmouth-outing-club], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-sport, canonical: "winter sport", aliases: [], sources: [wiki-doc], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

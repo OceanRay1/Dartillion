@@ -36,7 +36,7 @@ export const GAME_CONFIG: GameConfig = Object.freeze({
   minSubmitIntervalMs: 250,
   summitFt: 4_802,
   timeZone: 'America/New_York',
-  rerunCooldownDays: 180,
+  rerunCooldownDays: 2, // was 180; raise again once the bank has ~75+ prompts
   minPoolSize: 30,
 });
 

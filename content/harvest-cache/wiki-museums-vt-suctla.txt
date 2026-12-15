@@ -1,0 +1,332 @@
+{{Short description|none}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+{{Commons category|Museums in Vermont}}
+This '''list of museums in [[Vermont]]''' encompasses [[museum]]s defined for this context as institutions (including [[nonprofit organization]]s, government entities, and private [[business]]es) that collect and care for objects of cultural, artistic, scientific, or historical interest and make their collections or related exhibits available for public viewing. Museums that exist only in cyberspace (i.e., [[virtual museum]]s) are not included.
+
+For Wikipedia links to institutions similar to museums in Vermont, consult the "See also" section.
+
+{{Self-reference inline|''To use the sortable table, click on the icons at the top of each column to sort that column in alphabetical order; click again for reverse alphabetical order.''}}
+<!-- Note: Please do not post websites for museums with existing Wikipedia articles, but please do verify that the existing article has the correct website. In this way, if the website changes, only the main article needs to be updated. -->
+
+==The list==
+
+{| class="wikitable sortable"
+|-
+! style="width: 20%;"| Name 
+!| Town/City 
+!| County 
+!| Area of study
+!| Summary/Website
+|-
+| Abenaki Indian Museum ||  ||  || Native American || Rotating Abenaki museum that is displayed throughout the state, operated by the [[Ndakinna]] Cultural Center <ref>[http://www.ndakinna.org abenaki] {{webarchive|url=https://web.archive.org/web/20080511152121/http://www.ndakinna.org/ |date=2008-05-11 }}</ref><ref>{{cite web|title=Ndakinna Abenaki Indian Museum, Cultural Center & Gift Shop |url=http://www.vermonttravelplanner.org/travelplanner/ItemDetail.aspx?outsideLink=false&spID=25803 |publisher=Vermont Travel |accessdate=13 January 2015 |url-status=dead |archiveurl=https://web.archive.org/web/20130627103818/http://www.vermonttravelplanner.org/TravelPlanner/ItemDetail.aspx?outsideLink=false&spID=25803 |archivedate=27 June 2013 }}</ref>
+|-
+| Adam's Grist Mill Museum || [[Bellows Falls, Vermont|Bellows Falls]] || [[Windham County, Vermont|Windham]] || Local history  || Operated by the Bellows Falls Historical Society<ref name="Windham County Historical Societies">{{cite web|title=Windham County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/windham-county|publisher=Vermont Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[American Museum of Fly Fishing]]|| [[Manchester (town), Vermont|Manchester]] || [[Bennington County, Vermont|Bennington]] || Sports || History of [[angling]], including rods, reels, flies, tackle, art, photographs, manuscripts and books
+|-
+| [[American Precision Museum]]|| [[Windsor, Vermont|Windsor]] || [[Windsor County, Vermont|Windsor]] || Industry || Historically significant machine tools and techniques of precision manufacturing
+|-
+| Barnard Historical Society Museum || [[Barnard, Vermont|Barnard]] || Windsor || Local history || Located in the former village one-room school<ref name="Windsor County Historical Societies">{{cite web|title=Windsor County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/windsor-county|publisher=Vermont Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Barre Museum || [[Barre, Vermont (city)|Barre]] || Washington || Local history || Part of the Aldrich Public Library<ref>{{cite web|title=Barre Museum|url=http://www.aldrichpubliclibrary.org/museum-and-archives/|publisher=Aldrich Public Library|accessdate=13 January 2015|archive-url=https://web.archive.org/web/20150112052142/http://www.aldrichpubliclibrary.org/museum-and-archives/|archive-date=12 January 2015|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[The BCA Center|BCA Center]]|| [[Burlington, Vermont|Burlington]] || [[Chittenden County, Vermont|Chittenden]] || Art || Operated by Burlington City Arts, contemporary art
+|-
+| [[Bennington Museum]]|| [[Bennington, Vermont|Bennington]] || Bennington || Art || Decorative arts including Vermont-made furniture, Bennington pottery, glass, fine art by area artists, [[Grandma Moses]] paintings<ref>{{cite web|url=http://www.benningtonmuseum.org|title=Bennington Museum - Grandma Moses - Vermont art, history and innovation|website=www.benningtonmuseum.org}}</ref>
+|-
+| Benson Museum || [[Benson, Vermont|Benson]] || Rutland || Local history || <ref name="Rutland County Historical Societies">{{cite web|title=Rutland County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/rutland-county|publisher=Vermont Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Thresher Mill|Ben's Mill]] || [[Barnet, Vermont|Barnet]] || [[Caledonia County, Vermont|Caledonia]] || Industry || Historic mill building with many past uses, includes woodworking shop and blacksmith forge<ref>{{cite web|title=Official site|url=http://www.bensmill.com/|publisher=Ben's Mill|accessdate=13 January 2015}}</ref>
+|-
+| Bethel Historical Society Museum || [[Bethel, Vermont|Bethel]] || Windsor || Local history || <ref name="Windsor County Historical Societies"/><ref>{{cite web|title=Museum|url=http://bethelvermont.com/our-museum/|publisher=Bethel Historical Society|accessdate=14 January 2015|archive-url=https://web.archive.org/web/20150212063450/http://bethelvermont.com/our-museum/|archive-date=12 February 2015|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Bill Wilson House]]|| [[East Dorset, Vermont|East Dorset]] || Bennington || Biographical || Birthplace and living memorial of [[Alcoholics Anonymous]] co-founder [[Bill W.|Bill Wilson]]
+|-
+| Billings Farm and Museum || [[Woodstock, Vermont|Woodstock]] || [[Windsor County, Vermont|Windsor]] || Agriculture || working dairy farm, restored late 19th century period farmhouse, museum displays of cycle of rural life and work<ref>{{cite web|url=http://www.billingsfarm.org/|title=Billings Farm & Museum - Rural History Museum in Woodstock, Vermont|website=Billings Farm and Museum}}</ref>
+|-
+| [[Birds of Vermont Museum]]|| [[Huntington, Vermont|Huntington]] || [[Chittenden County, Vermont|Chittenden]] || Natural history || Displays more than 475 biologically accurate woodcarvings of Vermont birds
+|-
+| [[Black River Academy|Black River Academy Museum]]|| [[Ludlow (village), Vermont|Ludlow]] || Windsor || Local history || 
+|-
+|  Bradford Historical Society || [[Bradford, Vermont|Bradford]] || [[Orange County, Vermont|Orange]] || Local history || Located in the Woods Academy Building<ref name="Orange County Historical Societies">{{cite web|title=Orange County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/orange-county|publisher=Vermont Historical Society|accessdate=14 January 2015}}</ref>
+|-
+|  Braintree Hill Meeting House || [[Braintree, Vermont|Braintree]] || Orange || Local history || Operated by the Braintree Historical Society<ref name="Orange County Historical Societies"/>
+|-
+| Brandon Museum at the Stephen A. Douglas Birthplace|| [[Brandon, Vermont|Brandon]]  || [[Rutland County, Vermont|Rutland]] || History || Story of local antislavery movement in contrast to politics of native son [[Stephen A. Douglas]], Democratic Party nominee for president in 1860. Other local history.<ref>{{cite web|url=http://www.brandon.org/the-brandon-museum/|title=Brandon Museum at the Stephen A Douglas Birthplace - Welcome to Brandon Vermont|website=brandon.org}}</ref>
+|-
+| Brattleboro History Center|| [[Brattleboro, Vermont|Brattleboro]] || Windham || Local history || Operated by the Brattleboro Historical Society<ref>{{cite web|title=Brattleboro History Center|url=http://brattleborohistoricalsociety.org/history-center/|publisher=Brattleboro Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Brattleboro Museum and Art Center]]|| [[Brattleboro, Vermont|Brattleboro]] || Windham || Art || Features changing exhibits by regional and international artists, located in a former train station
+|-
+| [[Bread and Puppet Theater|Bread and Puppet Museum]]|| [[Glover, Vermont|Glover]] || [[Orleans County, Vermont|Orleans]] || Puppets || Puppets and masks from the Bread and Puppet Theater
+|-
+| [[District No. 8 School|Brick Schoolhouse Museum]]  || [[Georgia, Vermont|Georgia]] || [[Franklin County, Vermont|Franklin]] || History || Local history, operated by the Georgia Historical Society,<ref name="Franklin and Grand Isle Counties Historical Societies">{{cite web|title=Franklin and Grand Isle Counties Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/franklin-grand-isle-counties|publisher=Vermont Historical Society|accessdate=13 January 2015}}</ref> also operates the Gordon's Mill Agricultural Museum
+|-
+| Cavendish Historical Society Museum || [[Cavendish, Vermont|Cavendish]] || Windsor || Local history || Located in the former town hall<ref name="Windsor County Historical Societies"/>
+|-
+| [[Chaffee Art Center]]|| [[Rutland (city), Vermont|Rutland]] || [[Rutland County, Vermont|Rutland]] || Art ||  Includes exhibit gallery
+|-
+| Chester Historical Society Museum ||[[Chester, Vermont|Chester]] || Windsor || Local history || <ref>{{cite web|title=Chester Historical Society |url=http://www.chester.govoffice.com/index.asp?SEC=AC9C6466-06FE-4241-A699-E46CC830EF3C&Type=B_BASIC |publisher=Town of Chester, VT |accessdate=14 January 2015 |url-status=dead |archiveurl=https://web.archive.org/web/20150406230554/http://www.chester.govoffice.com/index.asp?SEC=AC9C6466-06FE-4241-A699-E46CC830EF3C&Type=B_BASIC |archivedate=6 April 2015 }}</ref>
+|-
+|Children's Museum of the Northeast Kingdom
+|Saint Johnsbury
+|Caledonia
+|Art, History, and Culture
+|Local History, Art, Culture. Focus on children under the age of 8.https://www.cmnek.org 
+|-
+| [[Chimney Point State Historic Site]]|| [[Addison, Vermont|Addison]] || [[Addison County, Vermont|Addison]] || History || Historic tavern, exhibits on area Abenaki, French and American Colonial settlers
+|-
+|  Corinth Academy Museum || [[Corinth, Vermont|Corinth]] || Orange || Local history || Operated by the Corinth Historical Society<ref name="Orange County Historical Societies"/>
+|-
+| [[Corinth Agricultural and Trades Museum]] || [[Corinth, Vermont|Corinth]] || Orange || Agriculture || Operated by the Corinth Historical Society<ref>[https://corinthvt.org/culture/corinth-historical-society/ Corinth Historical Society]</ref>
+|-
+| Dorset Historical Society Museum|| [[Dorset, Vermont|Dorset]] || Bennington || Local history || Area history, culture, marble industry, pottery, stencils<ref>{{cite web|title=Museum|url=http://www.dorsetvthistory.org/museum.html|publisher=Dorset Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Dover History Center || [[Dover, Vermont|Dover]] || Windham || Local history  || Located in the 1820 Harris House and blacksmith shop, operated by the Dover Historical Society<ref name="Windham County Historical Societies"/><ref>{{cite web|title=Historical Society|url=http://www.doververmont.com/historical-society|publisher=Dover, Vermont|accessdate=14 January 2015}}</ref>
+|-
+| Eaton Hall Museum || [[Pittsford, Vermont|Pittsford]] || Rutland || Local history || Operated by the Pittsford Historical Society<ref name="Rutland County Historical Societies"/><ref>{{cite web|title=Official site|url=http://www.pittsfordhistorical.com/|publisher=Pittsford Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[ECHO, Leahy Center for Lake Champlain]]|| [[Burlington, Vermont|Burlington]] || [[Chittenden County, Vermont|Chittenden]] || Multiple || Natural history, maritime history and ecology of Lake Champlain
+|-
+| Enosburgh Historical Society Museum  || [[Enosburg Falls, Vermont|Enosburg Falls]] || Franklin || Local history || Operated by the Enosburgh Historical Society<ref name="Franklin and Grand Isle Counties Historical Societies"/>
+|-
+| Estey Organ Museum|| [[Brattleboro, Vermont|Brattleboro]] || Windham || Organ Manufacturing || Preserving, displaying, and the work of the [[Estey Organ|Estey Organ Co.]]<ref>{{cite web|title=Official site|url=http://esteyorganmuseum.org/|publisher=Estey Organ Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[Ethan Allen Homestead]] Museum|| [[Burlington, Vermont|Burlington]] || [[Chittenden County, Vermont|Chittenden]] || Historic house || Late 18th-century home Vermont's founder [[Ethan Allen]]<ref>{{cite web|title=Official site|url=http://www.ethanallenhomestead.org/|publisher=Ethan Allen Homestead Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[Eureka Schoolhouse]]|| [[Springfield, Vermont|Springfield]] || [[Windsor County, Vermont|Windsor]] || Education || Late 18th century one room schoolhouse
+|-
+| [[Fairbanks Museum and Planetarium]]||  [[St. Johnsbury, Vermont|St. Johnsbury]] || [[Caledonia County, Vermont|Caledonia]] || Multiple  || Natural history, regional history, ethnography, public planetarium  <ref>[http://www.fairbanksmuseum.org Fairbanks Museum & Planetarium]. Fairbanksmuseum.org. Retrieved on 2014-04-12.</ref>
+|-
+| Fairfax Historical Society Museum  || [[Fairfax, Vermont|Fairfax]] || Franklin || Local history || Operated by the Fairfax Historical Society<ref>{{cite web|title=Official site|url=http://www.vtgrandpa.com/fhs/index.html|publisher=Fairfax Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[Farrar-Mansur House]]|| [[Weston, Vermont|Weston]] || [[Windsor County, Vermont|Windsor]] || Historic house || Mid 19th-century period house<ref name="Weston, VT">{{cite web|title=Museums|url=http://www.weston-vermont.com/weston-vermont-historic-museums/|publisher=Weston, VT|accessdate=13 January 2015}}</ref>
+|-
+| First Congregational Church Museum || [[Berkshire, Vermont|Berkshire]] || Franklin || Local history || Operated by the Berkshire Historical Society<ref name="Franklin and Grand Isle Counties Historical Societies"/>
+|-
+| [[Fleming Museum of Art]]|| [[Burlington, Vermont|Burlington]] || [[Chittenden County, Vermont|Chittenden]] || Art, Anthropology ||Part of the [[University of Vermont]], art and artifacts from Ancient Egypt, Africa, Asia, Europe, and the Americas. 25,000 objects. Opened in 1931.<ref>{{cite web|url=http://www.uvm.edu/~fleming/|title=Fleming Museum - Home|last=webmaster:Ines.Berrizbeitia@uvm.edu|website=www.uvm.edu}}</ref>
+|-
+| Franklin Historical Society Museum || [[Franklin, Vermont|Franklin]] || Franklin || Local history || Located in a late 19th-century log cabin<ref name="Franklin and Grand Isle Counties Historical Societies"/>
+|-
+| Garipay House || [[Hartford, Vermont|Hartford]] || Windsor || Historic house || Operated by the Hartford Historical Society<ref>{{cite web|title=Official site|url=http://www.hartfordhistory.org/|publisher=Hartford Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| General Wait House || [[Waitsfield, Vermont|Waitsfield]] || Washington || Local history || Operated by the Waitsfield Historical Society<ref>{{cite web|title=Official site|url=http://www.waitsfieldhistoricalsociety.com/|publisher=Waitsfield Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[Goodrich Memorial Library]]|| [[Newport (city), Vermont|Newport]] || [[Orleans County, Vermont|Orleans]] || Local history || Includes display cases and exhibits of local historical items, natural history displays and art
+|-
+| Goodwillie House Museum || [[Barnet, Vermont|Barnet]] || [[Caledonia County, Vermont|Caledonia]] || Local history || Operated by the Barnet Historical Society, open fall foliage weekends and by appointment<ref>{{cite web|title=Historical Society|url=http://kevaco.net/barnetvt/?page_id=117|publisher=Barnet, VT|accessdate=13 January 2015}}</ref><ref name="Caledonia County Historical Societies">{{cite web|title=Caledonia County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/caledonia-county|publisher=Vermont Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[Gov. Jonas Galusha Homestead]]|| [[Shaftsbury, Vermont|Shaftsbury]] || Bennington || Local history ||  Operated by the Shaftsbury Historical Society, exhibits of local history in the 1783 house
+|-
+| Grafton Historical Society Museum || [[Grafton, Vermont|Grafton]] || Windham || Local history || <ref>{{cite web|title=Official site|url=http://www.graftonhistoricalsociety.com|publisher=Grafton Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[Green Mountain Perkins Academy]] || [[South Woodstock, Vermont|South Woodstock]] || Windsor || Education || 19th-century private high school<ref>{{cite web|title=Official site|url=http://www.greenmountainperkinsacademy.org/|publisher=Green Mountain Perkins Academy and Historical Association|accessdate=14 January 2015}}</ref>
+|-
+| Guilford Historical Society Museum || [[Guilford, Vermont|Guilford]] || Windham || Local history || Located in the old town hall<ref>{{cite web|title=Official site|url=http://guilfordhistorical.org|publisher=Guilford Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Halifax Historical Society Museum || [[Halifax, Vermont|Halifax]] || Windham || Local history  || <ref name="Windham County Historical Societies"/>
+|-
+| [[Hall Art Foundation]] || [[Reading, Vermont|Reading]] || Windsor || Museum of contemporary art and sculpture park || Converted from a former dairy farm and presenting rotating, temporary exhibitions of contemporary art, with outdoor sculptures installed throughout the grounds.
+|-
+| Hartland Historic Society Museum || [[Hartland, Vermont|Hartland]] || Windsor || Local history || <ref>{{cite web|title=Official site|url=http://www.hartlandhistory.org/|publisher=Hartland Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Hartness-Porter Museum of Amateur Telescope Making|| [[Springfield, Vermont|Springfield]] || Windsor || Science || Collection of amateur telescopes, located in the historic Governor [[James Hartness]] Mansion, open during selected hours during the weekend of the annual [[Stellafane Convention]]<ref>{{cite web|url=http://stellafane.org/history/early/museum-home.html/|title=Stellafane Museum Home Page|first=Bert Willard, Ken Slater for The Springfield Telescope Makers|last=Inc.|website=stellafane.org}}</ref>
+|-
+| [[Helen Day Art Center]]|| [[Stowe, Vermont|Stowe]] || [[Lamoille County, Vermont|Lamoille]] || Art ||<ref>{{cite web|url=http://www.helenday.com/|title=Home - Helen Day Art Center|website=www.helenday.com}}</ref>
+|-
+| [[Henry Sheldon Museum of Vermont History]]|| [[Middlebury, Vermont|Middlebury]] || [[Addison County, Vermont|Addison]] || Local history || Includes the early 19th-century [[Judd-Harris House]] with collections of 19th and 20th century Vermont furniture, paintings, and household objects, and the [[Walter Cerf]] Gallery with changing exhibits of art and area history<ref>{{cite web|title=Official site|url=http://henrysheldonmuseum.org/|publisher=Henry Sheldon Museum of Vermont History|accessdate=13 January 2015}}</ref>
+|-
+| Higley House Museum || [[Castleton, Vermont|Castleton]] || Rutland || Local history || Operated by the Castleton Historical Society<ref>{{cite web|title=Castleton Historical Society |url=http://castletonvermont.org/castleton-historical-society/ |publisher=Castleton, VT |accessdate=14 January 2015 |url-status=dead |archiveurl=https://web.archive.org/web/20150201082331/http://castletonvermont.org/castleton-historical-society/ |archivedate=1 February 2015 }}</ref>
+|-
+| [[Hildene]]|| [[Manchester (town), Vermont|Manchester]] || Bennington || Historic house || Early 20th century summer mansion of [[Robert Todd Lincoln]]
+|-
+| Historical Society of Wilmington Museum || [[Wilmington, Vermont|Wilmington]] || Windham || Local history  || Located in the Barber House<ref name="Windham County Historical Societies"/>
+|-
+| [[Hubbardton Battlefield]] || [[Hubbardton, Vermont|Hubbardton]] || Rutland || Military || Visitor center exhibits about the Battle of Hubbardton in the American Revolutionary War
+|-
+|  Hughes Barn Museum || [[Thetford, Vermont|Thetford]] || Orange || Local history || Operated by the Thetford Historical Society, artifacts of farming, trades and rural life in the 19th century<ref>{{cite web|title=Hughes Barn Museum|url=http://www.thetfordhistoricalsociety.org/BarnMuseum.php|publisher=Thetford Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Hyde Log Cabin]]|| [[Grand Isle, Vermont|Grand Isle]] || [[Grand Isle County, Vermont|Grand Isle]] || Historic house ||  Late 18th century period log house
+|-
+| [[South Stone School House|Isle La Motte Historical Society]]  || [[Isle La Motte, Vermont|Isle La Motte]] || Franklin || Local history || Includes 1840 schoolhouse, 19th-century blacksmith shop and 19th-century log cabin<ref name="Franklin and Grand Isle Counties Historical Societies"/>
+|-
+| [[John Strong Mansion Museum]]|| [[Addison, Vermont|Addison]] || Addison || Historic house || Late 18th-century brick home, operated by the Vermont [[Daughters of the American Revolution]]<ref>{{cite web|title=Official site|url=http://www.johnstrongmansion.org/|publisher=John Strong Mansion Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[Justin Smith Morrill Homestead]]|| [[Strafford, Vermont|Strafford]] || [[Orange County, Vermont|Orange]] || Historic house || 19th century home of United States Senator [[Justin Smith Morrill]]
+|-
+| [[Lake Champlain Maritime Museum]]|| [[Vergennes, Vermont|Vergennes]] || [[Addison County, Vermont|Addison]] || Maritime|| Includes shipwrecks, boats, maritime artifacts
+|-
+| Lincoln Historical Society || [[Lincoln, Vermont|Lincoln]] || Addison || Local history || 18th-century farmhouse and 19th-century barn museum<ref>{{cite web|title=Lincoln Historical Society|url=http://lincolnvermont.org/about/historical-society/|publisher=Lincoln, Vermont|accessdate=13 January 2015}}</ref>
+|-
+| Londonderry Arts & Historical Society || [[Londonderry, Vermont|Londonderry]] || Windham || Local history  || Located in the 1814 Rev. E. H. Newton House<ref name="Windham County Historical Societies"/><ref>{{cite web|title=Londonderry Arts & Historical Society|url=http://londonderryvt.org/community/arts-historical/|publisher=Londonderry, VT|accessdate=14 January 2015}}</ref>
+|-
+| Madsonian Museum of Industrial Design || [[Waitsfield, Vermont|Waitsfield]] || Washington || Design || [http://www.madsonian.org/ website], design and manufactured objects
+|-
+| [[Main Street Museum]]|| [[White River Junction, Vermont|White River Junction]] || [[Windsor County, Vermont|Windsor]] || Art || Eclectic display space for material culture and an experiment in a new taxonomy
+|-
+| Marlboro Historical Society Museum || [[Marlboro, Vermont|Marlboro]] || Windham || Local history  || Located in the Custer Sharp House<ref name="Windham County Historical Societies"/><ref>{{cite web|title=Official site|url=http://digitalmarlboro.omeka.net/|publisher=Marlboro Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Marsh-Billings-Rockefeller National Historical Park]]|| [[Woodstock, Vermont|Woodstock]] || [[Windsor County, Vermont|Windsor]] || Historic house || 
+|-
+|  Marvin Newton House || [[Brookfield, Vermont|Brookfield]] || Orange || Local history || Operated by the Brookfield Historical Society<ref name="Orange County Historical Societies"/>
+|-
+| [[Middlebury College Museum of Art]]|| [[Middlebury, Vermont|Middlebury]] || [[Addison County, Vermont|Addison]] || Art || Includes antiquities, Asian art, and American and European painting and sculpture from the Renaissance through the 19th century <ref>{{cite web|url=http://museum.middlebury.edu/|title=Middlebury College Museum of Art|website=museum.middlebury.edu}}</ref>
+|-
+| Middletown Springs Historical Society Museum || [[Middletown Springs, Vermont|Middletown Springs]] || Rutland || Local history || Located in the Adams House on the Green<ref>{{cite web|title=Official site|url=http://www.middletownspringshistoricalsociety.org/|publisher=Middletown Springs Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Miller Art Center || [[Springfield, Vermont|Springfield]] || Windsor || Multiple || Operated by the Springfield Art & Historical Society, local history, fine art, decorative arts, photos, clothing, dolls, military artifacts<ref>{{cite web|title=Official site|url=http://www.springfieldartandhistoricalsociety.org/|publisher=Springfield Art & Historical Society|accessdate=14 January 2015|archive-url=https://web.archive.org/web/20141224112839/http://www.springfieldartandhistoricalsociety.org/|archive-date=24 December 2014|url-status=dead}}</ref>
+|-
+| [[Montshire Museum of Science]]|| [[Norwich, Vermont|Norwich]] || [[Windsor County, Vermont|Windsor]] || Science || Includes exhibits on anatomy, math, astronomy, mechanics, and natural history, trails and live animals
+|-
+| Mount Holly Community Historical Museum || [[Mount Holly, Vermont|Mount Holly]] || Rutland || Local history || Located in the Adams House on the Green<ref>{{cite web|title=Official site|url=http://www.mounthollyvtmuseum.org|publisher=Mount Holly Community Historical Museum|accessdate=14 January 2015}}</ref>
+|-
+| [[Mount Independence State Historic Site]]|| [[Orwell, Vermont|Orwell]] || Addison || Military || Museum and American Revolutionary War archaeological site
+|-
+| [[Museum of the Creative Process]]|| [[Manchester, Vermont|Manchester]] || [[Bennington, Vermont|Bennington]] || Sculpture, Modern Art, Painting || Includes exhibits on religion, psychology, creativity, and politics
+|-
+| [[The Museum of Everyday Life]]|| [[Glover, Vermont|Glover]] || Orleans ||Art|| [http://museumofeverydaylife.org/ website], eclectic collection of everyday objects
+|-
+| [[Nature Museum at Grafton]]|| [[Grafton, Vermont|Grafton]] || Windham || Nature center ||<ref>{{cite web|url=http://www.nature-museum.org/|title=Welcome|website=The Nature Museum}}</ref>
+|-
+| [[New England Maple Museum]]|| [[Rutland (town), Vermont|Rutland]] || [[Rutland County, Vermont|Rutland]] || Food ||<ref>{{cite web|url=http://www.maplemuseum.com/|title=NE Maple Museum|website=maplemuseum.com}}</ref>
+|-
+|  Norman Rockwell Exhibit || [[Arlington, Vermont|Arlington]] || Bennington || Art ||  Focuses on [[Norman Rockwell]]'s art and years in Arlington from 1939 to 1953, framed magazine covers, ads, and illustrations<ref>{{cite web|title=Official site|url=http://sugarshackvt.com/|publisher=Norman Rockwell Exhibit|accessdate=13 January 2015}}</ref>
+|-
+| North Hero Historical Society Museum || [[North Hero, Vermont|North Hero]] || Franklin || Local history || Known as the "Hookenspoon", open seasonally on weekends<ref>{{cite web|title=Official site|url=http://www.northherohistoricalsociety.com|publisher=North Hero Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Northfield Historical Society Museum || [[Northfield, Vermont|Northfield]] || Washington || Local history || <ref>{{cite web|title=Official site|url=http://www.nhsvt.org/|publisher=Northfield Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Norwich Historic Society Museum || [[Norwich, Vermont|Norwich]] || Windsor || Local history || <ref>{{cite web|title=Official site|url=http://norwichvthistoricalsociety.org|publisher=Norwich Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Noyes House Museum]]|| [[Morrisville, Vermont|Morrisville]] || [[Lamoille County, Vermont|Lamoille]] || Historic house || Operated by the Morristown Historical Society, 19th-century life, includes furniture, textiles, military objects, clothing, photographs, pottery, folk and fine art, tools and objects of daily life<ref>{{cite web|title=Official site|url=http://www.noyeshousemuseum.org/|publisher=Noyes House Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[Old Constitution House]]|| [[Windsor, Vermont|Windsor]] || [[Windsor County, Vermont|Windsor]] || Historic house ||18th century tavern, birthplace of the Vermont Republic and the Constitution of the State of Vermont
+|-
+| Old Mill Museum || [[Weston, Vermont|Weston]] || Windsor || Mill || Early 20th-century period grinding mill<ref name="Weston, VT"/>
+|-
+| [[Old Stone House Museum]]|| [[Brownington, Vermont|Brownington]] || [[Orleans County, Vermont|Orleans]] || Open air || 19th century life in northern Vermont, including furniture, textiles, photographs, pottery, folk and fine art, tools and utensils of daily life; includes six buildings on 55 acres in the [[Brownington Village Historic District]], operated by the Orleans County Historical Society
+|-
+| [[Park-McCullough Historic House]]|| [[North Bennington, Vermont|North Bennington]] || Bennington || Historic house || Mid-19th-century mansion
+|-
+| Peacham Historical Association Museum || [[Peacham, Vermont|Peacham]] || Caledonia || Local history || Operated by the Peacham Historical Association<ref>{{cite web|title=Official site|url=https://sites.google.com/a/peachamhistorical.org/www/|publisher=Peacham Historical Association|accessdate=13 January 2015}}</ref>
+|-
+| Poultney Historical Society || [[Poultney, Vermont|Poultney]] || Rutland || Local history || Includes an 1896 schoolhouse, Melodeon Factory and late 18th-century period Union Academy schoolhouse<ref name="Rutland County Historical Societies"/><ref>{{cite web|title=Official site|url=http://www.poultneyhistoricalsociety.org|publisher=Poultney Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| [[Coolidge Homestead|President Calvin Coolidge State Historical Site]]|| [[Plymouth, Vermont|Plymouth]] || [[Windsor County, Vermont|Windsor]] || Historic house || Early 20th century period family homestead of President [[Calvin Coolidge]]
+|-
+| [[Chester Alan Arthur State Historic Site|President Chester A. Arthur State Historic Site]]|| [[Fairfield, Vermont|Fairfield]] || [[Franklin County, Vermont|Franklin]] || Historic house || Reconstructed childhood home of President [[Chester A. Arthur]]
+|-
+|  Randolph Historical Society Museum || [[Randolph, Vermont|Randolph]] || Orange || Local history || Located above the police station<ref name="Orange County Historical Societies"/><ref>{{cite web|title=Official site|url=https://randolphvthistoricalsociety.wordpress.com|publisher=Randolph Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Reading Historical Society Museum || [[Reading, Vermont|Reading]] || Windsor || Local history || <ref name="Windsor County Historical Societies"/>
+|-
+| Readsboro Historical Society Museum|| [[Readsboro, Vermont|Readsborol]] || Bennington || Local history || <ref>{{cite web|title=Readsboro Historical Society|url=https://readsborovt.org/Historical_Society.html|publisher=Town of Readsboro|accessdate=13 January 2015}}</ref>
+|-
+| [[Reverend Dan Foster House]]|| [[Weathersfield, Vermont|Weathersfield]] || [[Windsor County, Vermont|Windsor]] || Historic house || Operated by the Weathersfield Historical Society, 18th-century house with local historic items including Civil War memorabilia, a children's school room, tools, clothing and textiles<ref>{{cite web|title=Weathersfield Historical Society|url=http://www.weathersfieldvt.org/ourcommunity/historical-society|publisher=Weathersfield, VT|accessdate=14 January 2015|url-status=dead|archiveurl=https://web.archive.org/web/20141221184036/http://www.weathersfieldvt.org/ourcommunity/historical-society|archivedate=21 December 2014}}</ref>
+|-
+| Richford Historical Society Museum || [[Richford, Vermont|Richford]] || Franklin || Local history || Located in a 1908 firestation<ref>{{cite web|title=Richford Historical Society|url=http://www.richfordvt.com/history/richford-historical-society|publisher=Richford, Vermont|accessdate=13 January 2015}}</ref>
+|-
+| Robert Frost Stone House Museum|| [[Shaftsbury, Vermont|Shaftsbury]] || Bennington || Historic house ||  Home of early 20th century poet [[Robert Frost]]<ref>{{cite web|title=Official site|url=http://www.frostfriends.org/|publisher=Robert Frost Stone House Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[Rokeby (Ferrisburg, Vermont)|Rokeby Museum]]|| [[Ferrisburgh, Vermont|Ferrisburgh]] || [[Addison County, Vermont|Addison]] || Historic house || 18th-century house that served as a safe house along the [[Underground Railroad]]
+|-
+| Rupert Historical Society Museum|| [[Rupert, Vermont|Rupert]] || Bennington || Local history || <ref name="Vermont Historical Society">{{cite web|title=Bennington County Historical Societies|url=http://vermonthistory.org/community/league-of-local-societies-and-museums-directory/bennington-county|publisher=Vermont Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Rutland Historical Society || [[Rutland (city), Vermont|Rutland]] || Rutland || Local history || Located in the 1860 Nickwackett Fire House<ref>{{cite web|title=Official site|url=http://www.rutlandhistory.com/|publisher=Rutland Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Saxtons River Historical Society Museum || [[Saxtons River, Vermont|Saxtons River]] || Windham || Local history  || <ref name="Windham County Historical Societies"/>
+|-
+| [[Shelburne Farms]]|| [[Shelburne, Vermont|Shelburne]] || [[Chittenden County, Vermont|Chittenden]] || Multiple || National Historic Landmark, includes guided tours and seasonal art exhibits
+|-
+| [[Shelburne Museum]]||[[Shelburne, Vermont|Shelburne]] || [[Chittenden County, Vermont|Chittenden]] || Multiple || Includes folk art, Americana, [[1950s House]], Impressionist and American paintings, quilts and textiles, decorative arts, furniture, 17th-to 20th-century artifacts, historic buildings, [[Ticonderoga (steamboat)]], decoys
+|-
+| Shores Memorial Museum || [[Lyndon, Vermont|Lyndon]] || [[Caledonia County, Vermont|Caledonia]] || Local history || Operated by the Lyndon Historical Society<ref name="Caledonia County Historical Societies"/><ref>{{cite web|title=Official site|url=http://home.comcast.net/~arbjlb/historic.htm|archive-url=https://web.archive.org/web/20130117184108/http://home.comcast.net/~arbjlb/historic.htm|url-status=dead|archive-date=17 January 2013|publisher=Lyndon Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Shrewsbury Historical Society Museum || [[Shrewsbury, Vermont|Cuttingsville]] || Rutland || Local history || [http://www.shrewsburyhistoricalsociety.com website], open seasonally on Sunday afternoons
+|-
+| [[Southern Vermont Arts Center]]|| Manchester || Bennington || Art|| Includes the Elizabeth de C. Wilson Museum with 19th and 20th century works, including works by [[Luigi Lucioni]], and a sculpture park<ref>{{cite web|title=Official site|url=http://www.svac.org/|publisher=Southern Vermont Arts Center|accessdate=13 January 2015}}</ref>
+|-
+| [[Southern Vermont Natural History Museum]]|| [[Marlboro, Vermont|Marlboro]] || Windham  || Natural history || Includes animal mounts and live animals
+|-
+| St. Albans Museum || [[St. Albans (city), Vermont|St. Albans]] || [[Franklin County, Vermont|Franklin]] || Local history || Operated by the Saint Albans Historical Society<ref>{{cite web|title=Official site|url=http://stamuseum.org/|publisher=St. Albans Historical Society and Historical Museum|accessdate=13 January 2015}}</ref>
+|-
+| [[St. Johnsbury Athenaeum]]|| [[St. Johnsbury, Vermont|St. Johnsbury]] || [[Caledonia County, Vermont|Caledonia]] || Art || Features American and European art
+|-
+| St. Johnsbury History & Heritage Center || St. Johnsbury || Caledonia || Local history || <ref>{{cite web|title=Official site|url=http://stjhistory.org|publisher=St. Johnsbury History & Heritage Center|accessdate=13 January 2015|archive-url=https://web.archive.org/web/20140227023441/http://stjhistory.org/|archive-date=27 February 2014|url-status=dead}}</ref>
+|-
+| Stowe Historical Society Museum || [[Stowe, Vermont|Stowe]] || [[Lamoille County, Vermont|Lamoille]] || Local history ||  <ref>{{cite web|title=Official site|url=http://www.stowehistoricalsociety.org|publisher=Stowe Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[Norwich University#Sullivan Museum and History Center|Sullivan Museum and History Center]] || [[Northfield, Vermont|Northfield]] || Washington || History || History of [[Norwich University]]<ref>{{cite web|title=Sullivan Museum and History Center.|url=http://academics.norwich.edu/museum/|publisher=Norwich University|accessdate=13 January 2015}}</ref>
+|-
+| Swanton Railroad Depot Museum || [[Swanton (town), Vermont|Swanton]] || Franklin || Railroad || Operated by the Swanton Historical Society<ref>{{cite web|title=Official site|url=http://www.swantonhistoricalsociety.org/|publisher=Swanton Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| [[T. W. Wood Gallery & Arts Center]]|| [[Montpelier, Vermont|Montpelier]] || Washington || Art || Features works of [[Thomas Waterman Wood]] and many of his artistic colleagues and contemporaries, and art from the state's [[Federal Art Project]] collection<ref>{{cite web|title=Official site|url=http://www.twwoodgallery.org/|publisher=T. W. Wood Gallery & Arts Center|accessdate=13 January 2015}}</ref>
+|-
+| Town House Museum || [[Sheffield, Vermont|Sheffield]] || Caledonia || Local history || Operated by the Sheffield Historical Society<ref name="Caledonia County Historical Societies"/>
+|-
+|University of Vermont Natural History Museum
+|Burlington
+|Chittenden
+|Natural history
+|Includes the Pringle Herbarium and the Thompson Zoological Collections. [https://www.uvm.edu/vtnaturalhistory Website]
+|-
+| [[Spaulding School Building|Vermont History Center]]|| Barre || Washington || History ||Operated by the Vermont Historical Society, changing exhibits of state and local city history<ref name="Vermont History Museum">{{cite web|title=Vermont History Museum|url=https://vermonthistory.org/history-center/|publisher=Vermont Historical Society|accessdate=14 August 2026}}</ref>
+|-
+| [[Vermont History Museum]]|| Montpelier || Washington || History ||Operated by the Vermont Historical Society, state history from 1600 to the present<ref name="Vermont History Museum"/>
+|-
+| [[Vermont Marble Museum]]|| [[Proctor, Vermont|Proctor]] || [[Rutland County, Vermont|Rutland]] || Industry || Contributions of Vermont marble and the Vermont Marble Company
+|-
+| [[Vermont International Museum of Contemporary Art + Design]] || [[Eden, Vermont|Eden]] || [[Lamoille County, Vermont|Lamoille]] || Art || Contemporary art and design <ref>{{cite web|title=Vermont Museum of Contemporary Art + Design|url=http://www.vtmocad.com/}}</ref>
+|-
+| Vermont National Guard Library and Museum|| [[Colchester, Vermont|Colchester]] || [[Chittenden County, Vermont|Chittenden]] || Military || History of the [[Vermont National Guard]], both Army and Air Force, and the military heritage of the State of Vermont and its veterans<ref>{{cite web|title=Vermont National Guard Library and Museum|url=http://www.vtguard.com/museum/|publisher=Vermont National Guard|accessdate=13 January 2015}}</ref>
+|-
+| Vermont Scale Museum || Weston || Windsor || Commodity || Located in the [[Vermont Country Store]], collection of scales and measures<ref name="Weston, VT"/>
+|-
+| [[Vermont Ski and Snowboard Museum]] || [[Stowe, Vermont|Stowe]] || [[Lamoille County, Vermont|Lamoille]] || Sports ||  Vermont's skiing and snowboarding history
+|-
+| [[Vermont Toy Museum]] || [[White River Junction, Vermont|White River Junction]] || [[Windsor County, Vermont|Windsor]] || Toy || 
+|-
+| Vernon Historians || [[Vernon, Vermont|Vernon]] || Windham || Local history  || Located in a one-room schoolhouse<ref name="Windham County Historical Societies"/>
+|-
+| Waterbury Historical Society Museum || [[Waterbury, Vermont|Waterbury]] || Washington || Local history || Located in the Waterbury Public Library<ref>{{cite web|title=Official site|url=http://www.waterburyhistoricalsociety.org/|publisher=Waterbury Historical Society|accessdate=13 January 2015}}</ref>
+|-
+| Westminster Historical Society Museum || [[Westminster, Vermont|Westminster]] || Windham || Local history  || Located on the second floor of the town hall<ref name="Windham County Historical Societies"/><ref>{{cite web|title=Official site|url=http://www.westminstervthistory.org/|publisher=Westminster Historical Society|accessdate=14 January 2015}}</ref>
+|-
+| Whitingham Historical Society Museum || [[Whitingham, Vermont|Whitingham]] || Windham || Local history  || <ref name="Windham County Historical Societies"/>
+|-
+|  Williamstown Historical Society Museum || [[Williamstown, Vermont|Williamstown]] || Orange || Local history || Open by appointment<ref name="Orange County Historical Societies"/>
+|-
+| [[Wilson Castle]]|| [[Proctor, Vermont|Proctor]] || [[Rutland County, Vermont|Rutland]] || Historic house|| 19th century estate
+|-
+| [[Windham County Historical Museum]]|| [[Newfane, Vermont|Newfane]] || Windham || Local history || Operated by the Historical Society of Windham County<ref name="Windham County Historical Societies"/><ref>{{cite web|title=Official site|url=http://www.historicalsocietyofwindhamcounty.org/|publisher=Historical Society of Windham County|accessdate=14 January 2015}}</ref>
+|-
+| Winhall Museum|| [[Winhall, Vermont|Winhall]] || Bennington || Local history || <ref name="Vermont Historical Society"/>
+|-
+| [[Woodstock History Center]]|| [[Woodstock, Vermont|Woodstock]] || Windsor || Local history  || Operated by the Woodstock Historical Society<ref>{{cite web|title=Official site|url=http://woodstockhistorical.org/|archive-url=https://web.archive.org/web/20060722000517/http://www.woodstockhistorical.org/|url-status=dead|archive-date=22 July 2006|publisher=Woodstock Historical Society|accessdate=14 January 2015}}</ref>
+|-
+|}
+
+==Defunct museums==
+* [[Cornish Colony Museum]], [[Windsor, Vermont|Windsor]], closed about 2010
+* National Museum of the Morgan Horse, Shelburne<ref>{{cite web|title=Morgan horse museum leaving Shelburne|url=http://www.wcax.com/story/12872874/morgan-horse-museum-leaving-shelburne|publisher=WCAX News|accessdate=13 January 2015|date=July 26, 2010|archive-url=https://web.archive.org/web/20151019173553/http://www.wcax.com/story/12872874/morgan-horse-museum-leaving-shelburne|archive-date=2015-10-19|url-status=dead}}</ref>
+* Precision Valley Corvette Museum, [[Springfield, Vermont|Springfield]], formerly part of the Springfield Diner<ref>{{cite web |url=http://www.northshorecorvettes.com/links.html |title=Links |website=www.northshorecorvettes.com |access-date=2 February 2022 |archive-url=https://archive.today/20120904064805/http://www.northshorecorvettes.com/links.html |archive-date=4 September 2012 |url-status=dead}}</ref>
+
+==See also==
+* [[:Category:Aquaria in Vermont|Aquaria in Vermont]] (category)
+* [[List of historical societies in Vermont]]
+* [[List of nature centers in Vermont|Nature Centers in Vermont]]
+
+==References==
+{{reflist|30em}}
+
+==External links==
+* [https://vmga.wordpress.com/ Vermont Museum and Gallery Alliance]
+
+{{Museums in the US}}
+{{Vermont}}
+
+[[Category:Museums in Vermont| ]]
+[[Category:Lists of museums in the United States by state or territory|Vermont]]
+[[Category:Vermont education-related lists|Museums]]
+[[Category:Lists of buildings and structures in Vermont|Museums]]

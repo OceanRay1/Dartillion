@@ -1,0 +1,46 @@
+id: TRAD-0006
+text: "Name a Dartmouth symbol or mascot, official or not"
+scope: "Anything that stands for Dartmouth: emblems, colors, mascots, nicknames and icons. Retired mascots don’t count."
+family: trad
+shape: recall
+slots: [2]
+status: draft
+lonePine: bringing-founding-principles-into-the-present
+notAnswers: ["indian", "indians"]
+aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Lone Pine | the Lone Pine", "Big Green", "Keggy the Keg | Keggy", "the moose", "Dartmouth green | green", "the shield", "the College seal", "Baker Tower", "the D", "Old Pine", "Vox clamantis in deserto | the motto", "Dartmouth Hall", "pine tree", "Wah-Hoo-Wah", "Alma Mater", "Men of Dartmouth", "the Green", "green and white"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wiki-big-green", kind: "wikipedia", page: "Dartmouth Big Green", sections: ["Nickname", "Mascot", "Logos"], pick: "bold" }
+  - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: bringing-founding-principles-into-the-present, canonical: "Bringing Founding Principles into the Present", aliases: ["Bringing Founding Principles into the Presents"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Bringing Founding Principles into the Present is listed in History and Traditions.", sources: [history-traditions] } }
+  - { id: lone-pine, canonical: "Lone Pine", aliases: ["Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: big-green, canonical: "Big Green", aliases: ["Big Greens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keggy-the-keg, canonical: "Keggy the Keg", aliases: ["Keggy"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-moose, canonical: "the moose", aliases: ["the mooses", "mooses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-green, canonical: "Dartmouth green", aliases: ["Dartmouth greens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-shield, canonical: "the shield", aliases: ["the shields", "shields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-college-seal, canonical: "the College seal", aliases: ["the College seals", "College seals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baker-tower, canonical: "Baker Tower", aliases: ["Baker Towers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-d, canonical: "the D", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: old-pine, canonical: "Old Pine", aliases: ["Old Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vox-clamantis-in-deserto, canonical: "Vox clamantis in deserto", aliases: ["the motto", "Vox clamantis in desertos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pine-tree, canonical: "pine tree", aliases: ["pine trees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wah-hoo-wah, canonical: "Wah-Hoo-Wah", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alma-mater, canonical: "Alma Mater", aliases: ["Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: men-of-dartmouth, canonical: "Men of Dartmouth", aliases: ["Men of Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-green, canonical: "the Green", aliases: ["the Greens", "Greens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-and-white, canonical: "green and white", aliases: ["green and whites"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-night-and-homecoming, canonical: "Dartmouth Night and Homecoming", aliases: ["Dartmouth Night and Homecomings"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Dartmouth Powwows"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: firsts-and-f, canonical: "Firsts and F", aliases: [], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hallowed-traditions, canonical: "Hallowed Traditions", aliases: ["Hallowed Tradition"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: oremosts, canonical: "oremosts", aliases: ["oremost"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: presidential-debates, canonical: "Presidential Debates", aliases: ["Presidential Debate"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: what-a-college-should-look-like, canonical: "What a College Should Look Like", aliases: ["What a College Should Look Likes"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

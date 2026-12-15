@@ -1,0 +1,58 @@
+id: LIFE-0008
+text: "Name something you have to do to graduate from Dartmouth"
+scope: "Degree requirements and the other boxes every undergrad has to check. The swim test counts."
+family: life
+shape: recall
+slots: [1]
+status: sourced
+lonePine: alumni-gym
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["swim test | swim requirement", "PE requirement | PE | gym requirement | phys ed", "language requirement | language", "distributive requirements | distribs | distributives", "writing requirement", "first-year seminar | FYS | freshman seminar", "Writing 5", "culminating experience | culminating", "world culture requirement", "35 courses", "residency requirement", "sophomore summer", "Writing 2-3", "QDS", "TAS", "SCI", "TLA", "SOC", "INT", "LIT", "ART", "TMV", "NW", "CI", "Western culture", "non-Western culture", "culture and identity", "wellness requirement | wellness"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-glossary", kind: "page", pick: "bold", maxWords: 4, url: "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary" }
+  - { source: "adm-wellness-pe", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-groulx/my-favorite-requirement-wellness-education-dartmouth" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: alumni-gym, canonical: "Alumni Gym", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Alumni Gym is listed in My Favorite Requirement: Wellness Education at Dartmouth.", sources: [adm-wellness-pe] } }
+  - { id: swim-test, canonical: "swim test", aliases: ["swim requirement", "swim tests"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pe-requirement, canonical: "PE requirement", aliases: ["PE", "gym requirement", "phys ed", "PE requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: language-requirement, canonical: "language requirement", aliases: ["language", "language requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: distributive-requirements, canonical: "distributive requirements", aliases: ["distribs", "distributives", "distributive requirement"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: writing-requirement, canonical: "writing requirement", aliases: ["writing requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-year-seminar, canonical: "first-year seminar", aliases: ["FYS", "freshman seminar", "first-year seminars"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: writing-5, canonical: "Writing 5", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: culminating-experience, canonical: "culminating experience", aliases: ["culminating", "culminating experiences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: world-culture-requirement, canonical: "world culture requirement", aliases: ["world culture requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 35-courses, canonical: "35 courses", aliases: ["35 course"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: residency-requirement, canonical: "residency requirement", aliases: ["residency requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sophomore-summer, canonical: "sophomore summer", aliases: ["sophomore summers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: writing-2-3, canonical: "Writing 2-3", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: qds, canonical: "QDS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tas, canonical: "TAS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sci, canonical: "SCI", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tla, canonical: "TLA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: soc, canonical: "SOC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: int, canonical: "INT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lit, canonical: "LIT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: art, canonical: "ART", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tmv, canonical: "TMV", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nw, canonical: "NW", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ci, canonical: "CI", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: western-culture, canonical: "Western culture", aliases: ["Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: non-western-culture, canonical: "non-Western culture", aliases: ["non-Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: culture-and-identity, canonical: "culture and identity", aliases: ["culture and identities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wellness-requirement, canonical: "wellness requirement", aliases: ["wellness", "wellness requirements"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis, canonical: "Collis", aliases: ["Colli"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dozens-of-options-to-choose-from, canonical: "dozens of options to choose from", aliases: ["dozens of options to choose froms"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: letter, canonical: "Letter", aliases: ["Letters"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: most-commonly-searched-terms, canonical: "Most Commonly Searched Terms", aliases: ["Most Commonly Searched Term"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: second-college-grant, canonical: "Second College Grant", aliases: ["Second College Grants"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: skiing-class, canonical: "skiing class", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: students-have-to-take-three-courses, canonical: "Students have to take three courses", aliases: ["Students have to take three course"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: theyre-59-for-first-years, canonical: "they're $59 for first-years!", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trip-leader, canonical: "Trip Leader", aliases: ["Trip Leaders"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wellness-education, canonical: "Wellness Education", aliases: ["Wellness Educations"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

@@ -895,23 +895,361 @@ dartmouth-student-affairs:
   accessed: 2026-12-15
   reliability: primary
 
-wiki-alumni-category:
-  title: "Category: Dartmouth College alumni"
-  publisher: Wikipedia
-  url: https://en.wikipedia.org/wiki/Category:Dartmouth_College_alumni
+# Added for ATH-0001 (2026-12-15)
+ds-2016-hendricks-world-series:
+  title: "Hendricks helps pitch Cubs to World Series title"
+  publisher: Dartmouth Athletics
+  url: https://dartmouthsports.com/news/2016/11/3/211270907
+  accessed: 2026-12-15
+  reliability: primary
+
+d-2019-hendricks-extension:
+  title: "Kyle Hendricks ’12 signs record breaking contract extension"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2019/04/kyle-hendricks-12-signs-record-breaking-contract-extension
+  accessed: 2026-12-15
+  reliability: student_press
+
+# ---- Harvest sources for the Dec 2026 prompts (npm run content:populate) ----
+dartillion-starter:
+  title: "Dartillion starter lists (editors’ suggestions; confirm against harvested sources)"
+  publisher: "Dartillion editors"
+  url: https://example.com/dartillion/starter-lists
   accessed: 2026-12-15
   reliability: tertiary
 
-wikidata-dartmouth-alumni:
-  title: "Wikidata: people educated at Dartmouth College"
-  publisher: Wikidata
+wiki-dartmouth-college:
+  title: "Dartmouth College"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Dartmouth_College
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-big-green:
+  title: "Dartmouth Big Green"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Dartmouth_Big_Green
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-doc:
+  title: "Dartmouth Outing Club"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Dartmouth_Outing_Club
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-greek:
+  title: "Dartmouth College fraternities and sororities"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Dartmouth_College_fraternities_and_sororities
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-hop:
+  title: "Hopkins Center for the Arts"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Hopkins_Center_for_the_Arts
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-hood:
+  title: "Hood Museum of Art"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Hood_Museum_of_Art
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-baker-berry:
+  title: "Baker-Berry Library"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Baker-Berry_Library
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-cat-dartmouth-buildings:
+  title: "Category: Dartmouth College buildings"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Category:Dartmouth_College_buildings
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-hanover-nh:
+  title: "Hanover, New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Hanover,_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-upper-valley:
+  title: "Upper Valley"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Upper_Valley
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-rivers-nh:
+  title: "List of rivers of New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_rivers_of_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-rivers-vt:
+  title: "List of rivers of Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_rivers_of_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-mountains-nh:
+  title: "List of mountains of New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_mountains_of_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-mountains-vt:
+  title: "List of mountains of Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_mountains_of_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-parks-nh:
+  title: "List of New Hampshire state parks"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_New_Hampshire_state_parks
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-parks-vt:
+  title: "List of Vermont state parks"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_Vermont_state_parks
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-bridges-nh:
+  title: "List of covered bridges in New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_covered_bridges_in_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-bridges-vt:
+  title: "List of covered bridges in Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_covered_bridges_in_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-museums-nh:
+  title: "List of museums in New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_museums_in_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-museums-vt:
+  title: "List of museums in Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_museums_in_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-ski-areas:
+  title: "List of ski areas and resorts in the United States"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_ski_areas_and_resorts_in_the_United_States
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-birds-nh:
+  title: "List of birds of New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_birds_of_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-cuisine-ne:
+  title: "Cuisine of New England"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Cuisine_of_New_England
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-nhl-nh:
+  title: "List of National Historic Landmarks in New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_National_Historic_Landmarks_in_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-nhl-vt:
+  title: "List of National Historic Landmarks in Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_National_Historic_Landmarks_in_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-ivy-league:
+  title: "Ivy League"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/Ivy_League
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-nh:
+  title: "List of colleges and universities in New Hampshire"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_New_Hampshire
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-vt:
+  title: "List of colleges and universities in Vermont"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Vermont
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-ma:
+  title: "List of colleges and universities in Massachusetts"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Massachusetts
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-me:
+  title: "List of colleges and universities in Maine"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Maine
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-ct:
+  title: "List of colleges and universities in Connecticut"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Connecticut
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wiki-colleges-ri:
+  title: "List of colleges and universities in Rhode Island"
+  publisher: "Wikipedia"
+  url: https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Rhode_Island
+  accessed: 2026-12-15
+  reliability: tertiary
+
+wikidata-ne-cities:
+  title: "Wikidata: New England cities and towns over 15,000 people"
+  publisher: "Wikidata"
   url: https://query.wikidata.org/
   accessed: 2026-12-15
   reliability: tertiary
 
-wikidata-upper-valley-places:
-  title: "Wikidata: settlements within 35 km of Hanover, NH"
-  publisher: Wikidata
+wikidata-uv-waters:
+  title: "Wikidata: lakes, ponds and rivers within 40 km of Hanover"
+  publisher: "Wikidata"
   url: https://query.wikidata.org/
   accessed: 2026-12-15
   reliability: tertiary
+
+wikidata-uv-peaks:
+  title: "Wikidata: mountains within 80 km of Hanover"
+  publisher: "Wikidata"
+  url: https://query.wikidata.org/
+  accessed: 2026-12-15
+  reliability: tertiary
+
+osm-hanover-streets:
+  title: "OpenStreetMap: named roads in Hanover, NH"
+  publisher: "OpenStreetMap contributors"
+  url: https://www.openstreetmap.org/
+  accessed: 2026-12-15
+  reliability: secondary
+
+adm-glossary:
+  title: "Admissions Glossary"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-majors:
+  title: "Majors & Minors"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/majors-minors
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-languages:
+  title: "Languages at Dartmouth"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/majors-minors/languages-dartmouth
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-study-world:
+  title: "Study Around the World"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/majors-minors/study-around-world
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-housing-dining:
+  title: "Housing & Dining"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/housing-dining
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-student-groups:
+  title: "Student Groups & Activities"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/student-groups-activities
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-athletics-rec:
+  title: "Athletics & Recreation"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/student-groups-activities/athletics-recreation
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-campus:
+  title: "Campus"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/dartmouth-values/campus
+  accessed: 2026-12-15
+  reliability: primary
+
+adm-our-town:
+  title: "Our Town: Hanover, NH"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/dartmouth-values/our-town-hanover-nh
+  accessed: 2026-12-15
+  reliability: primary
+
+home-a-z:
+  title: "A–Z Site Index"
+  publisher: "Dartmouth College"
+  url: https://home.dartmouth.edu/a-z-site-index
+  accessed: 2026-12-15
+  reliability: primary
+
+d-2009-dartspeak:
+  title: "Here Lies the Life, Death and Legacy of DartSpeak"
+  publisher: "The Dartmouth"
+  url: https://www.thedartmouth.com/article/2009/07/here-lies-the-life-death-and-legacy-of-dartspeak
+  accessed: 2026-12-15
+  reliability: student_press
+
+adm-wellness-pe:
+  title: "My Favorite Requirement: Wellness Education at Dartmouth"
+  publisher: "Dartmouth Admissions"
+  url: https://admissions.dartmouth.edu/follow/blog/lauren-groulx/my-favorite-requirement-wellness-education-dartmouth
+  accessed: 2026-12-15
+  reliability: primary

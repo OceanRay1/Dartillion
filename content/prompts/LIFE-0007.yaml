@@ -1,0 +1,99 @@
+id: LIFE-0007
+text: "Name a place Dartmouth students go for an off-campus study term"
+scope: "Cities, countries or programs offered as Dartmouth FSPs, LSAs or exchanges."
+family: life
+shape: recall
+slots: [1]
+status: sourced
+lonePine: a-curriculum-designed-for-explorers
+notAnswers: ["abroad"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["London", "Barcelona", "Rome", "Paris", "Berlin", "Tokyo", "Beijing", "Buenos Aires", "Cape Town", "Edinburgh", "Dublin", "Madrid", "Florence", "Lyon", "Toulouse", "Rabat", "Morocco", "Kyoto", "Shanghai", "Seoul", "Mexico City", "Puebla", "Rio de Janeiro", "Lisbon", "Prague", "Vienna", "Copenhagen", "Stockholm", "Oxford", "Glasgow", "Jerusalem", "Hyderabad", "Kenya", "Costa Rica", "Brazil", "Spain", "France", "Italy", "Japan", "China", "Germany", "Ireland", "Washington DC", "Hong Kong", "Chile", "Argentina", "South Africa", "Greece", "Athens", "Peru", "Ecuador", "Galápagos", "Senegal", "Ghana"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-study-world", kind: "page", pick: "links", maxWords: 4, url: "https://admissions.dartmouth.edu/majors-minors/study-around-world" }
+  - { source: "adm-study-world", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/majors-minors/study-around-world" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: a-curriculum-designed-for-explorers, canonical: "A Curriculum Designed for Explorers", aliases: ["A Curriculum Designed for Explorer"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "A Curriculum Designed for Explorers is listed in Study Around the World.", sources: [adm-study-world] } }
+  - { id: london, canonical: "London", aliases: ["Londons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barcelona, canonical: "Barcelona", aliases: ["Barcelonas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rome, canonical: "Rome", aliases: ["Romes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paris, canonical: "Paris", aliases: ["Pari"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berlin, canonical: "Berlin", aliases: ["Berlins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tokyo, canonical: "Tokyo", aliases: ["Tokyos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beijing, canonical: "Beijing", aliases: ["Beijings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: buenos-aires, canonical: "Buenos Aires", aliases: ["Buenos Aire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cape-town, canonical: "Cape Town", aliases: ["Cape Towns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: edinburgh, canonical: "Edinburgh", aliases: ["Edinburghs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dublin, canonical: "Dublin", aliases: ["Dublins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: madrid, canonical: "Madrid", aliases: ["Madrids"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: florence, canonical: "Florence", aliases: ["Florences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lyon, canonical: "Lyon", aliases: ["Lyons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: toulouse, canonical: "Toulouse", aliases: ["Toulouses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rabat, canonical: "Rabat", aliases: ["Rabats"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morocco, canonical: "Morocco", aliases: ["Moroccos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kyoto, canonical: "Kyoto", aliases: ["Kyotos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shanghai, canonical: "Shanghai", aliases: ["Shanghais"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: seoul, canonical: "Seoul", aliases: ["Seouls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mexico-city, canonical: "Mexico City", aliases: ["Mexico Cities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: puebla, canonical: "Puebla", aliases: ["Pueblas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rio-de-janeiro, canonical: "Rio de Janeiro", aliases: ["Rio de Janeiros"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lisbon, canonical: "Lisbon", aliases: ["Lisbons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: prague, canonical: "Prague", aliases: ["Pragues"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vienna, canonical: "Vienna", aliases: ["Viennas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: copenhagen, canonical: "Copenhagen", aliases: ["Copenhagens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stockholm, canonical: "Stockholm", aliases: ["Stockholms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oxford, canonical: "Oxford", aliases: ["Oxfords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: glasgow, canonical: "Glasgow", aliases: ["Glasgows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jerusalem, canonical: "Jerusalem", aliases: ["Jerusalems"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hyderabad, canonical: "Hyderabad", aliases: ["Hyderabads"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kenya, canonical: "Kenya", aliases: ["Kenyas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: costa-rica, canonical: "Costa Rica", aliases: ["Costa Ricas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brazil, canonical: "Brazil", aliases: ["Brazils"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spain, canonical: "Spain", aliases: ["Spains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: france, canonical: "France", aliases: ["Frances"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: italy, canonical: "Italy", aliases: ["Italies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: japan, canonical: "Japan", aliases: ["Japans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: china, canonical: "China", aliases: ["Chinas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: germany, canonical: "Germany", aliases: ["Germanies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ireland, canonical: "Ireland", aliases: ["Irelands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: washington-dc, canonical: "Washington DC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hong-kong, canonical: "Hong Kong", aliases: ["Hong Kongs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chile, canonical: "Chile", aliases: ["Chiles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: argentina, canonical: "Argentina", aliases: ["Argentinas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-africa, canonical: "South Africa", aliases: ["South Africas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: greece, canonical: "Greece", aliases: ["Greeces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: athens, canonical: "Athens", aliases: ["Athen"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peru, canonical: "Peru", aliases: ["Perus"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ecuador, canonical: "Ecuador", aliases: ["Ecuadors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: galapagos, canonical: "Galápagos", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senegal, canonical: "Senegal", aliases: ["Senegals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ghana, canonical: "Ghana", aliases: ["Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: all-news-stories, canonical: "All News Stories", aliases: ["All News Story", "All News Storie"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: apply-to-dartmouth, canonical: "Apply to Dartmouth", aliases: ["Apply to Dartmouths"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ariana-thornton-2029, canonical: "Ariana Thornton 2029", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-spring-break, canonical: "Dartmouth Spring Break!", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: exchange, canonical: "Exchange", aliases: ["Exchanges"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: experience-dartmouth, canonical: "Experience Dartmouth", aliases: ["Experience Dartmouths"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: foreign-study-programs, canonical: "Foreign Study Programs", aliases: ["FSPs", "Foreign Study Program"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: internships-and-fellowships, canonical: "Internships and Fellowships", aliases: ["Internships and Fellowship"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: language-study-abroad, canonical: "Language Study Abroad", aliases: ["LSA", "Language Study Abroads"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lauren-groulx-2027, canonical: "Lauren Groulx 2027", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: madison-wuu-2028, canonical: "Madison Wuu 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mario-lopez-2028, canonical: "Mario Lopez 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: michal-demeter-tvrdon-2027, canonical: "Michal Demeter Tvrdoň 2027", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: off-campus-programs, canonical: "Off-Campus programs", aliases: ["Off-Campus program"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rika-masuda-singh-2028, canonical: "Rika Masuda Singh 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: serena-goldstein-2028, canonical: "Serena Goldstein 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: study-abroad-and-transfer-aid, canonical: "Study abroad and transfer aid", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-d-plan, canonical: "The D-Plan", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-dining-table, canonical: "The Dining Table", aliases: ["The Dining Tables", "Dining Tables"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-pantheon, canonical: "The Pantheon!", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: transfer-term, canonical: "Transfer Term", aliases: ["Transfer Terms"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: una-vita-piena, canonical: "Una Vita Piena", aliases: ["Una Vita Pienas"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: undergraduate-admissions, canonical: "Undergraduate Admissions", aliases: ["Undergraduate Admission"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vic-cosmo-2028, canonical: "Vic Cosmo 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: visit-the-blog, canonical: "Visit the Blog", aliases: ["Visit the Blogs"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: whats-the-d-plan, canonical: "What's the D-Plan?", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

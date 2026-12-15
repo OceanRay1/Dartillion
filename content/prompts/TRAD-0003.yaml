@@ -1,0 +1,71 @@
+id: TRAD-0003
+text: "Name something on a First-Year Trips packing list"
+scope: "Gear, clothes or supplies a trippee is told to bring."
+family: trad
+shape: recall
+slots: [3]
+status: sourced
+lonePine: camping
+notAnswers: ["phone"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["sleeping bag", "water bottle", "headlamp", "rain jacket", "hiking boots", "sunscreen", "bug spray", "backpack", "flashlight", "fleece", "wool socks", "hat", "toothbrush", "towel", "sleeping pad", "raincoat", "sneakers", "shorts", "long underwear", "gloves", "sunglasses", "medication", "bandana", "camp shoes", "pocket knife", "mug", "bowl", "spoon", "whistle", "trash bag", "stuff sack", "nalgene", "swimsuit"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-halsey-trips", kind: "page", pick: "bullets", maxWords: 5, url: "https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean" }
+  - { source: "adm-johnson-trips", kind: "page", pick: "bullets", maxWords: 5, url: "https://admissions.dartmouth.edu/node/38471" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: camping, canonical: "camping", aliases: ["campings"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "camping is listed in Trippees, Lodj, Croo: what does it mean?.", sources: [adm-halsey-trips] } }
+  - { id: sleeping-bag, canonical: "sleeping bag", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: water-bottle, canonical: "water bottle", aliases: ["water bottles"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: headlamp, canonical: "headlamp", aliases: ["headlamps"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rain-jacket, canonical: "rain jacket", aliases: ["rain jackets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hiking-boots, canonical: "hiking boots", aliases: ["hiking boot"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunscreen, canonical: "sunscreen", aliases: ["sunscreens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bug-spray, canonical: "bug spray", aliases: ["bug sprays"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: backpack, canonical: "backpack", aliases: ["backpacks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: flashlight, canonical: "flashlight", aliases: ["flashlights"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fleece, canonical: "fleece", aliases: ["fleeces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wool-socks, canonical: "wool socks", aliases: ["wool sock"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hat, canonical: "hat", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: toothbrush, canonical: "toothbrush", aliases: ["toothbrushs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: towel, canonical: "towel", aliases: ["towels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sleeping-pad, canonical: "sleeping pad", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: raincoat, canonical: "raincoat", aliases: ["raincoats"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sneakers, canonical: "sneakers", aliases: ["sneaker"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shorts, canonical: "shorts", aliases: ["short"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: long-underwear, canonical: "long underwear", aliases: ["long underwears"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gloves, canonical: "gloves", aliases: ["glove"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunglasses, canonical: "sunglasses", aliases: ["sunglasse"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: medication, canonical: "medication", aliases: ["medications"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bandana, canonical: "bandana", aliases: ["bandanas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: camp-shoes, canonical: "camp shoes", aliases: ["camp shoe"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pocket-knife, canonical: "pocket knife", aliases: ["pocket knifes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mug, canonical: "mug", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bowl, canonical: "bowl", aliases: ["bowls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spoon, canonical: "spoon", aliases: ["spoons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: whistle, canonical: "whistle", aliases: ["whistles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: trash-bag, canonical: "trash bag", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stuff-sack, canonical: "stuff sack", aliases: ["stuff sacks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nalgene, canonical: "nalgene", aliases: ["nalgenes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: swimsuit, canonical: "swimsuit", aliases: ["swimsuits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: canoeing, canonical: "canoeing", aliases: ["canoeings"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: croo, canonical: "croo", aliases: ["croos"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: croolings, canonical: "Croolings", aliases: ["Crooling"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth outing club", aliases: ["Dartmouth outing clubs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-traditions, canonical: "dartmouth traditions", aliases: ["dartmouth tradition"], sources: [adm-johnson-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: doc, canonical: "DOC", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-trips, canonical: "First Year Trips", aliases: ["First Year Trip"], sources: [adm-halsey-trips, adm-johnson-trips], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: fyt, canonical: "FYT", aliases: ["FYTs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lodj, canonical: "lodj", aliases: ["lodjs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: meeting-people, canonical: "meeting people", aliases: ["meeting peoples"], sources: [adm-johnson-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: outdoors, canonical: "Outdoors", aliases: ["Outdoor"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: paddleboarding, canonical: "paddleboarding", aliases: ["paddleboardings"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: people-places-pines, canonical: "People Places Pines", aliases: ["People Places Pine"], sources: [adm-halsey-trips, adm-johnson-trips], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: skiway, canonical: "skiway", aliases: ["skiways"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sklodj, canonical: "Sklodj", aliases: ["Sklodjs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-trip-of-a-lifetime, canonical: "The Trip of a Lifetime", aliases: ["First", "The Trip of a Lifetimes", "Trip of a Lifetimes"], sources: [adm-johnson-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tls, canonical: "TLs", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trip-leaders, canonical: "Trip Leaders", aliases: ["Trip Leader"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trippees, canonical: "trippees", aliases: ["trippee"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

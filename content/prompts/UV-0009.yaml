@@ -1,0 +1,387 @@
+id: UV-0009
+text: "Name an off-campus spot students drive to on weekends"
+scope: "Towns, stores, trailheads and attractions within about an hour that students make trips to."
+family: hanover
+shape: recall
+slots: [3]
+status: sourced
+lonePine: hanover-new-hampshire
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Target", "Walmart", "West Lebanon", "Lebanon", "White River Junction", "Woodstock", "Quechee Gorge", "Killington", "Gile Mountain", "Moosilauke", "the Skiway", "Norwich", "King Arthur Baking", "Simon Pearce", "Price Chopper", "Shaw’s", "Hannaford", "Co-op Food Store", "Upper Valley Aquatic Center", "Montshire Museum", "VINS", "Cedar Circle Farm", "Poverty Lane Orchards", "Hanover Country Club", "Storrs Pond", "Lake Sunapee", "Lake Morey", "Mascoma Lake", "Lebanon Opera House", "Northern Stage", "Briggs Opera House", "Tip Top Café", "Harpoon Brewery", "Long Trail Brewery", "Ben & Jerry’s factory"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-our-town", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/our-town-hanover-nh" }
+  - { source: "wiki-upper-valley", kind: "wikipedia", page: "Upper Valley", pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: hanover-new-hampshire, canonical: "Hanover, New Hampshire", aliases: ["Hanover, New Hampshires"], sources: [adm-our-town], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Hanover, New Hampshire is listed in Our Town: Hanover, NH.", sources: [adm-our-town] } }
+  - { id: target, canonical: "Target", aliases: ["Targets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: walmart, canonical: "Walmart", aliases: ["Walmarts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-lebanon, canonical: "West Lebanon", aliases: ["West Lebanons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lebanon, canonical: "Lebanon", aliases: ["Lebanons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-river-junction, canonical: "White River Junction", aliases: ["White River Junctions"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodstock, canonical: "Woodstock", aliases: ["Woodstocks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quechee-gorge, canonical: "Quechee Gorge", aliases: ["Quechee Gorges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: killington, canonical: "Killington", aliases: ["Killingtons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gile-mountain, canonical: "Gile Mountain", aliases: ["Gile Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moosilauke, canonical: "Moosilauke", aliases: ["Moosilaukes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-skiway, canonical: "the Skiway", aliases: ["the Skiways", "Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: norwich, canonical: "Norwich", aliases: ["Norwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: king-arthur-baking, canonical: "King Arthur Baking", aliases: ["King Arthur Bakings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: simon-pearce, canonical: "Simon Pearce", aliases: ["Simon Pearces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: price-chopper, canonical: "Price Chopper", aliases: ["Price Choppers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shaws, canonical: "Shaw’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hannaford, canonical: "Hannaford", aliases: ["Hannafords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: co-op-food-store, canonical: "Co-op Food Store", aliases: ["Co-op Food Stores"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: upper-valley-aquatic-center, canonical: "Upper Valley Aquatic Center", aliases: ["Upper Valley Aquatic Centre", "Upper Valley Aquatic Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: montshire-museum, canonical: "Montshire Museum", aliases: ["Montshire Museums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vins, canonical: "VINS", aliases: ["VIN"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cedar-circle-farm, canonical: "Cedar Circle Farm", aliases: ["Cedar Circle Farms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: poverty-lane-orchards, canonical: "Poverty Lane Orchards", aliases: ["Poverty Lane Orchard"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-country-club, canonical: "Hanover Country Club", aliases: ["Hanover Country Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: storrs-pond, canonical: "Storrs Pond", aliases: ["Storrs Ponds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-sunapee, canonical: "Lake Sunapee", aliases: ["Lake Sunapees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-morey, canonical: "Lake Morey", aliases: ["Lake Moreys"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mascoma-lake, canonical: "Mascoma Lake", aliases: ["Mascoma Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lebanon-opera-house, canonical: "Lebanon Opera House", aliases: ["Lebanon Opera Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: northern-stage, canonical: "Northern Stage", aliases: ["Northern Stages"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: briggs-opera-house, canonical: "Briggs Opera House", aliases: ["Briggs Opera Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tip-top-cafe, canonical: "Tip Top Café", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: harpoon-brewery, canonical: "Harpoon Brewery", aliases: ["Harpoon Breweries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: long-trail-brewery, canonical: "Long Trail Brewery", aliases: ["Long Trail Breweries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ben-jerrys-factory, canonical: "Ben & Jerry’s factory", aliases: ["Ben & Jerry’s factories"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: abenaki, canonical: "Abenaki", aliases: ["Abenakis"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: adriaen-block, canonical: "Adriaen Block", aliases: ["Adriaen Blocks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: alewife, canonical: "alewife", aliases: ["alewifes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-eel, canonical: "American eel", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-heritage-rivers, canonical: "American Heritage Rivers", aliases: ["American Heritage River"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-red-cross, canonical: "American Red Cross", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-revolutionary-war, canonical: "American Revolutionary War", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-shad, canonical: "American shad", aliases: ["American shads"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amherst, canonical: "Amherst", aliases: ["Amhersts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amherst-college, canonical: "Amherst College", aliases: ["Amherst Colleges"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amherst-ma, canonical: "Amherst, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ammonoosuc, canonical: "Ammonoosuc", aliases: ["Ammonoosucs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ammonoosuc-river, canonical: "Ammonoosuc River", aliases: ["Ammonoosuc Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amtrak, canonical: "Amtrak", aliases: ["Amtraks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: anadromous, canonical: "anadromous", aliases: ["anadromou"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ashuelot, canonical: "Ashuelot", aliases: ["Ashuelots"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ashuelot-river, canonical: "Ashuelot River", aliases: ["Ashuelot Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: atlantic-salmon, canonical: "Atlantic salmon", aliases: ["Atlantic salmons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: atlantic-sturgeon, canonical: "Atlantic sturgeon", aliases: ["Atlantic sturgeons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bait-fish, canonical: "bait fish", aliases: ["bait fishs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: barnet-vt, canonical: "Barnet, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: beecher-falls-vt, canonical: "Beecher Falls, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bellows-falls-vermont, canonical: "Bellows Falls, Vermont", aliases: ["Bellows Falls, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: benning-wentworth, canonical: "Benning Wentworth", aliases: ["Benning Wentworths"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: black, canonical: "Black", aliases: ["Blacks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: black-hall-river, canonical: "Black Hall River", aliases: ["Black Hall Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: black-river, canonical: "Black River", aliases: ["Black Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bloomfield-vt, canonical: "Bloomfield, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: blow-me-down-brook, canonical: "Blow-me-down Brook", aliases: ["Blow-me-down Brooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: blueback-herring, canonical: "blueback herring", aliases: ["blueback herrings"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bluegill, canonical: "bluegill", aliases: ["bluegills"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: blueway, canonical: "Blueway", aliases: ["Blueways"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: board-of-trade, canonical: "Board of Trade", aliases: ["Board of Trades"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: boston-harbor, canonical: "Boston Harbor", aliases: ["Boston Harbors"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bradford-vermont, canonical: "Bradford, Vermont", aliases: ["Bradford, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bradford-vt, canonical: "Bradford, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brattleboro-vermont, canonical: "Brattleboro, Vermont", aliases: ["Brattleboro, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brattleboro-vt, canonical: "Brattleboro, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brook-floater, canonical: "brook floater", aliases: ["brook floaters"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brook-trout, canonical: "brook trout", aliases: ["brook trouts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brown-bullhead, canonical: "brown bullhead", aliases: ["brown bullheads"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brown-trout, canonical: "brown trout", aliases: ["brown trouts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brunswick-vt, canonical: "Brunswick, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bryozoa, canonical: "bryozoa", aliases: ["bryozoas"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cambridge-massachusetts, canonical: "Cambridge, Massachusetts", aliases: ["Cambridge, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: canaan-vermont, canonical: "Canaan, Vermont", aliases: ["Canaan, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: canada, canonical: "Canada", aliases: ["Canadas"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: canada-united-states-border, canonical: "Canada–United States border", aliases: ["Canada–United States borders"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ccc, canonical: "CCC", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chain-pickerel, canonical: "chain pickerel", aliases: ["chain pickerels"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: charlestown-new-hampshire, canonical: "Charlestown, New Hampshire", aliases: ["Charlestown, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: charlestown-nh, canonical: "Charlestown, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chicopee, canonical: "Chicopee", aliases: ["Chicopees"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chicopee-river, canonical: "Chicopee River", aliases: ["Chicopee Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: claremont-nh, canonical: "Claremont, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: clarksville, canonical: "Clarksville", aliases: ["Clarksvilles"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cold-river, canonical: "Cold River", aliases: ["Cold Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: colebrook-nh, canonical: "Colebrook, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: college-town, canonical: "college town", aliases: ["college towns"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: colonial, canonical: "colonial", aliases: ["colonials"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: columbia-nh, canonical: "Columbia, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: comerford, canonical: "Comerford", aliases: ["Comerfords"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: common-carp, canonical: "common carp", aliases: ["common carps"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: compact, canonical: "Compact", aliases: ["Compacts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connecticut-lakes, canonical: "Connecticut Lakes", aliases: ["Lake Connecticut", "Connecticut Lake"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connecticut-shade-tobacco, canonical: "Connecticut shade tobacco", aliases: ["Connecticut shade tobaccos"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connecticut-turnpike, canonical: "Connecticut Turnpike", aliases: ["Connecticut Turnpikes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: conservation-easement, canonical: "conservation easement", aliases: ["conservation easements"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cornish-new-hampshire, canonical: "Cornish, New Hampshire", aliases: ["Cornish, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cornish-nh, canonical: "Cornish, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: corruption, canonical: "corruption", aliases: ["corruptions"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cottonwood, canonical: "cottonwood", aliases: ["cottonwoods"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: crawfish, canonical: "crawfish", aliases: ["crawfishs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dace, canonical: "dace", aliases: ["daces"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dalton-nh, canonical: "Dalton, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dam, canonical: "dam", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: deep-river, canonical: "Deep River", aliases: ["Deep Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: deep-river-ct, canonical: "Deep River, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: deerfield, canonical: "Deerfield", aliases: ["Deerfields"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: deerfield-river, canonical: "Deerfield River", aliases: ["Deerfield Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: development, canonical: "development", aliases: ["developments"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dolphin, canonical: "dolphin", aliases: ["dolphins"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dutch, canonical: "Dutch", aliases: ["Dutchs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-hartford, canonical: "East Hartford", aliases: ["East Hartfords"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eightmile-river, canonical: "Eightmile River", aliases: ["Eightmile Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: enfield-falls, canonical: "Enfield Falls", aliases: ["Enfield Fall"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: enfield-rapids, canonical: "Enfield Rapids", aliases: ["Enfield Rapid"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: equivalent-lands, canonical: "Equivalent Lands", aliases: ["Equivalent Land"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: essex, canonical: "Essex", aliases: ["Essexs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: essex-county-vermont, canonical: "Essex County, Vermont", aliases: ["Essex County, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: essex-ct, canonical: "Essex, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ethan-allen, canonical: "Ethan Allen", aliases: ["Ethan Allens"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: extinct, canonical: "extinct", aliases: ["extincts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fairlee-vermont, canonical: "Fairlee, Vermont", aliases: ["Fairlee, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fall-river, canonical: "Fall River", aliases: ["Fall Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fallfish, canonical: "fallfish", aliases: ["fallfishs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: falls-river, canonical: "Falls River", aliases: ["Falls Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: farmington, canonical: "Farmington", aliases: ["Farmingtons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: farmington-river, canonical: "Farmington River", aliases: ["Farmington Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fish-ladder, canonical: "fish ladder", aliases: ["fish ladders"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fort-at-number-4, canonical: "Fort at Number 4", aliases: ["Ft at Number 4"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fort-river, canonical: "Fort River", aliases: ["Ft River", "Fort Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fourth-connecticut-lake, canonical: "Fourth Connecticut Lake", aliases: ["Fourth Connecticut Lakes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: french-and-indian-war, canonical: "French and Indian War", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: french-king-bridge, canonical: "French King Bridge", aliases: ["French King Bridges"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: freshwater-mussel, canonical: "freshwater mussel", aliases: ["freshwater mussels"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gill-ma, canonical: "Gill, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gill-massachusetts, canonical: "Gill, Massachusetts", aliases: ["Gill, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: golden-shiner, canonical: "golden shiner", aliases: ["golden shiners"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: great-depression, canonical: "Great Depression", aliases: ["Great Depressions"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: green-mountain-boys, canonical: "Green Mountain Boys", aliases: ["Green Mountain Boy"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: green-mountains, canonical: "Green Mountains", aliases: ["Green Mountain"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greenfield, canonical: "Greenfield", aliases: ["Greenfields"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greenfield-ma, canonical: "Greenfield, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greenwich, canonical: "Greenwich", aliases: ["Greenwichs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hadley-ma, canonical: "Hadley, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hadley-massachusetts, canonical: "Hadley, Massachusetts", aliases: ["Hadley, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: halls-stream, canonical: "Halls Stream", aliases: ["Halls Streams"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hamburg-ct, canonical: "Hamburg, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hanover-nh, canonical: "Hanover, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: harbor-seal, canonical: "Harbor seal", aliases: ["Harbor seals"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartford, canonical: "Hartford", aliases: ["Hartfords"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartford-springfield-knowledge-corridor, canonical: "Hartford–Springfield Knowledge Corridor", aliases: ["Hartford–Springfield Knowledge Corridors"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartford-connecticut, canonical: "Hartford, Connecticut", aliases: ["Hartford, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartford-ct, canonical: "Hartford, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartland-vt, canonical: "Hartland, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hatfield-ma, canonical: "Hatfield, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: haverhill, canonical: "Haverhill", aliases: ["Haverhills"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: haverhill-nh, canonical: "Haverhill, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hellgramites, canonical: "hellgramites", aliases: ["hellgramite"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hickory-shad, canonical: "hickory shad", aliases: ["hickory shads"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hinsdale-nh, canonical: "Hinsdale, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: history-of-connecticut, canonical: "History of Connecticut", aliases: ["History of Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hockanum-river, canonical: "Hockanum River", aliases: ["Hockanum Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holyoke, canonical: "Holyoke", aliases: ["Holyokes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holyoke-canal-system, canonical: "Holyoke Canal System", aliases: ["Holyoke Canal Systems"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holyoke-dam, canonical: "Holyoke Dam", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holyoke-massachusetts, canonical: "Holyoke, Massachusetts", aliases: ["Holyoke, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hydroelectric, canonical: "hydroelectric", aliases: ["hydroelectrics"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ice-age, canonical: "ice age", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: indian-stream, canonical: "Indian Stream", aliases: ["Indian Streams"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: indian-stream-republic, canonical: "Indian Stream Republic", aliases: ["Indian Stream Republics"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: industrial-revolution, canonical: "Industrial Revolution", aliases: ["Industrial Revolutions"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: international-paper, canonical: "International Paper", aliases: ["International Papers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-84, canonical: "Interstate 84", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-89, canonical: "Interstate 89", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-90, canonical: "Interstate 90", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-91, canonical: "Interstate 91", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-93, canonical: "Interstate 93", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: interstate-95, canonical: "Interstate 95", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: iroquois, canonical: "Iroquois", aliases: ["Iroquoi"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: israel-river, canonical: "Israel River", aliases: ["Israel Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: issuance-of-land-grants, canonical: "issuance of land grants", aliases: ["issuance of land grant"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-cotton, canonical: "John Cotton", aliases: ["John Cottons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: johns-river, canonical: "Johns River", aliases: ["Johns Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: kinsman-mountain, canonical: "Kinsman Mountain", aliases: ["Kinsman Mountains"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lake-francis, canonical: "Lake Francis", aliases: ["Lake Franci"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lake-hitchcock, canonical: "Lake Hitchcock", aliases: ["Lake Hitchcocks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lake-trout, canonical: "lake trout", aliases: ["lake trouts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lamprey, canonical: "lamprey", aliases: ["lampreys"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lancaster-nh, canonical: "Lancaster, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: landlocked-salmon, canonical: "landlocked salmon", aliases: ["landlocked salmons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: largemouth-bass, canonical: "largemouth bass", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lebanon-new-hampshire, canonical: "Lebanon, New Hampshire", aliases: ["Lebanon, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: little-sugar-river, canonical: "Little Sugar River", aliases: ["Little Sugar Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: log-boom, canonical: "log boom", aliases: ["log booms"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: logging-drives, canonical: "logging drives", aliases: ["logging drive"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: long-island-sound, canonical: "Long Island Sound", aliases: ["Long Island Sounds"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: longmeadow, canonical: "Longmeadow", aliases: ["Longmeadows"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lydia-sigourney, canonical: "Lydia Sigourney", aliases: ["Lydia Sigourneys"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mahican, canonical: "Mahican", aliases: ["Mahicans"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: manhan-river, canonical: "Manhan River", aliases: ["Manhan Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mascoma-river, canonical: "Mascoma River", aliases: ["Mascoma Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: massachusetts, canonical: "Massachusetts", aliases: ["Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: massachusetts-bay-colony, canonical: "Massachusetts Bay Colony", aliases: ["Massachusetts Bay Colonies"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: massachusetts-state-agricultural-college, canonical: "Massachusetts State Agricultural College", aliases: ["Massachusetts State Agricultural Colleges"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: massachusetts-turnpike, canonical: "Massachusetts Turnpike", aliases: ["Massachusetts Turnpikes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: massachusetts-water-resources-authority, canonical: "Massachusetts Water Resources Authority", aliases: ["Massachusetts Water Resources Authorities"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mattabesset, canonical: "Mattabesset", aliases: ["Mattabessets"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mattabesset-river, canonical: "Mattabesset River", aliases: ["Mattabesset Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: metropolitan-area, canonical: "metropolitan area", aliases: ["metropolitan areas"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: middletown-connecticut, canonical: "Middletown, Connecticut", aliases: ["Middletown, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: middletown-ct, canonical: "Middletown, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mill-river, canonical: "Mill River", aliases: ["Mill Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: millers, canonical: "Millers", aliases: ["Miller"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: millers-falls-ma, canonical: "Millers Falls, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: millers-river, canonical: "Millers River", aliases: ["Millers Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mink-brook, canonical: "Mink Brook", aliases: ["Mink Brooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mohawk, canonical: "Mohawk", aliases: ["Mohawks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mohawk-river, canonical: "Mohawk River", aliases: ["Mohawk Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mohegan, canonical: "Mohegan", aliases: ["Mohegans"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: montague-ma, canonical: "Montague, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: moodus-ct, canonical: "Moodus, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: moore, canonical: "Moore", aliases: ["Moores"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mount-lafayette, canonical: "Mount Lafayette", aliases: ["Mt Lafayette", "Mount Lafayettes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mount-orne-covered-bridge, canonical: "Mount Orne Covered Bridge", aliases: ["Mt Orne Covered Bridge", "Mount Orne Covered Bridges"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mount-tom, canonical: "Mount Tom", aliases: ["Mt Tom"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-england, canonical: "New England", aliases: ["New Englands"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-hampshire, canonical: "New Hampshire", aliases: ["New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-netherland, canonical: "New Netherland", aliases: ["New Netherlands"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-netherlanders, canonical: "New Netherlanders", aliases: ["New Netherlander"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-york, canonical: "New York", aliases: ["New Yorks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: nipmuc, canonical: "Nipmuc", aliases: ["Nipmucs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-walpole-new-hampshire, canonical: "North Walpole, New Hampshire", aliases: ["North Walpole, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northampton-ma, canonical: "Northampton, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northampton-massachusetts, canonical: "Northampton, Massachusetts", aliases: ["Northampton, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northeast-corridor, canonical: "Northeast Corridor", aliases: ["Northeast Corridors"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northern-pike, canonical: "northern pike", aliases: ["northern pikes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northfield-massachusetts, canonical: "Northfield, Massachusetts", aliases: ["Northfield, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northumberland-nh, canonical: "Northumberland, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norwich-vt, canonical: "Norwich, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: nulhegan-river, canonical: "Nulhegan River", aliases: ["Nulhegan Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: old-lyme, canonical: "Old Lyme", aliases: ["Old Lymes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: old-lyme-connecticut, canonical: "Old Lyme, Connecticut", aliases: ["Old Lyme, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: old-lyme-ct, canonical: "Old Lyme, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: old-saybrook, canonical: "Old Saybrook", aliases: ["Old Saybrooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: old-saybrook-connecticut, canonical: "Old Saybrook, Connecticut", aliases: ["Old Saybrook, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: oliverian-brook, canonical: "Oliverian Brook", aliases: ["Oliverian Brooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ompompanoosuc-river, canonical: "Ompompanoosuc River", aliases: ["Ompompanoosuc Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ottauquechee-river, canonical: "Ottauquechee River", aliases: ["Ottauquechee Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ox-bow, canonical: "Ox Bow", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: park-river, canonical: "Park River", aliases: ["Park Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: partridge-brook, canonical: "Partridge Brook", aliases: ["Partridge Brooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: passage-up-the-connecticut, canonical: "Passage up the Connecticut", aliases: ["Passage up the Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: passumpsic, canonical: "Passumpsic", aliases: ["Passumpsics"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: passumpsic-river, canonical: "Passumpsic River", aliases: ["Passumpsic Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: paul-stream, canonical: "Paul Stream", aliases: ["Paul Streams"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pennacook, canonical: "Pennacook", aliases: ["Pennacooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pequot, canonical: "Pequot", aliases: ["Pequots"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pequot-war, canonical: "Pequot War", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: perry-stream, canonical: "Perry Stream", aliases: ["Perry Streams"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: piermont-new-hampshire, canonical: "Piermont, New Hampshire", aliases: ["Piermont, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pioneer-valley, canonical: "Pioneer Valley", aliases: ["Pioneer Valleys"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pittsburg, canonical: "Pittsburg", aliases: ["Pittsburgs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pittsburg-new-hampshire, canonical: "Pittsburg, New Hampshire", aliases: ["Pittsburg, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pittsburg-nh, canonical: "Pittsburg, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: plymouth-colony, canonical: "Plymouth Colony", aliases: ["Plymouth Colonies"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pocomtuc, canonical: "Pocomtuc", aliases: ["Pocomtucs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: provides-water, canonical: "provides water", aliases: ["provides waters"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: province-of-canada, canonical: "Province of Canada", aliases: ["Province of Canadas"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pumpkinseed-sunfish, canonical: "pumpkinseed sunfish", aliases: ["pumpkinseed sunfishs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: puritan, canonical: "Puritan", aliases: ["Puritans"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quabbin-reservoir, canonical: "Quabbin Reservoir", aliases: ["Quabbin Reservoirs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quebec, canonical: "Quebec", aliases: ["Quebecs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rainbow-trout, canonical: "rainbow trout", aliases: ["rainbow trouts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ramsar-convention, canonical: "Ramsar Convention", aliases: ["Ramsar Conventions"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: reaffirmed-king-georges-boundary, canonical: "reaffirmed King George's boundary", aliases: ["reaffirmed King George's boundaries"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: red-light-district, canonical: "red-light district", aliases: ["red-light districts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: river, canonical: "river", aliases: ["rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rock-bass, canonical: "rock bass", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rockingham-vt, canonical: "Rockingham, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sachem, canonical: "sachem", aliases: ["sachems"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: salmon-river, canonical: "Salmon River", aliases: ["Salmon Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sawmill, canonical: "sawmill", aliases: ["sawmills"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sawmill-river, canonical: "Sawmill River", aliases: ["Sawmill Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: saxtons-river, canonical: "Saxtons River", aliases: ["Saxtons Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: scantic-river, canonical: "Scantic River", aliases: ["Scantic Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sea-lamprey, canonical: "sea lamprey", aliases: ["sea lampreys"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: simms-stream, canonical: "Simms Stream", aliases: ["Simms Streams"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: six-flags-new-england, canonical: "Six Flags New England", aliases: ["Six Flags New Englands"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: smallmouth-bass, canonical: "smallmouth bass", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: snapping-turtle, canonical: "snapping turtle", aliases: ["snapping turtles"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sokoki, canonical: "Sokoki", aliases: ["Sokokis"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-hadley, canonical: "South Hadley", aliases: ["South Hadleys"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-hadley-falls, canonical: "South Hadley Falls", aliases: ["South Hadley Fall"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-windsor-ct, canonical: "South Windsor, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: splash-dam, canonical: "splash dam", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sponge, canonical: "sponge", aliases: ["sponges"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: springfield-ma, canonical: "Springfield, MA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: springfield-massachusetts, canonical: "Springfield, Massachusetts", aliases: ["Springfield, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: springfield-vt, canonical: "Springfield, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stevens-river, canonical: "Stevens River", aliases: ["Stevens Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stewartstown-new-hampshire, canonical: "Stewartstown, New Hampshire", aliases: ["Stewartstown, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: striped-bass, canonical: "striped bass", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sugar-river, canonical: "Sugar River", aliases: ["Sugar Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: swift-river, canonical: "Swift River", aliases: ["Swift Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-great-attack, canonical: "The Great Attack", aliases: ["The Great Attacks", "Great Attacks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-nature-conservancy, canonical: "The Nature Conservancy", aliases: ["The Nature Conservancies", "Nature Conservancies"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: third-connecticut-lake, canonical: "Third Connecticut Lake", aliases: ["Third Connecticut Lakes"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: thomas-hooker, canonical: "Thomas Hooker", aliases: ["Thomas Hookers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: treaty-of-paris, canonical: "Treaty of Paris", aliases: ["Treaty of Pari"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trust-for-public-land, canonical: "Trust for Public Land", aliases: ["Trust for Public Lands"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: turners-falls-massachusetts, canonical: "Turners Falls, Massachusetts", aliases: ["Turners Falls, Massachusett"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: united-states-fish-and-wildlife-service, canonical: "United States Fish and Wildlife Service", aliases: ["United States Fish and Wildlife Services"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: university-of-massachusetts-amherst, canonical: "University of Massachusetts, Amherst", aliases: ["University of Massachusetts, Amhersts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: upper-ammonoosuc-river, canonical: "Upper Ammonoosuc River", aliases: ["Upper Ammonoosuc Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vermont, canonical: "Vermont", aliases: ["Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vermont-republic, canonical: "Vermont Republic", aliases: ["Vermont Republics"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vermont-yankee-nuclear-power-plant, canonical: "Vermont Yankee Nuclear Power Plant", aliases: ["Vermont Yankee Nuclear Power Plants"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vernon-vermont, canonical: "Vernon, Vermont", aliases: ["Vernon, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waits-river, canonical: "Waits River", aliases: ["Waits Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wallace-stevens, canonical: "Wallace Stevens", aliases: ["Wallace Steven"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: walpole-nh, canonical: "Walpole, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wampanoag, canonical: "Wampanoag", aliases: ["Wampanoags"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: water-pollution, canonical: "water pollution", aliases: ["water pollutions"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: water-power, canonical: "water power", aliases: ["water powers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: water-quality, canonical: "water quality", aliases: ["water qualities"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: water-quality-act, canonical: "Water Quality Act", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: watertown, canonical: "Watertown", aliases: ["Watertowns"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wells-river, canonical: "Wells River", aliases: ["Wells Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wells-river-vermont, canonical: "Wells River, Vermont", aliases: ["Wells River, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wells-river-vt, canonical: "Wells River, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west, canonical: "West", aliases: ["Wests"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-lebanon-nh, canonical: "West Lebanon, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-river, canonical: "West River", aliases: ["West Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-springfield, canonical: "West Springfield", aliases: ["West Springfields"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: western-niantics, canonical: "Western Niantics", aliases: ["Western Niantic"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westfield, canonical: "Westfield", aliases: ["Westfields"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westfield-river, canonical: "Westfield River", aliases: ["Westfield Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westminster-vt, canonical: "Westminster, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westmoreland-nh, canonical: "Westmoreland, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wethersfield-connecticut, canonical: "Wethersfield, Connecticut", aliases: ["Wethersfield, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: whetstone-brook, canonical: "Whetstone Brook", aliases: ["Whetstone Brooks"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white, canonical: "White", aliases: ["Whites"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-catfish, canonical: "white catfish", aliases: ["white catfishs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-river, canonical: "White River", aliases: ["White Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-river-junction-vermont, canonical: "White River Junction, Vermont", aliases: ["White River Junction, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-river-junction-vt, canonical: "White River Junction, VT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wilder, canonical: "Wilder", aliases: ["Wilders"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: william-pynchon, canonical: "William Pynchon", aliases: ["William Pynchons"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: williams-river, canonical: "Williams River", aliases: ["Williams Rivers"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor-locks-connecticut, canonical: "Windsor Locks, Connecticut", aliases: ["Windsor Locks, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor-connecticut, canonical: "Windsor, Connecticut", aliases: ["Windsor, Connecticuts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor-ct, canonical: "Windsor, CT", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor-vermont, canonical: "Windsor, Vermont", aliases: ["Windsor, Vermonts"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-flounder, canonical: "winter flounder", aliases: ["winter flounders"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: woodsville-new-hampshire, canonical: "Woodsville, New Hampshire", aliases: ["Woodsville, New Hampshires"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: woodsville-nh, canonical: "Woodsville, NH", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: world-war-i, canonical: "World War I", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wpa, canonical: "WPA", aliases: [], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: yellow-perch, canonical: "yellow perch", aliases: ["yellow perchs"], sources: [wiki-upper-valley], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

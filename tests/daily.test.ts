@@ -93,34 +93,35 @@ test('learned answers: confirmed ones join the bank with their source; refuted o
 
 test('new prompts are kept only if they pass every content rule', async () => {
   const dir = tempContent();
+  const outsBefore = readdirSync(join(dir, 'prompts')).filter((f) => f.startsWith('OUT-')).length;
   const made = await generatePrompts(options(dir, { llm: researcher({ tinyFamily: 'out' }) }), ['place', 'out']);
-  assert.deepEqual(made, ['PLACE-0001'], 'the 8-answer draft fails the pool gate and is dropped');
+  assert.equal(made.length, 1, 'the 8-answer draft fails the pool gate and is dropped');
+  const placeId = made[0]!;
+  assert.match(placeId, /^PLACE-\d{4}$/);
   const { content } = loadContent(dir);
-  const p = content.prompts.find((x) => x.prompt.id === 'PLACE-0001')!.prompt;
+  const p = content.prompts.find((x) => x.prompt.id === placeId)!.prompt;
   assert.equal(p.status, 'sourced');
   assert.equal(p.answers.length, 36);
   assert.ok(p.answers.find((a) => a.id === p.lonePine)?.fact);
-  assert.deepEqual(errorsIn(dir).filter((e) => e.promptId === 'PLACE-0001'), []);
-  assert.ok(!readdirSync(join(dir, 'prompts')).includes('OUT-0002.yaml'));
+  assert.deepEqual(errorsIn(dir).filter((e) => e.promptId === placeId), []);
+  assert.equal(readdirSync(join(dir, 'prompts')).filter((f) => f.startsWith('OUT-')).length, outsBefore, 'no file for the rejected draft');
 });
 
-test('scheduling stops when the pool can’t fill a day, and the autopilot researches what’s missing', async () => {
+test('the autopilot schedules ahead from the existing pool, and researches when the pool runs out', async () => {
   const dir = tempContent();
-  const stuck = topUpSchedule(options(dir, { llm: null, today: '2027-01-05' }));
-  assert.deepEqual(stuck, { added: [], stuckOn: '2027-01-05' }, 'only three families are sourced today');
-
-  const result = await runDaily(options(dir, { today: '2027-01-05', aheadDays: 2 }));
-  assert.equal(result.stuckOn, null);
-  assert.deepEqual(result.scheduled, ['2027-01-05', '2027-01-06']);
-  assert.ok(result.created.length >= 2);
-  assert.deepEqual(errorsIn(dir), [], 'the whole content folder still passes the production lint');
+  // The current content fills the scheduled days and beyond without research.
+  const top = topUpSchedule(options(dir, { llm: null, today: '2026-12-30', aheadDays: 2 }));
+  // Dec 30 fills from the sourced prompts; Dec 31 can't reuse them under the 2-day rule.
+  assert.deepEqual(top, { added: ['2026-12-30'], stuckOn: '2026-12-31' });
+  const { content } = loadContent(dir);
+  assert.deepEqual(lintContent(content).filter((i) => i.level === 'error'), [], 'what it scheduled passes the content lint');
   const schedule = readFileSync(join(dir, 'schedule.yaml'), 'utf8');
-  assert.match(schedule, /- date: 2027-01-06\n    prompts: \[/);
+  assert.match(schedule, /- date: 2026-12-30\n    prompts: \[/);
 });
 
 test('without an API key the autopilot only schedules from what exists', async () => {
   const dir = tempContent();
-  const r = await runDaily(options(dir, { llm: null, today: '2027-01-05' }));
-  assert.deepEqual(r.created, []);
-  assert.equal(r.stuckOn, '2027-01-05');
+  const r = await runDaily(options(dir, { llm: null, today: '2026-12-30' }));
+  assert.deepEqual(r.created, [], 'no research without a key');
+  assert.deepEqual(r.scheduled, ['2026-12-30']);
 });

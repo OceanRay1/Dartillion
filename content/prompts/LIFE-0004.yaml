@@ -1,0 +1,46 @@
+id: LIFE-0004
+text: "Name a student performing arts group"
+scope: "A cappella, dance, theater, comedy, music and spoken-word groups run by or for undergraduates."
+family: life
+shape: recall
+slots: [2]
+status: draft
+lonePine: complexions-contemporary-ballet-dance-workshop
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["Dartmouth ", "The "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Dartmouth Aires", "Dartmouth Dodecaphonics", "Dartmouth Cords", "Dartmouth Distractions", "Dartmouth Rockapellas", "Dartmouth Brovertones", "Dartmouth Subtleties", "Dartmouth Decibelles", "Sheba", "Ujima", "Casual Thursday", "Dog Day Players", "Dartmouth Symphony Orchestra", "Glee Club", "Barbary Coast Jazz Ensemble", "Wind Ensemble", "Gospel Choir", "Dartmouth Idol", "Dartmouth Marching Band", "X.ado", "Street Soul", "Dartmouth Chamber Singers", "Taiko Drumming", "Dartmouth Bhangra"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "student-organizations", kind: "page", pick: "links", maxWords: 6, keep: "Aires|Dodec|Cords|Distractions|Rockapellas|Brovertones|Subtleties|Decibelles|Sheba|Ujima|Fusion|Dance|Theat|Comedy|Improv|Orchestra|Choir|Chorus|Glee|Band|Ensemble|Singers|Players|Jazz|Taiko|Bhangra", url: "https://sites.dartmouth.edu/studentorganizations/organizations/" }
+  - { source: "hopkins-center", kind: "page", pick: "links", maxWords: 6, keep: "Ensemble|Orchestra|Choir|Glee|Jazz|Band|Dance|Players", url: "https://hop.dartmouth.edu/" }
+  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Performing arts", "Arts", "Music"], pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: complexions-contemporary-ballet-dance-workshop, canonical: "Complexions Contemporary Ballet Dance Workshop", aliases: ["Complexions Contemporary Ballet Dance Workshops"], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Complexions Contemporary Ballet Dance Workshop is listed in Hopkins Center for the Arts.", sources: [hopkins-center] } }
+  - { id: dartmouth-aires, canonical: "Dartmouth Aires", aliases: ["Dartmouth Aire", "Aires", "Aire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-dodecaphonics, canonical: "Dartmouth Dodecaphonics", aliases: ["Dartmouth Dodecaphonic", "Dodecaphonics", "Dodecaphonic"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-cords, canonical: "Dartmouth Cords", aliases: ["Dartmouth Cord", "Cords", "Cord"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-distractions, canonical: "Dartmouth Distractions", aliases: ["Dartmouth Distraction", "Distractions", "Distraction"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rockapellas, canonical: "Dartmouth Rockapellas", aliases: ["Dartmouth Rockapella", "Rockapellas", "Rockapella"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-brovertones, canonical: "Dartmouth Brovertones", aliases: ["Dartmouth Brovertone", "Brovertones", "Brovertone"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-subtleties, canonical: "Dartmouth Subtleties", aliases: ["Dartmouth Subtlety", "Dartmouth Subtletie", "Subtleties", "Subtlety", "Subtletie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-decibelles, canonical: "Dartmouth Decibelles", aliases: ["Dartmouth Decibelle", "Decibelles", "Decibelle"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sheba, canonical: "Sheba", aliases: ["Shebas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ujima, canonical: "Ujima", aliases: ["Ujimas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: casual-thursday, canonical: "Casual Thursday", aliases: ["Casual Thursdays"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dog-day-players, canonical: "Dog Day Players", aliases: ["Dog Day Player"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-symphony-orchestra, canonical: "Dartmouth Symphony Orchestra", aliases: ["Dartmouth Symphony Orchestras", "Symphony Orchestra", "Symphony Orchestras"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: glee-club, canonical: "Glee Club", aliases: ["Glee Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barbary-coast-jazz-ensemble, canonical: "Barbary Coast Jazz Ensemble", aliases: ["Barbary Coast Jazz Ensembles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wind-ensemble, canonical: "Wind Ensemble", aliases: ["Wind Ensembles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gospel-choir, canonical: "Gospel Choir", aliases: ["Gospel Choirs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-idol, canonical: "Dartmouth Idol", aliases: ["Dartmouth Idols", "Idol", "Idols"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-marching-band, canonical: "Dartmouth Marching Band", aliases: ["Dartmouth Marching Bands", "Marching Band", "Marching Bands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: x-ado, canonical: "X.ado", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: street-soul, canonical: "Street Soul", aliases: ["Street Souls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-chamber-singers, canonical: "Dartmouth Chamber Singers", aliases: ["Dartmouth Chamber Singer", "Chamber Singers", "Chamber Singer"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: taiko-drumming, canonical: "Taiko Drumming", aliases: ["Taiko Drummings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-bhangra, canonical: "Dartmouth Bhangra", aliases: ["Dartmouth Bhangras", "Bhangra", "Bhangras"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ensembles, canonical: "Ensembles", aliases: ["Ensemble"], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: performance-dartmouth-symphony-orchestra-trees, canonical: "Performance Dartmouth Symphony Orchestra ### 'Trees", aliases: [], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

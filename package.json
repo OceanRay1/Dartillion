@@ -22,7 +22,11 @@
     "check": "npm run lint && npm test && npm run build",
     "content:letters": "tsx scripts/letters-from-dictionary.ts",
     "daily": "tsx scripts/daily.ts",
-    "content:scrape": "tsx scripts/scrape-dartmouth.ts"
+    "content:scrape": "tsx scripts/scrape-dartmouth.ts",
+    "content:populate": "tsx scripts/populate.ts",
+    "content:new": "tsx scripts/new-prompt.ts",
+    "content:add": "tsx scripts/add-answer.ts",
+    "content:misses": "tsx scripts/misses.ts"
   },
   "dependencies": {
     "yaml": "^2.6.0",

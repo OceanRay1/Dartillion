@@ -1,0 +1,121 @@
+id: HIST-0005
+text: "Name a Dartmouth invention, discovery or first"
+scope: "Things invented, coined, discovered or done first at Dartmouth or by its people."
+family: history
+shape: recall
+slots: [4]
+status: sourced
+lonePine: alumni-and-affiliates-files
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["the ", "first "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["BASIC", "time-sharing", "artificial intelligence", "the Dartmouth workshop", "DTSS", "first college outing club", "the first X-ray in America", "the Dartmouth College case", "the term “AI”", "Kemeny-Kurtz BASIC", "the D-Plan", "first Native American graduate", "the first Black college graduate", "first graduate school of business"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
+  - { source: "dartmouth-college-history", kind: "page", pick: "bold", url: "https://researchguides.dartmouth.edu/darthist/start" }
+  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["History"], pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: alumni-and-affiliates-files, canonical: "Alumni and Affiliates Files", aliases: ["Alumni and Affiliates File"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Alumni and Affiliates Files is listed in Dartmouth College history research resources.", sources: [dartmouth-college-history] } }
+  - { id: basic, canonical: "BASIC", aliases: ["BASICs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: time-sharing, canonical: "time-sharing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: artificial-intelligence, canonical: "artificial intelligence", aliases: ["artificial intelligences"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-dartmouth-workshop, canonical: "the Dartmouth workshop", aliases: ["the Dartmouth workshops", "Dartmouth workshops"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: dtss, canonical: "DTSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-college-outing-club, canonical: "first college outing club", aliases: ["first college outing clubs", "college outing club", "college outing clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-first-x-ray-in-america, canonical: "the first X-ray in America", aliases: ["the first X-ray in Americas", "first X-ray in Americas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-college-case, canonical: "the Dartmouth College case", aliases: ["the Dartmouth College cases", "Dartmouth College cases"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-term-ai, canonical: "the term “AI”", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kemeny-kurtz-basic, canonical: "Kemeny-Kurtz BASIC", aliases: ["Kemeny-Kurtz BASICs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-d-plan, canonical: "the D-Plan", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-native-american-graduate, canonical: "first Native American graduate", aliases: ["first Native American graduates", "Native American graduate", "Native American graduates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-first-black-college-graduate, canonical: "the first Black college graduate", aliases: ["the first Black college graduates", "first Black college graduates"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-graduate-school-of-business, canonical: "first graduate school of business", aliases: ["graduate school of business"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: african-american, canonical: "African-American", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: alumnus, canonical: "alumnus", aliases: ["alumnu"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: american-revolution, canonical: "American Revolution", aliases: ["American Revolutions"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: board-of-trustees, canonical: "Board of Trustees", aliases: ["Board of Trustee"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: booz-allen-hamilton, canonical: "Booz Allen Hamilton", aliases: ["Booz Allen Hamiltons"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bringing-founding-principles-into-the-present, canonical: "Bringing Founding Principles into the Present", aliases: ["Bringing Founding Principles into the Presents"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brothertown-indians, canonical: "Brothertown Indians", aliases: ["Brothertown Indian"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: carbon-emissions, canonical: "carbon emissions", aliases: ["carbon emission"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: christianization, canonical: "Christianization", aliases: ["Christianizations"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: civil-war, canonical: "Civil War", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: class-action-lawsuit, canonical: "class-action lawsuit", aliases: ["class-action lawsuits"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: colonial-colleges, canonical: "colonial colleges", aliases: ["colonial college"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: computer-science, canonical: "computer science", aliases: ["computer sciences"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: congregational, canonical: "Congregational", aliases: ["Congregationals"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: daniel-webster, canonical: "Daniel Webster", aliases: ["Daniel Websters"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-night-and-homecoming, canonical: "Dartmouth Night and Homecoming", aliases: ["Dartmouth Night and Homecomings"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Dartmouth Powwows"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-university, canonical: "Dartmouth University", aliases: ["Dartmouth Universities"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: durham-new-hampshire, canonical: "Durham, New Hampshire", aliases: ["Durham, New Hampshires"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eleazar-wheelock, canonical: "Eleazar Wheelock", aliases: ["Eleazar Wheelocks"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ernest-fox-nichols, canonical: "Ernest Fox Nichols", aliases: ["Ernest Fox Nichol"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ernest-martin-hopkins, canonical: "Ernest Martin Hopkins", aliases: ["Ernest Martin Hopkin"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: firsts-and-f, canonical: "Firsts and F", aliases: [], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: florida, canonical: "Florida", aliases: ["Floridas"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: general-catalog-1769-1940, canonical: "General Catalog 1769-1940", aliases: [], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: geoexchange, canonical: "geoexchange", aliases: ["geoexchanges"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: george-iii, canonical: "George III", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hallowed-traditions, canonical: "Hallowed Traditions", aliases: ["Hallowed Tradition"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: histories-of-the-college, canonical: "Histories of the College", aliases: ["Histories of the Colleges"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: illegal-impairment-of-a-contract, canonical: "illegal impairment of a contract", aliases: ["illegal impairment of a contracts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: information-on-buildings, canonical: "Information on Buildings", aliases: ["Information on Building"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: international-relations, canonical: "international relations", aliases: ["international relation"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: james-o-freedman, canonical: "James O. Freedman", aliases: ["James O. Freedmans"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: james-wright, canonical: "James Wright", aliases: ["James Wrights"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: jim-yong-kim, canonical: "Jim Yong Kim", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-george-kemeny, canonical: "John George Kemeny", aliases: ["John George Kemenies"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-ordronaux, canonical: "John Ordronaux", aliases: ["John Ordronauxs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-phillips, canonical: "John Phillips", aliases: ["John Phillip"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-sloan-dickey, canonical: "John Sloan Dickey", aliases: ["John Sloan Dickeys"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-wentworth, canonical: "John Wentworth", aliases: ["John Wentworths"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: jonathan-c-gibbs, canonical: "Jonathan C. Gibbs", aliases: ["Jonathan C. Gibb"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: king-george-iii, canonical: "King George III", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: long-island, canonical: "Long Island", aliases: ["Long Islands"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lorna-c-hill, canonical: "Lorna C. Hill", aliases: ["Lorna C. Hills"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mathematics, canonical: "mathematics", aliases: ["mathematic"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: methodist, canonical: "Methodist", aliases: ["Methodists"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mohegan, canonical: "Mohegan", aliases: ["Mohegans"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mohegan-tribe, canonical: "Mohegan Tribe", aliases: ["Mohegan Tribes"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: montauks, canonical: "Montauks", aliases: ["Montauk"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: moors-indian-charity-school, canonical: "Moor's Indian Charity School", aliases: ["Moor's Indian Charity Schools"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: moors-charity-school-crib-sheet, canonical: "Moors Charity School Crib Sheet", aliases: ["Moors Charity School Crib Sheets"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: native-americans, canonical: "Native Americans", aliases: ["Native American"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: neuroscience, canonical: "neuroscience", aliases: ["neurosciences"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-hampshire, canonical: "New Hampshire", aliases: ["New Hampshires"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-hampshire-state-police, canonical: "New Hampshire State Police", aliases: ["New Hampshire State Polices"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-york-times, canonical: "New York Times", aliases: ["New York Time"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: oremosts, canonical: "oremosts", aliases: ["oremost"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: peroration, canonical: "peroration", aliases: ["perorations"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: philip-j-hanlon, canonical: "Philip J. Hanlon", aliases: ["Philip J. Hanlons"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: phillips-exeter-academy, canonical: "Phillips Exeter Academy", aliases: ["Phillips Exeter Academies"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: presidential-debates, canonical: "Presidential Debates", aliases: ["Presidential Debate"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: province-of-new-hampshire, canonical: "Province of New Hampshire", aliases: ["Province of New Hampshires"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: public-policy, canonical: "public policy", aliases: ["public policies"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: racial-quota, canonical: "racial quota", aliases: ["racial quotas"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: royal-charter, canonical: "royal charter", aliases: ["royal charters"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: samson-occom, canonical: "Samson Occom", aliases: ["Samson Occoms"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: secondary-sources, canonical: "Secondary Sources", aliases: ["Secondary Source"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: secretary-of-state, canonical: "Secretary of State", aliases: ["Secretary of States"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: selective-admissions, canonical: "selective admissions", aliases: ["selective admission"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sexually-harassed, canonical: "sexually harassed", aliases: ["sexually harasseds"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sian-beilock, canonical: "Sian Beilock", aliases: ["Sian Beilocks"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: subjects, canonical: "Subjects", aliases: ["Subject"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: supreme-court, canonical: "Supreme Court", aliases: ["Supreme Courts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartmouth-college-history, wiki-dartmouth-college], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: u-s-surgeons-general, canonical: "U.S. Surgeons General", aliases: ["U.S. Surgeons Generals"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: university-of-new-hampshire, canonical: "University of New Hampshire", aliases: ["University of New Hampshires"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: v-12-navy-college-training-program, canonical: "V-12 Navy College Training Program", aliases: ["V-12 Navy College Training Programs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vertical-files, canonical: "Vertical Files", aliases: ["Vertical File"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: what-a-college-should-look-like, canonical: "What a College Should Look Like", aliases: ["What a College Should Look Likes"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wicket, canonical: "wicket", aliases: ["wickets"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: william-jewett-tucker, canonical: "William Jewett Tucker", aliases: ["William Jewett Tuckers"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: william-legge-2nd-earl-of-dartmouth, canonical: "William Legge, 2nd Earl of Dartmouth", aliases: ["William Legge, 2nd Earl of Dartmouths"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windham-connecticut, canonical: "Windham, Connecticut", aliases: ["Windham, Connecticuts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: world-war-ii, canonical: "World War II", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: yale, canonical: "Yale", aliases: ["Yales"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

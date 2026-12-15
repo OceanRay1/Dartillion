@@ -7,7 +7,7 @@ export const ROOT = resolve(import.meta.dirname, '..');
 export const CONTENT_DIR = resolve(ROOT, 'content');
 export const GENERATED_DIR = resolve(ROOT, 'generated');
 
-export function loadAndLint(options: { production?: boolean; minStatus?: 'verified' | 'sourced' } = {}) {
+export function loadAndLint(options: { production?: boolean; minStatus?: 'verified' | 'sourced' | 'draft' } = {}) {
   const { content, issues: loadIssues } = loadContent(CONTENT_DIR);
   const issues: Issue[] = [...loadIssues, ...lintContent(content, options)];
   return { content, issues };

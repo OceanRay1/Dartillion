@@ -1,0 +1,99 @@
+id: LIFE-0010
+text: "Name a campus newspaper, magazine, radio station or other student media"
+scope: "Publications, broadcasters and media groups by or for Dartmouth students, past or present."
+family: life
+shape: recall
+slots: [1]
+status: draft
+lonePine: tom-ryan
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["The ", "Dartmouth "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["The Dartmouth", "The Dartmouth Review", "Jack-O-Lantern", "WDCR", "Aegis", "The Dartmouth Free Press", "Spare Rib", "The Dartmouth Undergraduate Journal of Science", "The Stonefence Review", "Dartmouth Film Society", "WebDCR", "The Dartmouth Independent", "The Dartmouth Radical", "The Dartmouth Politico", "Dartbeat", "The Mirror", "The Dartmouth Law Journal", "The Dartmouth Business Journal", "WDCR 1340", "99Rock", "Dartmouth Alumni Magazine", "Vox of Dartmouth", "Dartmouth News", "The D", "The Tab"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "student-organizations", kind: "page", pick: "links", maxWords: 8, keep: "Review|Journal|Press|Magazine|Times|Lantern|Radio|WDCR|Aegis|Rib|Mirror|Film", url: "https://sites.dartmouth.edu/studentorganizations/organizations/" }
+  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Student media", "Media", "Publications"], pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: tom-ryan, canonical: "Tom Ryan", aliases: ["Tom Ryans"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Tom Ryan is listed in Dartmouth College.", sources: [wiki-dartmouth-college] } }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-review, canonical: "The Dartmouth Review", aliases: ["The Dartmouth Reviews", "Dartmouth Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jack-o-lantern, canonical: "Jack-O-Lantern", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wdcr, canonical: "WDCR", aliases: ["WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aegis, canonical: "Aegis", aliases: ["Aegi"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-free-press, canonical: "The Dartmouth Free Press", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spare-rib, canonical: "Spare Rib", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-undergraduate-journal-of-science, canonical: "The Dartmouth Undergraduate Journal of Science", aliases: ["The Dartmouth Undergraduate Journal of Sciences", "Dartmouth Undergraduate Journal of Sciences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-stonefence-review, canonical: "The Stonefence Review", aliases: ["The Stonefence Reviews", "Stonefence Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-film-society, canonical: "Dartmouth Film Society", aliases: ["Dartmouth Film Societies", "Film Society", "Film Societies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: webdcr, canonical: "WebDCR", aliases: ["WebDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-independent, canonical: "The Dartmouth Independent", aliases: ["The Dartmouth Independents", "Dartmouth Independents"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-radical, canonical: "The Dartmouth Radical", aliases: ["The Dartmouth Radicals", "Dartmouth Radicals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-politico, canonical: "The Dartmouth Politico", aliases: ["The Dartmouth Politicos", "Dartmouth Politicos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartbeat, canonical: "Dartbeat", aliases: ["Dartbeats"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-mirror, canonical: "The Mirror", aliases: ["The Mirrors", "Mirrors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-law-journal, canonical: "The Dartmouth Law Journal", aliases: ["The Dartmouth Law Journals", "Dartmouth Law Journals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-business-journal, canonical: "The Dartmouth Business Journal", aliases: ["The Dartmouth Business Journals", "Dartmouth Business Journals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wdcr-1340, canonical: "WDCR 1340", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 99rock, canonical: "99Rock", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-alumni-magazine, canonical: "Dartmouth Alumni Magazine", aliases: ["Dartmouth Alumni Magazines", "Alumni Magazine", "Alumni Magazines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vox-of-dartmouth, canonical: "Vox of Dartmouth", aliases: ["Vox of Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-news, canonical: "Dartmouth News", aliases: ["Dartmouth New", "News", "New"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-d, canonical: "The D", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-tab, canonical: "The Tab", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: academy-award, canonical: "Academy Award", aliases: ["Academy Awards"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: aisha-tyler, canonical: "Aisha Tyler", aliases: ["Aisha Tylers"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: andrew-shue, canonical: "Andrew Shue", aliases: ["Andrew Shues"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brett-haber, canonical: "Brett Haber", aliases: ["Brett Habers"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: budd-schulberg, canonical: "Budd Schulberg", aliases: ["Budd Schulbergs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chris-meledandri, canonical: "Chris Meledandri", aliases: ["Chris Meledandris"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connie-britton, canonical: "Connie Britton", aliases: ["Connie Brittons"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: david-benioff, canonical: "David Benioff", aliases: ["David Benioffs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: david-harbour, canonical: "David Harbour", aliases: ["David Harbours"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: despicable-me, canonical: "Despicable Me", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dinesh-dsouza, canonical: "Dinesh D'Souza", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dr-seuss, canonical: "Dr. Seuss", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fred-rogers, canonical: "Fred Rogers", aliases: ["Fred Roger"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: friday-night-lights, canonical: "Friday Night Lights", aliases: ["Friday Night Light"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: friends, canonical: "Friends", aliases: ["Friend"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: game-of-thrones, canonical: "Game of Thrones", aliases: ["Game of Throne"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greys-anatomy, canonical: "Grey's Anatomy", aliases: ["Grey's Anatomies"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: heidi-julavits, canonical: "Heidi Julavits", aliases: ["Heidi Julavit"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: horton-hears-a-who, canonical: "Horton Hears a Who!", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ice-age, canonical: "Ice Age", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: jake-tapper, canonical: "Jake Tapper", aliases: ["Jake Tappers"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: james-panero, canonical: "James Panero", aliases: ["James Paneros"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: justin-harvey-smith, canonical: "Justin Harvey Smith", aliases: ["Justin Harvey Smiths"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: karma, canonical: "Karma", aliases: ["Karmas"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: laura-ingraham, canonical: "Laura Ingraham", aliases: ["Laura Ingrahams"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: louise-erdrich, canonical: "Louise Erdrich", aliases: ["Louise Erdrichs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: melrose-place, canonical: "Melrose Place", aliases: ["Melrose Places"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: michael-moriarty, canonical: "Michael Moriarty", aliases: ["Michael Moriarties"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: michael-phillips, canonical: "Michael Phillips", aliases: ["Michael Phillip"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: michelle-khare, canonical: "Michelle Khare", aliases: ["Michelle Khares"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mindy-kaling, canonical: "Mindy Kaling", aliases: ["Mindy Kalings"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mister-rogers-neighborhood, canonical: "Mister Rogers' Neighborhood", aliases: ["Mister Rogers' Neighborhoods"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mort-kondracke, canonical: "Mort Kondracke", aliases: ["Mort Kondrackes"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norman-maclean, canonical: "Norman Maclean", aliases: ["Norman Macleans"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: on-the-waterfront, canonical: "On the Waterfront", aliases: ["On the Waterfronts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: paramount-streaming, canonical: "Paramount Streaming", aliases: ["Paramount Streamings"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: phil-klay, canonical: "Phil Klay", aliases: ["Phil Klays"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: phil-lord-and-chris-miller, canonical: "Phil Lord and Chris Miller", aliases: ["Phil Lord and Chris Millers"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pluto-tv, canonical: "Pluto TV", aliases: [], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: prison-break, canonical: "Prison Break", aliases: ["Prison Breaks"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: private-practice, canonical: "Private Practice", aliases: ["Private Practices"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pulitzer-prize, canonical: "Pulitzer Prize", aliases: ["Pulitzer Prizes"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rachel-dratch, canonical: "Rachel Dratch", aliases: ["Rachel Dratchs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: richard-eberhart, canonical: "Richard Eberhart", aliases: ["Richard Eberharts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: robert-christgau, canonical: "Robert Christgau", aliases: ["Robert Christgaus"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: robert-frost, canonical: "Robert Frost", aliases: ["Robert Frosts"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sarah-wayne-callies, canonical: "Sarah Wayne Callies", aliases: ["Sarah Wayne Cally", "Sarah Wayne Callie"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: saturday-night-live, canonical: "Saturday Night Live", aliases: ["Saturday Night Lives"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: scandal, canonical: "Scandal", aliases: ["Scandals"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: shonda-rhimes, canonical: "Shonda Rhimes", aliases: ["Shonda Rhime"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: spin-city, canonical: "Spin City", aliases: ["Spin Cities"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stranger-things, canonical: "Stranger Things", aliases: ["Stranger Thing"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-mindy-project, canonical: "The Mindy Project", aliases: ["The Mindy Projects", "Mindy Projects"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-office, canonical: "The Office", aliases: ["The Offices", "Offices"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-sting, canonical: "The Sting", aliases: ["The Stings", "Stings"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

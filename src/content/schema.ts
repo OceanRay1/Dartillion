@@ -58,6 +58,54 @@ export const AnswerSchema = z
   })
   .strict();
 
+/** Where `npm run content:populate` looks for answers. All keyless and public. */
+export const HarvestSchema = z
+  .object({
+    /** Citation: an id in sources.yaml. */
+    source: slug,
+    kind: z.enum(['wikipedia', 'category', 'sparql', 'page', 'dictionary']),
+    /** wikipedia: article title. */
+    page: z.string().optional(),
+    /** wikipedia: headings to read (substring match, subsections included). Omit for the whole article. */
+    sections: z.array(z.string()).optional(),
+    /** page: any public URL. */
+    url: z.string().url().optional(),
+    /** Only read between these two phrases. */
+    between: z.tuple([z.string(), z.string()]).optional(),
+    /** What counts as a name on the page. */
+    pick: z.enum(['links', 'bullets', 'headings', 'bold', 'lines', 'cells']).default('bullets'),
+    /** Regex with a named group (?<name>...) instead of `pick`. */
+    pattern: z.string().optional(),
+    category: z.string().optional(),
+    depth: z.number().int().min(0).max(2).default(0),
+    /** sparql: must return ?label (or ?itemLabel). */
+    query: z.string().optional(),
+    contains: z.string().optional(),
+    startsWith: z.string().optional(),
+    endsWith: z.string().optional(),
+    /** Keep only names matching this regex / drop names matching this regex (case-insensitive). */
+    keep: z.string().optional(),
+    drop: z.string().optional(),
+    exclude: z.array(z.string()).default([]),
+    maxWords: z.number().int().min(1).default(6),
+    /** Keep only the part before one of these (e.g. "Name – description"). */
+    splitOn: z.array(z.string()).default([' – ', ' — ', ' - ', ': ']),
+  })
+  .strict();
+
+export const AliasRulesSchema = z
+  .object({
+    /** Also accept the name without these endings: [" Hall", " House"]. */
+    stripSuffixes: z.array(z.string()).default([]),
+    /** Also accept the name without these beginnings: ["Dartmouth ", "Mount "]. */
+    stripPrefixes: z.array(z.string()).default([]),
+    /** People: middle names dropped, Tim/Timothy-style nicknames. */
+    person: z.boolean().default(false),
+    /** Also accept initials of 3+ word names ("Dartmouth Outing Club" → DOC). */
+    acronyms: z.boolean().default(false),
+  })
+  .strict();
+
 export const PromptSchema = z
   .object({
     id: z.string().regex(/^[A-Z]+-\d{4}$/, 'like LIFE-0001'),
@@ -80,9 +128,17 @@ export const PromptSchema = z
     /** Real typos that must match a specific answer. */
     typoTests: z.record(z.string(), slug).default({}),
     notes: z.string().optional(),
+    /** Sources for `npm run content:populate`. */
+    harvest: z.array(HarvestSchema).default([]),
+    /** Starter answers, most common first; their order sets their rarity. */
+    seed: z.array(z.string().min(1)).default([]),
+    aliasRules: AliasRulesSchema.default({ stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }),
     answers: z.array(AnswerSchema).min(1),
   })
   .strict();
+
+export type Harvest = z.infer<typeof HarvestSchema>;
+export type AliasRules = z.infer<typeof AliasRulesSchema>;
 
 export const ScheduleSchema = z
   .object({

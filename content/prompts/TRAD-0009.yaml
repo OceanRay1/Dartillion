@@ -1,0 +1,54 @@
+id: TRAD-0009
+text: "Name something that happens on First-Year Trips"
+scope: "Moments, traditions and rituals of DOC First-Year Trips, from the bus ride to the Lodj."
+family: trad
+shape: recall
+slots: [2]
+status: sourced
+lonePine: croo
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["the Croo show", "sunrike", "the Lodj", "dancing the Salty Dog Rag", "H-Croo welcome", "flair", "the bus ride", "the Ravine Lodge", "telling the Doc Benton story", "the trippee drop-off", "meeting your TL", "the Skiway", "the Sklodj", "swimming", "cooking over a stove", "trip songs", "the Alma Mater", "the Moosilauke hike", "getting your flair", "square dancing"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-halsey-trips", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean" }
+  - { source: "adm-johnson-trips", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/node/38471" }
+  - { source: "adm-halsey-hcroo", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/node/51846" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: croo, canonical: "Croo", aliases: ["Croos"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources.", fact: { text: "Croo is listed in Trippees, Lodj, Croo: what does it mean?.", sources: [adm-halsey-trips] } }
+  - { id: the-croo-show, canonical: "the Croo show", aliases: ["the Croo shows", "Croo shows"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunrike, canonical: "sunrike", aliases: ["sunrikes"], sources: [adm-halsey-trips, adm-halsey-hcroo, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: the-lodj, canonical: "the Lodj", aliases: ["the Lodjs", "Lodjs"], sources: [adm-halsey-trips, adm-halsey-hcroo, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: dancing-the-salty-dog-rag, canonical: "dancing the Salty Dog Rag", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: h-croo-welcome, canonical: "H-Croo welcome", aliases: ["H-Croo welcomes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: flair, canonical: "flair", aliases: ["flairs"], sources: [adm-halsey-trips, adm-halsey-hcroo, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: the-bus-ride, canonical: "the bus ride", aliases: ["the bus rides", "bus rides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-ravine-lodge, canonical: "the Ravine Lodge", aliases: ["the Ravine Lodges", "Ravine Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: telling-the-doc-benton-story, canonical: "telling the Doc Benton story", aliases: ["telling the Doc Benton stories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-trippee-drop-off, canonical: "the trippee drop-off", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meeting-your-tl, canonical: "meeting your TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-skiway, canonical: "the Skiway", aliases: ["the Skiways", "Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-sklodj, canonical: "the Sklodj", aliases: ["the Sklodjs", "Sklodjs"], sources: [adm-halsey-trips, adm-halsey-hcroo, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: swimming, canonical: "swimming", aliases: ["swimmings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cooking-over-a-stove, canonical: "cooking over a stove", aliases: ["cooking over a stoves"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: trip-songs, canonical: "trip songs", aliases: ["trip song"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-alma-mater, canonical: "the Alma Mater", aliases: ["the Alma Maters", "Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-moosilauke-hike, canonical: "the Moosilauke hike", aliases: ["the Moosilauke hikes", "Moosilauke hikes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: getting-your-flair, canonical: "getting your flair", aliases: ["getting your flairs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: square-dancing, canonical: "square dancing", aliases: ["square dancings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: croolings, canonical: "Croolings", aliases: ["Crooling"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["Dartmouth Outing Clubs"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: doc, canonical: "DOC", aliases: [], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: gilmans-island, canonical: "Gilman's Island", aliases: ["Gilman's Islands"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: ledyard-docks, canonical: "Ledyard Docks", aliases: ["Ledyard Dock"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["Moosilauke Ravine Lodges"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: note, canonical: "NOTE", aliases: ["NOTEs"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: quick-terminology-recap, canonical: "Quick terminology recap", aliases: ["Quick terminology recaps"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: second-college-grant, canonical: "Second College Grant", aliases: ["Second College Grants"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: tls, canonical: "TLs", aliases: [], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: trippees, canonical: "Trippees", aliases: ["Trippee"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: trips, canonical: "Trips", aliases: ["Trip"], sources: [adm-halsey-trips, adm-halsey-hcroo], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }

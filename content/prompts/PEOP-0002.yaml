@@ -1,0 +1,60 @@
+id: PEOP-0002
+text: "Name a cultural celebration or heritage event on campus"
+scope: "Holidays, heritage months and cultural festivals that Dartmouth students mark with events."
+family: people
+shape: recall
+slots: [5]
+status: sourced
+lonePine: central-student-affairs
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Dartmouth Powwow", "Diwali", "Lunar New Year", "Holi", "Black History Month", "Hispanic Heritage Month", "Native American Heritage Month", "Pride", "Eid", "Hanukkah", "Passover seder", "Ramadan iftar", "Kwanzaa", "Día de los Muertos", "Indigenous Peoples’ Day", "Juneteenth", "Asian American Heritage Month", "Mid-Autumn Festival", "Christmas", "Easter", "Rosh Hashanah", "Yom Kippur", "Nowruz", "Carnaval", "MLK Celebration", "Women’s History Month", "Coming Out Week", "Navratri", "Garba", "Purim", "Sukkot", "Chuseok", "Tet"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "student-life", kind: "page", pick: "links", maxWords: 6, url: "https://student-affairs.dartmouth.edu/departments-programs/units-student-affairs/student-life" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: central-student-affairs, canonical: "Central Student Affairs", aliases: ["Central Student Affair"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Central Student Affairs is listed in Dartmouth undergraduate student life.", sources: [student-life] } }
+  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Dartmouth Powwows"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: diwali, canonical: "Diwali", aliases: ["Diwalis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lunar-new-year, canonical: "Lunar New Year", aliases: ["Lunar New Years"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: holi, canonical: "Holi", aliases: ["Holis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: black-history-month, canonical: "Black History Month", aliases: ["Black History Months"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hispanic-heritage-month, canonical: "Hispanic Heritage Month", aliases: ["Hispanic Heritage Months"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: native-american-heritage-month, canonical: "Native American Heritage Month", aliases: ["Native American Heritage Months"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pride, canonical: "Pride", aliases: ["Prides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eid, canonical: "Eid", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanukkah, canonical: "Hanukkah", aliases: ["Hanukkahs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: passover-seder, canonical: "Passover seder", aliases: ["Passover seders"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ramadan-iftar, canonical: "Ramadan iftar", aliases: ["Ramadan iftars"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kwanzaa, canonical: "Kwanzaa", aliases: ["Kwanzaas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dia-de-los-muertos, canonical: "Día de los Muertos", aliases: ["Día de los Muerto"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: indigenous-peoples-day, canonical: "Indigenous Peoples’ Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: juneteenth, canonical: "Juneteenth", aliases: ["Juneteenths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: asian-american-heritage-month, canonical: "Asian American Heritage Month", aliases: ["Asian American Heritage Months"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mid-autumn-festival, canonical: "Mid-Autumn Festival", aliases: ["Mid-Autumn Festivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: christmas, canonical: "Christmas", aliases: ["Christma"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: easter, canonical: "Easter", aliases: ["Easters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rosh-hashanah, canonical: "Rosh Hashanah", aliases: ["Rosh Hashanahs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yom-kippur, canonical: "Yom Kippur", aliases: ["Yom Kippurs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nowruz, canonical: "Nowruz", aliases: ["Nowruzs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: carnaval, canonical: "Carnaval", aliases: ["Carnavals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mlk-celebration, canonical: "MLK Celebration", aliases: ["MLK Celebrations"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: womens-history-month, canonical: "Women’s History Month", aliases: ["Women’s History Months"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: coming-out-week, canonical: "Coming Out Week", aliases: ["Coming Out Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: navratri, canonical: "Navratri", aliases: ["Navratris"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: garba, canonical: "Garba", aliases: ["Garbas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: purim, canonical: "Purim", aliases: ["Purims"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sukkot, canonical: "Sukkot", aliases: ["Sukkots"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chuseok, canonical: "Chuseok", aliases: ["Chuseoks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tet, canonical: "Tet", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis-center, canonical: "Collis Center", aliases: ["Collis Centre", "Collis Centers"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-center-for-social-impact, canonical: "Dartmouth Center for Social Impact", aliases: ["Dartmouth Centre for Social Impact", "Dartmouth Center for Social Impacts"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-forensic-union, canonical: "Dartmouth Forensic Union", aliases: ["Dartmouth Forensic Unions"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-student-orientation, canonical: "New Student Orientation", aliases: ["New Student Orientations"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: office-of-community-standards-accountability, canonical: "Office of Community Standards & Accountability", aliases: ["Office of Community Standards & Accountabilities"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: office-of-student-life, canonical: "Office of Student Life", aliases: ["Office of Student Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: residential-life, canonical: "Residential Life", aliases: ["Residential Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: student-life, canonical: "Student Life", aliases: ["Student Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: units, canonical: "Units", aliases: ["Unit"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

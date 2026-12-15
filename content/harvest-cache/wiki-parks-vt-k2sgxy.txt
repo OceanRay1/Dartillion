@@ -1,0 +1,338 @@
+{{Short description|None}}
+{{Use mdy dates|date=August 2023}}
+This is a list of [[state park]]s in the [[U.S. state]] of [[Vermont]]. Vermont state parks are managed by the Vermont Department of Forests, Parks and Recreation.
+
+==List of state parks in Vermont==
+
+{| class="wikitable sortable"
+|+ 
+! style="width: 14em;" rowspan=2 | Name
+! style="width: 6em;" rowspan=2 | Town
+! style="width: 6em;" rowspan=2 | County
+! colspan=2 | Approximate area
+! scope="col" style="width: 3em;" rowspan=2 | Year established
+|-
+! style="width: 2em;" | acres
+! style="width: 2em;" | ha
+|-
+| [[Alburgh Dunes State Park]] || [[Alburgh (town), Vermont|Alburgh]]|| [[Grand Isle County, Vermont|Grand Isle]] 
+| {{convert|625|acre|ha|disp=table}}
+| style="text-align: center;" | 1996
+|- 
+| [[Allis State Park]] || [[Brookfield, Vermont|Brookfield]] || [[Orange County, Vermont|Orange]]
+| {{convert|625|acre|ha|disp=table}}
+| style="text-align: center;" | 1928
+|- 
+| [[Big Deer State Park]] || [[Groton, Vermont|Groton]] || [[Caledonia County, Vermont|Caledonia]]
+| colspan=2 |
+|
+|- 
+| [[Bomoseen State Park]] || [[Castleton, Vermont|Castleton]] || [[Rutland County, Vermont|Rutland]]
+| {{convert|3526|acre|ha|disp=table}}
+| style="text-align: center;" | 1960
+|- 
+| [[Boulder Beach State Park]] || [[Groton, Vermont|Groton]] || Caledonia
+| colspan=2 |
+|
+|- 
+| [[Branbury State Park]] || [[Salisbury, Vermont|Salisbury]] & [[Leicester, Vermont|Leicester]] || [[Addison County, Vermont|Addison]]
+| {{convert|64|acre|ha|disp=table}}
+| style="text-align: center;" | 1945
+|- 
+| [[Brighton State Park]] || [[Brighton, Vermont|Brighton]] || [[Essex County, Vermont|Essex]]
+| {{convert|152.4|acre|ha|disp=table}}
+| 
+|- 
+| [[Burton Island State Park]] ||[[St. Albans (town), Vermont|St. Albans]] || [[Franklin County, Vermont|Franklin]]
+| {{convert|253|acre|ha|disp=table}}
+| style="text-align: center;" | 1964
+|- 
+| [[Button Bay State Park]] || [[Ferrisburgh, Vermont|Ferrisburgh]] || [[Addison County, Vermont|Addison]]
+| {{convert|236|acre|ha|disp=table}}
+| style="text-align: center;" | 1964
+|- 
+| [[Camel's Hump State Park]] || [[Bolton, Vermont|Bolton]], [[Duxbury, Vermont|Duxbury]], [[Huntington, Vermont|Huntington]] || [[Chittenden County, Vermont|Chittenden]], [[Washington County, Vermont|Washington]]
+| {{convert|21258|acre|ha|disp=table}}
+| style="text-align: center;" | 1969
+|- 
+| [[Camp Plymouth State Park]] || [[Ludlow (town), Vermont|Ludlow]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|295|acre|ha|disp=table}}
+| style="text-align: center;" | 1989
+|- 
+| [[Coolidge State Park]] || [[Plymouth, Vermont|Plymouth]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|1300|acre|ha|disp=table}}
+|
+|- 
+| [[Crystal Lake State Park]] || [[Barton, Vermont|Barton]] || [[Orleans County, Vermont|Orleans]]
+| {{convert|16.41|acre|ha|disp=table}}
+| style="text-align: center;" | 1942
+|- 
+| [[D.A.R. State Park]] || [[Addison, Vermont|Addison]] || [[Addison County, Vermont|Addison]]
+| {{convert|95|acre|ha|disp=table}}
+|
+|- 
+| [[Delaware and Hudson Rail Trail|D&H Rail Trail]] || [[Castleton, Vermont|Castleton]], [[Pawlet, Vermont|Pawlet]], [[Poultney, Vermont|Poultney]], [[Rupert, Vermont|Rupert]] || [[Bennington County, Vermont|Bennington]], Rutland
+| colspan=2 |
+|
+|- 
+| [[Elmore State Park]] || [[Elmore, Vermont|Elmore]] || [[Lamoille County, Vermont|Lamoille]]
+| {{convert|939.63|acre|ha|disp=table}}
+| style="text-align: center;" | 1934
+|- 
+| [[Emerald Lake State Park]] || [[Dorset, Vermont|Dorset]] || Bennington
+| {{convert|908|acre|ha|disp=table}}
+| style="text-align: center;" | 1960
+|- 
+| [[Fort Dummer State Park]] ||[[Brattleboro, Vermont|Brattleboro]] || [[Windham County, Vermont|Windham]]
+| {{convert|260|acre|ha|disp=table}}
+|
+|- 
+| [[Gifford Woods State Park]] || [[Killington, Vermont|Killington]]|| Rutland
+| {{convert|113|acre|ha|disp=table}}
+| style="text-align: center;" | 1931
+|- 
+| [[Grand Isle State Park (Vermont)|Grand Isle State Park]] || [[Grand Isle, Vermont|Grand Isle]] || Grand Isle
+| {{convert|226|acre|ha|disp=table}}
+| style="text-align: center;" | 1959
+|- 
+| [[Green River Reservoir State Park (Vermont)|Green River Reservoir State Park]] || [[Hyde Park (town), Vermont|Hyde Park]] || Lamoille
+| {{convert|5174|acre|ha|disp=table}}
+|
+|- 
+| [[Half Moon Pond State Park]] || [[Hubbardton, Vermont|Hubbardton]] || Rutland
+| colspan=2 |
+|
+|- 
+| [[Hazen's Notch State Park]] || [[Westfield, Vermont|Westfield]] || Orleans
+| {{convert|307|acre|ha|disp=table}}
+|
+|- 
+| [[Jamaica State Park]] || [[Jamaica, Vermont|Jamaica]] || Windham
+| {{convert|772|acre|ha|disp=table}}
+| style="text-align: center;" | 1969
+|- 
+| [[Kill Kare State Park]] || [[St. Albans (town), Vermont|St. Albans]] || Franklin
+| {{convert|17|acre|ha|disp=table}}
+| style="text-align: center;" | 1967
+|- 
+| [[Kettle Pond State Park]] || [[Marshfield, Vermont|Marshfield]] || Washington
+| colspan=2 |
+|
+|- 
+| [[Kingsland Bay State Park]] || [[Ferrisburgh, Vermont|Ferrisburgh]] || [[Addison County, Vermont|Addison]]
+| {{convert|264|acre|ha|disp=table}}
+|
+|- 
+| [[Knight Island State Park]] || [[North Hero, Vermont|North Hero]] || Grand Isle
+| {{convert|115|acre|ha|disp=table}}
+| style="text-align: center;" | 1990
+|- 
+| [[Knight Point State Park]] || [[North Hero, Vermont|North Hero]] || Grand Isle
+| {{convert|54|acre|ha|disp=table}}
+| style="text-align: center;" | 1978
+|- 
+| [[Lake Carmi State Park]] || [[Franklin, Vermont|Franklin]] || Franklin
+| {{convert|482|acre|ha|disp=table}}
+| style="text-align: center;" | 1959
+|- 
+| [[Lake St. Catherine State Park]] ||[[Poultney (town), Vermont|Poultney]] || Rutland
+| {{convert|117|acre|ha|disp=table}}
+| style="text-align: center;" | 1953
+|- 
+| [[Lake Shaftsbury State Park]] || [[Shaftsbury, Vermont|Shaftsbury]] || Bennington
+| {{convert|84|acre|ha|disp=table}}
+| style="text-align: center;" | 1974
+|- 
+| [[Little River State Park]] || [[Waterbury, Vermont|Waterbury]]|| Washington
+| colspan=2 |
+|
+|- 
+| [[Lowell Lake State Park]] || [[Londonderry, Vermont|Londonderry]] || Windham
+| {{convert|356|acre|ha|disp=table}}
+| style="text-align: center;" | 1981
+|- 
+| [[Maidstone State Park]] || [[Maidstone, Vermont|Maidstone]] || Essex
+| {{convert|475|acre|ha|disp=table}}
+| style="text-align: center;" | 1938
+|- 
+| [[Molly Stark State Park]] || [[Wilmington, Vermont|Wilmington]] || Bennington
+| {{convert|168|acre|ha|disp=table}}
+| style="text-align: center;" | 1960
+|- 
+| [[Molly's Falls Pond State Park]] || [[Cabot, Vermont|Cabot]] || Washington
+| {{convert|1029|acre|ha|disp=table}}
+| style="text-align: center;" | 2015
+|- 
+| [[Mount Ascutney State Park]] || [[Windsor, Vermont|Windsor]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|3131|acre|ha|disp=table}}
+|
+|- 
+| [[Mount Philo State Park]] || [[Charlotte, Vermont|Charlotte]] || [[Chittenden County, Vermont|Chittenden]]
+| {{convert|232|acre|ha|disp=table}}
+| style="text-align: center;" | 1924
+|- 
+| [[Muckross State Park]] || [[Springfield, Vermont|Springfield]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|204|acre|ha|disp=table}}
+| style="text-align: center;" | 2016
+|- 
+| [[New Discovery State Park]] || [[Marshfield, Vermont|Marshfield]] || Washington
+| {{convert|6921|acre|ha|disp=table}}
+| style="text-align: center;" | 1933
+|- 
+| [[Niquette Bay State Park]] || [[Colchester, Vermont|Colchester]] || [[Chittenden County, Vermont|Chittenden]]
+| {{convert|553|acre|ha|disp=table}}
+|
+|- 
+| [[North Hero State Park]] || [[North Hero, Vermont|North Hero]] || Grand Isle
+| {{convert|399|acre|ha|disp=table}}
+| style="text-align: center;" | 1963
+|- 
+| [[Quechee State Park]] || [[Hartford, Vermont|Hartford]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|688|acre|ha|disp=table}}
+| style="text-align: center;" | 1965
+|- 
+| [[Ricker Pond State Park]] || [[Groton, Vermont|Groton]] || Caledonia
+| {{convert|50|acre|ha|disp=table}}
+| style="text-align: center;" | 1938
+|- 
+| [[Sand Bar State Park]] || [[Milton, Vermont|Milton]] || [[Chittenden County, Vermont|Chittenden]]
+| {{convert|15|acre|ha|disp=table}}
+| style="text-align: center;" | 1933
+|- 
+| [[Sentinel Rock State Park]] || [[Westmore, Vermont|Westmore]] || Orleans
+| {{convert|356|acre|ha|disp=table}}
+| style="text-align: center;" | 2015
+|- 
+| [[Seyon Lodge State Park]] || [[Groton, Vermont|Groton]] || Caledonia
+| colspan=2 |
+|
+|- 
+| [[Silver Lake State Park (Vermont)|Silver Lake State Park]] || [[Barnard, Vermont|Barnard]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|34|acre|ha|disp=table}}
+| style="text-align: center;" | 1955
+|- 
+| [[Smugglers' Notch State Park]] || [[Stowe, Vermont|Stowe]] || Lamoille
+| colspan=2 |
+| style="text-align: center;" | 1936
+|- 
+| [[Stillwater State Park]] || [[Groton, Vermont|Groton]] || Caledonia
+| {{convert|57|acre|ha|disp=table}}
+| style="text-align: center;" | 1938
+|- 
+| [[Sweet Pond State Park]] || [[Guilford, Vermont|Guilford]] || Windham
+| {{convert|100|acre|ha|disp=table}}
+|
+|- 
+| [[Taconic Mountains Ramble State Park]] || [[Hubbardton, Vermont|Hubbardton]]  || Rutland
+| {{convert|204|acre|ha|disp=table}}
+| style="text-align: center;" | 2016
+|-
+| [[Thetford Hill State Park]] || [[Thetford, Vermont|Thetford]] || Orange
+| {{convert|362|acre|ha|disp=table}}
+|
+|- 
+| [[Townshend State Park]] || [[Townshend, Vermont|Townshend]] || Windham
+| {{convert|41|acre|ha|disp=table}}
+|
+|- 
+| [[Underhill State Park]] || [[Underhill, Vermont|Underhill]] || [[Chittenden County, Vermont|Chittenden]]
+| {{convert|250|acre|ha|disp=table}}
+|
+|- 
+| [[Waterbury Center State Park]] || [[Waterbury, Vermont|Waterbury]] || Washington
+| {{convert|90|acre|ha|disp=table}}
+|
+|- 
+| [[Wilgus State Park]] || [[Weathersfield, Vermont|Weathersfield]] || [[Windsor County, Vermont|Windsor]]
+| {{convert|89|acre|ha|disp=table}}
+|
+|- 
+| [[Woodford State Park]] || [[Woodford, Vermont|Woodford]] || Bennington
+| {{convert|401|acre|ha|disp=table}}
+|
+|- 
+| [[Woods Island State Park]] || [[St. Albans (town), Vermont|St. Albans]] || Franklin
+| {{convert|125|acre|ha|disp=table}}
+| style="text-align: center;" | 1985
+|-
+|}
+
+==Map of state parks in Vermont==
+
+{{Location map+|Vermont|width=500|float=none|caption=Vermont State Parks |places=
+{{Location map~|Vermont|label=Alburg_Dunes_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.87583333|lon_deg = -73.2925|link=Alburg_Dunes_State_Park}}
+{{Location map~|Vermont|label=Allis_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.04833333|lon_deg = -72.635|link=Allis_State_Park}}
+{{Location map~|Vermont|label=Big_Deer_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.2872|lon_deg = -72.2678|link=Big_Deer_State_Park}}
+{{Location map~|Vermont|label=Bomoseen_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.658|lon_deg = -73.229|link=Bomoseen_State_Park}}
+{{Location map~|Vermont|label=Boulder_Beach_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.2776|lon_deg = -72.2623|link=Boulder_Beach_State_Park}}
+{{Location map~|Vermont|label=Branbury_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.906|lon_deg = -73.0667|link=Branbury_State_Park}}
+{{Location map~|Vermont|label=Brighton_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.798|lon_deg = -71.855|link=Brighton_State_Park}}
+{{Location map~|Vermont|label=Burton_Island_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.77333333|lon_deg = -73.205|link=Burton_Island_State_Park}}
+{{Location map~|Vermont|label=Button_Bay_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.183|lon_deg = -73.3504|link=Button_Bay_State_Park}}
+{{Location map~|Vermont|label=Camel's Hump State Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.31954722|lon_deg = -72.88632778|link=Camel's_Hump State Park}}
+{{Location map~|Vermont|label=Camp_Plymouth_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.4762|lon_deg = -72.6953|link=Camp_Plymouth_State_Park}}
+{{Location map~|Vermont|label=Coolidge_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.553056|lon_deg =  -72.700278|link=Coolidge_State_Park}}
+{{Location map~|Vermont|label=Crystal_Lake_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.7461|lon_deg = -72.1712|link=Crystal_Lake_State_Park}}
+{{Location map~|Vermont|label=D.A.R._State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.0534|lon_deg = -73.4123|link=D.A.R._State_Park}}
+{{Location map~|Vermont|label=Delaware_and_Hudson_Rail_Trail|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.5509|lon_deg = -73.2289|link=Delaware_and_Hudson_Rail_Trail}}
+{{Location map~|Vermont|label=Elmore_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.5445|lon_deg = -72.5278|link=Elmore_State_Park}}
+{{Location map~|Vermont|label=Emerald_Lake_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.28027778|lon_deg = -73.00555556|link=Emerald_Lake_State_Park}}
+{{Location map~|Vermont|label=Fort_Dummer|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 42.8309|lon_deg = -72.5504|link=Fort_Dummer}}
+{{Location map~|Vermont|label=Gifford_Woods_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.6762|lon_deg = -72.8109|link=Gifford_Woods_State_Park}}
+{{Location map~|Vermont|label=Grand_Isle_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.183|lon_deg = -73.3504|link=Grand_Isle_State_Park_(Vermont)}}
+{{Location map~|Vermont|label=Green_River_Reservoir_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.6218|lon_deg = -72.5268|link=Green_River_Reservoir_State_Park_(Vermont)}}
+{{Location map~|Vermont|label=Half_Moon_Pond_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.699|lon_deg = -73.223|link=Half_Moon_Pond_State_Park}}
+{{Location map~|Vermont|label=Hazen's_Notch_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.8444|lon_deg = -72.5204|link=Hazen's_Notch_State_Park}}
+{{Location map~|Vermont|label=Jamaica_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.1057|lon_deg = -72.7734|link=Jamaica_State_Park}}
+{{Location map~|Vermont|label=Kamp_Kill_Kare_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.7791|lon_deg =  -73.183|link=Kamp_Kill_Kare_State_Park}}
+{{Location map~|Vermont|label=Kettle_Pond_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.29444444|lon_deg = -72.30777778|link=Kettle_Pond_State_Park}}
+{{Location map~|Vermont|label=Kingsland_Bay_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.236|lon_deg = -73.304|link=Kingsland_Bay_State_Park}}
+{{Location map~|Vermont|label=Knight_Island_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.8117|lon_deg = -73.2536|link=Knight_Island_State_Park}}
+{{Location map~|Vermont|label=Knight_Point_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.7714|lon_deg = -73.2942|link=Knight_Point_State_Park}}
+{{Location map~|Vermont|label=Lake_Carmi_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.95694444|lon_deg = -72.87555556|link=Lake_Carmi_State_Park}}
+{{Location map~|Vermont|label=Lake_Shaftsbury_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.0225|lon_deg = -73.1835|link=Lake_Shaftsbury_State_Park}}
+{{Location map~|Vermont|label=Lake_St._Catherine_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.48027778|lon_deg = -73.20472222|link=Lake_St._Catherine_State_Park}}
+{{Location map~|Vermont|label=Little_River_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.3899|lon_deg = -72.7672|link=Little_River_State_Park}}
+{{Location map~|Vermont|label=Lowell_Lake_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.2194|lon_deg = -72.7614|link=Lowell_Lake_State_Park}}
+{{Location map~|Vermont|label=Maidstone_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.6387|lon_deg = -71.6434|link=Maidstone_State_Park}}
+{{Location map~|Vermont|label=Molly's_Falls_Pond_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.3634|lon_deg = -72.3036|link=Molly's_Falls_Pond_State_Park}}
+{{Location map~|Vermont|label=Molly_Stark_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 42.8508|lon_deg = -72.8098|link=Molly_Stark_State_Park}}
+{{Location map~|Vermont|label=Mount_Philo_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.2781|lon_deg = -73.2148|link=Mount_Philo_State_Park}}
+{{Location map~|Vermont|label=Mount_Ascutney_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.444516|lon_deg = -72.453702|link=Mount_Ascutney_State_Park}}
+{{Location map~|Vermont|label=New_Discovery_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.320601|lon_deg = -72.290264|link=New_Discovery_State_Park}}
+{{Location map~|Vermont|label=Niquette_Bay_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.5919|lon_deg = -73.19|link=Niquette_Bay_State_Park}}
+{{Location map~|Vermont|label=North_Hero_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.909|lon_deg = -73.237|link=North_Hero_State_Park}}
+{{Location map~|Vermont|label=Quechee_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.63681667|lon_deg = -72.40053333|link=Quechee_State_Park}}
+{{Location map~|Vermont|label=Ricker_Pond_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.246|lon_deg = -72.254|link=Ricker_Pond_State_Park}}
+{{Location map~|Vermont|label=Sand_Bar_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.183|lon_deg = -73.3504|link=Sand_Bar_State_Park}}
+{{Location map~|Vermont|label=Sentinel_Rock_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.7935|lon_deg = -72.0325|link=Sentinel_Rock_State_Park}}
+{{Location map~|Vermont|label=Seyon_Lodge_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.227|lon_deg = -72.304|link=Seyon_Lodge_State_Park}}
+{{Location map~|Vermont|label=Silver_Lake_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.732205|lon_deg = -72.616711|link=Silver_Lake_State_Park_(Vermont)}}
+{{Location map~|Vermont|label=Smugglers'_Notch_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.55361111|lon_deg = -72.79611111|link=Smugglers'_Notch_State_Park}}
+{{Location map~|Vermont|label=Stillwater_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.2799|lon_deg = -72.2729|link=Stillwater_State_Park}}
+{{Location map~|Vermont|label=Sweet_Pond_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.0534|lon_deg = -73.4123|link=Sweet_Pond_State_Park}}
+{{Location map~|Vermont|label=Thetford_Hill_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.8121|lon_deg = -72.233|link=Thetford_Hill_State_Park}}
+{{Location map~|Vermont|label=Townshend_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.0409|lon_deg = -72.6924|link=Townshend_State_Park}}
+{{Location map~|Vermont|label=Underhill_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.5305|lon_deg = -72.8331|link=Underhill_State_Park}}
+{{Location map~|Vermont|label=Waterbury_Center_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.3818|lon_deg = -72.7296|link=Waterbury_Center_State_Park}}
+{{Location map~|Vermont|label=Wilgus_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 43.48027778|lon_deg = -73.20472222|link=Wilgus_State_Park}}
+{{Location map~|Vermont|label=Woodford_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 42.8908|lon_deg = -73.0375|link=Woodford_State_Park}}
+{{Location map~|Vermont|label=Woods_Island_State_Park|label_size=0|mark=green pog.svg|marksize = 10|lat_deg = 44.803|lon_deg = -73.208|link=Woods_Island_State_Park}}
+}}
+
+==See also==
+
+* [[List of Vermont state forests]]
+* [[List of Vermont natural areas]]
+
+==External links==
+* [http://www.vtstateparks.com/ Vermont State Parks]
+* [https://fpr.vermont.gov/state_lands/land-records/state-lands-list#FPR%20State%20Parks Vermont Department of Forests, Parks and Recreation State Parks]
+
+{{Protected areas of Vermont}}
+{{Vermont}}
+{{Lists of state parks by U.S. state}}
+
+[[Category:State parks of Vermont| ]]
+[[Category:Vermont geography-related lists|State parks]]
+[[Category:Lists of state parks of the United States|Vermont state parks]]

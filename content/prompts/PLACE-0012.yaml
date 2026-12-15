@@ -1,0 +1,36 @@
+id: PLACE-0012
+text: "Name a pond, field or open space on campus"
+scope: "Lawns, greens, ponds, parks and outdoor spaces on or next to campus."
+family: place
+shape: recall
+slots: [5]
+status: draft
+lonePine: downhill-skiing
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["the Green", "Occom Pond", "the BEMA", "College Park", "Tuck Mall", "Mink Brook", "Pine Park", "Memorial Field", "Chase Field", "Observatory Hill", "the Organic Farm", "the Old Pine", "Sachem Field", "Storrs Pond", "Balch Hill", "Velvet Rocks", "Burnham Field"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-campus", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/campus" }
+  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Campus"], pick: "links", keep: "Green|Pond|Park|Mall|Field|Hill|Brook|BEMA" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: downhill-skiing, canonical: "downhill skiing", aliases: ["downhill skiings"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "downhill skiing is listed in Dartmouth College.", sources: [wiki-dartmouth-college] } }
+  - { id: the-green, canonical: "the Green", aliases: ["the Greens", "Greens"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: occom-pond, canonical: "Occom Pond", aliases: ["Occom Ponds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-bema, canonical: "the BEMA", aliases: ["the BEMAs", "BEMAs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: college-park, canonical: "College Park", aliases: ["College Parks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tuck-mall, canonical: "Tuck Mall", aliases: ["Tuck Malls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mink-brook, canonical: "Mink Brook", aliases: ["Mink Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pine-park, canonical: "Pine Park", aliases: ["Pine Parks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: memorial-field, canonical: "Memorial Field", aliases: ["Memorial Fields"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: chase-field, canonical: "Chase Field", aliases: ["Chase Fields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: observatory-hill, canonical: "Observatory Hill", aliases: ["Observatory Hills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-organic-farm, canonical: "the Organic Farm", aliases: ["the Organic Farms", "Organic Farms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-old-pine, canonical: "the Old Pine", aliases: ["the Old Pines", "Old Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sachem-field, canonical: "Sachem Field", aliases: ["Sachem Fields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: storrs-pond, canonical: "Storrs Pond", aliases: ["Storrs Ponds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: balch-hill, canonical: "Balch Hill", aliases: ["Balch Hills"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: velvet-rocks, canonical: "Velvet Rocks", aliases: ["Velvet Rock"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burnham-field, canonical: "Burnham Field", aliases: ["Burnham Fields"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

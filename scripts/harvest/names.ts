@@ -1,0 +1,101 @@
+/**
+ * Cleaning candidate names and generating the spellings players type.
+ * Generic across topics; per-prompt tweaks come from `aliasRules`.
+ */
+import type { AliasRules, Harvest } from '../../src/content/schema';
+import { personAliases } from '../scrape-dartmouth';
+
+/** Navigation and boilerplate that show up on any web page. */
+const JUNK = new Set(
+  [
+    'home', 'about', 'about us', 'contact', 'contact us', 'menu', 'search', 'login', 'log in', 'sign in', 'give', 'apply', 'visit', 'news',
+    'events', 'more', 'read more', 'learn more', 'see more', 'see all', 'view all', 'skip to main content', 'skip to content', 'privacy',
+    'privacy policy', 'accessibility', 'terms of use', 'copyright', 'see also', 'references', 'external links', 'further reading', 'notes',
+    'edit', 'top', 'back to top', 'share', 'facebook', 'twitter', 'instagram', 'youtube', 'linkedin', 'email', 'print', 'directory',
+    'calendar', 'map', 'maps', 'hours', 'overview', 'resources', 'faq', 'faqs', 'help', 'click here', 'here', 'next', 'previous', 'close',
+    'open', 'other', 'others', 'none', 'n/a', 'yes', 'no', 'and', 'or', 'the', 'list', 'index', 'sources', 'bibliography', 'citation needed',
+  ].map((s) => s.toLowerCase()),
+);
+
+export interface Candidate {
+  name: string;
+  /** Extra spellings that came with the name, like "(DOC)". */
+  aliases: string[];
+}
+
+/** One raw string from a page → a clean candidate, or null if it isn't a name. */
+export function cleanName(raw: string, spec: Pick<Harvest, 'splitOn' | 'maxWords' | 'keep' | 'drop' | 'exclude'>): Candidate | null {
+  let s = raw
+    .replace(/\[\d+\]|\[[a-z]\]|\[citation needed\]/gi, '')
+    .replace(/[“”"]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  for (const sep of spec.splitOn) {
+    const i = s.indexOf(sep);
+    if (i > 0) s = s.slice(0, i);
+  }
+  const aliases: string[] = [];
+  // "Dartmouth Outing Club (DOC)": keep the acronym as an alias; drop other parentheticals.
+  s = s.replace(/\s*\(([^)]*)\)\s*/g, (_, inner: string) => {
+    if (/^[A-Z][A-Za-z0-9&.'-]{1,9}$/.test(inner.trim())) aliases.push(inner.trim());
+    return ' ';
+  });
+  s = s.replace(/\s+/g, ' ').replace(/^[\s,;:.•·*–—-]+|[\s,;:•·*–—-]+$/g, '').replace(/\.$/, '').trim();
+  if (s.length < 2 || s.length > 70) return null;
+  if (!/[a-z]/i.test(s) || /^\d[\d\s,./-]*$/.test(s)) return null;
+  if (s.split(' ').length > spec.maxWords) return null;
+  const lower = s.toLowerCase();
+  if (JUNK.has(lower) || /^(list of|lists of|category:|portal:|template:)/i.test(s)) return null;
+  if (spec.exclude.some((e) => e.toLowerCase() === lower)) return null;
+  if (spec.keep && !new RegExp(spec.keep, 'i').test(s)) return null;
+  if (spec.drop && new RegExp(spec.drop, 'i').test(s)) return null;
+  return { name: s, aliases };
+}
+
+const SWAPS: Array<[RegExp, string]> = [
+  [/\bMount\b/g, 'Mt'], [/\bMt\.?\s/g, 'Mount '], [/\bSaint\b/g, 'St'], [/\bSt\.\s/g, 'Saint '],
+  [/\s&\s/g, ' and '], [/\sand\s/g, ' & '], [/\bCenter\b/g, 'Centre'], [/\bFort\b/g, 'Ft'],
+];
+
+function singularPlural(name: string): string[] {
+  const words = name.split(' ');
+  const last = words[words.length - 1]!;
+  if (!/^[a-z]+$/i.test(last) || last.length < 4) return [];
+  const head = words.slice(0, -1).join(' ');
+  const join = (w: string) => (head ? `${head} ${w}` : w);
+  if (/ies$/i.test(last)) return [join(last.replace(/ies$/i, 'y')), join(last.replace(/s$/i, ''))];
+  if (/ss$/i.test(last)) return [];
+  if (/s$/i.test(last)) return [join(last.replace(/s$/i, ''))];
+  if (/y$/i.test(last) && !/[aeiou]y$/i.test(last)) return [join(last.replace(/y$/i, 'ies'))];
+  return [join(`${last}s`)];
+}
+
+/** Every spelling a player is likely to type for one name. */
+export function expandAliases(name: string, rules: AliasRules, extra: string[] = []): string[] {
+  const out = new Set<string>(extra);
+  const add = (v: string) => {
+    const t = v.replace(/\s+/g, ' ').trim();
+    if (t.length >= 2 && t.toLowerCase() !== name.toLowerCase()) out.add(t);
+  };
+  const bases = [name];
+  if (/^the\s/i.test(name)) bases.push(name.replace(/^the\s+/i, ''));
+  for (const p of rules.stripPrefixes) if (name.toLowerCase().startsWith(p.toLowerCase()) && name.length - p.length >= 3) bases.push(name.slice(p.length));
+  for (const sfx of rules.stripSuffixes) if (name.toLowerCase().endsWith(sfx.toLowerCase()) && name.length - sfx.length >= 3) bases.push(name.slice(0, -sfx.length));
+  for (const b of bases) {
+    add(b);
+    for (const [re, rep] of SWAPS) {
+      const v = b.replace(re, rep);
+      if (v !== b) add(v);
+    }
+    for (const v of singularPlural(b)) add(v);
+  }
+  // "Murphy’s on the Green" → "Murphy’s"; "Lou’s Restaurant at the Inn" → "Lou’s Restaurant".
+  const short = /^(.{3,}?)\s(?:on|at|by) the\s/i.exec(name);
+  if (short) add(short[1]!);
+  if (rules.person) personAliases(name).forEach(add);
+  if (rules.acronyms) {
+    const words = name.replace(/^the\s+/i, '').split(/\s+/).filter((w) => !/^(of|the|and|for|at|in|on|&)$/i.test(w));
+    if (words.length >= 3) add(words.map((w) => w[0]!.toUpperCase()).join(''));
+  }
+  return [...out].slice(0, 12);
+}

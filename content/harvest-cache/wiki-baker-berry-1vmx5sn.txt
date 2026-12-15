@@ -1,0 +1,71 @@
+{{Short description|Library complex in New Hampshire, US}}
+{{Redirect|Baker Tower|the building in Baker City, Oregon|Baker City Tower}}
+{{Use mdy dates|date=February 2025}}
+{{Use American English|date=January 2025}}
+{{Infobox library
+| name               = Baker-Berry Library
+| logo               = 
+| image              = Baker-Library-Dartmouth-College-Hanover-New-Hampshire-05-2018a.jpg
+| caption            = Fisher Ames Baker Memorial Library
+| country            = US
+| type               = [[Academic library]]
+| scope              = 
+| established        = 1928
+| ref_legal_mandate  = 
+| location           = 25 North Main Street
+| city               = [[Hanover, New Hampshire|Hanover]]
+| state              = [[New Hampshire]]
+| affiliation        = [[Dartmouth College]]
+| coordinates        = {{coord|43|42|18|N|72|17|21|W|type:landmark|display=inline,title}}
+| branch_of          = 
+| num_branches       = 
+| items_collected    = 
+| collection_size    = 
+| criteria           = 
+| legal_deposit      = 
+| req_to_access      = 
+| annual_circulation = 
+| pop_served         = 
+| members            = 
+| budget             = 
+| director           = 
+| num_employees      = 
+| website            = {{URL|www.dartmouth.edu/~library/bakerberry/}}
+}}
+The '''Baker-Berry Library''' is the main [[library]] at [[Dartmouth College]] in [[Hanover, New Hampshire|Hanover]], [[New Hampshire]]. The [[fresco]], ''[[The Epic of American Civilization]]'', was painted by [[José Clemente Orozco]] in the lower level of the library, and is a [[National Historic Landmark]].<ref name="NRHP">{{cite web|url=https://www.doi.gov/news/pressreleases/americas-great-outdoors-secretary-salazar-director-jarvis-designate-13-new-national-historic-landmarks|title=AMERICA'S GREAT OUTDOORS: Secretary Salazar, Director Jarvis Designate 13 New National Historic Landmarks|date=11 March 2013|publisher=US Department of the Interior|archive-date=2013-03-14|archive-url=https://web.archive.org/web/20130314030501/http://www.doi.gov/news/pressreleases/americas-great-outdoors-secretary-salazar-director-jarvis-designate-13-new-national-historic-landmarks.cfm|url-status=live|access-date=2013-03-11}}</ref> Baker's tower, designed after [[Independence Hall]] in [[Philadelphia]], stands 200 feet above campus and is often used as an iconic representation of the college.<ref>{{cite news | url = http://dartreview.com/archives/2007/04/10/the_dartmouth_conundrum.php | title = The Dartmouth Conundrum | first = John | last = Bruce | date = 2007-04-10 | work = [[The Dartmouth Review]] | quote = the Baker Library spire (Baker being the signature Dartmouth building) | access-date = 2007-10-24 | archive-url = https://web.archive.org/web/20071130020410/http://dartreview.com/archives/2007/04/10/the_dartmouth_conundrum.php | archive-date = 30 November 2007 | url-status = dead }}</ref><ref>{{cite web|url=http://www.dartmouth.edu/~libcirc/bells.shtml |publisher=Dartmouth College Libraries |title=Baker Library Bell Tower |access-date=2007-09-16 |archive-url=https://web.archive.org/web/20070321215520/http://www.dartmouth.edu/~libcirc/bells.shtml |archive-date=2007-03-21 |url-status=dead }}</ref><ref>{{cite news | url = http://www.dartmouth.edu/~thepress/read.php?id=819 | title = No Bridge Left Unburned: Rage at Dartmouth | first = Nicholas J | last = Santos | work = The Dartmouth Free Press | date = 2004-09-17 | access-date = 2007-09-16 | archive-url= https://web.archive.org/web/20071013152346/http://www.dartmouth.edu/~thepress/read.php?id=819| archive-date= 13 October 2007 | url-status= live}}</ref><ref>{{cite news|url=http://www.nhspe.org/pages/observer/Feb_3.pdf |title=Dartmouth College's Berry/Baker Library |work=The Observer |publisher=New Hampshire Society of Professional Engineers |date=February 2003 |access-date=2007-09-16 |archive-url=https://web.archive.org/web/20070927154157/http://www.nhspe.org/pages/observer/Feb_3.pdf |archive-date=2007-09-27 |url-status=dead }}</ref>
+
+==History==
+The original, historic library building is the '''Fisher Ames Baker Memorial Library'''; it opened in 1928 with a collection of 240,000 volumes. The building was designed by [[Jens Fredrick Larson]], modeled after [[Independence Hall]] in [[Philadelphia]], and funded by a gift to [[Dartmouth College]] by [[George Fisher Baker]] in memory of his uncle, Fisher Ames Baker, Dartmouth class of 1859. The facility was expanded in 1941 and 1957–1958 and received its one millionth volume in 1970.
+
+In 1992, John Berry and the Baker family donated US $30 million for the construction of a new facility, the '''Berry Library''' designed by architect [[Robert Venturi]], adjoining the Baker Library. The new complex, the Baker-Berry Library, opened in 2000 and was completed in 2002.<ref>
+[http://www.dartmouth.edu/~library/bakerberry/general/AboutBaker-BerryLibrary.html About Baker-Berry Library]</ref> The Dartmouth College libraries presently hold over 2 million volumes in their collections.
+
+<gallery>
+Image:Orozco - Dartmouth c.JPG|Section, Dartmouth mural (1932–1934) by [[José Clemente Orozco]]
+Image:Orozco - Dartmouth a.JPG|Departure of Quetzalcoatl, Dartmouth mural by [[José Clemente Orozco]]
+Image:Orozco - Dartmouth b.JPG|Gods of the Modern World, Dartmouth mural by [[José Clemente Orozco]]
+</gallery>
+
+== References ==
+{{Reflist}}
+
+==Further reading==
+* {{cite book|last1=Krieger|first1=Lois A|title=The Woodward succession : a brief history of the Dartmouth College Library, 1769-2002|date=2002|publisher=Dartmouth College Library, Trustees of Dartmouth College|url=http://www.dartmouth.edu/~library/digital/collections/books/ocm51588830/index.html}}
+
+== External links ==
+{{Commons category|Dartmouth College libraries}}
+* [http://www.dartmouth.edu/~library/home/about/libhistory.html History of the Dartmouth College Library]
+* [http://www.dartmouth.edu/~library/bakerberry/general/bells.html Baker Library Bell Tower]
+
+{{Dartmouth College}}
+
+{{authority control}}
+
+[[Category:University and college academic libraries in the United States]]
+[[Category:Dartmouth College buildings and structures]]
+[[Category:Libraries in Grafton County, New Hampshire]]
+[[Category:Clock towers in New Hampshire]]
+[[Category:Library buildings completed in 1928]]
+[[Category:United States federal depository libraries]]
+[[Category:1928 establishments in New Hampshire]]
+[[Category:University and college buildings and structures completed in 1928]]

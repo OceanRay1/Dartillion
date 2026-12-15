@@ -1,0 +1,72 @@
+id: PLACE-0006
+text: "Name a building at Dartmouth where you’d go to class"
+scope: "Academic buildings with classrooms, labs or lecture halls, past or present."
+family: place
+shape: recall
+slots: [4]
+status: sourced
+lonePine: advance-transit
+notAnswers: []
+aliasRules: { stripSuffixes: [" Hall", " Center", " Laboratory", " Lab"], stripPrefixes: [], person: false, acronyms: true }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Dartmouth Hall", "Kemeny Hall", "Silsby Hall", "Carson Hall", "Moore Hall", "Wilder Hall", "Fairchild", "Steele Hall", "Burke Laboratory", "Life Sciences Center", "ECSC", "Cummings Hall", "MacLean Engineering Sciences Center", "Sudikoff", "Reed Hall", "Thornton Hall", "Bartlett Hall", "Haldeman Center", "Sanborn Hall", "Black Family Visual Arts Center", "Hopkins Center", "Rockefeller Center", "Filene Auditorium", "Shattuck Observatory", "Tuck", "Murdough Center", "Remsen", "Vail", "Gilman", "Hallgarten", "Raven House", "Rollins Chapel", "Wentworth Hall", "Baker-Berry Library"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wiki-cat-dartmouth-buildings", kind: "category", category: "Dartmouth College buildings", depth: 1, keep: "Hall|Center|Laboratory|Lab|Observatory|Building" }
+  - { source: "campus-map", kind: "page", pick: "links", maxWords: 6, url: "https://home.dartmouth.edu/about/campus-map" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: advance-transit, canonical: "Advance Transit", aliases: ["Advance Transits"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Advance Transit is listed in Official Dartmouth campus map.", sources: [campus-map] } }
+  - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls", "Dartmouth", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kemeny-hall, canonical: "Kemeny Hall", aliases: ["Kemeny Halls", "Kemeny", "Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: silsby-hall, canonical: "Silsby Hall", aliases: ["Silsby Halls", "Silsby", "Silsbies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: carson-hall, canonical: "Carson Hall", aliases: ["Carson Halls", "Carson", "Carsons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moore-hall, canonical: "Moore Hall", aliases: ["Moore Halls", "Moore", "Moores"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wilder-hall, canonical: "Wilder Hall", aliases: ["Wilder Halls", "Wilder", "Wilders"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fairchild, canonical: "Fairchild", aliases: ["Fairchilds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: steele-hall, canonical: "Steele Hall", aliases: ["Steele Halls", "Steele", "Steeles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burke-laboratory, canonical: "Burke Laboratory", aliases: ["Burke Laboratories", "Burke", "Burkes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: life-sciences-center, canonical: "Life Sciences Center", aliases: ["Life Sciences Centre", "Life Sciences Centers", "Life Sciences", "Life Science", "LSC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cummings-hall, canonical: "Cummings Hall", aliases: ["Cummings Halls", "Cummings", "Cumming"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maclean-engineering-sciences-center, canonical: "MacLean Engineering Sciences Center", aliases: ["MacLean Engineering Sciences Centre", "MacLean Engineering Sciences Centers", "MacLean Engineering Sciences", "MacLean Engineering Science", "MESC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sudikoff, canonical: "Sudikoff", aliases: ["Sudikoffs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: reed-hall, canonical: "Reed Hall", aliases: ["Reed Halls", "Reed", "Reeds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thornton-hall, canonical: "Thornton Hall", aliases: ["Thornton Halls", "Thornton", "Thorntons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bartlett-hall, canonical: "Bartlett Hall", aliases: ["Bartlett Halls", "Bartlett", "Bartletts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: haldeman-center, canonical: "Haldeman Center", aliases: ["Haldeman Centre", "Haldeman Centers", "Haldeman", "Haldemans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sanborn-hall, canonical: "Sanborn Hall", aliases: ["Sanborn Halls", "Sanborn", "Sanborns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: black-family-visual-arts-center, canonical: "Black Family Visual Arts Center", aliases: ["Black Family Visual Arts Centre", "Black Family Visual Arts Centers", "Black Family Visual Arts", "Black Family Visual Art", "BFVAC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hopkins-center, canonical: "Hopkins Center", aliases: ["Hopkins Centre", "Hopkins Centers", "Hopkins", "Hopkin"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rockefeller-center, canonical: "Rockefeller Center", aliases: ["Rockefeller Centre", "Rockefeller Centers", "Rockefeller", "Rockefellers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: filene-auditorium, canonical: "Filene Auditorium", aliases: ["Filene Auditoriums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shattuck-observatory, canonical: "Shattuck Observatory", aliases: ["Shattuck Observatories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tuck, canonical: "Tuck", aliases: ["Tucks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: murdough-center, canonical: "Murdough Center", aliases: ["Murdough Centre", "Murdough Centers", "Murdough", "Murdoughs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: remsen, canonical: "Remsen", aliases: ["Remsens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vail, canonical: "Vail", aliases: ["Vails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gilman, canonical: "Gilman", aliases: ["Gilmans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hallgarten, canonical: "Hallgarten", aliases: ["Hallgartens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: raven-house, canonical: "Raven House", aliases: ["Raven Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rollins-chapel, canonical: "Rollins Chapel", aliases: ["Rollins Chapels"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wentworth-hall, canonical: "Wentworth Hall", aliases: ["Wentworth Halls", "Wentworth", "Wentworths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: airport-information, canonical: "airport information", aliases: ["airport informations"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amtrak, canonical: "Amtrak", aliases: ["Amtraks"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bradley-international-airport, canonical: "Bradley International Airport", aliases: ["Bradley International Airports", "BIA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bus, canonical: "bus", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-and-the-upper-valley, canonical: "Dartmouth and the Upper Valley", aliases: ["Dartmouth and the Upper Valleys", "DUV"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-coach, canonical: "Dartmouth Coach", aliases: ["Dartmouth Coachs"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greyhound, canonical: "Greyhound", aliases: ["Greyhounds"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lebanon-airport, canonical: "Lebanon Airport", aliases: ["Lebanon Airports"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: logan-international-airport, canonical: "Logan International Airport", aliases: ["Logan International Airports", "LIA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: manchester-boston-regional-airport, canonical: "Manchester-Boston Regional Airport", aliases: ["Manchester-Boston Regional Airports", "MRA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: office-of-undergraduate-admissions, canonical: "Office of Undergraduate Admissions", aliases: ["Office of Undergraduate Admission", "OUA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: online-map, canonical: "Online map", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: printable-map, canonical: "Printable map", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rental-car, canonical: "rental car", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sedan-services, canonical: "sedan services", aliases: ["sedan service"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: train, canonical: "train", aliases: ["trains"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: transportation-options, canonical: "Transportation Options", aliases: ["Transportation Option"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: virtual-visit, canonical: "Virtual visit", aliases: ["Virtual visits"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: visiting-campus, canonical: "Visiting campus", aliases: ["Visiting campu"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

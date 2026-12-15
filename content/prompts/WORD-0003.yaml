@@ -1,0 +1,50 @@
+id: WORD-0003
+text: "Name a word that contains GREEN"
+scope: "Any dictionary word with “green” somewhere inside it. Not “green” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: sourced
+lonePine: greensickness
+fuzzy: false
+minLength: 6
+notAnswers: ["green", "big green"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: []
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "hunspell-en-us", kind: "dictionary", contains: "green" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: greensickness, canonical: "greensickness", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [niche, hard_to_spot], note: "Listed by 1 harvested source.", fact: { text: "greensickness is listed in Hunspell en_US dictionary (SCOWL word lists).", sources: [hunspell-en-us] } }
+  - { id: evergreen, canonical: "evergreen", aliases: ["evergreens"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenback, canonical: "greenback", aliases: ["greenbacks"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenbelt, canonical: "greenbelt", aliases: ["greenbelts"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenbrier, canonical: "greenbrier", aliases: ["greenbriers"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenery, canonical: "greenery", aliases: ["greeneries"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenfield, canonical: "greenfield", aliases: ["greenfields"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenfinch, canonical: "greenfinch", aliases: ["greenfinchs"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenfly, canonical: "greenfly", aliases: ["greenflies"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greengage, canonical: "greengage", aliases: ["greengages"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greengrocer, canonical: "greengrocer", aliases: ["greengrocers"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greengrocery, canonical: "greengrocery", aliases: ["greengroceries"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenhead, canonical: "greenhead", aliases: ["greenheads"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenheart, canonical: "greenheart", aliases: ["greenhearts"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenhorn, canonical: "greenhorn", aliases: ["greenhorns"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenhouse, canonical: "greenhouse", aliases: ["greenhouses"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenish, canonical: "greenish", aliases: ["greenishs"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenlet, canonical: "greenlet", aliases: ["greenlets"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenling, canonical: "greenling", aliases: ["greenlings"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenmail, canonical: "greenmail", aliases: ["greenmails"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenness, canonical: "greenness", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenockite, canonical: "greenockite", aliases: ["greenockites"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenroom, canonical: "greenroom", aliases: ["greenrooms"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greensand, canonical: "greensand", aliases: ["greensands"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenshank, canonical: "greenshank", aliases: ["greenshanks"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenstone, canonical: "greenstone", aliases: ["greenstones"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greensward, canonical: "greensward", aliases: ["greenswards"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenwood, canonical: "greenwood", aliases: ["greenwoods"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greeny, canonical: "greeny", aliases: ["greenies"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: shagreen, canonical: "shagreen", aliases: ["shagreens"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: wintergreen, canonical: "wintergreen", aliases: ["wintergreens"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }

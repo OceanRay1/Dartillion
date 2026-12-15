@@ -1,0 +1,254 @@
+/**
+ * Populating one prompt: seeds + every harvest source → answers with
+ * sources, spellings, rarity and a Lone Pine. Everything above the marker
+ * line in the YAML is hand-written and kept; everything below is
+ * regenerated on each run.
+ *
+ * Rarity is deterministic and evidence-based:
+ *   seed position (most common first) + how many independent sources list it.
+ */
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { z } from 'zod';
+import { parse } from 'yaml';
+import { compactKey, normalizeKey } from '../../src/answers/normalize';
+import { lintContent } from '../../src/content/lint';
+import { loadContent } from '../../src/content/load';
+import { AnswerSchema, PromptSchema, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
+import type { SignalId } from '../../src/rarity/rubric';
+import { estimateTier } from '../../src/rarity/rubric';
+import { slugify } from '../../server/ai/slug';
+import { pickPage, pickWikitext } from './extract';
+import { fetchSource, type FetchOptions } from './fetch';
+import { cleanName, expandAliases } from './names';
+
+export const MARKER = '  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---';
+export const STARTER = 'dartillion-starter';
+
+const Draft = PromptSchema.omit({ answers: true }).extend({ answers: z.array(AnswerSchema).default([]) });
+
+export interface SourceReport {
+  source: string;
+  kind: string;
+  ok: boolean;
+  from?: 'live' | 'cache';
+  names: number;
+  error?: string;
+}
+
+export interface PopulateReport {
+  promptId: string;
+  sources: SourceReport[];
+  harvested: number;
+  curated: number;
+  status: string;
+  lonePine: string;
+  errors: string[];
+}
+
+interface Group {
+  canonical: string;
+  variants: Set<string>;
+  extraAliases: Set<string>;
+  sources: Set<string>;
+  seedRank: number | null;
+}
+
+/** Names from one fetched source. */
+export function namesFrom(spec: Harvest, text: string): string[] {
+  if (spec.kind === 'wikipedia') return pickWikitext(text, spec);
+  if (spec.kind === 'page') return pickPage(text, spec);
+  return text.split('\n');
+}
+
+export function seedScore(rank: number, total: number): number {
+  const f = rank / Math.max(1, total);
+  return f < 0.2 ? 3 : f < 0.5 ? 2 : f < 0.8 ? 1 : 0;
+}
+
+export function signalsFor(score: number, isWord: boolean): SignalId[] {
+  if (isWord) return ['dictionary'];
+  if (score >= 4) return ['signature', 'campus_famous'];
+  if (score === 3) return ['campus_famous', 'media_staple'];
+  if (score >= 1) return ['media_staple'];
+  return ['niche'];
+}
+
+const q = (s: string) => JSON.stringify(s);
+
+export async function populatePrompt(file: string, o: FetchOptions & { contentDir: string; dry?: boolean; log?: (s: string) => void }): Promise<PopulateReport> {
+  const text = readFileSync(file, 'utf8');
+  const head = text.includes(MARKER) ? text.slice(0, text.indexOf(MARKER)).replace(/\s+$/, '\n') : text.replace(/\s+$/, '\n');
+  const raw = (parse(head) ?? {}) as Record<string, unknown>;
+  raw.answers ??= [];
+  const draft = Draft.parse(raw);
+  const { content } = loadContent(o.contentDir);
+  const isWord = draft.shape === 'wordplay';
+
+  // Everything hand-written wins; harvested names it already accepts are skipped.
+  const taken = new Map<string, string>();
+  for (const a of draft.answers) for (const n of [a.canonical, ...a.aliases]) taken.set(compactKey(normalizeKey(n)), a.id);
+  const blocklistFile = join(o.contentDir, 'blocklist.txt');
+  const blocklist = existsSync(blocklistFile) ? readFileSync(blocklistFile, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')) : [];
+  const blocked = new Set([...draft.notAnswers, ...blocklist].map((n) => compactKey(normalizeKey(n))));
+
+  const groups = new Map<string, Group>();
+  const sortedIndex = new Map<string, string>();
+  const keyOf = (n: string) => compactKey(normalizeKey(n));
+  // Grouping ignores a plural last word, so "Foco Cookies" and "FoCo cookie" are one answer.
+  const stem = (n: string) => {
+    const w = normalizeKey(n).split(' ');
+    const last = w[w.length - 1] ?? '';
+    // "library"/"libraries" and "cookie"/"cookies" meet at the same internal key.
+    if (last.length > 3) w[w.length - 1] = last.replace(/y$/, 'ie').replace(/([^s])s$/, '$1');
+    return w;
+  };
+  const groupOf = (n: string) => stem(n).join('');
+  const sortedOf = (n: string) => stem(n).sort().join('');
+  const addName = (name: string, aliases: string[], source: string, seedRank: number | null) => {
+    const k = keyOf(name);
+    if (!k || taken.has(k) || blocked.has(k) || taken.has(groupOf(name))) return;
+    const g = groupOf(name);
+    const existing = groups.get(g) ?? (sortedIndex.has(sortedOf(name)) ? groups.get(sortedIndex.get(sortedOf(name))!) : undefined);
+    if (existing) {
+      existing.sources.add(source);
+      existing.variants.add(name);
+      aliases.forEach((a) => existing.extraAliases.add(a));
+      if (seedRank !== null && existing.seedRank === null) {
+        existing.seedRank = seedRank;
+        existing.canonical = name; // a hand-typed seed has the best casing
+      }
+      return;
+    }
+    groups.set(g, { canonical: name, variants: new Set([name]), extraAliases: new Set(aliases), sources: new Set([source]), seedRank });
+    sortedIndex.set(sortedOf(name), g);
+  };
+
+  // A seed can carry its nicknames: "Economics | econ | ec".
+  draft.seed.forEach((s, i) => {
+    const [name, ...nicks] = s.split('|').map((x) => x.trim()).filter(Boolean);
+    if (name) addName(name, nicks, STARTER, i);
+  });
+
+  const reports: SourceReport[] = [];
+  for (const spec of draft.harvest) {
+    try {
+      const got = await fetchSource(spec, { ...o, ...(draft.letters ? { letters: draft.letters } : {}), ...(draft.minLength ? { minLength: draft.minLength } : {}) });
+      let n = 0;
+      for (const rawName of namesFrom(spec, got.text)) {
+        const c = cleanName(rawName, spec);
+        if (!c) continue;
+        n += 1;
+        addName(c.name, c.aliases, spec.source, null);
+      }
+      reports.push({ source: spec.source, kind: spec.kind, ok: true, from: got.from, names: n });
+    } catch (e) {
+      reports.push({ source: spec.source, kind: spec.kind, ok: false, names: 0, error: (e as Error).message.slice(0, 160) });
+    }
+  }
+
+  // Score, spell, and settle alias collisions across the whole prompt.
+  const strong = (id: string) => ['primary', 'student_press', 'secondary', 'internal'].includes(content.sources[id]?.reliability ?? '');
+  const seedTotal = draft.seed.length;
+  const built = [...groups.values()].map((g) => {
+    const harvestSources = [...g.sources].filter((s) => s !== STARTER).length;
+    const score = (g.seedRank === null ? 0 : seedScore(g.seedRank, seedTotal)) + Math.min(2, Math.max(0, harvestSources - 1)) + (g.seedRank !== null && harvestSources > 0 ? 1 : 0);
+    const aliases = new Set([...g.variants, ...g.extraAliases, ...expandAliases(g.canonical, draft.aliasRules, [...g.extraAliases])]);
+    aliases.delete(g.canonical);
+    return { g, score, aliases, verified: [...g.sources].some(strong) };
+  });
+  const canonKeys = new Set([...built.map((b) => keyOf(b.g.canonical)), ...taken.keys()]);
+  // A short form two answers share goes to the more common one ("Collis" → Collis Café, not Collis Market).
+  const rank = (b: (typeof built)[number]) => [b.g.seedRank ?? 1e9, -b.g.sources.size, b.g.canonical.length] as const;
+  const better = (a: (typeof built)[number], b: (typeof built)[number]) => {
+    const [x, y] = [rank(a), rank(b)];
+    return x[0] !== y[0] ? x[0] < y[0] : x[1] !== y[1] ? x[1] < y[1] : x[2] < y[2];
+  };
+  const winner = new Map<string, (typeof built)[number]>();
+  for (const b of built) for (const k of new Set([...b.aliases].map(keyOf))) {
+    const cur = winner.get(k);
+    if (!cur || better(b, cur)) winner.set(k, b);
+  }
+  const usedIds = new Set(draft.answers.map((a) => a.id));
+  const answers: Answer[] = [];
+  for (const b of built.sort((x, y) => (x.g.seedRank ?? 1e9) - (y.g.seedRank ?? 1e9) || x.g.canonical.localeCompare(y.g.canonical))) {
+    const aliases = [...b.aliases].filter((a) => {
+      const k = keyOf(a);
+      return k && k !== keyOf(b.g.canonical) && winner.get(k) === b && !canonKeys.has(k) && !blocked.has(k);
+    });
+    let id = slugify(b.g.canonical) || 'answer';
+    for (let n = 2; usedIds.has(id); n++) id = `${slugify(b.g.canonical)}-${n}`;
+    usedIds.add(id);
+    const sources = [...b.g.sources].sort((x, y) => Number(x === STARTER) - Number(y === STARTER));
+    const listed = sources.filter((s) => s !== STARTER).length;
+    answers.push({
+      id,
+      canonical: b.g.canonical,
+      aliases: aliases.slice(0, 10),
+      sources,
+      signals: signalsFor(b.score, isWord),
+      verification: b.verified ? 'verified' : 'needs_check',
+      featurable: true,
+      exactOnly: false,
+      note: `${b.g.seedRank !== null ? 'On the starter list. ' : ''}Listed by ${listed} harvested source${listed === 1 ? '' : 's'}.`,
+    });
+  }
+
+  // Lone Pine: keep a hand-picked one; otherwise the deepest well-sourced answer.
+  let lonePine = draft.answers.some((a) => a.id === draft.lonePine) ? draft.lonePine : '';
+  if (!lonePine) {
+    const deep = (a: Answer) => ['uga', 'croo'].includes(estimateTier(a.signals).tier);
+    const longestWord = isWord ? [...answers].filter((a) => a.verification === 'verified').sort((x, y) => y.canonical.length - x.canonical.length || x.canonical.localeCompare(y.canonical))[0] : undefined;
+    const pick =
+      longestWord ??
+      answers.find((a) => a.verification === 'verified' && deep(a) && a.sources.some(strong)) ??
+      answers.find((a) => a.verification === 'verified' && a.sources.some(strong)) ??
+      [...answers].reverse().find(deep) ??
+      answers[answers.length - 1];
+    if (pick) {
+      const src = pick.sources.find(strong) ?? pick.sources[0]!;
+      const title = content.sources[src]?.title ?? src;
+      if (isWord && !deep(pick)) pick.signals = ['niche', 'hard_to_spot'];
+      if (!deep(pick)) pick.signals = ['niche'];
+      pick.fact = { text: `${pick.canonical} is listed in ${title.replace(/\.$/, '')}.`, sources: [src] };
+      lonePine = pick.id;
+      // Lone Pine goes first so readers see it.
+      answers.splice(answers.indexOf(pick), 1);
+      answers.unshift(pick);
+    }
+  }
+
+  // Sourced when every rule passes; otherwise draft. A verified prompt is never downgraded here.
+  const prompt = (status: Prompt['status']): Prompt => ({ ...draft, status, lonePine, answers: [...draft.answers, ...answers] });
+  const errorsFor = (p: Prompt) => {
+    const bundle: ContentBundle = { ...content, prompts: [...content.prompts.filter((x) => x.prompt.id !== p.id), { file, prompt: p }] };
+    return lintContent(bundle).filter((i) => i.level === 'error' && i.promptId === p.id);
+  };
+  let status: Prompt['status'] = draft.status === 'verified' ? 'verified' : 'sourced';
+  let errors = errorsFor(prompt(status));
+  if (errors.length && status === 'sourced') {
+    status = 'draft';
+    errors = errorsFor(prompt(status));
+  }
+
+  if (!o.dry) {
+    const newHead = head
+      .replace(/^lonePine:.*$/m, `lonePine: ${lonePine}`)
+      .replace(/^status:\s*\S+/m, `status: ${status}`)
+      .replace(/^answers:\s*\[\]\s*$/m, 'answers:');
+    const lines = answers.map((a) => {
+      const fact = a.fact ? `, fact: { text: ${q(a.fact.text)}, sources: [${a.fact.sources.join(', ')}] }` : '';
+      return `  - { id: ${a.id}, canonical: ${q(a.canonical)}, aliases: [${a.aliases.map(q).join(', ')}], sources: [${a.sources.join(', ')}], verification: ${a.verification}, signals: [${a.signals.join(', ')}], note: ${q(a.note ?? '')}${fact} }`;
+    });
+    writeFileSync(file, `${newHead}${/^answers:\s*$/m.test(newHead) ? '' : 'answers:\n'}${MARKER}\n${lines.join('\n')}\n`);
+  }
+  return {
+    promptId: draft.id,
+    sources: reports,
+    harvested: answers.length,
+    curated: draft.answers.length,
+    status,
+    lonePine,
+    errors: errors.map((e) => `${e.code}: ${e.message}`),
+  };
+}

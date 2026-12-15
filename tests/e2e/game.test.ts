@@ -61,16 +61,16 @@ test('desktop: full climb and sharing (copy text, save image)', async () => {
   await page.waitForFunction(() => document.getElementById('toast')?.textContent === 'Result copied');
   const copied = await page.evaluate(() => navigator.clipboard.readText());
   assert.equal(copied, [
-    'Dartillion #1 · 2,113 ft',
+    'Dartillion #21 · 2,113 ft',
     '▂▁▁▇█',
     'Above Treeline · 1 Lone Pine',
     'Passed: Tour guides stop walking backwards',
-    `Beat my climb: ${env.base}/?vs=2113&c=1`,
+    `Beat my climb: ${env.base}/?vs=2113&c=21`,
   ].join('\n'));
   for (const a of RUN) assert.ok(!copied.toLowerCase().includes(a.input), 'share text has no answers');
 
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save image' }).click()]);
-  assert.equal(download.suggestedFilename(), 'dartillion-1.png');
+  assert.equal(download.suggestedFilename(), 'dartillion-21.png');
   const png = await readFile((await download.path())!);
   assert.equal(png.subarray(1, 4).toString(), 'PNG');
   assert.equal(png.readUInt32BE(16), 1080, 'width');
@@ -201,7 +201,7 @@ test('menus that would open over a running clock are hidden during a prompt', as
 });
 
 test('a friend’s challenge link sets the height to beat, and the summit compares', async () => {
-  const { context, page } = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=1`);
+  const { context, page } = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=21`);
   await page.waitForSelector('.trailhead__challenge');
   assert.match(await page.locator('.trailhead__challenge').innerText(), /A friend reached 3,000 ft/);
   await playClimb(page);

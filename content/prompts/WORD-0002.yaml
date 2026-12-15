@@ -1,0 +1,99 @@
+id: WORD-0002
+text: Name a word you can spell with the letters in DARTMOUTH
+scope: Four or more letters. Use each letter only as often as it appears (there are two T’s). No names.
+family: word
+shape: wordplay
+slots:
+- 5
+status: sourced
+letters: dartmouth
+minLength: 4
+fuzzy: false
+lonePine: mahout
+notAnswers: [dartmouth, turd, dato, auth, thru, outta, troat, thar]
+notes: Letters checked by the build; words from the Hunspell en_US dictionary (npm run content:letters).
+answers:
+  - id: mahout
+    canonical: mahout
+    sources:
+    - letters-check
+    - hunspell-en-us
+    verification: verified
+    signals:
+    - niche
+    - hard_to_spot
+    note: Confirmed in the Hunspell en_US dictionary; letters checked by the build.
+    fact:
+      text: A mahout is an elephant’s keeper and rider, and the word hides inside DARTMOUTH.
+      sources:
+      - letters-check
+      - hunspell-en-us
+
+  # Added by scripts/letters-from-dictionary.ts from /usr/share/hunspell/en_US.dic.
+  - { id: amour, canonical: amour, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: arum, canonical: arum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: atom, canonical: atom, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: author, canonical: author, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: auto, canonical: auto, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: dart, canonical: dart, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: datum, canonical: datum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: dora, canonical: dora, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: dorm, canonical: dorm, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: douma, canonical: douma, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: dour, canonical: dour, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: dram, canonical: dram, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: drat, canonical: drat, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: drum, canonical: drum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: duma, canonical: duma, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: duro, canonical: duro, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hard, canonical: hard, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: harm, canonical: harm, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hart, canonical: hart, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hoar, canonical: hoar, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hoard, canonical: hoard, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hora, canonical: hora, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hort, canonical: hort, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hour, canonical: hour, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: humor, canonical: humor, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: hurt, canonical: hurt, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: maduro, canonical: maduro, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mart, canonical: mart, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moat, canonical: moat, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mohur, canonical: mohur, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mora, canonical: mora, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mort, canonical: mort, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moth, canonical: moth, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mouth, canonical: mouth, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mudra, canonical: mudra, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mutt, canonical: mutt, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oath, canonical: oath, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ottar, canonical: ottar, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: rath, canonical: rath, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: road, canonical: road, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: roam, canonical: roam, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: rota, canonical: rota, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: rout, canonical: rout, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ruth, canonical: ruth, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tahr, canonical: tahr, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: taro, canonical: taro, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tarot, canonical: tarot, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tart, canonical: tart, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: taut, canonical: taut, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: that, canonical: that, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: thou, canonical: thou, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: throat, canonical: throat, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: thrum, canonical: thrum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: thud, canonical: thud, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: toad, canonical: toad, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tort, canonical: tort, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tour, canonical: tour, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tout, canonical: tout, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: trad, canonical: trad, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tram, canonical: tram, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: trod, canonical: trod, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: trot, canonical: trot, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: troth, canonical: troth, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: trout, canonical: trout, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: truth, canonical: truth, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tumor, canonical: tumor, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: tutor, canonical: tutor, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }

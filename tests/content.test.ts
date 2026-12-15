@@ -40,7 +40,7 @@ test('public catalog carries prompt text and nothing about answers', () => {
 
 test('server bank carries no rationale, notes, source IDs or counts', () => {
   const text = JSON.stringify(bank);
-  for (const leak of ['"signals"', '"note"', '"verification"', 'd-2016-vocab', '"count']) {
+  for (const leak of ['"signals"', '"note"', '"verification"', 'd-2016-vocab', '"count":', '"counts":']) {
     assert.ok(!text.includes(leak), `bank leaks ${leak}`);
   }
 });
@@ -221,7 +221,7 @@ test('lint: schedule reruns inside the cooldown', () => {
   const b = fixture({});
   b.schedule.days = [
     { date: '2027-01-04', prompts: ['LIFE-0099'] },
-    { date: '2027-02-01', prompts: ['LIFE-0099'] },
+    { date: '2027-01-05', prompts: ['LIFE-0099'] }, // inside the cooldown (GAME_CONFIG.rerunCooldownDays)
   ];
   assert.ok(codes(b).includes('rerun-too-soon'));
 });

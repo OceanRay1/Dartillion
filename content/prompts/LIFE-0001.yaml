@@ -8,7 +8,7 @@ status: sourced            # every answer sourced; needs a human review to becom
 rarityBasis: estimated
 lonePine: shmenu
 reviewers: []
-notAnswers: [narp, collis, novack, baker, hanover, college, freshman]
+notAnswers: [narp, collis, novack, baker, hanover, college, freshman, darty]
 typoTests:
   blitzz: blitz
   food court: foco
@@ -18,6 +18,27 @@ typoTests:
   shmen: shmen
   sklodge: sklodj
   late night collis: lnc
+seed: ["Woccom", "sunsike", "winterim", "BVAC", "boot", "tool", "tooling", "self-call", "rage", "FoCo cookie", "the River", "UGA", "FSP", "LSA", "Dartmouth Seven", "Topside", "Eccy", "Thayer layer", "frying", "Hums", "the Choates", "Gold Coast", "Mass Row", "X-hour", "NRO", "Collis pasta", "Sklodj", "Hinman box", "Robo", "Blobby", "KAF"]
+# Where npm run content:populate looks: every slang glossary we cite. Bold terms are the glossary entries.
+harvest:
+  - { "source":  "adm-ballard-terminology", "kind":  "page", "url":  "https://admissions.dartmouth.edu/follow/blog/cooper-ballard/all-about-dartmouth-terminology", "pick":  "bold", "maxWords":  4, "between":  ["Dartmouth has a lot of", "As you can see"]}
+  - { "source":  "d-2016-vocab", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2016/08/dartmouth-vocab-guide-how-to-understand-lingo-now", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2017-dictionary", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2017/08/decoding-the-dartmouth-dictionary", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2018-lingo", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2018/09/a-guide-to-understanding-dartmouth-lingo", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2019-lingo", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2019/08/the-move-your-dartmouth-lingo-now", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2023-terminology", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2023/08/not-alone-pine-a-guide-to-dartmouth-terminology", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2022-tab", "kind":  "page", "url":  "https://issuu.com/thednewspaper/docs/thedarttab_20220831_a01/s/16821349", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2000-dictionary", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2000/08/the-dartmouth-dictionary-what-shmen-need-to-know", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-1999-slang", "kind":  "page", "url":  "https://www.thedartmouth.com/article/1999/08/your-guide-to-dartmouth-slang", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-1993-glossary", "kind":  "page", "url":  "https://www.thedartmouth.com/article/1993/07/say-what-you-meanand-mean-what-you-say", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2015-blitz", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2015/08/116621", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2017-dartbeat-lingo", "kind":  "page", "url":  "https://thedartmouth.com/blog/dartbeat/2017/04/a-guide-to-dartmouth-lingo", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2021-freshman-issue", "kind":  "page", "url":  "https://issuu.com/thednewspaper/docs/drt_09072021_a1/21", "pick":  "bold", "maxWords":  4}
+  - { "source":  "adm-halsey-trips", "kind":  "page", "url":  "https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean", "pick":  "bold", "maxWords":  4}
+  - { "source":  "folklore-slang-2016", "kind":  "page", "url":  "https://journeys.dartmouth.edu/folklorearchive/?p=4215", "pick":  "bold", "maxWords":  4}
+  - { "source":  "folklore-fa21-slang", "kind":  "page", "url":  "https://journeys.dartmouth.edu/folklorearchive/category/fa21/fa21-grp-03/page/3", "pick":  "bold", "maxWords":  4}
+  - { "source":  "d-2009-dartspeak", "kind":  "page", "url":  "https://www.thedartmouth.com/article/2009/07/here-lies-the-life-death-and-legacy-of-dartspeak", "pick":  "bold", "maxWords":  4}
+  - { "source":  "adm-glossary", "kind":  "page", "url":  "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary", "pick":  "bold", "maxWords":  4}
 answers:
   - id: blitz
     canonical: blitz
@@ -321,4 +342,51 @@ answers:
     sources: [folklore-fa21-slang, d-2026-lone-pine]
     signals: [glossary, off_prompt]
     note: The amphitheater in College Park; listed as campus slang in the folklore archive.
-
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: woccom, canonical: "Woccom", aliases: ["Woccoms"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: sunsike, canonical: "sunsike", aliases: ["sunsikes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winterim, canonical: "winterim", aliases: ["winterims"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bvac, canonical: "BVAC", aliases: ["BVACs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boot, canonical: "boot", aliases: ["boots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tool, canonical: "tool", aliases: ["tools"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tooling, canonical: "tooling", aliases: ["toolings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: self-call, canonical: "self-call", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rage, canonical: "rage", aliases: ["rages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foco-cookie, canonical: "FoCo cookie", aliases: ["Foco Cookies", "FoCo cookies"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-river, canonical: "the River", aliases: ["the Rivers", "Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fsp, canonical: "FSP", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsa, canonical: "LSA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-seven, canonical: "Dartmouth Seven", aliases: ["Dartmouth Sevens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: topside, canonical: "Topside", aliases: ["Topsides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eccy, canonical: "Eccy", aliases: ["Eccies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thayer-layer, canonical: "Thayer layer", aliases: ["Thayer layers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frying, canonical: "frying", aliases: ["fryings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-choates, canonical: "the Choates", aliases: ["the Choate", "Choate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: x-hour, canonical: "X-hour", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nro, canonical: "NRO", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hinman-box, canonical: "Hinman box", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collectors-info, canonical: "Collectors Info", aliases: ["Collectors Infos"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["Dartmouth Outing Clubs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: doc, canonical: "DOC", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: general-information, canonical: "General Information", aliases: ["General Informations"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gilmans-island, canonical: "Gilman's Island", aliases: ["Gilman's Islands"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: informant-info, canonical: "Informant info", aliases: ["Informant infos"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: item, canonical: "Item", aliases: ["Items"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ledyard-docks, canonical: "Ledyard Docks", aliases: ["Ledyard Dock"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: letter, canonical: "Letter", aliases: ["Letters"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["Moosilauke Ravine Lodges"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: most-commonly-searched-terms, canonical: "Most Commonly Searched Terms", aliases: ["Most Commonly Searched Term"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: note, canonical: "NOTE", aliases: ["NOTEs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quick-terminology-recap, canonical: "Quick terminology recap", aliases: ["Quick terminology recaps"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: second-college-grant, canonical: "Second College Grant", aliases: ["Second College Grants"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: social-cultural-context, canonical: "Social / cultural context", aliases: ["Social / cultural contexts"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: title, canonical: "Title", aliases: ["Titles"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tls, canonical: "TLs", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: transcript, canonical: "Transcript", aliases: ["Transcripts"], sources: [folklore-slang-2016], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trips, canonical: "Trips", aliases: ["Trip"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

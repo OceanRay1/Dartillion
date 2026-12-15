@@ -1,0 +1,320 @@
+{{Short description|Sports teams of Dartmouth College, New Hampshire, USA}}
+{{distinguish|The Green (Dartmouth College)}}
+{{Use mdy dates|date=February 2018}}
+{{Infobox college athletics
+| name = Dartmouth Big Green
+| logo = Dartmouth College Big Green logo.svg
+| logo_width = 120
+| university = [[Dartmouth College]]
+| association = NCAA
+| conference = [[Ivy League]] (primary)<br />
+'''Other conferences''':{{collapsible list|
+* [[ECAC Hockey]]
+* [[New England Intercollegiate Sailing Association|NEISA]] (sailing)
+* [[Eastern Intercollegiate Ski Association|EISA]] (skiing)
+* [[Eastern Association of Rowing Colleges|EARC]] (rowing)
+* [[Eastern College Athletic Conference|ECAC]] (equestrian)
+* CSA (squash)
+}}
+| division = [[NCAA Division I|Division I]] ([[NCAA Division I Football Championship Subdivision|FCS]])
+| director = Harry Sheehy 
+| location = [[Hanover, New Hampshire]]
+| teams = 34 varsity
+| stadium = [[Memorial Field (Dartmouth)|Memorial Field]]
+| basketballarena = [[Leede Arena]]
+| baseballfield = [[Red Rolfe Field at Biondi Park]]
+| softballstadium = Dartmouth Softball Park
+| volleyballarena = [[Leede Arena]]
+| lacrossestadium = [[Scully-Fahey Field]]
+| soccerstadium = [[Burnham Field]]
+| arena2 = [[Leverone Field House]]<br />[[Thompson Arena]]
+| sailingvenue = Arthur E. Allen Boathouse 
+| rowingvenue = Friends of Dartmouth Rowing Boathouse 
+| mascot = Big Green
+| fightsong = As the Backs Go Tearing By 
+| pageurl = https://dartmouthsports.com/
+| altlogo = [[File:Dartmouth wordmark 2019.png|200px]]
+}}
+
+The '''Dartmouth College Big Green''' are the varsity and club [[College athletics in the United States|athletic teams]] representing [[Dartmouth College]], an American university located in [[Hanover, New Hampshire]]. Dartmouth's teams compete at the [[National Collegiate Athletic Association]] (NCAA) [[NCAA Division I|Division I]] level as a member of the [[Ivy League]] conference, as well as in the [[ECAC Hockey]] conference. The college features 34 varsity teams, 17 club sports, and 24 intramural teams.<ref name="about-dartmouth">{{cite web |url=http://www.dartmouth.edu/home/about/facts.html |title=About Dartmouth: Facts |publisher=Dartmouth College |access-date=October 16, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20061126070000/http://www.dartmouth.edu/home/about/facts.html |archive-date=November 26, 2006 }}</ref> Sports teams are heavily ingrained in the culture of the college and serve as a social outlet, with 75% of the student body participating in some form of athletics.<ref name="about-dartmouth"/><ref>{{cite news|url=https://abcnews.go.com/US/wireStory?id=3211439 |work=ABC News |title=Conservatives Gain Ground at Dartmouth: Dartmouth Alumni Elect Conservatives to Trustees Amid Struggle to Change College's Direction |date=May 25, 2007 |first=Katharine |last=Webster |agency=Associated Press |access-date=October 16, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20081209112911/https://abcnews.go.com/US/wireStory?id=3211439 |archive-date=December 9, 2008 }}</ref>
+
+==Nickname, symbol, and mascot==
+[[File:Keggy the Keg.JPG|thumb|[[Keggy the Keg]], a satirical, non-official mascot, posing on the Dartmouth College Green with [[Baker Memorial Library]] in the background]]
+The students adopted a shade of forest green ("Dartmouth Green") as the school's official color in 1866.<ref>{{cite web |url=http://ask.dartmouth.edu/categories/misc/22.html|title=Why is green Dartmouth's color?|work=AskDartmouth |publisher=Dartmouth College|access-date=September 16, 2007 |archive-url=https://web.archive.org/web/20070918052113/http://ask.dartmouth.edu/categories/misc/22.html |archive-date=18 Sep 2007}}</ref> Beginning in the 1920s, the Dartmouth College athletic teams were known by their unofficial nickname "the Indians," a moniker that probably originated among sports journalists.<ref name="ad-green">{{cite web|url=http://ask.dartmouth.edu/categories/stulife/19.html|title=Is "The Big Green" really Dartmouth's mascot? If so, where does it come from and what does it mean?|work=AskDartmouth|publisher=Dartmouth College|access-date=September 16, 2007}}</ref> This unofficial mascot and team name was used until the early 1970s, when its use came under criticism. In 1974, the Trustees declared the "use of the [Indian] symbol in any form to be inconsistent with present institutional and academic objectives of the College in advancing Native American education."<ref>{{cite web|title=The "Big Green" Nickname|url=https://dartmouthsports.com/sports/2018/5/31/590538.aspx|publisher=Dartmouth College Varsity Athletics|date=May 31, 2018|access-date=March 6, 2019}}</ref>
+
+Some alumni and students, as well as the conservative student newspaper, ''[[The Dartmouth Review]]'', have sought to return the Indian symbol to prominence,<ref>{{Cite news |url=http://dartreview.com/archives/2003/06/08/dartmouth_indians_the_new_tradition.php |title=Dartmouth Indians: The New Tradition |first=Stefan M |last=Beck |date=June 8, 2003 |work=[[The Dartmouth Review]] |access-date=September 19, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071227210651/http://dartreview.com/archives/2003/06/08/dartmouth_indians_the_new_tradition.php |archive-date=December 27, 2007}}</ref> but no team has worn the symbol on its uniform in decades.<ref>{{Cite news |url=http://dartreview.com/archives/1998/12/15/the_banning_of_the_indian.php |title=The Banning of the Indian |date=December 15, 1998 |first=Jeffrey |last=Hart |work=[[The Dartmouth Review]] |access-date=September 19, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071227210646/http://dartreview.com/archives/1998/12/15/the_banning_of_the_indian.php |archive-date=December 27, 2007}}</ref> The new nickname was inspired by [[The Green (Dartmouth College)|The Dartmouth Green]] in the center of campus. The 'Big Green' nickname also echoes Cornell's 'Big Red' moniker - Cornell has used 'Big Red' for its sports teams since 1905.
+
+==Varsity teams==
+{| class="wikitable" style=" "
+|-
+{{CollegePrimaryHeader|team=Dartmouth Big Green|Men's sports|Women's sports}}
+|-
+|[[Dartmouth Big Green baseball|Baseball]] ||[[Dartmouth Big Green women's basketball|Basketball]]
+|-
+| [[Dartmouth Big Green men's basketball|Basketball]] || Cross Country
+|-
+| Cross country || Equestrian 
+|-
+|[[Dartmouth Big Green football|Football]]||Field hockey
+|- 
+| Golf || Golf 
+|-
+|[[Dartmouth Big Green men's ice hockey|Ice hockey]] ||[[Dartmouth Big Green women's ice hockey|Ice hockey]] 
+|-
+|[[Dartmouth Big Green men's lacrosse|Lacrosse]] ||[[Dartmouth Big Green women's lacrosse|Lacrosse]] 
+|-
+|[[Dartmouth Big Green#Rowing|Rowing]]|| Rowing 
+|-
+| Skiing|| Rugby<ref>{{Cite web|url=https://calltolead.dartmouth.edu/opportunities/friends-dartmouth-womens-rugby|title = Friends of Dartmouth Women's Rugby}}</ref>
+|-
+| [[Dartmouth Big Green men's soccer|Soccer]]|| Skiing
+|-
+| Squash || [[Dartmouth Big Green women's soccer|Soccer]]
+|-
+| [[Dartmouth Big Green swimming and diving|Swimming & diving]]|| Softball 
+|-
+| Tennis || Squash
+|-
+|Track & field<sup>†</sup>|| [[Dartmouth Big Green swimming and diving|Swimming and diving]]
+|-
+| || Tennis
+|-
+| || Track & field <sup>†</sup>
+|-
+| || Volleyball 
+|-
+| colspan="2" style="{{NCAA color cell|Dartmouth Big Green}}; text-align:center" | '''Co-ed sports'''
+|- style="text-align:center"
+| colspan="2"| Sailing  
+|-
+| colspan="2" style="{{NCAA secondary color cell|Dartmouth Big Green}}" | {{small|† – Track and field includes both indoor and outdoor}}
+|}
+
+===Baseball===
+{{Main|Dartmouth Big Green baseball}}
+The baseball team plays at [[Red Rolfe Field at Biondi Park]], which, in 2009, underwent renovations that added an [[artificial turf]] surface. The team won Ivy League Championships in its first two seasons at the facility (2009 and 2010).
+
+===Basketball===
+{{Main|Dartmouth Big Green men's basketball|Dartmouth Big Green women's basketball}}
+Dartmouth competed in two [[NCAA Men's Division I Basketball Championship]] games but came up short both times. In [[1942 NCAA Men's Division I Basketball Tournament|1942]], Dartmouth was runner-up to [[Stanford University]] and [[1944 NCAA Men's Division I Basketball Tournament|lost]] to the [[University of Utah]] in 1944.
+
+=== Rowing ===
+Students first began [[Sport rowing|rowing]] at Dartmouth in 1833, and since then it has grown to be the most popular sport at Dartmouth, with over 200 students participating every year. Dartmouth's first professional coach was the legendary professional oarsman, [[John Biglin]], who was also the subject of many [[Thomas Eakins]] paintings from that era. Today, the Dartmouth Rowing Club consists of three varsity programs: Men's Heavyweight, Men's Lightweight, and Women's Openweight. The men's teams compete in the [[Eastern Association of Rowing Colleges]] (EARC) while the women's team competes in the [[Eastern Association of Women's Rowing Colleges]] (EAWRC).
+
+All teams train out of the Friends of Dartmouth Rowing Boathouse, located on the [[Connecticut River]] which runs along the western edge of the campus. The river provides more than {{convert|40|mi}} of flat rowable water, with virtually no powerboat or other traffic, but teams must deal with the river's late winter thaw. Other facilities include two smaller boathouses, rowing tanks, the varsity weight room, and two [[Indoor rower|ergometer]] rooms. Dartmouth's relatively small programs have produced an outsized number of Olympians and National Team Members.
+
+Teams train for and race in long-distance [[head race]]s in the fall. Because the river freezes, winter training consists of intense indoor training as well as [[cross-country skiing]] which is generally regarded as a blessing in disguise. The spring season consists of shorter 2000m sprint races against traditional [[Ivy League]] and [[Eastern Sprints]] opponents. The season for both men's heavyweight and lightweight programs culminate in the Eastern Sprints and [[Intercollegiate Rowing Association|IRA]] regattas. The women's team competes in the Ivy League to qualify for the women's national [[NCAA Rowing Championship|championship]].
+
+The Dartmouth men's varsity heavyweight eights rowing team finished in 3rd place at the IRA National Championships in 2025<ref>{{Cite web | title=IRA National Championship Schedule | url=https://results.regattatiming.com/backoffice/webpages/results/summary.jsp?raceId=625 | access-date=2026-08-07 | website=results.regattatiming.com}}</ref> and in 2nd place at Eastern Sprints that same year<ref>{{Cite web | title=Collegiate Men: Eastern Sprints, May 18, 2025 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=63ACD8A1BCFB3ADABD31165C7BFF131F&cat=6 | access-date=2026-08-07 | website=www.row2k.com}}</ref>. During the 2026 spring season, the Dartmouth men's heavyweight eights program swept Yale University<ref>{{Cite web | title=IRA Open Men: Olympic Axe, Dartmouth vs. Yale, May 2, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=D94BFA8567D7463FF9B4F8BCC17C1341&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>, Boston University<ref>{{Cite web | title=IRA Open Men: Lake Morey Invite Session III: Boston University vs. Dartmouth (Bill Cup), April 26, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=B629C658E8EEE5509516B0F218B8D934&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>, the University of Wisconsin<ref>{{Cite web | title=IRA Open Men: Lake Morey Invite Session II: Dartmouth vs. Wisconsin , April 25, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=9D8704548A26FE4E12EE99F5C759BEB6&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>, and Georgetown University as well as Hobart University<ref>{{Cite web | title=IRA Open Men: Dartmouth, Georgetown, and Hobart , April 4, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=12E07FFE0BDDA01698E299BE02868C1F&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>. The program also defeated Syracuse University in the first, third, fourth and fifth varsity races<ref>{{Cite web | title=IRA Open Men: Lake Morey Invite Session 1: Syracuse vs. Dartmouth (Packard Cup), April 25, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=0EE2796D554540D7609CC6E6C86F33E5&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>, and Brown University in the second, third and fourth varsity races<ref>{{Cite web | title=IRA Open Men: Brown vs Dartmouth, Atalanta Cup, April 18, 2026 {{!}} Rowing Regatta Results on row2k.com | url=https://www.row2k.com/results/resultspage.cfm?UID=E45A43B25FD6BF8AE07F3F75F5565D7F&cat=1 | access-date=2026-08-07 | website=www.row2k.com}}</ref>.
+
+===Cycling===
+The Dartmouth Cycling Team was founded in 1961 and has become one of the most successful club sports at the college. The team races in Division II and has won three national titles, most recently in 2004. Additionally, Dartmouth Cycling has had several Individual National Champions most recently in 2010. Throughout its history, the Dartmouth Cycling team has won the Ivy League title seven times, most recently in 2017. The Team is a group of students (undergrad and graduate) who enjoy cycling. The team rides and races together on a regular basis, and runs the gamut of skill experience from expert to Cat. 5. While the spring Eastern Conference Road season is the main focus, Dartmouth cycling also regularly sends riders to Fall Mountain Bike and Cyclocross races.
+
+===Equestrian===
+The Dartmouth Equestrian team is based at Morton Farm in [[Etna, New Hampshire]]. They have frequent success at regional and national levels.
+
+===Football===
+{{Main|Dartmouth Big Green football}}
+In 1925, Dartmouth was recognized as a national champion by completing an 8–0 undefeated season.<ref>
+{{cite web|title=Past Division I-A Football National Champions |publisher=NCAA|year=2006 |url=https://www.ncaa.org/champadmin/ia_football_past_champs.html|access-date=September 5, 2006 |archive-url=https://web.archive.org/web/20060826121836/http://www.ncaa.org/champadmin/ia_football_past_champs.html|archive-date=August 26, 2006}}</ref>
+Dartmouth won the Ivy League title in 1958, 1962, 1963, 1965, 1966, 1969, 1970, 1971, 1972, 1973, 1978, 1981, 1982, 1990, 1991, 1992, 1996, 2015, 2019, 2021 and 2023.<ref>and the Lambert Trophy in 1965 and 1970.{{cite web|title=All Time Ivy Champions|publisher=The Ivy League|year=2007 |url=http://www.ivyleaguesports.com/sports/ivy-champs.asp?intSID=3|access-date=August 21, 2007 |archive-url=https://web.archive.org/web/20070813223912/http://ivyleaguesports.com/sports/ivy-champs.asp?intSID=3|archive-date = August 13, 2007}}</ref> NFL quarterback [[Jay Fiedler]] played for the team.
+
+===Men's golf===
+The men's golf team has won one [[NCAA Division I Men's Golf Championships|national championship]] (1921) and crowned one individual national champion (Pollack Boyd in 1922). The team has won two [[Ivy League]] championships since the League championship was started in 1975: 1978 and 1983.<ref>{{cite web |url=http://www.ivyleaguesports.com/history/recordsbooks/2012-13/Mens_Golf.pdf |title=The Ivy League Men's Golf Records Book 2012–13 |access-date=June 26, 2013}}</ref>
+
+===Ice hockey===
+{{Main|Dartmouth Big Green men's ice hockey|Dartmouth Big Green women's ice hockey}}
+
+===Lacrosse===
+{{Main|Dartmouth Big Green men's lacrosse|Dartmouth Big Green women's lacrosse}}
+In 2003, Dartmouth's Men's Lacrosse team posted one of the most famous upsets in lacrosse history when unranked Dartmouth played #2 Princeton at Princeton's Class of 1952 Field. Dartmouth, having finished last in the Ivy League in 2002, were ten goal underdogs against Princeton,{{citation needed|date=December 2017}} the defending Ivy League champs going into the game. Nevertheless, Dartmouth prevailed and stunned the Tigers 13–6. Dartmouth went on to win the Ivy League title and qualify for the NCAA tournament.
+
+In 2006, Dartmouth Women's Lacrosse lost to [[Northwestern University]], the defending national champion, at the [[NCAA Division I Women's Lacrosse Championship]].
+
+===Ski===
+{{Main|Dartmouth Ski Team}}
+The Dartmouth Ski Team won the [[NCAA Skiing Championships|NCAA national championship]] in 1958, 1976 (tied with [[Colorado Buffaloes|Colorado]]), and 2007.  The team finished in second place in 1955, 1956, 1964, 1969, and 1970.<ref>{{cite web |title=NCAA Skiing History |url=https://www.ncaa.com/history/skiing/nc}}</ref> The team has finished in the top 5 of the NCAA Skiing Championship 44 times.<ref>{{cite web |title=NCAA Skiing History |url=https://www.ncaa.com/history/skiing/nc}}</ref>
+
+The Dartmouth Ski Team hosted the 2025 [[NCAA Skiing Championship|NCAA national championship]] in March 2025 at The [[Dartmouth Skiway]] (alpine events) and Oak Hill (nordic events).  Twelve Dartmouth athletes were selected by the NCAA to participate in the championship,<ref>{{cite web |url= https://www.ncaa.com/news/skiing/article/2025-02-25/nc-mens-and-womens-skiing-committee-selects-2025-championship-field |title=NC Men’s and Women’s Skiing Committee selects 2025 championship field |publisher=NCAA |date=2025-02-25 |access-date=2026-02-01}}</ref> and the team finished third.<ref>{{cite web |url= https://dartmouthsports.com/news/2025/3/8/skiing-big-green-finish-third-at-2025-national-championship.aspx|title= Big Green Finish Third at 2025 National Championship|date= 20 February 2025}}</ref> On March 6, [[John Steel Hagenbuch]] D25 won the Men’s 7.5&nbsp;km Individual Classical event after finishing second in the Men’s 20&nbsp;km Individual Freestyle event.<ref>{{cite web |title=Utah wins 2025 NCAA skiing championship |url= https://www.ncaa.com/news/skiing/article/2025-03-08/utah-wins-2025-ncaa-skiing-championship}}</ref> Other notable finishers included Jasmine Drolet D25, who placed 3rd in the Women’s 7.5&nbsp;km Individual Classical event, and Benny Brown D27, who finished second in the Giant Slalom.<ref>{{cite web |url= https://dartmouthsports.com/news/2025/3/8/skiing-big-green-finish-third-at-2025-national-championship.aspx|title= Big Green Finish Third at 2025 National Championship|date= 20 February 2025}}</ref>
+
+=== Soccer ===
+{{Main|Dartmouth Big Green men's soccer|Dartmouth Big Green women's soccer}}
+The school fields men's and women's teams. The women's team has won 6 Ivy League Titles and been to 10 NCAA Tournaments.<ref>{{cite web|title = Dartmouth Women's Soccer 2015 Quick Facts|url = http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&ATCLID=204971771|website = DartmouthSports.com|access-date = February 7, 2016|archive-date = January 6, 2016|archive-url = https://web.archive.org/web/20160106045231/http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&ATCLID=204971771|url-status = dead}}</ref> The men's team has won 10 Ivy League Titles and been to 15 NCAA championships.<ref>{{cite web|title=Dartmouth Men's Soccer 2015 Quick Facts|url=http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&ATCLID=204971782|website=DartmouthSports.com|access-date=February 7, 2016|archive-date=February 20, 2016|archive-url=https://web.archive.org/web/20160220104106/http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&ATCLID=204971782|url-status=dead}}</ref>
+
+===Softball===
+In the 2014 season, the Big Green won their first Ivy League title in program history and made their first appearance in the [[NCAA Division I softball tournament]]. They lost in the first round of the Tempe regional.
+
+They repeated as Ivy League Champion in 2015 only to lose in the first round of the Tallahassee regional.
+
+===Squash===
+
+The squash courts are home to the Dartmouth Men's and Women's Squash teams, both of which are perennial competitors in the ivy-league and consistently ranked in the top ten nationally. Thirteen Big Green men and eight women have earned All-Ivy honors since the 1970s. Additionally, with the teams' training and hosting matches on ten international courts in the John Berry Sports Center, Dartmouth has hosted the men's and women's Intercollegiate Squash Association Championships four times – in 1988, 1991, 1997, and 2005 – as well as the national junior championships three times, most recently in 1996.
+
+=== Swimming===
+{{main|Dartmouth Big Green swimming and diving}}
+The men's varsity swim team at Dartmouth College began in 1920, making it one of the oldest continuous collegiate swim programs in the United States. The swim team competes in the [[Eastern Intercollegiate Swim League]], which includes all eight [[Ivy League]] schools and the [[US Naval Academy]]. The team's season begins in mid-September and continues until late March, during which the EISL Championships take place. During the season the team has weekly competitions, against EISL member teams as well as several other New England college teams. The team practices and hosts meet in the [[Dartmouth College Aquatic Facilities]]' Karl Michael Competition Pool & the Spaulding Pool, both located in [[Alumni Gymnasium (Dartmouth College)|Alumni Gymnasium]].
+
+The team has a long tradition of success within the league as well as nationally. During the 1930s, the team rose to prominence within the league, garnering multiple championship titles and sending several swimmers and relays to the NCAA Championships. More recently, its 200 [[Freestyle swimming|freestyle]] relay team was ranked in the top 50 in the nation.
+
+In 2002, Dartmouth College was forced to cut both the men's and women's swim teams as a result of the school's financial troubles and forced budgetary cuts. The cutting of the swim teams received national attention after a member placed the team on [[EBay]] in an effort to raise money for the team. After significant lobbying and fundraising by students, alumni, and supporters, both the men's and women's teams were reinstated under the John C. Glover Fund for the Support of Swimming and Diving. The fund was named after John C. Glover, an all America swimmer for Dartmouth in the class of 1955, who died while training for the Olympics at [[Yale University]] in 1956.
+
+===Track and field===
+
+Dartmouth's men's and women's track and field team include 23 Olympians and 61 All-Americans. Dartmouth Olympians in the sport of track and field have won 13 Olympic medals, 4 of them gold. Men's and Women's Head Coach is Porscha Dobson, who is entering her first season in 2021.
+
+===Volleyball===
+
+Dartmouth has a volleyball team.
+
+==Championships==
+===NCAA team championships===
+
+Dartmouth has 4 NCAA team national championships.<ref>{{cite web |url=http://fs.ncaa.org/Docs/stats/champs_records_book/Overall.pdf |title=Championships summary through Jan. 1, 2022 |date= |website=[[National Collegiate Athletic Association]] (NCAA) |access-date=2015-02-25 |archive-date=2014-03-20 |archive-url=https://web.archive.org/web/20140320185655/http://fs.ncaa.org/Docs/stats/champs_records_book/Overall.pdf |url-status=live}}</ref>
+
+*'''Men's (3)'''
+**[[NCAA Division I Men's Golf Championships#Team titles|Golf]] <sup>†</sup> (1): 1921
+**[[NCAA Skiing Championships#Men's team titles|Skiing]] (2): [[1958 NCAA Skiing Championships|1958]], [[1976 NCAA Skiing Championships|1976]]
+*'''Co-ed (1)'''
+**[[NCAA Skiing Championships#Titles by team|Skiing]] (1): [[2007 NCAA Skiing Championships|2007]]
+† The NCAA started sponsoring the intercollegiate golf championship in 1939, but it retained the titles from the 41 championships previously conferred by the National Intercollegiate Golf Association in its records.
+*see also:
+**[[Ivy League#NCAA team championships|Ivy League NCAA team championships]]
+**[[List of NCAA schools with the most NCAA Division I championships#NCAA Division I Team Championships|List of NCAA schools with the most NCAA Division I championships]]
+
+===Other team championships===
+Below are four national team titles that were not bestowed by the NCAA:
+
+*Men's
+**Football (1): 1925
+*Women's
+**Sailing (3): 1992, 2000, 2013
+{{see also|List of NCAA schools with the most Division I national championships}}
+
+== Notable club sports ==
+
+===Rugby===
+{{main|Dartmouth Rugby}}
+
+The Dartmouth Rugby Football Club (or DRFC) was founded in 1951 and competes in the [[Ivy Rugby Conference]] against its traditional Ivy League rivals. Dartmouth has been led by coach [[Gavin Hickie]] since 2012, following the departure of former head coach [[Alexander Magleby]] who in 2012 became head coach of the [[United States national rugby sevens team|US national rugby team]].
+
+Dartmouth has enjoyed success on a national stage. In 1965, the first XV was undefeated and was declared the unofficial national collegiate champion. During the 1980s, Dartmouth twice reached the finals of the US national collegiate championship losing both times to Cal, and since 1980 Dartmouth has reached the semi-finals three times.<ref>DRFC site, http://www.dartmouth.edu/~rugby {{Webarchive|url=https://web.archive.org/web/20060327064958/http://www.dartmouth.edu/~rugby/ |date=March 27, 2006 }}</ref> In the 2012–13 season, Dartmouth played in two post-season competitions. Dartmouth played in the newly formed Varsity Cup, losing to Navy in the quarterfinals. Dartmouth also played in the D1-AA national playoffs, beating Pitt 43–34 in the round of 16, and defeating St. Bonaventure 30–22 in the quarterfinals, before falling in the semifinals to Central Florida 45–38.<ref>Rugby Mag, DI-AA Playoff Bracket Updated, May 11, 2013, http://www.rugbymag.com/men's-di-college/7778-di-aa-playoff-bracket-set.html {{Webarchive|url=https://web.archive.org/web/20130629021033/http://rugbymag.com/men's-di-college/7778-di-aa-playoff-bracket-set.html |date=June 29, 2013 }}</ref>
+
+Dartmouth has been successful in national rugby sevens competitions. In 2011, Dartmouth defeated [[Army Rugby Football Club|Army]] 32–10 for the men's championship in the [[Collegiate Rugby Championship]] in a match broadcast live on NBC from [[PPL Park]] in Philadelphia. Dartmouth repeated as champions in the [[Arizona Wildcats|2012 Collegiate Rugby Championship]], defeating [[California Golden Bears|Cal]] 21–19 in the semifinal and beating [[Arizona Wildcats|Arizona]] 24–5 in the final.<ref>[https://web.archive.org/web/20131019160256/http://sportsillustrated.cnn.com/2012/more/wires/06/03/2080.ap.rgu.collegiate.rugby.championship.2nd.ld.writethru.0859/index.html SI.com, Dartmouth repeats as rugby national champs, June 3, 2012]</ref> Dartmouth went 5–1 at the 2012 [[USA Rugby Sevens Collegiate National Championships]] to win the consolation bracket.<ref>Rugby Mag, 5–1 Dartmouth Proves Something With Bowl, December 2, 2012, http://www.rugbymag.com/news/colleges/collegiate-sevens/6580-5-1-dartmouth-proves-something-with-bowl.html {{Webarchive|url=https://web.archive.org/web/20121210130353/http://www.rugbymag.com/news/colleges/collegiate-sevens/6580-5-1-dartmouth-proves-something-with-bowl.html |date=December 10, 2012 }}</ref> At the 2013 USA Rugby Sevens Collegiate National Championships, Dartmouth went 4–1, reaching the semifinals.<ref>Rugby Mag, Men's 7s Final Brackets, Standings, Scores, November 25, 2013, {{cite web |url=http://rugbymag.com/news/colleges/collegiate-sevens/9993-mens-7s-final-brackets-standings-scores.html |title=Men's 7s Final Brackets, Standings, Scores |access-date=November 30, 2013 |url-status=dead |archive-url=https://web.archive.org/web/20140209102341/http://www.rugbymag.com/news/colleges/collegiate-sevens/9993-mens-7s-final-brackets-standings-scores.html |archive-date=February 9, 2014}}</ref>
+
+===Ultimate Frisbee===
+The [[Dartmouth College|Dartmouth]] [[Ultimate (sport)|Ultimate]] Frisbee team was first established in 1977 at [[Dartmouth College]], originally named "The Blossom Brothers." The team's origins and development in many ways parallel the development of the sport of [[Ultimate (sport)|Ultimate]] itself. The initially relaxed, informal sport gave way to a more competitive sport, with rules and procedures outlined by the [[Ultimate Players Association]]. In the same way, the Dartmouth team now trains with a combination of track workouts, [[Weight training|weight-lifting]], [[plyometrics]], and Ultimate strategies. Although the team is not a varsity or NCAA-recognized team, the intensity of their practices and workouts is similar to that of many varsity sports teams.
+
+The Dartmouth men's ultimate team first gained recognition when it competed in the college National series in 2003. Dartmouth placed low in the series, but since has been a leading presence in the Northeast region. The team's current rivals in the Northeast region are Redline and E-Men, from [[Harvard University]] and [[Tufts University]], respectively. In 2008, the team qualified for UPA College Nationals a second time and tied for 13th place.
+
+The Dartmouth women's ultimate team, named Princess Layout, competed in the national series for the first time in 2004 where they tied for 9th place. Since then, they have become a force to be reckoned with in the Northeast region, placing first at Regionals and tying for 11th at Nationals in 2005, and placing first at Regionals and tying for 5th at Nationals in 2006. The team again placed first at Regionals in 2007, 15th at Nationals. In 2009, Princess placed second at Regionals and placed 13th at Nationals. In 2015, they again took first at Regionals and finished tied for 5th at Nationals. In each of 2017 and 2018, they won Nationals and in 2019 they took second at Nationals.
+
+The men's team has experimented with several names over the past two decades: before attending Nationals in 2003, Dartmouth's team name was the Dartmouth Pirates. When attending Nationals in 2003, the team renamed itself "Pain Train," taken from the [[Terry Tate: Office Linebacker]] Reebok ads.<ref>{{Cite news|url=https://mmackey.blogspot.com/2009/01/breaking-news-dartmouth-men-to-become.html|title=Breaking News: Dartmouth men to become "Love Train" in '10|first=Matt|last=Mackey|date=January 11, 2009|work=[[Thoughts: Ultimate ramblings]]|access-date=January 16, 2009|archive-date=July 8, 2011|archive-url=https://web.archive.org/web/20110708053437/http://mmackey.blogspot.com/2009/01/breaking-news-dartmouth-men-to-become.html|url-status=dead}}</ref>
+
+Current funding is provided in small part by Dartmouth's club sports fund, while the majority of funds are raised by members and fundraising activities.
+
+=== Club soccer ===
+Dartmouth Men's Club Soccer is the student-run club [[Association football|soccer]] program at the college. It is student-led but officially recognized by Dartmouth, a status that allows it to draw funding from the Athletics Department and to use college vehicles for travel; the club described the 2025 season as its 23rd year of official recognition.<ref name="dcs">{{cite web |title=Dartmouth Men's Club Soccer |url=https://sites.google.com/site/dartmouthmensclubsoccer |access-date=20 September 2026 |publisher=Dartmouth Men's Club Soccer}}</ref>
+
+The program fields two sides, an A team and a B team, both of which compete in the New England North division of [[NIRSA]] Region 1 club soccer during the fall term, playing toward a regional playoff tournament held in late October. The team practices three days a week in season, encourages conditioning on off days, and trains indoors over the winter.<ref name="dcs" /><ref name="ccs">{{cite web |title=New England North – Men |url=https://www.collegeclubsoccer.com/new-england-north-m |access-date=20 September 2026 |publisher=College Club Soccer}}</ref>
+
+Region 1 does not run a spring season. The A team's spring schedule consists of friendlies, twice-weekly practice, and the annual Ivy League club tournament, hosted each year by the previous champion.<ref name="dcs" /> The B team carries the heavier competitive spring workload of the two sides, representing Dartmouth in the New England Premier League.{{Citation needed|date=September 2026}} NEPL is a spring college club soccer league founded in 2011 to fill the competitive gap in a semester that would otherwise consist of scattered friendlies; it spans the six [[New England]] states and [[New York (state)|New York]], and fielded 71 men's and 25 women's teams in its 2026 season, with Dartmouth listed in the Mountain division.<ref name="nepl">{{cite web |title=NEPL Soccer – New England Premier League |url=https://neplsoccer.com/ |access-date=20 September 2026 |publisher=New England Premier League}}</ref><ref name="neplteams">{{cite web |title=Men's Teams |url=https://www.neplsoccer.com/men/teams |access-date=20 September 2026 |publisher=New England Premier League}}</ref>
+
+The B team plays its own fixtures within the fall schedule, meeting the second sides of regional opponents such as the [[University of Vermont]], and occasionally faces the Dartmouth A team directly. The B team also maintains the club's most visible social media presence: the program's official website directs prospective and current players to the B team's [[Instagram]] account, @dartmouth_mens_club_b_soccer, as the team account rather than to a separate A team page.<ref name="dcs" /><ref name="ig">{{cite web |title=Dartmouth Men's Club B Soccer (@dartmouth_mens_club_b_soccer) |url=https://www.instagram.com/dartmouth_mens_club_b_soccer/ |access-date=20 September 2026 |publisher=Instagram}}</ref>
+
+==Facilities==
+{| class="wikitable sortable" style="width: "
+|-
+! width= 150px style="{{CollegePrimaryStyle|Dartmouth Big Green|border=1|color= white }}"| Venue
+! width= px style="{{CollegePrimaryStyle|Dartmouth Big Green|border=1|color= white }}"| Image
+! width= px style="{{CollegePrimaryStyle|Dartmouth Big Green|border=1|color= white }}"| Opened
+! width= px style="{{CollegePrimaryStyle|Dartmouth Big Green|border=1|color= white }}"| Sport(s), notes
+! width= px style="{{CollegePrimaryStyle|Dartmouth Big Green|border=1|color= white }}"| Ref.
+|- valign="top"
+| Berry Sports Center
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Berry Sports Center.JPG|100px]]
+| style="text-align:center;"| 1987
+| Racquetball and basketball facilities ([[Leede Arena]]).
+| style="text-align:center;"|<ref>{{cite web|url=http://www.dartmo.com/buildings/abbldg.html#berrysportscenter |archive-url=https://archive.today/20130121073417/http://www.dartmo.com/buildings/abbldg.html |url-status=dead |archive-date=January 21, 2013 |title=Berry Sports Center |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| Boss Tennis Center
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Boss Tennis Center.JPG|100px]]
+| style="text-align:center;"| 2000
+| Located behind Thompson Arena, contains six regulation tennis courts. The attached Alan Gordon Pavilion provides locker rooms and a lounge.
+| style="text-align:center;"|<ref name="dartmo.com">{{cite web|url=http://www.dartmo.com/buildings/abbldg.html#bosstenniscenter |archive-url=https://archive.today/20130121073417/http://www.dartmo.com/buildings/abbldg.html |url-status=dead |archive-date=January 21, 2013 |title=Alexis Boss Tennis Center and Alan Gordon Pavilion |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| [[Burnham Field]]
+| style="text-align:center;"|
+| style="text-align:center;"| 2007
+| Burnham Field, located next to Thompson Arena, hosts men's and women's soccer teams in the 1,600-seat stadium.
+| style="text-align:center;"|<ref name="dartmo.com"/> 
+|- valign="top"
+| Davis Field House
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Davis Varsity House.JPG|100px]]
+| style="text-align:center;"| 1927
+| Davis Field House, which overlooks the Memorial Field track, is a facility for varsity athletic teams.
+| style="text-align:center;"|<ref>{{cite web|url=http://www.dartmo.com/buildings/cdbldg.html#davisfieldhouse |archive-url=https://web.archive.org/web/20040622180337/http://www.dartmo.com/buildings/cdbldg.html#davisfieldhouse |url-status=dead |archive-date=June 22, 2004 |title=Davis Field House |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| Floren Varsity House
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Floren Varsity House.JPG|100px]]
+| style="text-align:center;"| 2007
+| Floren contains a strength training center, a sports classroom, meeting rooms, locker rooms, equipment storage, and team offices.
+| style="text-align:center;"|<ref>{{cite web | url = http://www.dartmouth.edu/~opdc/projects/nvh/index.html | title = Floren Varsity House | publisher = Office of Planning, Design and Construction | access-date = October 3, 2007 | archive-url = https://web.archive.org/web/20070811133501/http://www.dartmouth.edu/~opdc/projects/nvh/index.html | archive-date = August 11, 2007 | url-status = dead }}</ref> 
+|- valign="top"
+| Friends of Dartmouth Rowing Boathouse
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Friends of Dartmouth Rowing Boathouse.JPG|100px]]
+| style="text-align:center;"| 1986
+| The Boathouse sits on the banks of the Connecticut River, just north of the [[Ledyard Bridge]].
+| style="text-align:center;"|<ref>[https://dartmouthsports.com/facilities/friends-of-dartmouth-rowing-boathouse/32 Friends of Dartmouth Rowing Boathouse] on dartmouthsports.com</ref> 
+|- valign="top"
+| Leverone Field House
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Leverone Field House.JPG|100px]]
+| style="text-align:center;"| 1965
+| Designed by Italian architect [[Pier Luigi Nervi]], Leverone contains an indoor track and tennis courts.
+| style="text-align:center;"|<ref>{{cite web|url=http://www.dartmo.com/buildings/lmnopbldg.html#leveronefieldhouse |archive-url=https://web.archive.org/web/20040904083031/http://www.dartmo.com/buildings/lmnopbldg.html#leveronefieldhouse |url-status=dead |archive-date=September 4, 2004 |title=Leverone Field House |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| [[Memorial Field (Dartmouth College)|Memorial Field]]
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-06-23 Memorial Field 02.JPG|100px]]
+| style="text-align:center;"| 1923
+| Memorial Field, Dartmouth's football and track & field stadium, was built on the site of previous athletic grandstands. It is named in memory of the Dartmouth alumni who died in [[World War I]].
+| style="text-align:center;"|<ref>{{cite web|url=http://www.dartmo.com/buildings/lmnopbldg.html#memorialfield |archive-url=https://web.archive.org/web/20040904083031/http://www.dartmo.com/buildings/lmnopbldg.html#memorialfield |url-status=dead |archive-date=September 4, 2004 |title=Memorial Field |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| [[Thompson Arena]]
+| style="text-align:center;"| [[File:Dartmouth College campus 2007-10-03 Thompson Arena.JPG|100px]]
+| style="text-align:center;"| 1975
+| Thompson Arena, Dartmouth's hockey facility, was also designed by [[Pier Luigi Nervi]].
+| style="text-align:center;"|<ref>{{cite web|url=http://www.dartmo.com/buildings/tuvwxyzbldg.html#thompsonicearena |archive-url=https://archive.today/20120907222737/http://www.dartmo.com/buildings/tuvwxyzbldg.html |url-status=dead |archive-date=September 7, 2012 |title=Thompson Ice Arena and Auditorium |work=Dartmo.: The Buildings of Dartmouth College |access-date=October 3, 2007 }}</ref> 
+|- valign="top"
+| The Corey Ford Rugby Clubhouse
+| style="text-align:center;"| 
+| style="text-align:center;"| 2005
+| The CFRC is the home of the Dartmouth Rugby Football Club and the Dartmouth Women's Rugby Club.
+| style="text-align:center;"|<ref>{{cite web| url = http://www.dartmouth.edu/~dwrc/crfc | title = Dartmouth Women's Rugby Club | work = Corey Ford Rugby Clubhouse | publisher = Dartmouth College | access-date = June 30, 2008 }} {{Dead link|date=October 2010|bot=H3llBot}}</ref> 
+|- valign="top"
+| Jonathan Belden Daniels Climbing Gym
+| style="text-align:center;"|  
+| style="text-align:center;"| 1995
+| The Jonathan Belden Daniels Climbing Gym houses annual intra- and inter-collegiate bouldering competitions as well as a collection of elite-level sport and trad climbers.
+| style="text-align:center;"|<ref>{{cite web| url = http://www.skimble.com/locations/58-jonathan-belden-daniels-climbing-gym | title = Jonathan Belden Daniels Climbing Gym | publisher = Skimble | access-date = November 7, 2009 }}</ref> 
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Dartmouth College athletics}}
+*{{Official website}}
+
+{{Dartmouth College}}
+{{Navboxes
+|titlestyle = {{CollegePrimaryStyle|Dartmouth Big Green|color=white}}
+|list1 =
+{{Ivy League navbox}}
+{{ECAC Hockey League}}
+{{Eastern Association of Rowing Colleges}}
+{{Eastern Intercollegiate Ski Association navbox}}
+{{ECAC Equestrian navbox}}
+{{National Intercollegiate Rugby Association}}
+{{New Hampshire Sports}}
+}}
+
+[[Category:Dartmouth Big Green| ]]

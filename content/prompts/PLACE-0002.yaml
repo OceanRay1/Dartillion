@@ -1,0 +1,95 @@
+id: PLACE-0002
+text: "Name a residence hall at Dartmouth"
+scope: "Any undergraduate dorm, past or present. Fraternity and sorority houses don’t count."
+family: place
+shape: recall
+slots: [2]
+status: sourced
+lonePine: dartmouthcollege
+notAnswers: ["dorm", "frat"]
+aliasRules: { stripSuffixes: [" Hall", " Halls", " House"], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Mass Row", "Bissell", "Cohen", "McLaughlin", "Topliff", "New Hampshire Hall | New Hamp | NH Hall", "Russell Sage | Sage", "Butterfield", "Fayerweather | Fayer | Fayerweathers", "Richardson", "Wheeler", "Smith", "Woodward", "Hitchcock", "Brown", "Little", "Bildner", "Andres", "Zimmerman", "Morton", "Gile", "Streeter", "Lord", "Ripley", "French", "Judge", "Massachusetts Hall | Mass Hall", "Middle Mass", "North Mass", "South Mass", "East Wheelock", "Fahey", "McLane", "Gold Coast", "Choates"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "dartmouth-residential-life", kind: "page", pick: "links", maxWords: 4, keep: "Hall|Ho(use|tel)|Cluster|Mass|Bissell|Cohen|Russell|Choate|Fay|Topliff|Wheeler|Hitchcock|Cox|Fahey|Mc", drop: "Office|Policy|Apply", url: "https://students.dartmouth.edu/residential-life/" }
+  - { source: "dartmouth-house-communities", kind: "page", pick: "links", maxWords: 4, url: "https://students.dartmouth.edu/house-communities/" }
+  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Residential", "Housing", "House communities"], pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: dartmouthcollege, canonical: "@dartmouthcollege", aliases: [], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "@dartmouthcollege is listed in Dartmouth house communities.", sources: [dartmouth-house-communities] } }
+  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bissell, canonical: "Bissell", aliases: ["Bissells"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cohen, canonical: "Cohen", aliases: ["Cohens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mclaughlin, canonical: "McLaughlin", aliases: ["McLaughlins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: topliff, canonical: "Topliff", aliases: ["Topliffs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: new-hampshire-hall, canonical: "New Hampshire Hall", aliases: ["New Hamp", "NH Hall", "New Hampshire Halls", "New Hampshire", "New Hampshires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: russell-sage, canonical: "Russell Sage", aliases: ["Sage", "Russell Sages"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: butterfield, canonical: "Butterfield", aliases: ["Butterfields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fayerweather, canonical: "Fayerweather", aliases: ["Fayer", "Fayerweathers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: richardson, canonical: "Richardson", aliases: ["Richardsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wheeler, canonical: "Wheeler", aliases: ["Wheelers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smith, canonical: "Smith", aliases: ["Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodward, canonical: "Woodward", aliases: ["Woodwards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hitchcock, canonical: "Hitchcock", aliases: ["Hitchcocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brown, canonical: "Brown", aliases: ["Browns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: little, canonical: "Little", aliases: ["Littles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bildner, canonical: "Bildner", aliases: ["Bildners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: andres, canonical: "Andres", aliases: ["Andre"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: zimmerman, canonical: "Zimmerman", aliases: ["Zimmermans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morton, canonical: "Morton", aliases: ["Mortons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gile, canonical: "Gile", aliases: ["Giles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: streeter, canonical: "Streeter", aliases: ["Streeters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lord, canonical: "Lord", aliases: ["Lords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ripley, canonical: "Ripley", aliases: ["Ripleys"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: judge, canonical: "Judge", aliases: ["Judges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-hall, canonical: "Massachusetts Hall", aliases: ["Mass Hall", "Massachusetts Halls", "Massachusetts", "Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: middle-mass, canonical: "Middle Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-mass, canonical: "North Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-mass, canonical: "South Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: east-wheelock, canonical: "East Wheelock", aliases: ["East Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fahey, canonical: "Fahey", aliases: ["Faheys"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mclane, canonical: "McLane", aliases: ["McLanes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: choates, canonical: "Choates", aliases: ["Choate"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: anthropology-image, canonical: "### Anthropology Image", aliases: ["### Anthropology Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: art-history-image, canonical: "### Art History Image", aliases: ["### Art History Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: biological-sciences-image, canonical: "### Biological Sciences Image", aliases: ["### Biological Sciences Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chemistry-image, canonical: "### Chemistry Image", aliases: ["### Chemistry Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: classics-image, canonical: "### Classics Image", aliases: ["### Classics Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cognitive-science-image, canonical: "### Cognitive Science Image", aliases: ["### Cognitive Science Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: comparative-literature-image, canonical: "### Comparative Literature Image", aliases: ["### Comparative Literature Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: computer-science-image, canonical: "### Computer Science Image", aliases: ["### Computer Science Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: earth-sciences-image, canonical: "### Earth Sciences Image", aliases: ["### Earth Sciences Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: economics-image, canonical: "### Economics Image", aliases: ["### Economics Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: education-image, canonical: "### Education Image", aliases: ["### Education Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: engineering, canonical: "### Engineering", aliases: ["### Engineerings"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: environmental-studies-image, canonical: "### Environmental Studies Image", aliases: ["### Environmental Studies Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: geography-image, canonical: "### Geography Image", aliases: ["### Geography Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: german-studies-image, canonical: "### German Studies Image", aliases: ["### German Studies Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: government-image, canonical: "### Government Image", aliases: ["### Government Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: history-image, canonical: "### History Image", aliases: ["### History Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: jewish-studies-image, canonical: "### Jewish Studies Image", aliases: ["### Jewish Studies Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: linguistics-image, canonical: "### Linguistics Image", aliases: ["### Linguistics Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mathematics-image, canonical: "### Mathematics Image", aliases: ["### Mathematics Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: music-image, canonical: "### Music Image", aliases: ["### Music Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: philosophy-image, canonical: "### Philosophy Image", aliases: ["### Philosophy Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: religion-image, canonical: "### Religion Image", aliases: ["### Religion Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sociology-image, canonical: "### Sociology Image", aliases: ["### Sociology Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: studio-art-image, canonical: "### Studio Art Image", aliases: ["### Studio Art Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: theater-image, canonical: "### Theater Image", aliases: ["### Theater Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: writing, canonical: "### Writing", aliases: ["### Writings"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dance-workshop, canonical: "Dance Workshop", aliases: ["Dance Workshops"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["Dartmouth Outing Clubs"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: film, canonical: "Film", aliases: ["Films"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: forbes, canonical: "Forbes", aliases: ["Forbe"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: house-communities, canonical: "House Communities", aliases: ["House Community", "House Communitie"], sources: [dartmouth-residential-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: image, canonical: "Image", aliases: ["Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: image-thumbnail, canonical: "Image Thumbnail", aliases: ["Image Thumbnails"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: residential-college, canonical: "residential college", aliases: ["residential colleges"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: see-photos, canonical: "See Photos", aliases: ["See Photo"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: view-events, canonical: "View Events", aliases: ["View Event"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: view-news, canonical: "View News", aliases: ["View New"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-term-classes-begin, canonical: "Winter term classes begin", aliases: ["Winter term classes begins"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

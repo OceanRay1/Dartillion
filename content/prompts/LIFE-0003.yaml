@@ -1,0 +1,69 @@
+id: LIFE-0003
+text: "Name a Dartmouth acronym or abbreviation"
+scope: "Initialisms and abbreviations students use for Dartmouth places, offices, programs and groups."
+family: life
+shape: recall
+slots: [1]
+status: sourced
+lonePine: aegis
+notAnswers: ["lol", "omg"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["FoCo", "DOC", "FFB", "KAF", "DDS", "LSA", "FSP", "DBA", "D-Plan | DPlan", "TL", "UGA", "ORL", "OPAL", "CS", "QSS", "ENGS", "BVAC", "ECSC", "LSC", "DALI", "DHMC", "AT", "PBK", "IFC", "Panhell", "NPHC", "WDCR", "LNC", "MDF", "MRL", "OPO", "H-Croo", "NAD", "AAm", "WGSS", "The D | the Dartmouth", "X-hour", "TA"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "adm-glossary", kind: "page", pick: "bold", maxWords: 4, url: "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary" }
+  - { source: "d-2023-terminology", kind: "page", pick: "bold", maxWords: 4, url: "https://www.thedartmouth.com/article/2023/08/not-alone-pine-a-guide-to-dartmouth-terminology" }
+  - { source: "d-2016-vocab", kind: "page", pick: "bold", maxWords: 4, url: "https://www.thedartmouth.com/article/2016/08/dartmouth-vocab-guide-how-to-understand-lingo-now" }
+  - { source: "home-a-z", kind: "page", pick: "links", keep: "^[A-Z&.-]{2,7}$", url: "https://home.dartmouth.edu/a-z-site-index" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: aegis, canonical: "Aegis", aliases: ["Aegi"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Aegis is listed in A–Z Site Index.", sources: [home-a-z] } }
+  - { id: foco, canonical: "FoCo", aliases: ["FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: doc, canonical: "DOC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ffb, canonical: "FFB", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kaf, canonical: "KAF", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dds, canonical: "DDS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsa, canonical: "LSA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fsp, canonical: "FSP", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dba, canonical: "DBA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: d-plan, canonical: "D-Plan", aliases: [], sources: [home-a-z, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: tl, canonical: "TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orl, canonical: "ORL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: opal, canonical: "OPAL", aliases: ["OPALs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cs, canonical: "CS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: qss, canonical: "QSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: engs, canonical: "ENGS", aliases: ["ENG"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bvac, canonical: "BVAC", aliases: ["BVACs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsc, canonical: "LSC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali, canonical: "DALI", aliases: ["DALIs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dhmc, canonical: "DHMC", aliases: ["DHMCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: at, canonical: "AT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pbk, canonical: "PBK", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ifc, canonical: "IFC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: panhell, canonical: "Panhell", aliases: ["Panhells"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nphc, canonical: "NPHC", aliases: ["NPHCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wdcr, canonical: "WDCR", aliases: ["WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lnc, canonical: "LNC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mdf, canonical: "MDF", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mrl, canonical: "MRL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: opo, canonical: "OPO", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: h-croo, canonical: "H-Croo", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nad, canonical: "NAD", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aam, canonical: "AAm", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wgss, canonical: "WGSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-d, canonical: "The D", aliases: ["the Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: x-hour, canonical: "X-hour", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ta, canonical: "TA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: banner, canonical: "Banner", aliases: ["Banners"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: canvas, canonical: "Canvas", aliases: ["Canva"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chance, canonical: "Chance", aliases: ["Chances"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hillel, canonical: "Hillel", aliases: ["Hillels"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: letter, canonical: "Letter", aliases: ["Letters"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: most-commonly-searched-terms, canonical: "Most Commonly Searched Terms", aliases: ["Most Commonly Searched Term"], sources: [adm-glossary], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: payroll, canonical: "Payroll", aliases: ["Payrolls"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: powwow, canonical: "Powwow", aliases: ["Powwows"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sailing, canonical: "Sailing", aliases: ["Sailings"], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: x-ado, canonical: "X.ado", aliases: [], sources: [home-a-z], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

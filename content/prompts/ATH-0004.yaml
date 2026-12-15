@@ -1,0 +1,90 @@
+id: ATH-0004
+text: "Name a team the Big Green plays against"
+scope: "Any college Dartmouth varsity teams compete against, in the Ivy League or out of it."
+family: athletics
+shape: recall
+slots: [2]
+status: draft
+lonePine: yale-university
+notAnswers: ["dartmouth"]
+aliasRules: { stripSuffixes: [" University", " College"], stripPrefixes: ["University of "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Harvard", "Yale", "Princeton", "Columbia", "Cornell", "Brown", "Penn | UPenn | University of Pennsylvania", "UNH | New Hampshire", "Vermont | UVM", "Holy Cross", "Colgate", "Boston College | BC", "Boston University | BU", "Northeastern", "Sacred Heart", "Fordham", "Lafayette", "Lehigh", "Bucknell", "Army", "Navy", "Maine", "Quinnipiac", "Union", "RPI", "St. Lawrence", "Clarkson", "Middlebury", "Williams", "Bates", "Colby", "Bowdoin", "UMass", "Merrimack", "Stonehill", "Albany", "Central Connecticut", "Wagner", "Georgetown", "Duke", "Syracuse", "Hartford", "Providence", "Rhode Island"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wiki-ivy-league", kind: "wikipedia", page: "Ivy League", sections: ["Members"], pick: "links" }
+  - { source: "wiki-big-green", kind: "wikipedia", page: "Dartmouth Big Green", sections: ["Rivalries", "Rivals"], pick: "links" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: yale-university, canonical: "Yale University", aliases: ["Yale Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Yale University is listed in Ivy League.", sources: [wiki-ivy-league] } }
+  - { id: harvard, canonical: "Harvard", aliases: ["Harvards"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yale, canonical: "Yale", aliases: ["Yales"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: princeton, canonical: "Princeton", aliases: ["Princetons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: columbia, canonical: "Columbia", aliases: ["Columbias"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cornell, canonical: "Cornell", aliases: ["Cornells"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brown, canonical: "Brown", aliases: ["Browns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: penn, canonical: "Penn", aliases: ["UPenn", "Penns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: unh, canonical: "UNH", aliases: ["New Hampshire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vermont, canonical: "Vermont", aliases: ["UVM", "Vermonts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: holy-cross, canonical: "Holy Cross", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: colgate, canonical: "Colgate", aliases: ["Colgates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boston-college, canonical: "Boston College", aliases: ["BC", "Boston Colleges", "Boston", "Bostons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boston-university, canonical: "Boston University", aliases: ["BU", "Boston Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: northeastern, canonical: "Northeastern", aliases: ["Northeasterns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sacred-heart, canonical: "Sacred Heart", aliases: ["Sacred Hearts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fordham, canonical: "Fordham", aliases: ["Fordhams"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lafayette, canonical: "Lafayette", aliases: ["Lafayettes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lehigh, canonical: "Lehigh", aliases: ["Lehighs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bucknell, canonical: "Bucknell", aliases: ["Bucknells"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: army, canonical: "Army", aliases: ["Armies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: navy, canonical: "Navy", aliases: ["Navies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maine, canonical: "Maine", aliases: ["Maines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quinnipiac, canonical: "Quinnipiac", aliases: ["Quinnipiacs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: union, canonical: "Union", aliases: ["Unions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rpi, canonical: "RPI", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: st-lawrence, canonical: "St. Lawrence", aliases: ["Saint Lawrence", "St. Lawrences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: clarkson, canonical: "Clarkson", aliases: ["Clarksons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: middlebury, canonical: "Middlebury", aliases: ["Middleburies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: williams, canonical: "Williams", aliases: ["William"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bates, canonical: "Bates", aliases: ["Bate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: colby, canonical: "Colby", aliases: ["Colbies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bowdoin, canonical: "Bowdoin", aliases: ["Bowdoins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: umass, canonical: "UMass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: merrimack, canonical: "Merrimack", aliases: ["Merrimacks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stonehill, canonical: "Stonehill", aliases: ["Stonehills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: albany, canonical: "Albany", aliases: ["Albanies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: central-connecticut, canonical: "Central Connecticut", aliases: ["Central Connecticuts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wagner, canonical: "Wagner", aliases: ["Wagners"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: georgetown, canonical: "Georgetown", aliases: ["Georgetowns"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: duke, canonical: "Duke", aliases: ["Dukes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: syracuse, canonical: "Syracuse", aliases: ["Syracuses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hartford, canonical: "Hartford", aliases: ["Hartfords"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: providence, canonical: "Providence", aliases: ["Providences"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rhode-island, canonical: "Rhode Island", aliases: ["Rhode Islands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: american-conference, canonical: "American Conference", aliases: ["American Conferences"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bears, canonical: "Bears", aliases: ["Bear"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: big-green, canonical: "Big Green", aliases: ["Big Greens"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: big-red, canonical: "Big Red", aliases: [], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brown-university, canonical: "Brown University", aliases: ["Brown Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bulldogs, canonical: "Bulldogs", aliases: ["Bulldog"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cambridge-massachusetts, canonical: "Cambridge, Massachusetts", aliases: ["Cambridge, Massachusett"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: columbia-university, canonical: "Columbia University", aliases: ["Columbia Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cornell-university, canonical: "Cornell University", aliases: ["Cornell Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: crimson, canonical: "Crimson", aliases: ["Crimsons"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: financial-endowment, canonical: "financial endowment", aliases: ["financial endowments"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hanover-new-hampshire, canonical: "Hanover, New Hampshire", aliases: ["Hanover, New Hampshires"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: harvard-university, canonical: "Harvard University", aliases: ["Harvard Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ithaca-new-york, canonical: "Ithaca, New York", aliases: ["Ithaca, New Yorks"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lions, canonical: "Lions", aliases: ["Lion"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-haven-connecticut, canonical: "New Haven, Connecticut", aliases: ["New Haven, Connecticuts"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-york-city, canonical: "New York City", aliases: ["New York Cities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: patriot-league, canonical: "Patriot League", aliases: ["Patriot Leagues"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: philadelphia-pennsylvania, canonical: "Philadelphia, Pennsylvania", aliases: ["Philadelphia, Pennsylvanias"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: princeton-university, canonical: "Princeton University", aliases: ["Princeton Universities"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: princeton-new-jersey, canonical: "Princeton, New Jersey", aliases: ["Princeton, New Jerseys"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: providence-rhode-island, canonical: "Providence, Rhode Island", aliases: ["Providence, Rhode Islands"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quakers, canonical: "Quakers", aliases: ["Quaker"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tigers, canonical: "Tigers", aliases: ["Tiger"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: united-states-military-academy, canonical: "United States Military Academy", aliases: ["United States Military Academies"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: united-states-naval-academy, canonical: "United States Naval Academy", aliases: ["United States Naval Academies"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: university-of-pennsylvania, canonical: "University of Pennsylvania", aliases: ["University of Pennsylvanias", "Pennsylvania", "Pennsylvanias"], sources: [wiki-ivy-league], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

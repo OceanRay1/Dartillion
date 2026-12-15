@@ -1,0 +1,20 @@
+# Never accepted in any prompt, whatever a source or dictionary says.
+# One per line, lowercase. Used by npm run content:populate.
+coon
+homo
+mong
+cong
+commie
+turd
+anal
+retard
+spic
+chink
+gook
+kike
+fag
+faggot
+dyke
+tranny
+slut
+whore

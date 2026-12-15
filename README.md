@@ -34,7 +34,11 @@ Content changes need a dev-server restart. Client code rebuilds on save; reload 
 | `npm run content:build` | Writes `generated/public-catalog.json` and `generated/answer-bank.server.json` |
 | `npm run content:report` | Writes `reports/tier-report.md`, the per-answer rarity rationale |
 | `npm run content:letters -- WORD-0001` | Adds every dictionary word that fits a wordplay prompt’s letters (Hunspell `en_US`; `--dict` for another list, `--dry` to preview) |
-| `npm run content:scrape` | Free, keyless answer seeding from Wikipedia and Wikidata (see “Growing the answer lists”) |
+| `npm run content:populate` | Fill answer banks from each prompt’s sources (see “Answer banks”) |
+| `npm run content:new` | Scaffold a new prompt |
+| `npm run content:add` | Add an answer someone typed, then repopulate |
+| `npm run content:misses` | Most common rejected guesses from the live log |
+| `npm run content:scrape` | Wikipedia alumni import for PEOP-0001 |
 | `npm run play` | Terminal version of the game on the real engine |
 | `npm run daily` | The nightly autopilot (normally run by GitHub Actions; see below) |
 
@@ -85,22 +89,72 @@ The client is framework-free TypeScript bundled with esbuild. The blueprint call
 - The server uses `content/schedule.yaml` when it lists the date. Otherwise it picks deterministically: same date and content, same five prompts, on every server.
 - The fallback respects slots, distinct families and a 180-day rerun cooldown. When the bank is too small for that, it reuses the least recently used prompts instead of failing.
 
-## Growing the answer lists (free, no API key)
+## Answer banks: one command, no AI, no keys
 
-`npm run content:scrape` pulls real answers from public, keyless sources and appends them to the existing prompt YAML, the same way `content:letters` does for the word puzzle:
+Every prompt says where its answers live, and one command fills them in:
 
-| Source | Feeds | Rarity from |
+```sh
+npm run content:populate -- --all          # every prompt (live sources, refreshes the cache)
+npm run content:populate -- LIFE-0001      # one prompt
+npm run content:populate -- --all --offline  # cache only, no network
+```
+
+Sources a prompt can use (all public and keyless), set in its `harvest:` list:
+
+| kind | reads | example |
 |---|---|---|
-| Wikipedia “List of Dartmouth College alumni” (MediaWiki API, wikitext) | PEOP-0001 | Class year (pre-1950 counts as archival) |
-| Wikipedia `Category:Dartmouth College alumni` (MediaWiki API) | PEOP-0001 | Listed alumnus |
-| Wikidata SPARQL: people “educated at” Dartmouth College | PEOP-0001 | Number of Wikipedia language editions (60+ famous, 25+ known, fewer niche) |
-| Wikidata SPARQL: human settlements within 35 km of Hanover | UV-0001 | Wikipedia editions |
+| `wikipedia` | an article, optionally just some sections; `pick` = links, bullets, cells (table rows), headings or bold | `{ source: wiki-rivers-nh, kind: wikipedia, page: "List of rivers of New Hampshire", pick: links }` |
+| `category` | a Wikipedia category (with subcategories via `depth`) | `{ source: wiki-cat-dartmouth-buildings, kind: category, category: "Dartmouth College buildings", depth: 1 }` |
+| `sparql` | a Wikidata query returning `?label` | lakes within 40 km of Hanover |
+| `page` | any web page (Dartmouth sites, The Dartmouth, OpenStreetMap); `between: [start, end]` limits it to part of the page | the admissions glossary, `pick: bold` |
+| `dictionary` | Hunspell words, by `letters`, `contains`, `startsWith` or `endsWith` | words containing GREEN |
 
-It adds the spellings people type (middle names dropped, Tim/Timothy-style nicknames, no initial-only forms), skips anything a prompt already accepts or blocks, and never lets one person’s shortened name take another person’s exact name. Reruns only add new names. Everything it adds is `verification: needs_check` because Wikipedia is a tertiary source. Options: `--only list,wikidata`, `--dry`, and `--input <file>` for a saved snapshot. This repo includes `scripts/data/wikipedia-alumni-2026-12-15.tsv`, a copy of the alumni list used to seed PEOP-0001 offline.
+Plus `seed:`, a short starter list, most common first. A seed can carry nicknames: `"Economics | econ | ec"`.
 
-The matcher also accepts sound-alike spellings of multi-word names (“kyle hendrix” → Kyle Hendricks): every word but one must match exactly, and that one must sound the same and start with the same letter.
+What the command does for every prompt:
+- **Cleans names** and drops page boilerplate (“Skip to main content”, “Read more”).
+- **Adds the spellings people type:** “the” dropped, Mt./Mount, St./Saint, &/and, singular and plural, “Murphy’s” for “Murphy’s on the Green”, acronyms in parentheses, plus per-prompt `aliasRules` (drop “ Hall”, drop “Dartmouth ”, people’s nicknames).
+- **Merges the same answer across sources**, ignoring case and plurals. A short form two answers share goes to the more common one.
+- **Sets rarity from evidence:** seed position plus how many independent sources list it.
+- **Picks the Lone Pine** from a deep, well-sourced answer.
+- **Never accepts** the prompt’s `notAnswers` or anything in `content/blocklist.txt`.
+- **Marks the prompt `sourced`** only if every content rule passes; otherwise `draft`.
 
-## How answers are judged
+Everything above the marker line in a prompt’s YAML is hand-written and kept; everything below is regenerated on each run. Every fetched source is cached in `content/harvest-cache/`, so reruns work offline and a site that’s down falls back to its cached copy. The run prints how many names each source gave, so a source that returns nothing (or junk) is easy to spot and fix.
+
+### Adding a prompt
+
+```sh
+npm run content:new -- --family place --text "Name a dining hall at Dartmouth" --slots 1,2
+# edit content/prompts/PLACE-00NN.yaml: add seed (most common first) and harvest sources,
+# and give each new source an entry in content/sources.yaml
+npm run content:populate -- PLACE-00NN
+npm run content:lint
+npm run dev     # then open /?date=YYYY-MM-DD for a day that uses it
+```
+
+### When a valid answer is rejected
+
+```sh
+npm run content:misses                      # most common rejected guesses (needs the Upstash vars)
+npm run content:add -- LIFE-0001 "woccom"   # adds it to the seed list and repopulates
+```
+
+Better still, find a source that lists it and add that source to the prompt’s `harvest`; then everything else on that page comes in too.
+
+### Statuses and what the live site serves
+
+`sourced` needs a verified Lone Pine, meaning one backed by a non-Wikipedia source. Prompts built only from Wikipedia, Wikidata or the starter list stay `draft` even when their answers are fine. For a for-fun launch, set `DARTILLION_MIN_STATUS=draft` in Vercel so every scheduled day is served as planned, and check it with `npx tsx scripts/lint-content.ts --production --allow-drafts`. With the default (`verified`) or `sourced`, days using draft prompts quietly fall back to automatic selection from the few prompts that qualify.
+
+### The nightly refresh
+
+`.github/workflows/daily.yml` runs `content:populate --all` every night, then the tier report, the production content lint (drafts allowed), the strict lint, all tests and a build, and commits `content/` if anything changed. Vercel redeploys on the push. It needs no secrets.
+
+### Wikipedia alumni import
+
+`npm run content:scrape` (older, people-only) imports the Wikipedia alumni list and Wikidata into PEOP-0001; `scripts/data/wikipedia-alumni-2026-12-15.tsv` is a saved copy.
+
+## Optional: AI judge (off unless you add an API key)
 
 Like Krillion, three layers:
 
@@ -110,7 +164,7 @@ Like Krillion, three layers:
 
 The player sees “New one? Checking it…” if the judge takes more than a moment. The clock holds for up to 8 seconds for an answer submitted in time, and server-side timing is checked when the answer arrives, so judging time is never charged as lateness.
 
-## The nightly autopilot
+## Optional: AI autopilot (not used by the nightly workflow)
 
 `.github/workflows/daily.yml` runs `npm run daily` every night at about 4 am Hanover time:
 
@@ -125,8 +179,8 @@ Everything it adds is marked `sourced` (AI-researched, with sources) or `needs_c
 
 1. Push the repo to GitHub and import it in Vercel (framework preset “Other”).
 2. Create a free Upstash Redis database.
-3. In Vercel, set `DARTILLION_SECRET`, `ANTHROPIC_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, and `DARTILLION_MIN_STATUS=sourced`.
-4. In GitHub → Settings → Secrets → Actions, add `ANTHROPIC_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`. Allow Actions to write (Settings → Actions → Workflow permissions → Read and write).
+3. In Vercel, set `DARTILLION_SECRET` and `DARTILLION_MIN_STATUS=draft` (and optionally the Upstash vars, for `content:misses`). No API key is needed.
+4. In GitHub, allow Actions to write (Settings → Actions → Workflow permissions → Read and write). No secrets are needed.
 5. Run the workflow once by hand (Actions → Daily content → Run workflow) and check its commit.
 
 After that nothing needs doing day to day.
@@ -167,7 +221,7 @@ This configuration has **not** been deployed or tested on Vercel. The handlers a
 
 ## Tests
 
-- `npm test`: 134 tests, including `tests/answer-coverage.test.ts`, which plays the checker like a person: real answers, typos and nicknames that must be accepted and read correctly, famous non-alumni that must be rejected, and 3,000 random strings that must almost never score. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
+- `npm test`: 155 tests, including `tests/harvest.test.ts` (the populate pipeline end to end, with caching and the offline fallback) and including `tests/answer-coverage.test.ts`, which plays the checker like a person: real answers, typos and nicknames that must be accepted and read correctly, famous non-alumni that must be rejected, and 3,000 random strings that must almost never score. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
 - `npm run test:e2e`: 12 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, AI-judged answers (offline fixture judge) and their stored scores, the marquee on short laptop screens, the post-answer climb (counter, landmark, altimeter), sharing (copied text and a 1080×1350 PNG), friend challenge links, refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
 
 The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts. They use a fixture judge (`tests/e2e/judge-fixture.json`, via `DARTILLION_FAKE_JUDGE`); the real Anthropic calls are covered by unit tests with a fake `fetch`, and haven’t been run against the live API from this repo’s build environment.

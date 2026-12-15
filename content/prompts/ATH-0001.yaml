@@ -1,0 +1,116 @@
+id: ATH-0001
+text: "Name a varsity or club sport at Dartmouth"
+scope: "Any sport Dartmouth fields a varsity or club team in, men’s, women’s or coed."
+family: athletics
+shape: recall
+slots: [3]
+status: sourced
+lonePine: skip-ad
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: ["Men’s ", "Women’s ", "Men's ", "Women's "], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["football", "ice hockey | hockey", "basketball", "soccer", "lacrosse", "rowing | crew", "skiing | ski team", "baseball", "softball", "tennis", "golf", "swimming and diving | swimming | swim | diving", "track and field | track", "cross country | XC", "field hockey", "volleyball", "squash", "sailing", "equestrian", "rugby", "ultimate frisbee | ultimate | frisbee", "fencing", "water polo", "figure skating | skating", "cycling", "climbing | rock climbing", "boxing", "quidditch", "wrestling", "nordic skiing", "alpine skiing", "lightweight rowing", "heavyweight rowing", "polo", "triathlon", "badminton", "table tennis"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wiki-big-green", kind: "wikipedia", page: "Dartmouth Big Green", sections: ["Sports sponsored", "Varsity", "Club"], pick: "links" }
+  - { source: "athletics-main", kind: "page", pick: "links", maxWords: 4, keep: "ball|hockey|ski|row|crew|track|cross|golf|tennis|soccer|lacrosse|swim|squash|sail|equestrian|rugby|softball|volley|fenc|polo|climb|cycl", url: "https://dartmouthsports.com/" }
+  - { source: "adm-athletics-rec", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/student-groups-activities/athletics-recreation" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: skip-ad, canonical: "Skip Ad", aliases: [], sources: [athletics-main], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Skip Ad is listed in Dartmouth Big Green Athletics.", sources: [athletics-main] } }
+  - { id: football, canonical: "football", aliases: ["footballs"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ice-hockey, canonical: "ice hockey", aliases: ["hockey", "ice hockeys"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: basketball, canonical: "basketball", aliases: ["basketballs"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: soccer, canonical: "soccer", aliases: ["soccers"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lacrosse, canonical: "lacrosse", aliases: ["lacrosses"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: rowing, canonical: "rowing", aliases: ["crew", "rowings"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: skiing, canonical: "skiing", aliases: ["ski team", "skiings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baseball, canonical: "baseball", aliases: ["baseballs"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: softball, canonical: "softball", aliases: ["softballs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tennis, canonical: "tennis", aliases: ["tenni"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: golf, canonical: "golf", aliases: ["golfs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: swimming-and-diving, canonical: "swimming and diving", aliases: ["swimming", "swim", "diving", "swimming and divings"], sources: [wiki-big-green, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: track-and-field, canonical: "track and field", aliases: ["track", "track and fields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cross-country, canonical: "cross country", aliases: ["XC", "cross countries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: field-hockey, canonical: "field hockey", aliases: ["field hockeys"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: volleyball, canonical: "volleyball", aliases: ["volleyballs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: squash, canonical: "squash", aliases: ["squashs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sailing, canonical: "sailing", aliases: ["sailings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: equestrian, canonical: "equestrian", aliases: ["equestrians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rugby, canonical: "rugby", aliases: ["rugbies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ultimate-frisbee, canonical: "ultimate frisbee", aliases: ["frisbee", "ultimate frisbees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fencing, canonical: "fencing", aliases: ["fencings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: water-polo, canonical: "water polo", aliases: ["water polos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: figure-skating, canonical: "figure skating", aliases: ["skating", "figure skatings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cycling, canonical: "cycling", aliases: ["cyclings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: climbing, canonical: "climbing", aliases: ["rock climbing", "climbings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boxing, canonical: "boxing", aliases: ["boxings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quidditch, canonical: "quidditch", aliases: ["quidditchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wrestling, canonical: "wrestling", aliases: ["wrestlings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nordic-skiing, canonical: "nordic skiing", aliases: ["nordic skiings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpine-skiing, canonical: "alpine skiing", aliases: ["alpine skiings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lightweight-rowing, canonical: "lightweight rowing", aliases: ["lightweight rowings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: heavyweight-rowing, canonical: "heavyweight rowing", aliases: ["heavyweight rowings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: polo, canonical: "polo", aliases: ["polos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: triathlon, canonical: "triathlon", aliases: ["triathlons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: badminton, canonical: "badminton", aliases: ["badmintons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: table-tennis, canonical: "table tennis", aliases: ["table tenni"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 2012-collegiate-rugby-championship, canonical: "2012 Collegiate Rugby Championship", aliases: ["2012 Collegiate Rugby Championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: alexander-magleby, canonical: "Alexander Magleby", aliases: ["Alexander Maglebies"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: alumni-gymnasium, canonical: "Alumni Gymnasium", aliases: ["Alumni Gymnasiums"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: arizona, canonical: "Arizona", aliases: ["Arizonas"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: army, canonical: "Army", aliases: ["Armies"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: artificial-turf, canonical: "artificial turf", aliases: ["artificial turfs"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cal, canonical: "Cal", aliases: [], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: championship, canonical: "championship", aliases: ["championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: collegiate-rugby-championship, canonical: "Collegiate Rugby Championship", aliases: ["Collegiate Rugby Championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: colorado, canonical: "Colorado", aliases: ["Colorados"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cross-country-skiing, canonical: "cross-country skiing", aliases: ["cross-country skiings"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth, canonical: "Dartmouth", aliases: ["Dartmouths"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-college-aquatic-facilities, canonical: "Dartmouth College Aquatic Facilities", aliases: ["Dartmouth College Aquatic Facility", "Dartmouth College Aquatic Facilitie"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eastern-association-of-rowing-colleges, canonical: "Eastern Association of Rowing Colleges", aliases: ["Eastern Association of Rowing College"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eastern-association-of-womens-rowing-colleges, canonical: "Eastern Association of Women's Rowing Colleges", aliases: ["Eastern Association of Women's Rowing College"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eastern-intercollegiate-swim-league, canonical: "Eastern Intercollegiate Swim League", aliases: ["Eastern Intercollegiate Swim Leagues"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: eastern-sprints, canonical: "Eastern Sprints", aliases: ["Eastern Sprint"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ebay, canonical: "EBay", aliases: ["EBays"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ergometer, canonical: "ergometer", aliases: ["ergometers"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: etna-new-hampshire, canonical: "Etna, New Hampshire", aliases: ["Etna, New Hampshires"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: freestyle, canonical: "freestyle", aliases: ["freestyles"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gavin-hickie, canonical: "Gavin Hickie", aliases: ["Gavin Hickies"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: harvard-university, canonical: "Harvard University", aliases: ["Harvard Universities"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: head-race, canonical: "head race", aliases: ["head races"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ira, canonical: "IRA", aliases: [], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ivy-league, canonical: "Ivy League", aliases: ["Ivy Leagues"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ivy-rugby-conference, canonical: "Ivy Rugby Conference", aliases: ["Ivy Rugby Conferences"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: jay-fiedler, canonical: "Jay Fiedler", aliases: ["Jay Fiedlers"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-biglin, canonical: "John Biglin", aliases: ["John Biglins"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: john-steel-hagenbuch, canonical: "John Steel Hagenbuch", aliases: ["John Steel Hagenbuchs"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lost, canonical: "lost", aliases: ["losts"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: national-championship, canonical: "national championship", aliases: ["national championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ncaa-division-i-softball-tournament, canonical: "NCAA Division I softball tournament", aliases: ["NCAA Division I softball tournaments"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ncaa-division-i-womens-lacrosse-championship, canonical: "NCAA Division I Women's Lacrosse Championship", aliases: ["NCAA Division I Women's Lacrosse Championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ncaa-mens-division-i-basketball-championship, canonical: "NCAA Men's Division I Basketball Championship", aliases: ["NCAA Men's Division I Basketball Championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ncaa-national-championship, canonical: "NCAA national championship", aliases: ["NCAA national championships"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-england, canonical: "New England", aliases: ["New Englands"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-york, canonical: "New York", aliases: ["New Yorks"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: nirsa, canonical: "NIRSA", aliases: ["NIRSAs"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northwestern-university, canonical: "Northwestern University", aliases: ["Northwestern Universities"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: plyometrics, canonical: "plyometrics", aliases: ["plyometric"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ppl-park, canonical: "PPL Park", aliases: ["PPL Parks"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: red-rolfe-field-at-biondi-park, canonical: "Red Rolfe Field at Biondi Park", aliases: ["Red Rolfe Field at Biondi Parks"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stanford-university, canonical: "Stanford University", aliases: ["Stanford Universities"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: terry-tate, canonical: "Terry Tate", aliases: ["Terry Tates"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: thomas-eakins, canonical: "Thomas Eakins", aliases: ["Thomas Eakin"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tufts-university, canonical: "Tufts University", aliases: ["Tufts Universities"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ultimate, canonical: "Ultimate", aliases: ["Ultimates"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ultimate-players-association, canonical: "Ultimate Players Association", aliases: ["Ultimate Players Associations"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: university-of-utah, canonical: "University of Utah", aliases: ["University of Utahs"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: university-of-vermont, canonical: "University of Vermont", aliases: ["University of Vermonts"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: us-national-rugby-team, canonical: "US national rugby team", aliases: ["US national rugby teams"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: us-naval-academy, canonical: "US Naval Academy", aliases: ["US Naval Academies"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: usa-rugby-sevens-collegiate-national-championshi, canonical: "USA Rugby Sevens Collegiate National Championships", aliases: ["USA Rugby Sevens Collegiate National Championship"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: weight-lifting, canonical: "weight-lifting", aliases: [], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: yale-university, canonical: "Yale University", aliases: ["Yale Universities"], sources: [wiki-big-green], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

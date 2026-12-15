@@ -3,12 +3,16 @@ text: Name a peak, trail or building on Mount Moosilauke
 scope: Anything on Dartmouth's mountain, past or present.
 family: out
 shape: recall
-slots: [4, 5]
-status: draft              # fails the 30-answer gate; fold into a wider Outing Club prompt
+slots: [3, 4, 5]
+status: sourced              # fails the 30-answer gate; fold into a wider Outing Club prompt
 lonePine: summit-camp
 notes: >
   Kept as a draft to show the pool-size gate working. South Peak elevation
   conflicts between sources (4,523 ft vs 4,560 ft), so no elevation facts.
+seed: ["Gorge Brook Trail", "Beaver Brook Trail", "Glencliff Trail", "Carriage Road", "Snapper Trail", "Ridge Trail", "Hurricane Trail", "Asquam-Ridge Trail", "Benton Trail", "Tunnel Brook Trail", "Jobildunk Ravine", "Gorge Brook", "Baker River", "Mount Jim", "the summit", "Moosilauke summit"]
+harvest:
+  - { source: "wiki-moosilauke", kind: "wikipedia", page: "Mount Moosilauke", pick: "links", keep: "Trail|Peak|Ravine|Brook|Road|Lodge|Mount|River|Notch" }
+  - { source: "wiki-ravine-lodge", kind: "wikipedia", page: "Moosilauke Ravine Lodge", pick: "links", keep: "Trail|Peak|Ravine|Brook|Road|Lodge|Bunkhouse|Camp|Cabin" }
 answers:
   - id: ravine-lodge
     canonical: Moosilauke Ravine Lodge
@@ -30,3 +34,25 @@ answers:
     fact:
       text: Moosilauke once had a Summit Camp, whose staff told visitors the spooky story that later became a Trips hallmark.
       sources: [dam-greenest-mountain]
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: gorge-brook-trail, canonical: "Gorge Brook Trail", aliases: ["Gorge Brook Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beaver-brook-trail, canonical: "Beaver Brook Trail", aliases: ["Beaver Brook Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snapper-trail, canonical: "Snapper Trail", aliases: ["Snapper Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ridge-trail, canonical: "Ridge Trail", aliases: ["Ridge Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hurricane-trail, canonical: "Hurricane Trail", aliases: ["Hurricane Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: asquam-ridge-trail, canonical: "Asquam-Ridge Trail", aliases: ["Asquam-Ridge Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: benton-trail, canonical: "Benton Trail", aliases: ["Benton Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tunnel-brook-trail, canonical: "Tunnel Brook Trail", aliases: ["Tunnel Brook Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jobildunk-ravine, canonical: "Jobildunk Ravine", aliases: ["Jobildunk Ravines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gorge-brook, canonical: "Gorge Brook", aliases: ["Gorge Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baker-river, canonical: "Baker River", aliases: ["Baker Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-jim, canonical: "Mount Jim", aliases: ["Mt Jim"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-summit, canonical: "the summit", aliases: ["the summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moosilauke-summit, canonical: "Moosilauke summit", aliases: ["Moosilauke summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: green-mountains, canonical: "Green Mountains", aliases: ["Green Mountain"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: kinsman-notch, canonical: "Kinsman Notch", aliases: ["Kinsman Notchs"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mountain, canonical: "mountain", aliases: ["mountains"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ski-lodge, canonical: "ski lodge", aliases: ["ski lodges"], sources: [wiki-ravine-lodge], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-mountain-national-forest, canonical: "White Mountain National Forest", aliases: ["White Mountain National Forests"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

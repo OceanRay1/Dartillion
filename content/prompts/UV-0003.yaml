@@ -1,0 +1,358 @@
+id: UV-0003
+text: "Name a New England city or town worth a road trip"
+scope: "Any city or town in New England over about 15,000 people. Hanover itself doesn’t count."
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: york-county
+notAnswers: ["hanover", "new england", "new york"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Boston | Beantown", "Burlington", "Portland", "Providence", "Montpelier", "Concord", "Manchester", "Portsmouth", "Cambridge", "Northampton", "Brattleboro", "Keene", "Nashua", "Worcester", "New Haven", "Hartford", "Springfield", "Salem", "Newport", "Bar Harbor", "Lebanon", "Plymouth", "Amherst", "Rutland", "Middlebury", "Woodstock", "Stowe", "North Conway", "Kennebunkport", "Gloucester", "Cape Cod | the Cape", "Provincetown", "Nantucket", "Martha’s Vineyard", "Mystic", "Dover", "Laconia", "Lowell", "Lexington", "Concord MA", "Bennington", "Saint Johnsbury", "Lewiston", "Bangor", "Augusta", "Stamford", "Bridgeport", "Pittsfield", "Brunswick"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "wikidata-ne-cities", kind: "sparql", query: "SELECT DISTINCT ?item ?label WHERE { VALUES ?state { wd:Q759 wd:Q16551 wd:Q771 wd:Q724 wd:Q779 wd:Q1387 } ?item wdt:P131+ ?state ; wdt:P1082 ?pop ; rdfs:label ?label . ?item wdt:P31/wdt:P279* wd:Q15284 . FILTER(?pop > 15000) FILTER(LANG(?label) = \"en\") }" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: york-county, canonical: "York County", aliases: ["York Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "York County is listed in Wikidata: New England cities and towns over 15,000 people.", sources: [wikidata-ne-cities] } }
+  - { id: boston, canonical: "Boston", aliases: ["Beantown", "Bostons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: burlington, canonical: "Burlington", aliases: ["Burlingtons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: portland, canonical: "Portland", aliases: ["Portlands"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: providence, canonical: "Providence", aliases: ["Providences"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: montpelier, canonical: "Montpelier", aliases: ["Montpeliers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: concord, canonical: "Concord", aliases: ["Concords"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: manchester, canonical: "Manchester", aliases: ["Manchesters"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: portsmouth, canonical: "Portsmouth", aliases: ["Portsmouths"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cambridge, canonical: "Cambridge", aliases: ["Cambridges"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: northampton, canonical: "Northampton", aliases: ["Northamptons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: brattleboro, canonical: "Brattleboro", aliases: ["Brattleboros"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keene, canonical: "Keene", aliases: ["Keenes"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: nashua, canonical: "Nashua", aliases: ["Nashuas"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: worcester, canonical: "Worcester", aliases: ["Worcesters"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: new-haven, canonical: "New Haven", aliases: ["New Havens"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hartford, canonical: "Hartford", aliases: ["Hartfords"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: springfield, canonical: "Springfield", aliases: ["Springfields"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: salem, canonical: "Salem", aliases: ["Salems"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: newport, canonical: "Newport", aliases: ["Newports"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bar-harbor, canonical: "Bar Harbor", aliases: ["Bar Harbors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lebanon, canonical: "Lebanon", aliases: ["Lebanons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: plymouth, canonical: "Plymouth", aliases: ["Plymouths"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: amherst, canonical: "Amherst", aliases: ["Amhersts"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: rutland, canonical: "Rutland", aliases: ["Rutlands"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: middlebury, canonical: "Middlebury", aliases: ["Middleburies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodstock, canonical: "Woodstock", aliases: ["Woodstocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stowe, canonical: "Stowe", aliases: ["Stowes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-conway, canonical: "North Conway", aliases: ["North Conways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kennebunkport, canonical: "Kennebunkport", aliases: ["Kennebunkports"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gloucester, canonical: "Gloucester", aliases: ["Gloucesters"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cape-cod, canonical: "Cape Cod", aliases: ["the Cape"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: provincetown, canonical: "Provincetown", aliases: ["Provincetowns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nantucket, canonical: "Nantucket", aliases: ["Nantuckets"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marthas-vineyard, canonical: "Martha’s Vineyard", aliases: ["Martha’s Vineyards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mystic, canonical: "Mystic", aliases: ["Mystics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dover, canonical: "Dover", aliases: ["Dovers"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: laconia, canonical: "Laconia", aliases: ["Laconias"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lowell, canonical: "Lowell", aliases: ["Lowells"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lexington, canonical: "Lexington", aliases: ["Lexingtons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: concord-ma, canonical: "Concord MA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bennington, canonical: "Bennington", aliases: ["Benningtons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: saint-johnsbury, canonical: "Saint Johnsbury", aliases: ["St Johnsbury", "Saint Johnsburies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lewiston, canonical: "Lewiston", aliases: ["Lewistons"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bangor, canonical: "Bangor", aliases: ["Bangors"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: augusta, canonical: "Augusta", aliases: ["Augustas"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: stamford, canonical: "Stamford", aliases: ["Stamfords"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bridgeport, canonical: "Bridgeport", aliases: ["Bridgeports"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: pittsfield, canonical: "Pittsfield", aliases: ["Pittsfields"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: brunswick, canonical: "Brunswick", aliases: ["Brunswicks"], sources: [wikidata-ne-cities, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: abington, canonical: "Abington", aliases: ["Abingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: acton, canonical: "Acton", aliases: ["Actons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: addison-county, canonical: "Addison County", aliases: ["Addison Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: agawam, canonical: "Agawam", aliases: ["Agawams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: amesbury, canonical: "Amesbury", aliases: ["Amesburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: andover, canonical: "Andover", aliases: ["Andovers"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: androscoggin-county, canonical: "Androscoggin County", aliases: ["Androscoggin Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ansonia, canonical: "Ansonia", aliases: ["Ansonias"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: arlington, canonical: "Arlington", aliases: ["Arlingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: aroostook-county, canonical: "Aroostook County", aliases: ["Aroostook Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ashland, canonical: "Ashland", aliases: ["Ashlands"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: attleboro, canonical: "Attleboro", aliases: ["Attleboros"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: auburn, canonical: "Auburn", aliases: ["Auburns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: avon, canonical: "Avon", aliases: ["Avons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: barnstable, canonical: "Barnstable", aliases: ["Barnstables"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: barnstable-county, canonical: "Barnstable County", aliases: ["Barnstable Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: barrington, canonical: "Barrington", aliases: ["Barringtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bedford, canonical: "Bedford", aliases: ["Bedfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: belchertown, canonical: "Belchertown", aliases: ["Belchertowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: belknap-county, canonical: "Belknap County", aliases: ["Belknap Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bellingham, canonical: "Bellingham", aliases: ["Bellinghams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: belmont, canonical: "Belmont", aliases: ["Belmonts"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bennington-county, canonical: "Bennington County", aliases: ["Bennington Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: berkshire-county, canonical: "Berkshire County", aliases: ["Berkshire Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: berlin, canonical: "Berlin", aliases: ["Berlins"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bethel, canonical: "Bethel", aliases: ["Bethels"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: beverly, canonical: "Beverly", aliases: ["Beverlies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: biddeford, canonical: "Biddeford", aliases: ["Biddefords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: billerica, canonical: "Billerica", aliases: ["Billericas"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bloomfield, canonical: "Bloomfield", aliases: ["Bloomfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bourne, canonical: "Bourne", aliases: ["Bournes"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: braintree, canonical: "Braintree", aliases: ["Braintrees"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: branford, canonical: "Branford", aliases: ["Branfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bridgewater, canonical: "Bridgewater", aliases: ["Bridgewaters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bristol, canonical: "Bristol", aliases: ["Bristols"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bristol-county, canonical: "Bristol County", aliases: ["Bristol Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brockton, canonical: "Brockton", aliases: ["Brocktons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brookfield, canonical: "Brookfield", aliases: ["Brookfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: brookline, canonical: "Brookline", aliases: ["Brooklines"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: burrillville, canonical: "Burrillville", aliases: ["Burrillvilles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: caledonia-county, canonical: "Caledonia County", aliases: ["Caledonia Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: canton, canonical: "Canton", aliases: ["Cantons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: capitol-planning-region, canonical: "Capitol Planning Region", aliases: ["Capitol Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: carroll-county, canonical: "Carroll County", aliases: ["Carroll Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: central-falls, canonical: "Central Falls", aliases: ["Central Fall"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chelmsford, canonical: "Chelmsford", aliases: ["Chelmsfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chelsea, canonical: "Chelsea", aliases: ["Chelseas"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cheshire, canonical: "Cheshire", aliases: ["Cheshires"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cheshire-county, canonical: "Cheshire County", aliases: ["Cheshire Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chicopee, canonical: "Chicopee", aliases: ["Chicopees"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: chittenden-county, canonical: "Chittenden County", aliases: ["Chittenden Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: clinton, canonical: "Clinton", aliases: ["Clintons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: colchester, canonical: "Colchester", aliases: ["Colchesters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: coos-county, canonical: "Coös County", aliases: ["Coös Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: coventry, canonical: "Coventry", aliases: ["Coventries"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cranston, canonical: "Cranston", aliases: ["Cranstons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cumberland, canonical: "Cumberland", aliases: ["Cumberlands"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: cumberland-county, canonical: "Cumberland County", aliases: ["Cumberland Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: danbury, canonical: "Danbury", aliases: ["Danburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: danvers, canonical: "Danvers", aliases: ["Danver"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: darien, canonical: "Darien", aliases: ["Dariens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth, canonical: "Dartmouth", aliases: ["Dartmouths"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dedham, canonical: "Dedham", aliases: ["Dedhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: derry, canonical: "Derry", aliases: ["Derries"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dracut, canonical: "Dracut", aliases: ["Dracuts"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dukes-county, canonical: "Dukes County", aliases: ["Dukes Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: durham, canonical: "Durham", aliases: ["Durhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: duxbury, canonical: "Duxbury", aliases: ["Duxburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-hartford, canonical: "East Hartford", aliases: ["East Hartfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-haven, canonical: "East Haven", aliases: ["East Havens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-longmeadow, canonical: "East Longmeadow", aliases: ["East Longmeadows"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-lyme, canonical: "East Lyme", aliases: ["East Lymes"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: east-providence, canonical: "East Providence", aliases: ["East Providences"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: easthampton, canonical: "Easthampton", aliases: ["Easthamptons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: easton, canonical: "Easton", aliases: ["Eastons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ellington, canonical: "Ellington", aliases: ["Ellingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: enfield, canonical: "Enfield", aliases: ["Enfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: essex, canonical: "Essex", aliases: ["Essexs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: essex-county, canonical: "Essex County", aliases: ["Essex Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: everett, canonical: "Everett", aliases: ["Everetts"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: exeter, canonical: "Exeter", aliases: ["Exeters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fairfield, canonical: "Fairfield", aliases: ["Fairfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fairfield-county, canonical: "Fairfield County", aliases: ["Fairfield Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fairhaven, canonical: "Fairhaven", aliases: ["Fairhavens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fall-river, canonical: "Fall River", aliases: ["Fall Rivers"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: falmouth, canonical: "Falmouth", aliases: ["Falmouths"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: farmington, canonical: "Farmington", aliases: ["Farmingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: fitchburg, canonical: "Fitchburg", aliases: ["Fitchburgs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: foxborough, canonical: "Foxborough", aliases: ["Foxboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: framingham, canonical: "Framingham", aliases: ["Framinghams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: franklin, canonical: "Franklin", aliases: ["Franklins"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: franklin-county, canonical: "Franklin County", aliases: ["Franklin Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gardner, canonical: "Gardner", aliases: ["Gardners"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: glastonbury, canonical: "Glastonbury", aliases: ["Glastonburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: goffstown, canonical: "Goffstown", aliases: ["Goffstowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: gorham, canonical: "Gorham", aliases: ["Gorhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: grafton, canonical: "Grafton", aliases: ["Graftons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: grafton-county, canonical: "Grafton County", aliases: ["Grafton Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greater-bridgeport-planning-region, canonical: "Greater Bridgeport Planning Region", aliases: ["Greater Bridgeport Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greenfield, canonical: "Greenfield", aliases: ["Greenfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: greenwich, canonical: "Greenwich", aliases: ["Greenwichs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: groton, canonical: "Groton", aliases: ["Grotons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: guilford, canonical: "Guilford", aliases: ["Guilfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hamden, canonical: "Hamden", aliases: ["Hamdens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hampden-county, canonical: "Hampden County", aliases: ["Hampden Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hampshire-county, canonical: "Hampshire County", aliases: ["Hampshire Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hampton, canonical: "Hampton", aliases: ["Hamptons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hancock-county, canonical: "Hancock County", aliases: ["Hancock Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hartford-county, canonical: "Hartford County", aliases: ["Hartford Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: haverhill, canonical: "Haverhill", aliases: ["Haverhills"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hillsborough-county, canonical: "Hillsborough County", aliases: ["Hillsborough Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hingham, canonical: "Hingham", aliases: ["Hinghams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holden, canonical: "Holden", aliases: ["Holdens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: holyoke, canonical: "Holyoke", aliases: ["Holyokes"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hopkinton, canonical: "Hopkinton", aliases: ["Hopkintons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hudson, canonical: "Hudson", aliases: ["Hudsons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: johnston, canonical: "Johnston", aliases: ["Johnstons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: kennebec-county, canonical: "Kennebec County", aliases: ["Kennebec Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: kent-county, canonical: "Kent County", aliases: ["Kent Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: killingly, canonical: "Killingly", aliases: ["Killinglies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: knox-county, canonical: "Knox County", aliases: ["Knox Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lamoille-county, canonical: "Lamoille County", aliases: ["Lamoille Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lawrence, canonical: "Lawrence", aliases: ["Lawrences"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ledyard, canonical: "Ledyard", aliases: ["Ledyards"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: leominster, canonical: "Leominster", aliases: ["Leominsters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lincoln, canonical: "Lincoln", aliases: ["Lincolns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lincoln-county, canonical: "Lincoln County", aliases: ["Lincoln Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: litchfield-county, canonical: "Litchfield County", aliases: ["Litchfield Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: londonderry, canonical: "Londonderry", aliases: ["Londonderries"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: longmeadow, canonical: "Longmeadow", aliases: ["Longmeadows"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lower-connecticut-river-valley-planning-region, canonical: "Lower Connecticut River Valley Planning Region", aliases: ["Lower Connecticut River Valley Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ludlow, canonical: "Ludlow", aliases: ["Ludlows"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: lynn, canonical: "Lynn", aliases: ["Lynns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: madison, canonical: "Madison", aliases: ["Madisons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: malden, canonical: "Malden", aliases: ["Maldens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mansfield, canonical: "Mansfield", aliases: ["Mansfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: marblehead, canonical: "Marblehead", aliases: ["Marbleheads"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: marlborough, canonical: "Marlborough", aliases: ["Marlboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: marshfield, canonical: "Marshfield", aliases: ["Marshfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: mashpee, canonical: "Mashpee", aliases: ["Mashpees"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: medford, canonical: "Medford", aliases: ["Medfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: melrose, canonical: "Melrose", aliases: ["Melroses"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: meriden, canonical: "Meriden", aliases: ["Meridens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: merrimack, canonical: "Merrimack", aliases: ["Merrimacks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: merrimack-county, canonical: "Merrimack County", aliases: ["Merrimack Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: methuen, canonical: "Methuen", aliases: ["Methuens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: middleborough, canonical: "Middleborough", aliases: ["Middleboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: middlesex-county, canonical: "Middlesex County", aliases: ["Middlesex Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: middletown, canonical: "Middletown", aliases: ["Middletowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: milford, canonical: "Milford", aliases: ["Milfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: milton, canonical: "Milton", aliases: ["Miltons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: monroe, canonical: "Monroe", aliases: ["Monroes"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: montville, canonical: "Montville", aliases: ["Montvilles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: natick, canonical: "Natick", aliases: ["Naticks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: naugatuck, canonical: "Naugatuck", aliases: ["Naugatucks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: naugatuck-valley-planning-region, canonical: "Naugatuck Valley Planning Region", aliases: ["Naugatuck Valley Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: needham, canonical: "Needham", aliases: ["Needhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-bedford, canonical: "New Bedford", aliases: ["New Bedfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-britain, canonical: "New Britain", aliases: ["New Britains"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-canaan, canonical: "New Canaan", aliases: ["New Canaans"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-haven-county, canonical: "New Haven County", aliases: ["New Haven Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-london, canonical: "New London", aliases: ["New Londons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-london-county, canonical: "New London County", aliases: ["New London Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: new-milford, canonical: "New Milford", aliases: ["New Milfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: newburyport, canonical: "Newburyport", aliases: ["Newburyports"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: newington, canonical: "Newington", aliases: ["Newingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: newport-county, canonical: "Newport County", aliases: ["Newport Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: newton, canonical: "Newton", aliases: ["Newtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: newtown, canonical: "Newtown", aliases: ["Newtowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norfolk-county, canonical: "Norfolk County", aliases: ["Norfolk Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-andover, canonical: "North Andover", aliases: ["North Andovers"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-haven, canonical: "North Haven", aliases: ["North Havens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-kingstown, canonical: "North Kingstown", aliases: ["North Kingstowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-providence, canonical: "North Providence", aliases: ["North Providences"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: north-reading, canonical: "North Reading", aliases: ["North Readings"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northborough, canonical: "Northborough", aliases: ["Northboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northbridge, canonical: "Northbridge", aliases: ["Northbridges"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northeastern-connecticut-planning-region, canonical: "Northeastern Connecticut Planning Region", aliases: ["Northeastern Connecticut Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: northwest-hills-planning-region, canonical: "Northwest Hills Planning Region", aliases: ["Northwest Hills Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norton, canonical: "Norton", aliases: ["Nortons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norwalk, canonical: "Norwalk", aliases: ["Norwalks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norwich, canonical: "Norwich", aliases: ["Norwichs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: norwood, canonical: "Norwood", aliases: ["Norwoods"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: orange-county, canonical: "Orange County", aliases: ["Orange Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: orleans-county, canonical: "Orleans County", aliases: ["Orleans Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: oxford-county, canonical: "Oxford County", aliases: ["Oxford Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pawtucket, canonical: "Pawtucket", aliases: ["Pawtuckets"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: peabody, canonical: "Peabody", aliases: ["Peabodies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: pembroke, canonical: "Pembroke", aliases: ["Pembrokes"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: penobscot-county, canonical: "Penobscot County", aliases: ["Penobscot Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: piscataquis-county, canonical: "Piscataquis County", aliases: ["Piscataquis Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: plainville, canonical: "Plainville", aliases: ["Plainvilles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: plymouth-county, canonical: "Plymouth County", aliases: ["Plymouth Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: providence-county, canonical: "Providence County", aliases: ["Providence Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quincy, canonical: "Quincy", aliases: ["Quincies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: randolph, canonical: "Randolph", aliases: ["Randolphs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: raynham, canonical: "Raynham", aliases: ["Raynhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: reading, canonical: "Reading", aliases: ["Readings"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: revere, canonical: "Revere", aliases: ["Reveres"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ridgefield, canonical: "Ridgefield", aliases: ["Ridgefields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rochester, canonical: "Rochester", aliases: ["Rochesters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rockingham-county, canonical: "Rockingham County", aliases: ["Rockingham Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rockland, canonical: "Rockland", aliases: ["Rocklands"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rocky-hill, canonical: "Rocky Hill", aliases: ["Rocky Hills"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: rutland-county, canonical: "Rutland County", aliases: ["Rutland Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: saco, canonical: "Saco", aliases: ["Sacos"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sagadahoc-county, canonical: "Sagadahoc County", aliases: ["Sagadahoc Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sandwich, canonical: "Sandwich", aliases: ["Sandwichs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sanford, canonical: "Sanford", aliases: ["Sanfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: saugus, canonical: "Saugus", aliases: ["Saugu"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: scarborough, canonical: "Scarborough", aliases: ["Scarboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: scituate, canonical: "Scituate", aliases: ["Scituates"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: seekonk, canonical: "Seekonk", aliases: ["Seekonks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: seymour, canonical: "Seymour", aliases: ["Seymours"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sharon, canonical: "Sharon", aliases: ["Sharons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: shelton, canonical: "Shelton", aliases: ["Sheltons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: shrewsbury, canonical: "Shrewsbury", aliases: ["Shrewsburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: simsbury, canonical: "Simsbury", aliases: ["Simsburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: smithfield, canonical: "Smithfield", aliases: ["Smithfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: somerset, canonical: "Somerset", aliases: ["Somersets"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: somerset-county, canonical: "Somerset County", aliases: ["Somerset Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: somerville, canonical: "Somerville", aliases: ["Somervilles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-burlington, canonical: "South Burlington", aliases: ["South Burlingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-central-connecticut-planning-region, canonical: "South Central Connecticut Planning Region", aliases: ["South Central Connecticut Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-hadley, canonical: "South Hadley", aliases: ["South Hadleys"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-kingstown, canonical: "South Kingstown", aliases: ["South Kingstowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-portland, canonical: "South Portland", aliases: ["South Portlands"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: south-windsor, canonical: "South Windsor", aliases: ["South Windsors"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: southbridge, canonical: "Southbridge", aliases: ["Southbridges"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: southbury, canonical: "Southbury", aliases: ["Southburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: southeastern-connecticut-planning-region, canonical: "Southeastern Connecticut Planning Region", aliases: ["Southeastern Connecticut Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: southington, canonical: "Southington", aliases: ["Southingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stoneham, canonical: "Stoneham", aliases: ["Stonehams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stoughton, canonical: "Stoughton", aliases: ["Stoughtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: strafford-county, canonical: "Strafford County", aliases: ["Strafford Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: stratford, canonical: "Stratford", aliases: ["Stratfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sudbury, canonical: "Sudbury", aliases: ["Sudburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: suffield, canonical: "Suffield", aliases: ["Suffields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: suffolk-county, canonical: "Suffolk County", aliases: ["Suffolk Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sullivan-county, canonical: "Sullivan County", aliases: ["Sullivan Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: swampscott, canonical: "Swampscott", aliases: ["Swampscotts"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: swansea, canonical: "Swansea", aliases: ["Swanseas"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: taunton, canonical: "Taunton", aliases: ["Tauntons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tewksbury, canonical: "Tewksbury", aliases: ["Tewksburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tiverton, canonical: "Tiverton", aliases: ["Tivertons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: tolland-county, canonical: "Tolland County", aliases: ["Tolland Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: torrington, canonical: "Torrington", aliases: ["Torringtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: trumbull, canonical: "Trumbull", aliases: ["Trumbulls"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vernon, canonical: "Vernon", aliases: ["Vernons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wakefield, canonical: "Wakefield", aliases: ["Wakefields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waldo-county, canonical: "Waldo County", aliases: ["Waldo Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wallingford, canonical: "Wallingford", aliases: ["Wallingfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: walpole, canonical: "Walpole", aliases: ["Walpoles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waltham, canonical: "Waltham", aliases: ["Walthams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wareham, canonical: "Wareham", aliases: ["Warehams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: warwick, canonical: "Warwick", aliases: ["Warwicks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: washington-county, canonical: "Washington County", aliases: ["Washington Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waterbury, canonical: "Waterbury", aliases: ["Waterburies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waterford, canonical: "Waterford", aliases: ["Waterfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: watertown, canonical: "Watertown", aliases: ["Watertowns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: waterville, canonical: "Waterville", aliases: ["Watervilles"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: webster, canonical: "Webster", aliases: ["Websters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wellesley, canonical: "Wellesley", aliases: ["Wellesleys"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-hartford, canonical: "West Hartford", aliases: ["West Hartfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-haven, canonical: "West Haven", aliases: ["West Havens"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-springfield, canonical: "West Springfield", aliases: ["West Springfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: west-warwick, canonical: "West Warwick", aliases: ["West Warwicks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westborough, canonical: "Westborough", aliases: ["Westboroughs"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westbrook, canonical: "Westbrook", aliases: ["Westbrooks"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westerly, canonical: "Westerly", aliases: ["Westerlies"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: western-connecticut-planning-region, canonical: "Western Connecticut Planning Region", aliases: ["Western Connecticut Planning Regions"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westfield, canonical: "Westfield", aliases: ["Westfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westford, canonical: "Westford", aliases: ["Westfords"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westport, canonical: "Westport", aliases: ["Westports"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: westwood, canonical: "Westwood", aliases: ["Westwoods"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wethersfield, canonical: "Wethersfield", aliases: ["Wethersfields"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: weymouth, canonical: "Weymouth", aliases: ["Weymouths"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: whitman, canonical: "Whitman", aliases: ["Whitmans"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wilmington, canonical: "Wilmington", aliases: ["Wilmingtons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wilton, canonical: "Wilton", aliases: ["Wiltons"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winchester, canonical: "Winchester", aliases: ["Winchesters"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windham, canonical: "Windham", aliases: ["Windhams"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windham-county, canonical: "Windham County", aliases: ["Windham Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor, canonical: "Windsor", aliases: ["Windsors"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: windsor-county, canonical: "Windsor County", aliases: ["Windsor Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winthrop, canonical: "Winthrop", aliases: ["Winthrops"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: woburn, canonical: "Woburn", aliases: ["Woburns"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: wolcott, canonical: "Wolcott", aliases: ["Wolcotts"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: woonsocket, canonical: "Woonsocket", aliases: ["Woonsockets"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: worcester-county, canonical: "Worcester County", aliases: ["Worcester Counties"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: yarmouth, canonical: "Yarmouth", aliases: ["Yarmouths"], sources: [wikidata-ne-cities], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

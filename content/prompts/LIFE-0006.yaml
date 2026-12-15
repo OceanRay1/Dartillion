@@ -1,0 +1,130 @@
+id: LIFE-0006
+text: "Name something served at a Dartmouth dining location"
+scope: "Foods and drinks you can get at FoCo, Collis, Novack, the Courtyard Café or other DDS spots."
+family: life
+shape: recall
+slots: [1]
+status: sourced
+lonePine: 53-winterim-hours
+notAnswers: ["food", "water"]
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["FoCo cookies", "chicken tenders", "Collis stir fry", "smoothie", "pizza", "burrito bowl", "salad bar", "pasta", "omelet", "bagel", "cereal", "soft serve", "Collis pasta", "grilled cheese", "chicken tikka masala", "pancakes", "waffles", "french fries", "sweet potato fries", "veggie burger", "cheeseburger", "chicken parm", "tofu", "sushi", "ramen", "pho", "quesadilla", "mac and cheese", "breakfast sandwich", "hash browns", "coffee", "chai", "milkshake", "acai bowl", "hummus", "falafel", "soup", "sandwich", "wrap", "oatmeal", "yogurt parfait", "muffin", "scone", "brownie", "Sunday brunch", "theme dinner"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "dartmouth-dining", kind: "page", pick: "lines", maxWords: 5, url: "https://dining.dartmouth.edu/" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: 53-winterim-hours, canonical: "'53 Winterim Hours", aliases: ["'53 Winterim Hour"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "'53 Winterim Hours is listed in Dartmouth Dining.", sources: [dartmouth-dining] } }
+  - { id: foco-cookies, canonical: "FoCo cookies", aliases: ["FoCo cooky", "FoCo cookie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-tenders, canonical: "chicken tenders", aliases: ["chicken tender"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis-stir-fry, canonical: "Collis stir fry", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smoothie, canonical: "smoothie", aliases: ["smoothies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pizza, canonical: "pizza", aliases: ["pizzas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burrito-bowl, canonical: "burrito bowl", aliases: ["burrito bowls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salad-bar, canonical: "salad bar", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pasta, canonical: "pasta", aliases: ["pastas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: omelet, canonical: "omelet", aliases: ["omelets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bagel, canonical: "bagel", aliases: ["bagels"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cereal, canonical: "cereal", aliases: ["cereals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: soft-serve, canonical: "soft serve", aliases: ["soft serves"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis-pasta, canonical: "Collis pasta", aliases: ["Collis pastas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grilled-cheese, canonical: "grilled cheese", aliases: ["grilled cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-tikka-masala, canonical: "chicken tikka masala", aliases: ["chicken tikka masalas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pancakes, canonical: "pancakes", aliases: ["pancake"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: waffles, canonical: "waffles", aliases: ["waffle"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french-fries, canonical: "french fries", aliases: ["french fry", "french frie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sweet-potato-fries, canonical: "sweet potato fries", aliases: ["sweet potato fry", "sweet potato frie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: veggie-burger, canonical: "veggie burger", aliases: ["veggie burgers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cheeseburger, canonical: "cheeseburger", aliases: ["cheeseburgers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-parm, canonical: "chicken parm", aliases: ["chicken parms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tofu, canonical: "tofu", aliases: ["tofus"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sushi, canonical: "sushi", aliases: ["sushis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ramen, canonical: "ramen", aliases: ["ramens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pho, canonical: "pho", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quesadilla, canonical: "quesadilla", aliases: ["quesadillas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mac-and-cheese, canonical: "mac and cheese", aliases: ["mac and cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: breakfast-sandwich, canonical: "breakfast sandwich", aliases: ["breakfast sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hash-browns, canonical: "hash browns", aliases: ["hash brown"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: coffee, canonical: "coffee", aliases: ["coffees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chai, canonical: "chai", aliases: ["chais"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: milkshake, canonical: "milkshake", aliases: ["milkshakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: acai-bowl, canonical: "acai bowl", aliases: ["acai bowls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hummus, canonical: "hummus", aliases: ["hummu"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: falafel, canonical: "falafel", aliases: ["falafels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: soup, canonical: "soup", aliases: ["soups"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sandwich, canonical: "sandwich", aliases: ["sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wrap, canonical: "wrap", aliases: ["wraps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oatmeal, canonical: "oatmeal", aliases: ["oatmeals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yogurt-parfait, canonical: "yogurt parfait", aliases: ["yogurt parfaits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: muffin, canonical: "muffin", aliases: ["muffins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: scone, canonical: "scone", aliases: ["scones"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brownie, canonical: "brownie", aliases: ["brownies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunday-brunch, canonical: "Sunday brunch", aliases: ["Sunday brunchs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: theme-dinner, canonical: "theme dinner", aliases: ["theme dinners"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: admin-site-banner, canonical: "## Admin Site Banner", aliases: ["## Admin Site Banners"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: main-menu, canonical: "## Main menu", aliases: ["## Main menus"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quicklinks, canonical: "## Quicklinks", aliases: ["## Quicklink"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: were-here-for-you, canonical: "## We're here for you!", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dietary-concerns, canonical: "### Dietary Concerns?", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-hours-locations, canonical: "### Dining Hours & Locations", aliases: ["### Dining Hours & Location"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: get-the-scoop, canonical: "### Get The Scoop!", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: living-off-campus, canonical: "### Living Off-Campus?", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: plant-based-at-dartmouth, canonical: "### Plant-Based at Dartmouth", aliases: ["### Plant-Based at Dartmouths"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: regional-food-partners, canonical: "### REGIONAL FOOD PARTNERS", aliases: ["### REGIONAL FOOD PARTNER"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: 2026-jewish-high-holiday-season, canonical: "2026 Jewish High Holiday Season", aliases: ["2026 Jewish High Holiday Seasons"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: a9-at-dartmouth, canonical: "A9 at Dartmouth", aliases: ["A9 at Dartmouths"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: allergen-menu-symbols, canonical: "Allergen & Menu Symbols", aliases: ["Allergen & Menu Symbol"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: back-to-top-nav, canonical: "Back to Top Nav", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: catering, canonical: "Catering", aliases: ["Caterings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: certifications-and-awards, canonical: "Certifications and Awards", aliases: ["Certifications and Award"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: click-here-to-learn-more, canonical: "Click here to learn more", aliases: ["Click here to learn mores"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: click-to-open-main-menu, canonical: "Click to Open Main Menu", aliases: ["Click to Open Main Menus"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: community-engagement, canonical: "Community Engagement", aliases: ["Community Engagements"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-birthdays, canonical: "Dartmouth Birthdays", aliases: ["Dartmouth Birthday"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: departmental-meal-plans, canonical: "Departmental Meal Plans", aliases: ["Departmental Meal Plan"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-employment, canonical: "Dining Employment", aliases: ["Dining Employments"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-hours, canonical: "Dining Hours", aliases: ["Dining Hour"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-in-the-news, canonical: "Dining in the News", aliases: ["Dining in the New"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-locations, canonical: "Dining Locations", aliases: ["Dining Location"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dining-safety-protocol, canonical: "Dining Safety Protocol", aliases: ["Dining Safety Protocols"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: employment, canonical: "Employment", aliases: ["Employments"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: faculty-lunch-program, canonical: "Faculty Lunch Program", aliases: ["Faculty Lunch Programs"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: faqs-food-allergies, canonical: "FAQ's Food Allergies", aliases: ["FAQ's Food Allergy", "FAQ's Food Allergie"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-dining, canonical: "First-Year Dining", aliases: ["First-Year Dinings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: food-allergies, canonical: "Food Allergies", aliases: ["Food Allergy", "Food Allergie"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: food-allergies-restrictions, canonical: "Food Allergies & Restrictions", aliases: ["Food Allergies & Restriction"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: food-allergy-resources, canonical: "Food Allergy Resources", aliases: ["Food Allergy Resource"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: food-shelf, canonical: "Food Shelf", aliases: ["Food Shelfs"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: food-waste, canonical: "Food Waste", aliases: ["Food Wastes"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: green2go, canonical: "Green2Go", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: halal-dining, canonical: "Halal Dining", aliases: ["Halal Dinings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: healthy-choices, canonical: "Healthy Choices", aliases: ["Healthy Choice"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: heroes-among-us, canonical: "Heroes Among Us", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: home-dartmouth-dining, canonical: "Home | Dartmouth Dining", aliases: ["Home | Dartmouth Dinings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hours-locations, canonical: "Hours & Locations", aliases: ["Hours & Location"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: initiatives, canonical: "Initiatives", aliases: ["Initiative"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: join-the-scoop, canonical: "Join the Scoop", aliases: ["Join the Scoops"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: kosher-dining, canonical: "Kosher Dining", aliases: ["Kosher Dinings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: meal-plan-management, canonical: "Meal Plan Management", aliases: ["Meal Plan Managements"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: meal-plan-options, canonical: "Meal Plan Options", aliases: ["Meal Plan Option"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: meal-plans, canonical: "Meal Plans", aliases: ["Meal Plan"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: nutritional-information, canonical: "Nutritional Information", aliases: ["Nutritional Informations"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: past-events, canonical: "Past Events", aliases: ["Past Event"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: people, canonical: "People", aliases: ["Peoples"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: policies, canonical: "Policies", aliases: ["Policy", "Policie"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: quick-dining-facts, canonical: "Quick Dining Facts", aliases: ["Quick Dining Fact"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: ramekin-winterim-hours, canonical: "ramekin Winterim Hours", aliases: ["ramekin Winterim Hour"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: share-your-feedback, canonical: "Share Your Feedback", aliases: ["Share Your Feedbacks"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: student-employment, canonical: "Student Employment", aliases: ["Student Employments"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: submit-a-recipe, canonical: "Submit a Recipe", aliases: ["Submit a Recipes"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: sustainability, canonical: "Sustainability", aliases: ["Sustainabilities"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: testimonials, canonical: "Testimonials", aliases: ["Testimonial"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: todays-menu, canonical: "Today's Menu", aliases: ["Today's Menus"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: updates-for-2026-2027-academic-year, canonical: "Updates for 2026/2027 Academic Year", aliases: ["Updates for 2026/2027 Academic Years"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: vegan-vegetarian-dining, canonical: "Vegan & Vegetarian Dining", aliases: ["Vegan & Vegetarian Dinings"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winterim-2026-2027, canonical: "Winterim 2026-2027", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winterim-dining-locations, canonical: "Winterim Dining Locations", aliases: ["Winterim Dining Location"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winterim-information, canonical: "Winterim Information", aliases: ["Winterim Informations"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winterim-meal-pick-up, canonical: "Winterim Meal Pick Up", aliases: [], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: yearly-calendar, canonical: "Yearly Calendar", aliases: ["Yearly Calendars"], sources: [dartmouth-dining], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

@@ -1,0 +1,42 @@
+id: HIST-0001
+text: "Name a Dartmouth tradition that no longer exists"
+scope: "Anything once held or done regularly at Dartmouth that has since stopped."
+family: history
+shape: recall
+slots: [5]
+status: draft
+lonePine: bringing-founding-principles-into-the-present
+notAnswers: []
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first (order sets rarity). Add more with npm run content:add.
+seed: ["Queen of the Snows", "freshman beanies", "Carnival ball", "keg jump", "Outdoor Evening", "the ’shmenu", "Hums", "Dartmouth Indian mascot", "Psi U keg jump", "Tubestock", "compulsory chapel", "freshman rules", "luge run"]
+# Where npm run content:populate looks. Each source is cited in sources.yaml.
+harvest:
+  - { source: "d-2009-dartspeak", kind: "page", pick: "bold", url: "https://www.thedartmouth.com/article/2009/07/here-lies-the-life-death-and-legacy-of-dartspeak" }
+  - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
+  - { source: "dartmouth-greek-history", kind: "page", pick: "bold", url: "https://www.thedartmouth.com/article/2025/09/friel-a-history-of-greek-life-at-dartmouth" }
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: bringing-founding-principles-into-the-present, canonical: "Bringing Founding Principles into the Present", aliases: ["Bringing Founding Principles into the Presents"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Bringing Founding Principles into the Present is listed in History and Traditions.", sources: [history-traditions] } }
+  - { id: queen-of-the-snows, canonical: "Queen of the Snows", aliases: ["Queen of the Snow"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-beanies, canonical: "freshman beanies", aliases: ["freshman beany", "freshman beanie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: carnival-ball, canonical: "Carnival ball", aliases: ["Carnival balls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keg-jump, canonical: "keg jump", aliases: ["keg jumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: outdoor-evening, canonical: "Outdoor Evening", aliases: ["Outdoor Evenings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-shmenu, canonical: "the ’shmenu", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-indian-mascot, canonical: "Dartmouth Indian mascot", aliases: ["Dartmouth Indian mascots"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: psi-u-keg-jump, canonical: "Psi U keg jump", aliases: ["Psi U keg jumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tubestock, canonical: "Tubestock", aliases: ["Tubestocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: compulsory-chapel, canonical: "compulsory chapel", aliases: ["compulsory chapels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-rules, canonical: "freshman rules", aliases: ["freshman rule"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: luge-run, canonical: "luge run", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-night-and-homecoming, canonical: "Dartmouth Night and Homecoming", aliases: ["Dartmouth Night and Homecomings"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Dartmouth Powwows"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: firsts-and-f, canonical: "Firsts and F", aliases: [], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: hallowed-traditions, canonical: "Hallowed Traditions", aliases: ["Hallowed Tradition"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: oremosts, canonical: "oremosts", aliases: ["oremost"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: presidential-debates, canonical: "Presidential Debates", aliases: ["Presidential Debate"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: what-a-college-should-look-like, canonical: "What a College Should Look Like", aliases: ["What a College Should Look Likes"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [history-traditions], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
