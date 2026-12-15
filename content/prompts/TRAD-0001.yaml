@@ -4,9 +4,9 @@ scope: Past or present both count. Parties and general winter activities don't.
 family: trad
 shape: recall
 slots: [2, 3]
-status: draft              # 29 answers; needs 30+ and the three needs_check items resolved
+status: sourced            # every answer sourced; three Wikipedia-only answers still need checking; needs a human reviewer
 lonePine: queen-of-the-snows
-notAnswers: [green key, homecoming, bonfire, sledding]
+notAnswers: [green key, homecoming, bonfire, snowball fight]
 typoTests:
   snow sculpure: snow-sculpture
   dogsled race: human-dogsled-race
@@ -34,7 +34,7 @@ answers:
 
   - id: human-dogsled-race
     canonical: human dogsled race
-    aliases: [human dog sled race, dogsled race, dog sled race, human dogsled, human dog sled]
+    aliases: [human dog sled race, dogsled race, dog sled race, human dogsled, human dog sled, dogsled, dog sled, dogsledding]
     sources: [d-2009-carnival, d-2005-carnival, ne-carnival]
     signals: [campus_famous, media_staple, fun_fact]
     note: The quirky event every Carnival explainer mentions. The obvious "clever" pick.
@@ -151,7 +151,7 @@ answers:
 
   - id: skating-show
     canonical: figure skating show
-    aliases: [figure skating, skating show, skating exhibition, ice skating show]
+    aliases: [figure skating, skating show, skating exhibition, ice skating show, ice skating, skating]
     sources: [d-2019-carnival, d-2026-carnival]
     signals: [media_staple]
     note: Elaborate shows in the past; an exhibition in recent programs.
@@ -229,3 +229,10 @@ answers:
     sources: [wiki-carnival]
     signals: [off_prompt]
     note: Wikipedia only so far.
+
+  - id: sledding
+    canonical: sledding
+    aliases: [sled, sleds, sledding races]
+    sources: [d-2009-carnival]
+    signals: [media_staple, off_prompt]
+    note: Listed among Carnival's winter activities in 2009 coverage.

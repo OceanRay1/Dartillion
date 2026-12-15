@@ -66,6 +66,7 @@ answers:
   - { id: quechee, canonical: Quechee, sources: [dartmouth-archives-uv], signals: [regional] }
   - { id: windsor, canonical: Windsor, sources: [ne-upper-valley, vt-leg-uv-housing], signals: [regional] }
   - { id: cornish, canonical: Cornish, sources: [ne-upper-valley], signals: [regional] }
+  - { id: new-london, canonical: New London, sources: [vt-leg-uv-housing], signals: [regional, off_prompt], note: Listed with Upper Valley housing markets; on the region's edge. }
   - { id: claremont, canonical: Claremont, sources: [vt-leg-uv-housing], signals: [regional] }
   - { id: hartland, canonical: Hartland, sources: [dartmouth-archives-uv, hartford-plan-2019], signals: [regional] }
   - { id: sharon, canonical: Sharon, sources: [dartmouth-archives-uv, hartford-plan-2019], signals: [regional] }

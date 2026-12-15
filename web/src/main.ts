@@ -1,5 +1,6 @@
 import { App } from './app';
 import { httpApi } from './api';
+import { createAltimeter } from './altimeter';
 import { Sound } from './audio';
 import { createEffects } from './effects';
 import { Scene } from './scene/scene';
@@ -7,6 +8,7 @@ import { prefersReducedMotion } from './ui/dom';
 import { renderMarquee, renderTopbar, trackVisualViewport } from './shell';
 import { browserBackend, createStore } from './storage';
 import { createSheet } from './ui/sheet';
+import { parseChallenge } from './share-text';
 
 trackVisualViewport();
 renderMarquee(document.getElementById('marquee')!);
@@ -38,6 +40,8 @@ app = new App({
   sheet,
   topbar,
   effects: createEffects(scene, sound),
+  altimeter: createAltimeter(document.getElementById('altimeter')!),
   previewDate: new URLSearchParams(location.search).get('date'),
+  challenge: parseChallenge(location.search),
 });
 void app.boot();

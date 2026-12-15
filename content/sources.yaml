@@ -406,3 +406,89 @@ letters-check:
   url: https://example.com/dartillion/letters-check
   accessed: 2026-12-14
   reliability: internal
+
+# Added in the product audit
+dam-25-influential:
+  title: The 25 most influential alumni
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/articles/25-most-influential-alumni
+  accessed: 2026-12-15
+  reliability: primary
+dn-black-vac-naming:
+  title: Dartmouth names visual arts center in honor of Leon Black family
+  publisher: Dartmouth Campus Services news
+  url: https://campus-services.dartmouth.edu/node/1426
+  accessed: 2026-12-15
+  reliability: primary
+dn-vac-video:
+  title: Video, Black Family Visual Arts Center at Dartmouth
+  publisher: Dartmouth Campus Services news
+  url: https://campus-services.dartmouth.edu/news/2012/10/video-black-family-visual-arts-center-dartmouth
+  accessed: 2026-12-15
+  reliability: primary
+dam-show-business:
+  title: There’s no business like show business
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/node/5330
+  accessed: 2026-12-15
+  reliability: primary
+dn-2012-igniting:
+  title: Igniting imagination
+  publisher: Dartmouth News
+  url: https://home.dartmouth.edu/news/2012/10/igniting-imagination
+  accessed: 2026-12-15
+  reliability: primary
+adm-notable-network:
+  title: A notable network
+  publisher: Dartmouth Admissions
+  url: https://admissions.dartmouth.edu/node/956
+  accessed: 2026-12-15
+  reliability: primary
+dn-hop-snohetta:
+  title: Snøhetta to lead expansion and redesign of Hopkins Center
+  publisher: Dartmouth Campus Services news
+  url: https://campus-services.dartmouth.edu/node/6431
+  accessed: 2026-12-15
+  reliability: primary
+dn-hop-alumni-artists:
+  title: Hop reopening connects students with alumni artists
+  publisher: Dartmouth Admissions
+  url: https://admissions.dartmouth.edu/node/58571
+  accessed: 2026-12-15
+  reliability: primary
+d-2014-dartbeat-entertainment:
+  title: Not just wolves of Wall Street, Dartmouth alums in entertainment
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/blog/dartbeat/2014/04/not-just-wolves-of-wall-street-dartmouth-alums-in-entertainment
+  accessed: 2026-12-15
+  reliability: student_press
+dn-summer:
+  title: Summer at Dartmouth
+  publisher: Dartmouth
+  url: https://home.dartmouth.edu/education/summer-dartmouth
+  accessed: 2026-12-15
+  reliability: primary
+d-2024-sophomore-summer:
+  title: Off and on, sophomores summering differently
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2024/08/off-and-on-sophomores-summering-differently
+  accessed: 2026-12-15
+  reliability: student_press
+d-2026-lone-pine:
+  title: For the Lone Pine above her
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2026/09/alahyari-for-the-lone-pine-above-her
+  accessed: 2026-12-15
+  reliability: student_press
+sportslogos-lone-pine:
+  title: Dartmouth football Lone Pine helmet
+  publisher: SportsLogos.net
+  url: https://news.sportslogos.net/?p=57464
+  accessed: 2026-12-15
+  reliability: secondary
+hunspell-en-us:
+  title: Hunspell en_US dictionary (SCOWL word lists)
+  publisher: SCOWL / Hunspell
+  url: http://wordlist.aspell.net/
+  accessed: 2026-12-15
+  reliability: secondary

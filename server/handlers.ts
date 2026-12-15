@@ -12,6 +12,12 @@ import { buildReveal } from '../src/validate/reveal';
 import { isOnTime } from '../src/validate/timing';
 import { challengeFor, type Challenge } from './challenge';
 import { bestEffort, type AnswerLog } from './log';
+import type { Limiter } from './limiter';
+import { compactKey, normalizeKey } from '../src/answers/normalize';
+import { matchInput } from '../src/answers/matcher';
+import { judgeAnswer, type Judgment } from './ai/judge';
+import type { Llm } from './ai/llm';
+import type { JudgmentStore } from './ai/store';
 import type {
   AnswerResponse,
   ErrorResponse,
@@ -29,9 +35,15 @@ export interface ServerContext {
   log: AnswerLog;
   /** Serve sourced and draft prompts (local play, previews). */
   allowUnverified: boolean;
+  /** Lowest prompt status served (verified, sourced or draft). */
+  minStatus?: 'verified' | 'sourced' | 'draft';
   /** Accept ?date= on /api/today (local play and tests only). */
   allowDateOverride: boolean;
   config?: GameConfig;
+  /** Per-prompt attempt limiter; omitted in tests that don't need it. */
+  limiter?: Limiter;
+  /** AI fallback for answers the curated bank doesn't have. */
+  judge?: { llm: Llm; store: JudgmentStore; model: string; timeoutMs: number };
 }
 
 export interface ApiResult {
@@ -58,7 +70,7 @@ function cfg(ctx: ServerContext): GameConfig {
 
 function challenge(ctx: ServerContext, dateKey: string): Challenge {
   try {
-    return challengeFor(ctx.bank, dateKey, { allowUnverified: ctx.allowUnverified });
+    return challengeFor(ctx.bank, dateKey, { allowUnverified: ctx.allowUnverified, ...(ctx.minStatus ? { minStatus: ctx.minStatus } : {}) });
   } catch {
     return fail(503, 'no_climb', 'No climb is ready for today yet. Check back soon.');
   }
@@ -140,6 +152,9 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
   const config = cfg(ctx);
   const now = ctx.now();
   if (now < claims.s - 1_500) fail(409, 'too_early', 'The clock hasn’t started yet.');
+  if (ctx.limiter && !ctx.limiter.allow((body.token as string).slice(-43))) {
+    fail(429, 'too_many', 'Slow down a little.');
+  }
   if (!isOnTime({ startedAt: claims.s, submittedAt: Math.max(now, claims.s), relaxed: claims.r, config })) {
     return ok({ kind: 'late' } satisfies AnswerResponse);
   }
@@ -153,10 +168,17 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
       await bestEffort(ctx.log.recordAnswer(claims.d, claims.p, result.answerId, claims.v));
       res = { kind: 'accepted', answerId: result.answerId, canonical: result.canonical, tier: result.tier, points: result.points, corrected: result.corrected };
       break;
-    case 'miss':
-      await bestEffort(ctx.log.recordMiss(claims.d, claims.p, (input as string).trim()));
-      res = { kind: 'miss' };
+    case 'miss': {
+      const judged = await judgeMiss(ctx, claims.p, prompt, input as string);
+      if (judged) {
+        await bestEffort(ctx.log.recordAnswer(claims.d, claims.p, judged.answerId, claims.v));
+        res = judged;
+      } else {
+        await bestEffort(ctx.log.recordMiss(claims.d, claims.p, (input as string).trim()));
+        res = { kind: 'miss' };
+      }
       break;
+    }
     case 'ambiguous':
       res = { kind: 'ambiguous' };
       break;
@@ -167,7 +189,50 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
   return ok(res, { 'Cache-Control': 'no-store' });
 }
 
-export function reveal(ctx: ServerContext, body: Record<string, unknown>): ApiResult {
+/**
+ * A miss against the curated bank goes to the AI judge (once per distinct
+ * guess; the verdict is stored so everyone gets the same answer and score).
+ * Any failure or timeout is simply a miss and is not stored, so it can be
+ * judged again later.
+ */
+async function judgeMiss(
+  ctx: ServerContext,
+  promptId: string,
+  prompt: NonNullable<ServerContext['bank']['prompts'][string]>,
+  input: string,
+): Promise<Extract<AnswerResponse, { kind: 'accepted' }> | null> {
+  const judge = ctx.judge;
+  if (!judge) return null;
+  const key = compactKey(normalizeKey(input));
+  if (key.length < 2 || key.length > 60) return null;
+  let verdict: Judgment | null = null;
+  try {
+    verdict = await judge.store.get(promptId, key);
+    if (!verdict) {
+      const text = ctx.catalog.prompts[promptId];
+      const examples = Object.values(prompt.answers).slice(0, 25).map((a) => ({ canonical: a.canonical, tier: a.tier }));
+      const fresh = await judgeAnswer(judge.llm, { promptId, text: text?.text ?? '', scope: text?.scope, examples }, input, {
+        model: judge.model,
+        timeoutMs: judge.timeoutMs,
+        now: new Date(ctx.now()),
+      });
+      verdict = await judge.store.putIfAbsent(promptId, key, fresh);
+    }
+  } catch (e) {
+    console.warn(`Judge unavailable for ${promptId}: ${(e as Error).message}`);
+    return null;
+  }
+  if (!verdict.valid || verdict.status === 'revoked') return null;
+  // The judge may recognize a spelling of an answer we already have.
+  const known = matchInput(prompt.index, verdict.canonical);
+  if (known.kind === 'match') {
+    const a = prompt.answers[known.answerId]!;
+    return { kind: 'accepted', answerId: known.answerId, canonical: a.canonical, tier: a.tier, points: tierPoints(a.tier), corrected: true };
+  }
+  return { kind: 'accepted', answerId: verdict.answerId, canonical: verdict.canonical, tier: verdict.tier, points: tierPoints(verdict.tier), corrected: false, judged: true };
+}
+
+export async function reveal(ctx: ServerContext, body: Record<string, unknown>): Promise<ApiResult> {
   const dateKey = body.dateKey;
   if (typeof dateKey !== 'string' || !isDateKey(dateKey)) return fail(400, 'bad_date', 'That date isn’t valid.');
   const c = challenge(ctx, dateKey);
@@ -177,16 +242,31 @@ export function reveal(ctx: ServerContext, body: Record<string, unknown>): ApiRe
     return fail(400, 'incomplete', 'Finish every prompt to see the reveal.');
   }
   let device: string | null = null;
+  // Answers the AI judge accepted aren't in the bank; look them up first.
+  const judged = await Promise.all(c.promptIds.map(async (promptId, i) => {
+    const id = answers[i];
+    if (typeof id !== 'string' || !id.startsWith('ai-') || !ctx.judge) return null;
+    try {
+      return await ctx.judge.store.byAnswerId(promptId, id);
+    } catch {
+      return null;
+    }
+  }));
   const reveals = c.promptIds.map((promptId, i) => {
     const claims = verifyToken(tokens[i], ctx.secret);
     if (!claims || claims.d !== dateKey || claims.i !== i || claims.p !== promptId) {
       return fail(403, 'not_played', 'Finish every prompt to see the reveal.');
     }
     if (device !== null && claims.v !== device) fail(403, 'not_played', 'Finish every prompt to see the reveal.');
+    // Every prompt's clock must have started: no peeking before playing.
+    if (ctx.now() < claims.s) fail(403, 'not_played', 'Finish every prompt to see the reveal.');
     device = claims.v;
     const prompt = ctx.bank.prompts[promptId]!;
     const answerId = answers[i];
-    const bankAnswer = typeof answerId === 'string' ? prompt.answers[answerId] : undefined;
+    const fromJudge = judged[i];
+    const bankAnswer = typeof answerId === 'string'
+      ? prompt.answers[answerId] ?? (fromJudge && fromJudge.status !== 'revoked' ? { canonical: fromJudge.canonical, tier: fromJudge.tier } : undefined)
+      : undefined;
     const result: PromptResult = {
       promptId,
       outcome: bankAnswer && typeof answerId === 'string'
@@ -219,7 +299,7 @@ export async function route(
       case 'POST /api/answer':
         return await answer(ctx, json);
       case 'POST /api/reveal':
-        return reveal(ctx, json);
+        return await reveal(ctx, json);
       default:
         return { status: 404, body: { error: { code: 'not_found', message: 'No such endpoint.' } } satisfies ErrorResponse };
     }

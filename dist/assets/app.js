@@ -292,20 +292,9 @@ function summarize(results, promptCount = GAME_CONFIG.promptsPerDay) {
 function profileGlyphs(results) {
   return results.map((r2) => r2.outcome.kind === "accepted" ? TIERS[r2.outcome.tier].glyph : TIMEOUT_GLYPH).join("");
 }
-function shareText(options) {
-  const summary = summarize(options.results, options.promptCount);
-  const feet = summary.elevationFt.toLocaleString("en-US");
-  const lines = [
-    `Dartillion #${options.climbNumber} \xB7 ${feet} ft`,
-    profileGlyphs(options.results),
-    summary.rank.label
-  ];
-  if (options.relaxed) lines.push("relaxed timer");
-  return lines.join("\n");
-}
 
 // web/src/climb.ts
-var PENDING_GRACE_MS = 4e3;
+var PENDING_GRACE_MS = 8e3;
 var Climb = class {
   constructor(deps, init) {
     this.deps = deps;
@@ -321,6 +310,8 @@ var Climb = class {
     __publicField(this, "error", null);
     /** True when a typo-tolerant match produced the last accepted answer. */
     __publicField(this, "lastCorrected", false);
+    /** True when the AI judge (not the curated bank) accepted the last answer. */
+    __publicField(this, "lastJudged", false);
     /** True when a refresh turned the on-screen prompt into a timeout. */
     __publicField(this, "resumedTimeout", false);
     __publicField(this, "record", null);
@@ -372,6 +363,10 @@ var Climb = class {
   }
   get submitting() {
     return this.pending !== null;
+  }
+  /** When the in-flight answer was sent, for a "checking" hint. */
+  get submittedAt() {
+    return this.pending?.at ?? null;
   }
   get summary() {
     return summarize(this.results, this.prompts.length);
@@ -429,8 +424,7 @@ var Climb = class {
     } catch (e) {
       if (this.pending?.seq === seq) {
         this.pending = null;
-        this.setFeedback("network");
-        if (e instanceof ApiError && !e.retryable) this.error = e.message;
+        this.setFeedback(e instanceof ApiError && e.status === 429 ? "limit" : "network");
       }
       return "sent";
     }
@@ -443,7 +437,10 @@ var Climb = class {
       return "sent";
     }
     const verdict = res.kind === "accepted" ? { kind: "accepted", answerId: res.answerId, canonical: res.canonical, tier: res.tier, points: res.points } : { kind: res.kind };
-    if (res.kind === "accepted") this.lastCorrected = res.corrected;
+    if (res.kind === "accepted") {
+      this.lastCorrected = res.corrected;
+      this.lastJudged = res.judged === true;
+    }
     this.dispatch({ type: "SUBMIT", now: at, verdict });
     const after = this.state;
     if (after.phase === "answering") {
@@ -507,6 +504,7 @@ var Climb = class {
     if (next.phase === "answering" && prev.phase !== "answering") {
       this.feedback = null;
       this.lastCorrected = false;
+      this.lastJudged = false;
     }
     if (next.phase === "stamp" && prev.phase === "answering") {
       const result = next.results[next.results.length - 1];
@@ -794,6 +792,7 @@ function paintBackdrop(ctx, l) {
     if (y < yTop + 2 || y > h2 - 4) continue;
     drawSprite(ctx, PINE, x - 2, y - 6, { g: tr() > 0.5 ? "#0f2a1c" : "#123522", t: "#0a1d13" });
   }
+  paintTown(ctx, l);
   for (let x = -2; x < w; x += 4) {
     drawSprite(ctx, PINE, x, h2 - 6 - x * 3 % 3, { g: "#08170f", t: "#06120b" });
   }
@@ -832,10 +831,50 @@ function starField(l) {
   }
   return stars;
 }
+function paintTown(ctx, l) {
+  const { w, h: h2 } = l;
+  const ground = h2 - 5;
+  const start = Math.max(l.trail[0][0] + 14, Math.round(w * 0.58));
+  if (w - start < 26) return;
+  const px = (x2, y, ww, hh, color) => {
+    ctx.fillStyle = color;
+    ctx.fillRect(Math.round(x2), Math.round(y), ww, hh);
+  };
+  let x = start;
+  const hallW = Math.min(30, w - x - 14);
+  if (hallW >= 16) {
+    px(x, ground - 9, hallW, 9, "#bdb6a1");
+    px(x, ground - 10, hallW, 1, "#8d8774");
+    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 7, 1, 2, i % 6 === 2 ? "#f2c14e" : "#4e4b40");
+    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 4, 1, 2, i % 9 === 5 ? "#f2c14e" : "#4e4b40");
+    const cx = x + Math.floor(hallW / 2);
+    px(cx - 2, ground - 13, 5, 3, "#d8d1bb");
+    px(cx - 1, ground - 15, 3, 2, "#d8d1bb");
+    px(cx, ground - 17, 1, 2, "#8d8774");
+    x += hallW + 3;
+  }
+  if (w - x >= 9) {
+    px(x, ground - 22, 6, 22, "#3a3a33");
+    px(x + 1, ground - 26, 4, 4, "#3a3a33");
+    px(x + 2, ground - 29, 2, 3, "#3a3a33");
+    px(x + 2, ground - 31, 2, 2, "#a97c1f");
+    px(x + 2, ground - 19, 2, 2, "#f2c14e");
+    for (let yy = ground - 14; yy < ground - 2; yy += 4) px(x + 2, yy, 2, 2, "#f2c14e");
+    x += 9;
+  }
+  for (let lx = start - 4; lx < w - 2; lx += 11) {
+    px(lx, ground - 6, 1, 6, "#2a2a24");
+    px(lx - 1, ground - 7, 3, 1, "#f2c14e");
+    ctx.fillStyle = "rgba(242, 193, 78, 0.12)";
+    ctx.fillRect(lx - 3, ground - 9, 7, 7);
+  }
+  px(start - 6, ground, w - start + 6, 5, "#0b1d14");
+}
 
 // web/src/scene/scene.ts
 var SUMMIT_FT = 4802;
-var CLIMB_MS = 1100;
+var CLIMB_MS = 1500;
+var ZOOM_MS = 450;
 var Scene = class {
   constructor(canvas, reducedMotion) {
     this.canvas = canvas;
@@ -855,6 +894,11 @@ var Scene = class {
     __publicField(this, "fireworksUntil", 0);
     __publicField(this, "nextBurst", 0);
     __publicField(this, "mood", "idle");
+    __publicField(this, "zoomFrom", 1);
+    __publicField(this, "zoomTo", 1);
+    __publicField(this, "zoomStart", 0);
+    __publicField(this, "shootingAt", 0);
+    __publicField(this, "shooting", null);
     __publicField(this, "raf", 0);
     __publicField(this, "dirty", true);
     const ctx = canvas.getContext("2d", { alpha: false });
@@ -887,8 +931,8 @@ var Scene = class {
     this.flakes = Array.from({ length: n }, (_, i) => ({ x: i * 37 % w, y: i * 53 % h2, v: 0.08 + i * 13 % 10 / 60, drift: i % 7 / 7 }));
     this.dirty = true;
   }
-  setElevation(ft, animate) {
-    const t = Math.min(1, Math.max(0, ft / SUMMIT_FT));
+  setElevation(ft2, animate) {
+    const t = Math.min(1, Math.max(0, ft2 / SUMMIT_FT));
     const now = performance.now();
     this.fromT = animate && !this.reducedMotion() ? this.currentT(now) : t;
     this.toT = t;
@@ -898,7 +942,20 @@ var Scene = class {
   setMood(mood) {
     if (mood === this.mood) return;
     this.mood = mood;
+    const target = mood === "stamp" ? this.followZoom() : 1;
+    const now = performance.now();
+    this.zoomFrom = this.reducedMotion() ? target : this.currentZoom(now);
+    this.zoomTo = target;
+    this.zoomStart = now;
     this.dirty = true;
+  }
+  followZoom() {
+    return 2;
+  }
+  currentZoom(now) {
+    const f = Math.min(1, (now - this.zoomStart) / ZOOM_MS);
+    const stepped = f >= 1 ? 1 : Math.floor(f * 4) / 4;
+    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * stepped;
   }
   lonePine() {
     this.flashUntil = performance.now() + 700;
@@ -940,14 +997,29 @@ var Scene = class {
   loop(now) {
     this.raf = requestAnimationFrame(this.loop);
     const reduced = this.reducedMotion();
-    const animating = now - this.climbStart < CLIMB_MS || now < this.flashUntil || now < this.sitUntil || now < this.fireworksUntil || this.particles.length > 0;
+    const animating = now - this.zoomStart < ZOOM_MS || now - this.climbStart < CLIMB_MS || now < this.flashUntil || now < this.sitUntil || now < this.fireworksUntil || this.particles.length > 0;
     if (reduced && !this.dirty && !animating) return;
     this.dirty = false;
     this.draw(now, reduced);
   }
   draw(now, reduced) {
     const { ctx, layout: l } = this;
+    ctx.imageSmoothingEnabled = false;
+    const t = this.currentT(now);
+    const p = this.moosePoint(t);
+    const zoom = this.currentZoom(now);
+    if (zoom > 1) {
+      const vw = l.w / zoom;
+      const vh = l.h / zoom;
+      const anchorY = l.h > l.w ? 0.72 : 0.62;
+      const sx = Math.min(Math.max(p.x - vw / 2, 0), l.w - vw);
+      const sy = Math.min(Math.max(p.y - vh * anchorY, 0), l.h - vh);
+      ctx.setTransform(zoom, 0, 0, zoom, -sx * zoom, -sy * zoom);
+    } else {
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+    }
     ctx.drawImage(this.backdrop, 0, 0);
+    if (!reduced) this.drawAurora(now);
     for (const s of this.stars) {
       const on = s.twinkle < 0 || reduced || Math.sin(now / 600 + s.twinkle) > -0.4;
       if (!on) continue;
@@ -958,8 +1030,6 @@ var Scene = class {
       const p2 = this.moosePoint(t2);
       drawSprite(ctx, PINE, p2.x - 7, p2.y - 6, { g: "#d9a93e", t: "#a97c1f" });
     }
-    const t = this.currentT(now);
-    const p = this.moosePoint(t);
     const climbing = now - this.climbStart < CLIMB_MS && this.toT !== this.fromT;
     const stepFrame = Math.floor(now / 140) % 2 === 0;
     const sitting = now < this.sitUntil;
@@ -1001,6 +1071,8 @@ var Scene = class {
         ctx.fillRect(Math.round(f.x), Math.round(f.y), 1, 1);
       }
     }
+    if (!reduced) this.drawShootingStar(now);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     if (now < this.flashUntil) {
       const a = (this.flashUntil - now) / 700;
       ctx.fillStyle = `rgba(217, 169, 62, ${0.35 * a})`;
@@ -1009,6 +1081,41 @@ var Scene = class {
     if (this.mood === "focus") {
       ctx.fillStyle = "rgba(4, 12, 8, 0.25)";
       ctx.fillRect(0, 0, l.w, l.h);
+    }
+  }
+  /** Slow green and violet ribbons across the sky. */
+  drawAurora(now) {
+    const { ctx, layout: l } = this;
+    const bands = [
+      ["rgba(95, 181, 133, 0.16)", 0.2, 0],
+      ["rgba(123, 107, 176, 0.13)", 0.29, 2.1],
+      ["rgba(95, 181, 133, 0.10)", 0.36, 4.2]
+    ];
+    for (const [color, base, phase] of bands) {
+      ctx.fillStyle = color;
+      for (let x = 0; x < l.w; x += 2) {
+        const y = Math.round(l.h * base + Math.sin(x * 0.045 + now / 4e3 + phase) * 5 + Math.sin(x * 0.11 + now / 2600) * 2);
+        const hgt = 4 + Math.round((Math.sin(x * 0.07 + now / 3e3 + phase) + 1) * 3);
+        if (y + hgt < (l.top[x] ?? l.h)) ctx.fillRect(x, y, 2, hgt);
+      }
+    }
+  }
+  drawShootingStar(now) {
+    const { ctx, layout: l } = this;
+    if (!this.shooting && now > this.shootingAt) {
+      this.shooting = { x: Math.random() * l.w * 0.7, y: Math.random() * l.summitY * 0.4, t: now };
+      this.shootingAt = now + 7e3 + Math.random() * 9e3;
+    }
+    const s = this.shooting;
+    if (!s) return;
+    const age = (now - s.t) / 700;
+    if (age >= 1) {
+      this.shooting = null;
+      return;
+    }
+    for (let i = 0; i < 6; i++) {
+      ctx.fillStyle = `rgba(244, 238, 221, ${(1 - age) * (1 - i / 6)})`;
+      ctx.fillRect(Math.round(s.x + age * 40 - i * 2), Math.round(s.y + age * 14 - i * 0.7), 1, 1);
     }
   }
   destroy() {
@@ -1129,10 +1236,83 @@ async function renderShareImage(record, url = location.host) {
   return new Promise((resolve, reject) => canvas.toBlob((b) => b ? resolve(b) : reject(new Error("toBlob failed")), "image/png"));
 }
 
+// web/src/landmarks.ts
+var RANK_LABELS = {
+  sunriker: "Sunrikers catch their breath",
+  treeline: "Above treeline",
+  ridge: "Out on the ridge",
+  summit_push: "The summit push"
+};
+var FLAVOR = [
+  [0.1, "Trippees stop for gorp"],
+  [0.28, "Prospies turn back"],
+  [0.43, "Tour guides stop walking backwards"],
+  [0.57, "Croo-only from here"],
+  [0.82, "Rauner Regulars only"]
+];
+var ft = (fraction) => Math.round(fraction * GAME_CONFIG.summitFt);
+var LANDMARKS = [
+  { ft: 0, label: "Trailhead at the Lodj", kind: "start" },
+  ...CLIMB_RANKS.filter((r2) => r2.minFraction > 0 && r2.minFraction < 1).map((r2) => ({
+    ft: ft(r2.minFraction),
+    label: RANK_LABELS[r2.id] ?? r2.label,
+    kind: "rank"
+  })),
+  ...FLAVOR.map(([f, label]) => ({ ft: ft(f), label, kind: "flavor" })),
+  { ft: GAME_CONFIG.summitFt, label: "Moosilauke summit, 4,802 ft", kind: "summit" }
+].sort((a, b) => a.ft - b.ft);
+function passed(from, to) {
+  return LANDMARKS.filter((l) => l.ft > from && l.ft <= to);
+}
+function nextAbove(at) {
+  return LANDMARKS.find((l) => l.ft > at) ?? null;
+}
+function highestReached(at) {
+  return [...LANDMARKS].reverse().find((l) => l.ft <= at) ?? LANDMARKS[0];
+}
+
+// web/src/share-text.ts
+function challengeUrl(base, record) {
+  const url = new URL(base);
+  url.search = "";
+  url.hash = "";
+  url.searchParams.set("vs", String(record.elevationFt));
+  url.searchParams.set("c", String(record.climbNumber));
+  return url.toString();
+}
+function parseChallenge(search) {
+  const q = new URLSearchParams(search);
+  const ft2 = Number(q.get("vs"));
+  const climbNumber = Number(q.get("c"));
+  if (!Number.isInteger(ft2) || ft2 < 0 || ft2 > GAME_CONFIG.summitFt) return null;
+  if (!Number.isInteger(climbNumber) || climbNumber < 1 || climbNumber > 1e5) return null;
+  return { ft: ft2, climbNumber };
+}
+function compareToChallenge(mine, theirs) {
+  const d = Math.abs(mine - theirs);
+  const fmt = (n) => n.toLocaleString("en-US");
+  if (d === 0) return `Dead even with your friend at ${fmt(theirs)} ft.`;
+  return mine > theirs ? `You beat your friend\u2019s ${fmt(theirs)} ft by ${fmt(d)} ft.` : `${fmt(d)} ft short of your friend\u2019s ${fmt(theirs)} ft.`;
+}
+function resultText(record, opts) {
+  const rank = CLIMB_RANKS.find((r2) => r2.id === record.rankId)?.label ?? "";
+  const pines = record.results.filter((r2) => r2.outcome.kind === "accepted" && r2.outcome.tier === "lone_pine").length;
+  const landmark = highestReached(record.elevationFt);
+  const lines = [
+    `Dartillion #${record.climbNumber} \xB7 ${record.elevationFt.toLocaleString("en-US")} ft`,
+    profileGlyphs(record.results),
+    pines ? `${rank} \xB7 ${pines} Lone Pine${pines === 1 ? "" : "s"}` : rank
+  ];
+  if (landmark.kind !== "start" && landmark.kind !== "rank") lines.push(`Passed: ${landmark.label}`);
+  if (opts.streak >= 2) lines.push(`${opts.streak}-day streak`);
+  if (record.relaxed) lines.push("relaxed timer");
+  lines.push(`Beat my climb: ${challengeUrl(opts.baseUrl, record)}`);
+  return lines.join("\n");
+}
+
 // web/src/share.ts
-function resultText(record, url = location.origin) {
-  return `${shareText({ climbNumber: record.climbNumber, results: record.results, promptCount: record.results.length, relaxed: record.relaxed })}
-${url}`;
+function resultText2(record, streak = 0) {
+  return resultText(record, { baseUrl: location.origin + location.pathname, streak });
 }
 async function copyText(text) {
   try {
@@ -1159,8 +1339,8 @@ async function copyText(text) {
   return ok;
 }
 var canNativeShare = () => typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches;
-async function shareResult(record) {
-  const text = resultText(record);
+async function shareResult(record, streak = 0) {
+  const text = resultText2(record, streak);
   if (canNativeShare()) {
     try {
       await navigator.share({ text });
@@ -1174,13 +1354,14 @@ async function shareResult(record) {
 
 // web/src/copy.ts
 var FEEDBACK = {
-  miss: "Not on the list. Keep going.",
+  miss: "Not on our list yet. Keep going.",
   ambiguous: "That\u2019s close to more than one answer. Be more specific.",
   invalid: "Type an answer first.",
   too_long: "That\u2019s too long for an answer.",
-  network: "Connection trouble. Try again."
+  network: "Connection trouble. Try again.",
+  limit: "That\u2019s a lot of guesses. This prompt is out of tries."
 };
-var fmtFeet = (ft) => `${ft.toLocaleString("en-US")} ft`;
+var fmtFeet = (ft2) => `${ft2.toLocaleString("en-US")} ft`;
 function fmtCountdown(ms) {
   const s = Math.max(0, Math.floor(ms / 1e3));
   const hh = String(Math.floor(s / 3600)).padStart(2, "0");
@@ -1365,6 +1546,7 @@ function statsBody(store2, todayKey) {
       })
     ),
     s.summits ? h("p", {}, `Summits: ${s.summits}.`) : null,
+    lonePineCollection(store2),
     store2.persistent ? null : h("p", { class: "stats__warn" }, "This browser isn\u2019t saving data, so these reset on reload.")
   );
 }
@@ -1394,6 +1576,22 @@ function settingsBody(settings, opts) {
       (v) => opts.onChange({ relaxed: v })
     ),
     toggle("set-motion", "Reduce motion", "Calms snowfall, shakes and fireworks. Follows your device setting when off.", settings.motion === "reduce", false, (v) => opts.onChange({ motion: v ? "reduce" : "system" }))
+  );
+}
+function lonePineCollection(store2) {
+  const found = [];
+  for (const r2 of Object.values(store2.data.records)) {
+    r2.reveals?.forEach((rv, i) => {
+      if (rv.lonePine.foundIt) found.push({ date: r2.dateKey, answer: rv.lonePine.canonical, prompt: r2.prompts[i]?.text ?? "" });
+    });
+  }
+  if (!found.length) return h("p", { class: "stats__pines-empty" }, "No Lone Pines yet. Each prompt hides one; the reveal shows where.");
+  found.sort((a, b) => a.date < b.date ? 1 : -1);
+  return h(
+    "div",
+    {},
+    h("h3", {}, "Your Lone Pines"),
+    h("ul", { class: "stats__pines" }, ...found.map((f) => h("li", {}, h("strong", {}, f.answer), h("span", {}, ` ${f.prompt}`))))
   );
 }
 
@@ -1525,6 +1723,19 @@ function promptScreen(climb, onSubmitted) {
     }
     const draining = blocks[whole - 1];
     if (draining) draining.style.setProperty("--fill", String(climb.phase === "answering" ? frac || 1 : 1));
+    const since = climb.submittedAt;
+    const checking = since !== null && now - since > 700;
+    if (checking !== (feedback.dataset.kind === "checking")) {
+      if (checking) {
+        feedback.textContent = "New one? Checking it\u2026";
+        feedback.dataset.kind = "checking";
+      } else if (feedback.dataset.kind === "checking") {
+        feedback.textContent = "";
+        feedback.dataset.kind = "";
+        lastFeedback = null;
+        refresh();
+      }
+    }
     ready.textContent = climb.phase === "read_in" ? `Clock starts in ${Math.ceil(climb.readInLeft(now) / 1e3)}` : "";
   };
   refresh();
@@ -1538,7 +1749,8 @@ function promptScreen(climb, onSubmitted) {
 }
 
 // web/src/screens/stamp.ts
-var AUTO_ADVANCE_MS = 3200;
+var AUTO_ADVANCE_MS = 3800;
+var COUNT_MS = 1500;
 function stampScreen(climb, opts) {
   const index = climb.index;
   const result = climb.results[index];
@@ -1546,6 +1758,12 @@ function stampScreen(climb, opts) {
   const prompt = climb.prompts[index];
   const accepted = result.outcome.kind === "accepted" ? result.outcome : null;
   const tier = accepted ? TIERS[accepted.tier] : null;
+  const n = climb.prompts.length;
+  const before = summarize(climb.results.slice(0, index), n).elevationFt;
+  const after = summarize(climb.results.slice(0, index + 1), n).elevationFt;
+  const gained = after - before;
+  const crossed = passed(before, after);
+  const upNext = nextAbove(after);
   const next = h("button", { class: "btn btn--wide", type: "button" });
   const error = h("p", { class: "stamp__error", role: "alert" });
   const meter = h("div", { class: "stamp__meter", "aria-hidden": "true" }, h("i"));
@@ -1563,19 +1781,41 @@ function stampScreen(climb, opts) {
     h("span", { class: "stamp__tier" }, tier ? tier.label : "Out of time"),
     h("span", { class: "stamp__points" }, accepted ? `+${accepted.points}` : "+0")
   );
+  const counter = h("span", { class: "stamp__elev-value" }, before.toLocaleString("en-US"));
+  const climbLine = h(
+    "div",
+    { class: "stamp__climb", "aria-hidden": "true" },
+    h("span", { class: "stamp__elev" }, counter, h("span", { class: "stamp__elev-unit" }, " ft")),
+    h("span", { class: "stamp__gain" }, gained > 0 ? `+${gained.toLocaleString("en-US")} ft` : "holding")
+  );
+  const landmark = crossed.length ? h("p", { class: "stamp__landmark" }, h("span", { class: "stamp__landmark-kicker" }, "Passed"), crossed[crossed.length - 1].label) : upNext ? h("p", { class: "stamp__landmark stamp__landmark--next" }, h("span", { class: "stamp__landmark-kicker" }, "Next"), `${upNext.label}, ${(upNext.ft - after).toLocaleString("en-US")} ft up`) : null;
   const card = h(
     "div",
     { class: "frame stamp", "data-result": accepted ? "accepted" : "timeout" },
-    h("p", { class: "stamp__prompt" }, `${index + 1} of ${climb.prompts.length}. ${prompt.text}`),
-    badge,
-    accepted ? h("p", { class: "stamp__answer" }, climb.lastCorrected ? "Read as " : "You said ", h("strong", {}, accepted.canonical)) : null,
-    h("p", { class: "stamp__line" }, tier ? tier.stamp : TIMEOUT_MESSAGE),
+    h("p", { class: "stamp__prompt" }, `${index + 1} of ${n}. ${prompt.text}`),
+    h(
+      "div",
+      { class: "stamp__row" },
+      badge,
+      h(
+        "div",
+        { class: "stamp__said" },
+        accepted ? h("p", { class: "stamp__answer" }, climb.lastCorrected ? "Read as " : "You said ", h("strong", {}, accepted.canonical)) : null,
+        h("p", { class: "stamp__line" }, tier ? tier.stamp : TIMEOUT_MESSAGE),
+        climb.lastJudged ? h("p", { class: "stamp__judged" }, "New answer: not on our list yet, so the trail judge checked it.") : null
+      )
+    ),
+    climbLine,
+    landmark,
     climb.resumedTimeout ? h("p", { class: "stamp__note" }, "You left mid-prompt, so it counted as out of time.") : null,
     next,
     meter,
     error
   );
-  const el = h("section", { class: "screen screen--stamp", "aria-live": "polite" }, card);
+  const el = h("section", {
+    class: "screen screen--stamp",
+    "aria-label": `${tier ? tier.label : "Out of time"}. Now at ${after.toLocaleString("en-US")} feet.`
+  }, card);
   let autoTimer;
   const cancelAuto = () => {
     clearTimeout(autoTimer);
@@ -1596,7 +1836,19 @@ function stampScreen(climb, opts) {
     if (climb.error) cancelAuto();
   };
   refresh();
-  return { key: `stamp:${index}`, el, refresh, focusTarget: () => next, destroy: cancelAuto };
+  const startedAt = performance.now();
+  const reduced = prefersReducedMotion();
+  let lastShown = -1;
+  const frame = () => {
+    const f = reduced ? 1 : Math.min(1, (performance.now() - startedAt) / COUNT_MS);
+    const value = Math.round(before + gained * (f >= 1 ? 1 : Math.floor(f * 8) / 8));
+    if (value !== lastShown) {
+      lastShown = value;
+      counter.textContent = value.toLocaleString("en-US");
+      if (f >= 1) card.dataset.landed = "true";
+    }
+  };
+  return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy: cancelAuto };
 }
 
 // web/src/screens/summit.ts
@@ -1648,6 +1900,8 @@ function summitScreen(props) {
     h("p", { class: "summit__rank" }, rank.label),
     h("p", { class: "summit__points" }, `${record.total} of ${record.maxPoints} points`, record.relaxed ? ", relaxed timer" : ""),
     bars,
+    chips(record, props.streak),
+    props.challengeLine ? h("p", { class: "summit__challenge" }, props.challengeLine) : null,
     shareButtons,
     h("p", { class: "summit__next" }, "Next climb in ", countdown),
     newDay
@@ -1688,6 +1942,17 @@ function summitScreen(props) {
     }
   };
   return { key: `summit:${record.dateKey}`, el, refresh, frame, focusTarget: () => heading };
+}
+function chips(record, streak) {
+  const pines = record.results.filter((r2) => r2.outcome.kind === "accepted" && r2.outcome.tier === "lone_pine").length;
+  const landmark = highestReached(record.elevationFt);
+  return h(
+    "ul",
+    { class: "summit__chips" },
+    h("li", {}, h("strong", {}, String(Math.max(1, streak))), Math.max(1, streak) === 1 ? " trail day" : " trail days in a row"),
+    h("li", {}, h("strong", {}, String(pines)), pines === 1 ? " Lone Pine" : " Lone Pines"),
+    landmark.kind === "start" ? null : h("li", { class: "summit__chip-wide" }, "Reached: ", h("strong", {}, landmark.label))
+  );
 }
 function revealRow(rv, text, i) {
   const yours = rv.yours ? h("span", { class: "tier-chip", "data-tier": rv.yours.tier, style: `--chip: var(--tier-${rv.yours.tier})` }, TIERS[rv.yours.tier].label) : h("span", { class: "tier-chip", "data-tier": "timeout", style: "--chip: var(--tier-timeout); color: var(--snow)" }, "Out of time");
@@ -1753,6 +2018,7 @@ function trailheadScreen(props) {
     h(
       "div",
       { class: "frame frame--night trailhead__card" },
+      props.challengeLine ? h("p", { class: "trailhead__challenge" }, props.challengeLine) : null,
       h(
         "p",
         { class: "trailhead__pitch" },
@@ -1887,9 +2153,17 @@ var App = class {
     }
     this.render();
   }
-  updateMeta(ft) {
+  streak() {
+    return this.today ? computeStats(this.d.store.data.records, this.today.dateKey).currentStreak : 0;
+  }
+  /** A friend's challenge, only when it's for today's climb. */
+  todaysChallenge() {
+    const c = this.d.challenge;
+    return c && this.today && c.climbNumber === this.today.climbNumber ? c : null;
+  }
+  updateMeta(ft2) {
     const n = this.today?.climbNumber;
-    this.d.topbar.setMeta(n ? ft > 0 ? `#${n} \xB7 ${ft.toLocaleString("en-US")} ft` : `Climb #${n}` : "");
+    this.d.topbar.setMeta(n ? ft2 > 0 ? `#${n} \xB7 ${ft2.toLocaleString("en-US")} ft` : `Climb #${n}` : "");
   }
   tierLabel(tier) {
     return tier.replace("_", " ");
@@ -1904,7 +2178,8 @@ var App = class {
     const climb = this.climb;
     const phase = this.record ? "summit" : climb?.phase ?? "trailhead";
     this.d.root.dataset.phase = phase;
-    this.d.effects.setMood(phase === "answering" || phase === "read_in" ? "focus" : phase === "summit" ? "summit" : "idle");
+    this.d.effects.setMood(phase === "answering" || phase === "read_in" ? "focus" : phase === "stamp" ? "stamp" : phase === "summit" ? "summit" : "idle");
+    this.d.altimeter?.set(climb && !this.record ? climb.summary.elevationFt : this.record?.elevationFt ?? 0, phase === "stamp");
     const key = this.record ? `summit:${this.record.dateKey}` : climb.phase === "trailhead" ? "trailhead" : climb.phase === "stamp" ? `stamp:${climb.index}` : `prompt:${climb.index}`;
     if (this.screen?.key === key) {
       this.screen.refresh?.();
@@ -1931,7 +2206,9 @@ var App = class {
         onCopy: () => void this.copy(),
         onSaveImage: () => void this.saveImage(),
         onStats: () => this.openStats(),
-        onNewDay: () => void this.boot()
+        onNewDay: () => void this.boot(),
+        streak: this.streak(),
+        challengeLine: this.todaysChallenge() ? compareToChallenge(record.elevationFt, this.todaysChallenge().ft) : null
       });
     }
     if (key === "trailhead") {
@@ -1947,7 +2224,8 @@ var App = class {
           this.d.effects.tap();
           void climb.begin();
         },
-        onHowTo: () => this.openHowTo()
+        onHowTo: () => this.openHowTo(),
+        challengeLine: this.todaysChallenge() ? `A friend reached ${this.todaysChallenge().ft.toLocaleString("en-US")} ft on today\u2019s climb. Can you climb higher?` : null
       });
     }
     if (key.startsWith("stamp:")) {
@@ -2009,13 +2287,13 @@ var App = class {
   }
   async share() {
     if (!this.record) return;
-    const outcome = await shareResult(this.record);
+    const outcome = await shareResult(this.record, this.streak());
     if (outcome === "copied") toast("Result copied");
     if (outcome === "failed") toast("Couldn\u2019t copy. Long-press to select instead.");
   }
   async copy() {
     if (!this.record) return;
-    toast(await copyText(resultText(this.record)) ? "Result copied" : "Couldn\u2019t copy on this browser");
+    toast(await copyText(resultText2(this.record, this.streak())) ? "Result copied" : "Couldn\u2019t copy on this browser");
   }
   async saveImage() {
     if (!this.record) return;
@@ -2024,7 +2302,7 @@ var App = class {
       const file = new File([blob], `dartillion-${this.record.climbNumber}.png`, { type: "image/png" });
       if (canNativeShare() && navigator.canShare?.({ files: [file] })) {
         try {
-          await navigator.share({ files: [file], text: resultText(this.record) });
+          await navigator.share({ files: [file], text: resultText2(this.record, this.streak()) });
           return;
         } catch (e) {
           if (e.name === "AbortError") return;
@@ -2084,6 +2362,49 @@ var App = class {
     this.screen?.focusTarget?.()?.focus({ preventScroll: true });
   }
 };
+
+// web/src/altimeter.ts
+function createAltimeter(root) {
+  const top = GAME_CONFIG.summitFt;
+  const pct = (ft2) => `${ft2 / top * 100}%`;
+  const readout = h("span", { class: "alt__readout" }, "0 ft");
+  const marker = h("div", { class: "alt__marker" }, readout);
+  const rail = h(
+    "div",
+    { class: "alt__rail" },
+    ...[1e3, 2e3, 3e3, 4e3].map((ft2) => h("span", { class: "alt__tick", style: `bottom: ${pct(ft2)}` }, `${ft2 / 1e3}k`)),
+    ...LANDMARKS.filter((l) => l.kind !== "start").map(
+      (l) => h("span", { class: `alt__mark alt__mark--${l.kind}`, style: `bottom: ${pct(l.ft)}`, "data-ft": String(l.ft) }, h("span", { class: "alt__label" }, l.kind === "summit" ? "Summit" : l.label))
+    ),
+    marker
+  );
+  root.replaceChildren(rail);
+  root.setAttribute("aria-hidden", "true");
+  let shown = 0;
+  let raf = 0;
+  const render = (ft2) => {
+    marker.style.bottom = pct(ft2);
+    readout.textContent = `${Math.round(ft2).toLocaleString("en-US")} ft`;
+    for (const m of rail.querySelectorAll(".alt__mark")) m.dataset.passed = String(Number(m.dataset.ft) <= ft2);
+  };
+  render(0);
+  return {
+    set(ft2, animate) {
+      cancelAnimationFrame(raf);
+      const from = shown;
+      shown = ft2;
+      if (!animate || ft2 <= from) return render(ft2);
+      const start = performance.now();
+      const dur = 1500;
+      const stepFrame = (now) => {
+        const f = Math.min(1, (now - start) / dur);
+        render(from + (ft2 - from) * (f >= 1 ? 1 : Math.floor(f * 8) / 8));
+        if (f < 1) raf = requestAnimationFrame(stepFrame);
+      };
+      raf = requestAnimationFrame(stepFrame);
+    }
+  };
+}
 
 // web/src/audio.ts
 var TIER_NOTES = {
@@ -2190,9 +2511,9 @@ var Sound = class {
 function createEffects(scene2, sound2) {
   return {
     tap: () => sound2.tap(),
-    accepted(tier, ft) {
+    accepted(tier, ft2) {
       sound2.accepted(tier);
-      scene2?.setElevation(ft, true);
+      scene2?.setElevation(ft2, true);
       if (tier === "lone_pine") scene2?.lonePine();
     },
     miss() {
@@ -2204,12 +2525,12 @@ function createEffects(scene2, sound2) {
       scene2?.sit();
     },
     lowTime: (s) => sound2.tick(s),
-    summit(rankId, ft) {
-      scene2?.setElevation(ft, false);
+    summit(rankId, ft2) {
+      scene2?.setElevation(ft2, false);
       scene2?.summit(rankId);
       sound2.fanfare(rankId === "summit" || rankId === "summit_push");
     },
-    setElevation: (ft, animate) => scene2?.setElevation(ft, animate),
+    setElevation: (ft2, animate) => scene2?.setElevation(ft2, animate),
     setMood: (m) => scene2?.setMood(m)
   };
 }
@@ -2241,8 +2562,9 @@ var MARQUEE_ITEMS = [
   "SUMMIT 4,802 FT",
   "NEW CLIMB EVERY MIDNIGHT ET"
 ];
+var SIGN_STYLES = ["trail", "gold", "parchment", "ember", "night", "violet"];
 function renderMarquee(el) {
-  const items = () => MARQUEE_ITEMS.map((t) => h("span", { class: "marquee__item" }, t));
+  const items = () => MARQUEE_ITEMS.map((t, i) => h("span", { class: `marquee__item sign sign--${SIGN_STYLES[i % SIGN_STYLES.length]}` }, t));
   el.replaceChildren(h("div", { class: "marquee__track" }, ...items(), ...items()));
 }
 function renderTopbar(el, handlers) {
@@ -2281,6 +2603,7 @@ function trackVisualViewport() {
   const update = () => {
     const height = vv ? vv.height : window.innerHeight;
     document.documentElement.style.setProperty("--vvh", `${Math.round(height)}px`);
+    document.documentElement.classList.toggle("keyboard-open", height < window.innerHeight * 0.75);
   };
   update();
   vv?.addEventListener("resize", update);
@@ -2429,7 +2752,9 @@ app = new App({
   sheet,
   topbar,
   effects: createEffects(scene, sound),
-  previewDate: new URLSearchParams(location.search).get("date")
+  altimeter: createAltimeter(document.getElementById("altimeter")),
+  previewDate: new URLSearchParams(location.search).get("date"),
+  challenge: parseChallenge(location.search)
 });
 void app.boot();
 //# sourceMappingURL=app.js.map

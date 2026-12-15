@@ -4,12 +4,12 @@ scope: Four or more letters. Use each letter only as often as it appears (there 
 family: word
 shape: wordplay
 slots: [5]
-status: draft              # every word needs a dictionary check before this can be sourced
+status: sourced            # letters checked by the build; words from the Hunspell dictionary; needs a human reviewer
 letters: moosilauke
 minLength: 4
 fuzzy: false               # mile, mole, male and mule are all valid and one letter apart
 lonePine: muesli
-notAnswers: [moosilauke, mousse, koala, salmon]
+notAnswers: [moosilauke, mousse, koala, salmon, oil]
 notes: >
   Validity is mechanical (the letter checker runs at build time) plus a
   dictionary check. Rarity uses the rubric for now; a word-frequency list
@@ -51,9 +51,139 @@ answers:
   - { id: souk, canonical: souk, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [hard_to_spot] }
   - id: muesli
     canonical: muesli
-    sources: [letters-check, mw-dictionary]
-    verification: needs_check
+    sources: [letters-check, hunspell-en-us]
+    verification: verified
+    note: Confirmed in the Hunspell en_US dictionary; letters checked by the build.
     signals: [hard_to_spot, niche]
     fact:
       text: Muesli uses six different letters of MOOSILAUKE and needs none of them twice.
       sources: [letters-check]
+
+  # Added by scripts/letters-from-dictionary.ts from /usr/share/hunspell/en_US.dic.
+  - { id: ails, canonical: ails, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: aims, canonical: aims, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ales, canonical: ales, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: alike, canonical: alike, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: alms, canonical: alms, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: aloes, canonical: aloes, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: also, canonical: also, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: alum, canonical: alum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: alums, canonical: alums, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: amie, canonical: amie, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: amok, canonical: amok, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: auks, canonical: auks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: aulos, canonical: aulos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: elks, canonical: elks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: elms, canonical: elms, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: emos, canonical: emos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: emus, canonical: emus, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ilea, canonical: ilea, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ileum, canonical: ileum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ileus, canonical: ileus, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ilks, canonical: ilks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: isle, canonical: isle, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kail, canonical: kail, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kails, canonical: kails, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kali, canonical: kali, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kalis, canonical: kalis, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kame, canonical: kame, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kami, canonical: kami, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: keas, canonical: keas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kilos, canonical: kilos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: koel, canonical: koel, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kola, canonical: kola, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kolas, canonical: kolas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: kolo, canonical: kolo, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: koumis, canonical: koumis, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lame, canonical: lame, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lames, canonical: lames, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lams, canonical: lams, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lase, canonical: lase, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: leak, canonical: leak, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: leaks, canonical: leaks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: leas, canonical: leas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: leis, canonical: leis, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: leks, canonical: leks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lies, canonical: lies, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lieu, canonical: lieu, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: limo, canonical: limo, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: limos, canonical: limos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: loam, canonical: loam, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: loams, canonical: loams, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: loom, canonical: loom, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: looms, canonical: looms, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: loos, canonical: loos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: loose, canonical: loose, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lose, canonical: lose, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: louis, canonical: louis, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: lues, canonical: lues, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mako, canonical: mako, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: makos, canonical: makos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mask, canonical: mask, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mauls, canonical: mauls, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: meas, canonical: meas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mesa, canonical: mesa, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mesial, canonical: mesial, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mike, canonical: mike, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mikes, canonical: mikes, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: milks, canonical: milks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: milo, canonical: milo, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: milos, canonical: milos, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mils, canonical: mils, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: miso, canonical: miso, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moas, canonical: moas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moil, canonical: moil, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moils, canonical: moils, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moke, canonical: moke, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mokes, canonical: mokes, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mola, canonical: mola, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: molas, canonical: molas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: mols, canonical: mols, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moue, canonical: moue, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: moues, canonical: moues, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: muse, canonical: muse, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: musk, canonical: musk, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: muskie, canonical: muskie, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oaks, canonical: oaks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oakum, canonical: oakum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oiks, canonical: oiks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oils, canonical: oils, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: okas, canonical: okas, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oleo, canonical: oleo, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oles, canonical: oles, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: oleum, canonical: oleum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: olio, canonical: olio, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ousel, canonical: ousel, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sail, canonical: sail, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sale, canonical: sale, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: salmi, canonical: salmi, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: same, canonical: same, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: samiel, canonical: samiel, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: seal, canonical: seal, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: seam, canonical: seam, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: semi, canonical: semi, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sika, canonical: sika, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sike, canonical: sike, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sima, canonical: sima, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: skim, canonical: skim, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: skoal, canonical: skoal, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: skol, canonical: skol, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: skua, canonical: skua, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: slam, canonical: slam, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: slim, canonical: slim, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sloe, canonical: sloe, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: slue, canonical: slue, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: slum, canonical: slum, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: smoko, canonical: smoko, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: soil, canonical: soil, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: soke, canonical: soke, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sola, canonical: sola, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sole, canonical: sole, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: solo, canonical: solo, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: soma, canonical: soma, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: some, canonical: some, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: sulk, canonical: sulk, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ukase, canonical: ukase, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: ulema, canonical: ulema, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: umiak, canonical: umiak, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }
+  - { id: umiaks, canonical: umiaks, sources: [letters-check, hunspell-en-us], verification: needs_check, signals: [dictionary] }

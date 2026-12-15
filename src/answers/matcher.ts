@@ -111,6 +111,8 @@ export function matchInput(index: MatchIndex, input: string): MatchResult {
   let candidates = new Set<string>();
   for (const [candidateKey, id] of index.fuzzyKeys) {
     if (Math.abs(candidateKey.length - compact.length) > limit) continue;
+    // A different first letter usually means a different word ("w lebanon" isn't "lebanon").
+    if (candidateKey[0] !== compact[0]) continue;
     const d = osaDistance(compact, candidateKey, limit);
     if (d > limit) continue;
     if (d < best) {
@@ -136,7 +138,7 @@ export function findNearNeighbors(index: MatchIndex): Array<{ a: string; b: stri
     const [ka, ia] = keys[i]!;
     for (let j = i + 1; j < keys.length; j++) {
       const [kb, ib] = keys[j]!;
-      if (ia === ib) continue;
+      if (ia === ib || ka[0] !== kb[0]) continue;
       const limit = fuzzyLimit(Math.min(ka.length, kb.length));
       if (limit === 0) continue;
       const d = osaDistance(ka, kb, limit);

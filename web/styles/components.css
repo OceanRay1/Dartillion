@@ -175,7 +175,7 @@
 .toast {
   position: fixed;
   left: 50%;
-  bottom: calc(var(--s7) + var(--safe-bottom));
+  bottom: calc(var(--s8) + var(--safe-bottom));
   transform: translate(-50%, 200%);
   z-index: 20;
   background: var(--snow);
@@ -255,3 +255,35 @@
 /* Menus would open over a running clock; keep only sound during a prompt. */
 .app[data-phase='answering'] .topbar__actions .icon-btn:not(:first-child),
 .app[data-phase='read_in'] .topbar__actions .icon-btn:not(:first-child) { visibility: hidden; }
+
+.tier-chip { font: 800 0.78rem/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.06em; padding: 6px 8px 5px; }
+.topbar__meta { font: 700 0.88rem/1 var(--font-body); }
+.marquee { font-size: 1rem; }
+
+/* ---------- Marquee as a strip of campus signs ---------- */
+.marquee { padding: 8px 0 7px; background: #061009; border-top: var(--px) solid var(--ridge); }
+.marquee__track { gap: 14px; align-items: center; animation-duration: 70s; }
+.marquee__item::after { content: none; }
+.sign {
+  display: inline-block; padding: 5px 10px 4px;
+  font: 600 0.95rem/1 var(--font-pixel); letter-spacing: 0.06em;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.55), inset 0 -3px 0 rgba(0, 0, 0, 0.22);
+}
+.sign--trail { background: #2e6b4a; color: #f4eedd; box-shadow: 0 0 0 2px #f4eedd, 0 0 0 4px #0e2419; }
+.sign--gold { background: #d9a93e; color: #24272a; }
+.sign--parchment { background: #e6dab8; color: #24272a; }
+.sign--ember { background: #b8452f; color: #f4eedd; }
+.sign--night { background: #0e2419; color: #d9a93e; box-shadow: 0 0 0 2px #d9a93e; }
+.sign--violet { background: #5e4f94; color: #f4eedd; }
+
+/* ---------- Marquee pinned to the viewport, always visible ---------- */
+.marquee {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 3;
+  padding-bottom: calc(7px + var(--safe-bottom));
+}
+.app { padding-bottom: calc(46px + var(--safe-bottom)); }
+/* Visible during prompts too; only a phone keyboard hides it. */
+.app[data-phase='answering'] .marquee,
+.app[data-phase='read_in'] .marquee { visibility: visible; }
+.keyboard-open .marquee { visibility: hidden !important; }
+.keyboard-open .app { padding-bottom: 0; }

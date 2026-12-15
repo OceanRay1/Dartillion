@@ -6,7 +6,9 @@ import { chromium, type Browser, type BrowserContext, type Page } from 'playwrig
 import type { Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { existsSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { join, resolve } from 'node:path';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { startServer } from '../../scripts/serve';
 
 export const DATE = '2027-01-04';
@@ -30,6 +32,9 @@ export async function setup(): Promise<Env> {
   if (!existsSync(resolve(import.meta.dirname, '../../dist/index.html'))) {
     throw new Error('dist/ is missing. Run "npm run build" before "npm run test:e2e".');
   }
+  // The AI judge is a fixture offline; verdicts go to a throwaway file.
+  process.env.DARTILLION_FAKE_JUDGE = resolve(import.meta.dirname, 'judge-fixture.json');
+  process.env.DARTILLION_JUDGMENTS_FILE = join(mkdtempSync(join(tmpdir(), 'dartillion-e2e-')), 'judgments.json');
   const server = await startServer({ port: 0, dev: true });
   const { port } = server.address() as AddressInfo;
   const browser = await chromium.launch();

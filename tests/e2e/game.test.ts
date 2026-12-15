@@ -21,9 +21,9 @@ test('mobile: full climb, misses, stamps, summit, reveal', async () => {
   assert.equal(await horizontalOverflow(page), 0, 'no sideways scroll on the prompt');
 
   await answer(page, 'narp');
-  await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('Not on the list'));
+  await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('Not on our list'));
   assert.equal(await page.locator('.prompt-card').getAttribute('data-phase'), 'answering', 'a miss keeps the prompt open');
-  await answer(page, 'clitz');
+  await answer(page, 'fxitz');
   await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('more specific'));
 
   await answer(page, RUN[0]!.input);
@@ -46,7 +46,7 @@ test('mobile: full climb, misses, stamps, summit, reveal', async () => {
   assert.equal(await page.locator('.summit__rank').innerText(), 'Above Treeline');
   await page.waitForSelector('.reveal');
   assert.equal(await page.locator('.reveal').count(), 5);
-  assert.match(await page.locator('.reveal').nth(4).innerText(), /You found the Lone Pine/);
+  assert.match(await page.locator('.reveal').nth(4).innerText(), /You found the Lone Pine/i);
   assert.equal(await horizontalOverflow(page), 0, 'no sideways scroll on the summit');
   assert.deepEqual(errors, []);
   await context.close();
@@ -60,7 +60,13 @@ test('desktop: full climb and sharing (copy text, save image)', async () => {
   await page.getByRole('button', { name: 'Copy result' }).click();
   await page.waitForFunction(() => document.getElementById('toast')?.textContent === 'Result copied');
   const copied = await page.evaluate(() => navigator.clipboard.readText());
-  assert.equal(copied, `Dartillion #1 · 2,113 ft\n▂▁▁▇█\nAbove Treeline\n${env.base}`);
+  assert.equal(copied, [
+    'Dartillion #1 · 2,113 ft',
+    '▂▁▁▇█',
+    'Above Treeline · 1 Lone Pine',
+    'Passed: Tour guides stop walking backwards',
+    `Beat my climb: ${env.base}/?vs=2113&c=1`,
+  ].join('\n'));
   for (const a of RUN) assert.ok(!copied.toLowerCase().includes(a.input), 'share text has no answers');
 
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save image' }).click()]);
@@ -192,4 +198,97 @@ test('menus that would open over a running clock are hidden during a prompt', as
   await page.waitForSelector('.screen--stamp');
   assert.equal(await page.getByRole('button', { name: 'Settings' }).isVisible(), true);
   await context.close();
+});
+
+test('a friend’s challenge link sets the height to beat, and the summit compares', async () => {
+  const { context, page } = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=1`);
+  await page.waitForSelector('.trailhead__challenge');
+  assert.match(await page.locator('.trailhead__challenge').innerText(), /A friend reached 3,000 ft/);
+  await playClimb(page);
+  assert.equal(await page.locator('.summit__challenge').innerText(), '887 ft short of your friend’s 3,000 ft.');
+  assert.match(await page.locator('.summit__chips').innerText(), /1\s*Lone Pine/);
+  // A link for a different day's climb is ignored.
+  const other = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=9`);
+  await other.page.waitForSelector('.screen--trailhead');
+  assert.equal(await other.page.locator('.trailhead__challenge').count(), 0);
+  await other.context.close();
+  await context.close();
+});
+
+test('after each answer the camera climbs: counter rises and a landmark is named', async () => {
+  const { context, page } = await open(env, MOBILE);
+  await page.getByRole('button', { name: 'Start today’s climb' }).click();
+  for (const a of ['flitz', 'polar plunge', 'dr suess', 'pompanoosic']) {
+    await waitForAnswering(page);
+    await answer(page, a);
+    await page.waitForSelector('.screen--stamp');
+    if (a !== 'pompanoosic') await page.locator('.screen--stamp .btn').click();
+  }
+  // 35 points (336 ft) → 120 points (1,152 ft): crosses two landmarks.
+  assert.equal(await page.locator('.stamp__gain').innerText(), '+816 ft');
+  await page.waitForFunction(() => document.querySelector('.stamp')?.getAttribute('data-landed') === 'true');
+  assert.equal(await page.locator('.stamp__elev-value').innerText(), '1,152');
+  assert.match(await page.locator('.stamp__landmark').innerText(), /Passed\s*Sunrikers catch their breath/i);
+  assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('altimeter')!).opacity), '1');
+  await context.close();
+});
+
+test('answers the bank lacks are judged on the spot and keep their score', async () => {
+  const { context, page } = await open(env, MOBILE);
+  await page.getByRole('button', { name: 'Start today’s climb' }).click();
+  for (const a of ['blitz', 'polar plunge', 'dr seuss']) {
+    await waitForAnswering(page);
+    await answer(page, a);
+    await page.waitForSelector('.screen--stamp');
+    await page.locator('.screen--stamp .btn').click();
+  }
+  await waitForAnswering(page);
+  await answer(page, 'zzz town');
+  await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('Not on our list'));
+  await answer(page, 'w lebanon nh');
+  await page.waitForSelector('.screen--stamp');
+  assert.equal(await page.locator('.stamp__tier').innerText(), 'TRIPPEE', 'a new spelling of a known answer gets the known answer’s tier');
+  assert.match(await page.locator('.stamp__answer').innerText(), /Read as West Lebanon/);
+  await context.close();
+
+  // A genuinely new answer, judged once; a second player gets the identical score.
+  for (const run of [1, 2]) {
+    const { context: c2, page: p2 } = await open(env, MOBILE);
+    await p2.getByRole('button', { name: 'Start today’s climb' }).click();
+    for (const a of ['blitz', 'polar plunge', 'dr seuss', 'Hartford Village', 'muesli']) {
+      await waitForAnswering(p2);
+      await answer(p2, a);
+      await p2.waitForSelector('.screen--stamp');
+      if (a === 'Hartford Village') {
+        assert.equal(await p2.locator('.stamp__tier').innerText(), 'RAUNER REGULAR', `run ${run}`);
+        assert.match(await p2.locator('.stamp__judged').innerText(), /trail judge checked it/);
+      }
+      await p2.locator('.screen--stamp .btn').click();
+    }
+    await p2.waitForSelector('.reveal');
+    assert.match(await p2.locator('.reveal').nth(3).innerText(), /Hartford Village/);
+    await c2.close();
+  }
+});
+
+test('the sign marquee stays on screen on short laptops and during prompts', async () => {
+  for (const viewport of [{ width: 1366, height: 640 }, { width: 1280, height: 720 }, { width: 390, height: 844 }]) {
+    const ctx = await env.browser.newContext({ viewport });
+    await ctx.route(/fonts\./, (r) => r.abort());
+    const page = await ctx.newPage();
+    await page.goto(`${env.base}/?date=2027-01-04`);
+    await page.waitForSelector('.screen--trailhead');
+    const inView = () => page.evaluate(() => {
+      const m = document.getElementById('marquee')!;
+      const b = m.getBoundingClientRect();
+      return b.bottom <= innerHeight + 1 && b.top >= 0 && getComputedStyle(m).visibility === 'visible' && b.height > 20;
+    });
+    assert.equal(await inView(), true, `trailhead ${viewport.width}x${viewport.height}`);
+    await page.getByRole('button', { name: 'Start today’s climb' }).click();
+    await waitForAnswering(page);
+    assert.equal(await inView(), true, `prompt ${viewport.width}x${viewport.height}`);
+    const moving = await page.evaluate(() => getComputedStyle(document.querySelector('.marquee__track')!).animationName);
+    assert.equal(moving, 'marquee');
+    await ctx.close();
+  }
 });

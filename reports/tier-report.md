@@ -5,7 +5,7 @@ Tiers are estimates from the signal rubric in `src/rarity/rubric.ts` until real 
 
 ## LIFE-0001: Name a piece of Dartmouth slang
 
-Status **sourced**, 36 answers. Prospie 4, Tour Guide 1, Trippee 17, Croo 7, Rauner Regular 6, Lone Pine 1.
+Status **sourced**, 42 answers. Prospie 4, Tour Guide 1, Trippee 19, Croo 8, Rauner Regular 9, Lone Pine 1.
 
 Scope: Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.
 
@@ -30,7 +30,9 @@ Lint: 0 error(s), 3 warning(s).
 | KAF | Trippee | 3 | campus_famous, glossary | verified | d-2018-lingo | The King Arthur Flour café, listed among facetimey spots in 2018. Check whether it still operates; if not, add dated. |
 | off-term | Trippee | 3 | campus_famous, glossary | verified | d-2019-lingo, adm-dplan-glossary | A term not on campus under the D-Plan. |
 | prospie | Trippee | 3 | campus_famous, glossary | verified | d-2016-vocab | A prospective student. Also the name of the lowest Dartillion tier. |
+| sophomore summer | Trippee | 5 | admissions, campus_famous | verified | dn-summer, d-2024-sophomore-summer | The summer term most of a class spends on campus together. |
 | sunrike | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips, adm-johnson-trips | Sunrise plus hike, the predawn Trips climb. |
+| The D | Trippee | 3 | campus_famous, glossary | verified | d-1993-glossary | Nickname for The Dartmouth, the student newspaper. |
 | the Lodj | Trippee | 4 | orientation, glossary | verified | fyt-faq, adm-halsey-trips | Trips name for the Moosilauke Ravine Lodge. |
 | the Sklodj | Trippee | 4 | orientation, glossary | verified | fyt-faq, adm-halsey-trips, adm-johnson-trips | Trips name for the Dartmouth Skiway lodge, where half of trips end. |
 | TL | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips | Trip leader. |
@@ -39,15 +41,19 @@ Lint: 0 error(s), 3 warning(s).
 | Blobby | Croo | 1 | glossary | verified | adm-ballard-blobby, d-2021-freshman-issue | Baker plus lobby, the first floor of Baker. |
 | crooling | Croo | 1 | glossary | verified | adm-halsey-trips | One member of a Croo; a step deeper than knowing "Croo". |
 | fritz | Croo | 1 | glossary | verified | adm-ballard-terminology, d-2021-freshman-issue | A friendly blitz. Documented, but far less used than flitz. |
+| layup | Croo | 1 | glossary | verified | folklore-fa21-slang | Listed in the folklore archive's slang collection. |
 | light side | Croo | 1 | glossary | verified | d-2017-dictionary, d-2022-tab | The bright half of FoCo; mentioned mostly as dark side's counterpart. |
 | LNC | Croo | 1 | glossary | verified | d-2016-vocab | Late Night Collis. Appears in passing in one guide. |
 | Robo | Croo | 1 | glossary | verified | d-2016-vocab | Robinson Hall, next to Collis. |
 | 'shmob | Rauner Regular | 0 | glossary, niche | verified | folklore-slang-2016 | A mob of first-years moving together. One folklore entry. |
+| Big Green | Rauner Regular | 0 | campus_famous, off_prompt | verified | sportslogos-lone-pine | The teams' nickname; a valid answer most players won't think of as slang. |
 | Colly P | Rauner Regular | 0 | glossary, niche | verified | folklore-fa21-slang | Collis pasta, shortened further. Folklore archive only. |
 | golden tree'd | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
+| Keggy the Keg | Rauner Regular, not featured | 0 | campus_famous, subculture | verified | d-2026-lone-pine | Unofficial mascot. Valid, never featured (it's a keg). |
 | MDF | Rauner Regular | -1 | glossary, dated | verified | d-2016-vocab | A 2010s policy plan; faded from conversation. |
 | ship | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-1999-slang | Drinking-game name from a 1999 guide. Exact-only; it's an ordinary word. |
 | silver tree'd | Rauner Regular, not featured | -1 | glossary, subculture | verified | d-2017-dartbeat-lingo | Drinking-game term. Valid, never featured. |
+| the Bema | Rauner Regular | -1 | glossary, off_prompt | verified | folklore-fa21-slang, d-2026-lone-pine | The amphitheater in College Park; listed as campus slang in the folklore archive. |
 | 'shmenu | Lone Pine | -4 | glossary, dated, archival | verified | d-1993-glossary, d-2000-dictionary | The printed first-year photo book. Gone, but documented across a decade of guides. |
 
 ## OUT-0001: Name a peak, trail or building on Mount Moosilauke
@@ -73,47 +79,74 @@ Lint: 0 error(s), 2 warning(s).
 
 ## PEOP-0001: Name a notable person who attended Dartmouth
 
-Status **draft**, 25 answers. Prospie 3, Tour Guide 2, Trippee 3, Croo 12, Rauner Regular 4, Lone Pine 1.
+Status **sourced**, 52 answers. Prospie 4, Tour Guide 3, Trippee 6, Croo 16, Rauner Regular 22, Lone Pine 1.
 
 Scope: Graduated or not. Faculty and presidents count only if they were also students.
 
-Lint: 0 error(s), 8 warning(s).
+Lint: 0 error(s), 1 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| Daniel Webster | Prospie | 6 | famous_outside, campus_famous | verified | dam-25-influential |  |
 | Dr. Seuss | Prospie | 6 | famous_outside, campus_famous | verified | dn-2010-geisel, d-2017-alumni-spotlight, dam-3129 | The medical school bears his name. |
 | Mindy Kaling | Prospie | 6 | famous_outside, campus_famous | verified | dhd-2000-present, d-2017-alumni-spotlight, dam-3129 |  |
 | Shonda Rhimes | Prospie | 6 | famous_outside, campus_famous | verified | dhd-2000-present, d-2017-alumni-spotlight, adm-notable-alumni |  |
 | Fred Rogers | Tour Guide | 4 | famous_outside, fun_fact | verified | dhd-2000-present, dam-3129 | Another "did you know" pick. |
+| Meryl Streep | Tour Guide | 4 | famous_outside, fun_fact | verified | adm-notable-alumni | Spent an exchange term; within "graduated or not". |
 | Robert Frost | Tour Guide | 4 | famous_outside, fun_fact | verified | dam-3129, list-famouspeople | The classic "did you know he went here" pick. |
-| Daniel Webster | Trippee | 4 | famous_outside | needs_check | none | From memory; find a Dartmouth source. |
-| David Harbour | Trippee | 4 | famous_outside | needs_check | list-edurank |  |
-| Nelson Rockefeller | Trippee | 4 | famous_outside | needs_check | none | From memory; find a Dartmouth source. |
+| Aisha Tyler | Trippee | 4 | famous_outside | verified | dam-show-business, d-2014-dartbeat-entertainment |  |
+| Connie Britton | Trippee | 4 | famous_outside | verified | dam-show-business, dn-hop-alumni-artists |  |
+| David Harbour | Trippee | 4 | famous_outside | verified | dn-hop-snohetta, adm-notable-alumni |  |
+| Jake Tapper | Trippee | 4 | famous_outside | verified | adm-notable-network |  |
+| Nelson Rockefeller | Trippee | 4 | famous_outside | verified | dam-25-influential |  |
+| Rachel Dratch | Trippee | 4 | famous_outside | verified | dam-show-business, dn-hop-alumni-artists |  |
+| Alexi Pappas | Croo | 2 | known_outside | verified | dn-hop-alumni-artists |  |
 | Andrew Shue | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
 | Ann McLane Kuster | Croo | 1 | regional | verified | dn-2021-trips |  |
-| C. Everett Koop | Croo | 2 | known_outside | needs_check | none | From memory; find a Dartmouth source. |
+| Annette Gordon-Reed | Croo | 2 | known_outside | verified | dam-25-influential |  |
+| C. Everett Koop | Croo | 2 | known_outside | verified | dam-25-influential |  |
+| David Benioff | Croo | 2 | known_outside | verified | dam-show-business |  |
 | Dinesh D'Souza | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
+| Greg Maffei | Croo | 2 | known_outside | verified | dn-vac-video |  |
 | Henry Paulson | Croo | 2 | known_outside | verified | adm-notable-alumni |  |
-| Jake Tapper | Croo | 2 | known_outside | needs_check | none | From memory; find a Dartmouth source. |
 | Kirsten Gillibrand | Croo | 2 | known_outside | verified | dam-3129 |  |
+| Leon Black | Croo, not featured | 2 | known_outside | verified | dn-black-vac-naming | Valid answer. His name on the arts center is under review over his Epstein ties, so he is never featured. |
 | Louise Erdrich | Croo | 2 | known_outside | verified | dam-3129 |  |
+| Michael Arad | Croo | 2 | known_outside | verified | dam-25-influential |  |
 | Michael Moriarty | Croo | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
 | Neal Katyal | Croo | 2 | known_outside | needs_check | list-famouspeople |  |
 | Phil Lord | Croo | 2 | known_outside | needs_check | wiki-casque-gauntlet |  |
-| Timothy Geithner | Croo | 2 | known_outside | needs_check | none | From memory; find a Dartmouth source. |
+| Albert Bickmore | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Basil O’Connor | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Buck Henry | Rauner Regular | 0 | known_outside, dated | verified | dn-2012-igniting |  |
 | Charles Starrett | Rauner Regular | -3 | archival | needs_check | wiki-casque-gauntlet |  |
+| E.E. Just | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Edward Lorenz | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
+| George Bissell | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| George Perkins Marsh | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| George Snell | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Grant Tinker | Rauner Regular | -3 | archival | verified | dam-25-influential |  |
+| James Nachtwey | Rauner Regular | 0 | known_outside, hard_to_spot | verified | dam-25-influential |  |
+| Kabir Sehgal | Rauner Regular | -1 | niche | verified | dn-hop-alumni-artists |  |
+| Owen Chamberlain | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
 | Pennington Haile | Rauner Regular | -3 | archival | verified | outdoors-moosilauke, library-moosilauke | Credited with Dartmouth's Moosilauke holdings. |
+| Rob Watson | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Robert Smith | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
 | Rukmini Callimachi | Rauner Regular | 0 | known_outside, hard_to_spot | needs_check | wiki-casque-gauntlet |  |
-| Salmon P. Chase | Rauner Regular | -1 | known_outside, archival | needs_check | none | From memory; find a Dartmouth source. |
+| Salmon P. Chase | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
+| Samuel Katz | Rauner Regular | -5 | archival, hard_to_spot | verified | dam-25-influential |  |
+| Sharon Washington | Rauner Regular | -1 | niche | verified | dam-show-business |  |
+| Sylvanus Thayer | Rauner Regular | -1 | campus_famous, archival | verified | dam-25-influential |  |
+| Thaddeus Stevens | Rauner Regular | -1 | known_outside, archival | verified | dam-25-influential |  |
 | Fred Harris | Lone Pine | -1 | media_staple, subculture | verified | d-2019-carnival, d-2008-carnival, d-2006-carnival | Mentioned in Carnival coverage, unknown to most students otherwise. |
 
 ## TRAD-0001: Name a Winter Carnival event or tradition
 
-Status **draft**, 29 answers. Prospie 2, Tour Guide 1, Trippee 1, Croo 5, Rauner Regular 19, Lone Pine 1.
+Status **draft**, 30 answers. Prospie 2, Tour Guide 1, Trippee 1, Croo 5, Rauner Regular 20, Lone Pine 1.
 
 Scope: Past or present both count. Parties and general winter activities don't.
 
-Lint: 0 error(s), 3 warning(s).
+Lint: 0 error(s), 2 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
@@ -141,6 +174,7 @@ Lint: 0 error(s), 3 warning(s).
 | Outdoor Evening | Rauner Regular | -3 | archival | verified | d-2008-carnival | A defunct evening event at Occom Pond. |
 | OzDust ball | Rauner Regular | -1 | niche | verified | d-2026-carnival | A recent dance at the Hop. |
 | skijoring | Rauner Regular | -4 | dated, hard_to_spot | verified | d-2019-carnival | Listed among traditions that came and went. |
+| sledding | Rauner Regular | -1 | media_staple, off_prompt | verified | d-2009-carnival | Listed among Carnival's winter activities in 2009 coverage. |
 | snowshoe races | Rauner Regular | -3 | archival | verified | d-2003-carnival | Also from the first meet. |
 | The Dancing Princess | Rauner Regular | -5 | archival, hard_to_spot | verified | d-2026-carnival | A play performed at 1920s Carnivals. |
 | toboggan slide | Rauner Regular | -3 | archival | verified | d-2026-carnival | A long slide on Occom Pond in 1920s coverage. |
@@ -149,7 +183,7 @@ Lint: 0 error(s), 3 warning(s).
 
 ## UV-0001: Name a town or village in the Upper Valley
 
-Status **sourced**, 43 answers. Prospie 2, Tour Guide 0, Trippee 3, Croo 20, Rauner Regular 17, Lone Pine 1.
+Status **sourced**, 44 answers. Prospie 2, Tour Guide 0, Trippee 3, Croo 20, Rauner Regular 18, Lone Pine 1.
 
 Scope: Either side of the Connecticut River. Hanover itself doesn't count; you're already there.
 
@@ -191,6 +225,7 @@ Lint: 0 error(s), 1 warning(s).
 | Grafton | Rauner Regular | -1 | niche | verified | nh-dhhs-regions |  |
 | Lyme Center | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
 | Meriden | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
+| New London | Rauner Regular | -1 | regional, off_prompt | verified | vt-leg-uv-housing | Listed with Upper Valley housing markets; on the region's edge. |
 | Pompanoosuc | Rauner Regular | -3 | niche, hard_to_spot | verified | dartmouth-archives-uv |  |
 | Post Mills | Rauner Regular | -1 | niche | verified | dartmouth-archives-uv |  |
 | Ryegate | Rauner Regular | -3 | niche, hard_to_spot | verified | greater-uv-charms | Northern edge of the broadest definition. |
@@ -203,7 +238,7 @@ Lint: 0 error(s), 1 warning(s).
 
 ## WORD-0001: Name a word you can spell with the letters in MOOSILAUKE
 
-Status **draft**, 35 answers. Prospie 1, Tour Guide 0, Trippee 19, Croo 11, Rauner Regular 3, Lone Pine 1.
+Status **draft**, 162 answers. Prospie 1, Tour Guide 0, Trippee 146, Croo 11, Rauner Regular 3, Lone Pine 1.
 
 Scope: Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.
 
@@ -212,25 +247,152 @@ Lint: 0 error(s), 2 warning(s).
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
 | moose | Prospie | 8 | signature, everyday | needs_check | letters-check, mw-dictionary | Sitting right there in the name. |
+| ails | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| aims | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ales | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| alike | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| alms | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| aloes | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| also | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| alum | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| alums | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| amie | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| amok | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| auks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| aulos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| elks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| elms | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | email | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| emos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| emus | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ilea | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ileum | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ileus | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ilks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| isle | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kail | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kails | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kali | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kalis | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kame | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kami | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| keas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kilos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| koel | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kola | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kolas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| kolo | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| koumis | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | lake | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| lame | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lames | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lams | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lase | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| leak | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| leaks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| leas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| leis | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| leks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lies | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lieu | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | like | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
 | lime | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| limo | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| limos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| loam | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| loams | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | look | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| loom | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| looms | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| loos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| loose | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lose | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| louis | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| lues | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | mail | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
 | make | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| mako | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| makos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | male | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| mask | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mauls | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | meal | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| meas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mesa | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mesial | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mike | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mikes | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | mile | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
 | milk | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| milks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| milo | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| milos | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mils | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| miso | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| moas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| moil | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| moils | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| moke | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mokes | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| mola | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| molas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | mole | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| mols | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | moos | Trippee | 4 | signature | needs_check | letters-check, mw-dictionary | The first four letters. |
+| moue | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| moues | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | mouse | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| muse | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| musk | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| muskie | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oaks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oakum | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oiks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oils | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| okas | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oleo | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oles | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| oleum | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| olio | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ousel | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sail | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sale | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| salmi | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| same | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| samiel | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| seal | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| seam | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| semi | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sika | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sike | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | silk | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| sima | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| skim | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| skoal | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| skol | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| skua | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| slam | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| slim | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | slime | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| sloe | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| slue | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| slum | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | smile | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
 | smoke | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| smoko | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| soil | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| soke | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sola | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| sole | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| solo | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| soma | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| some | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | soul | Trippee | 4 | everyday | needs_check | letters-check, mw-dictionary |  |
+| sulk | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ukase | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| ulema | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| umiak | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
+| umiaks | Trippee | 3 | dictionary | needs_check | letters-check, hunspell-en-us |  |
 | aisle | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
 | aloe | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |
 | amuse | Croo | 2 | everyday, hard_to_spot | needs_check | letters-check, mw-dictionary |  |

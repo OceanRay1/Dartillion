@@ -4,13 +4,16 @@ scope: Graduated or not. Faculty and presidents count only if they were also stu
 family: people
 shape: recall
 slots: [3]
-status: draft              # needs 30+ answers with Dartmouth-sourced class years
+status: sourced            # every answer sourced; needs a human reviewer to become verified
 lonePine: fred-harris
 notAnswers: [eleazar wheelock]
 typoTests:
   dr suess: geisel
   mr rogers: fred-rogers
   shonda rimes: shonda-rhimes
+  leon black: leon-black
+  connie briton: connie-britton
+  rockefeler: nelson-rockefeller
 notes: >
   Class years come only from Dartmouth sources. While researching this prompt,
   list sites gave Shonda Rhimes as '81 and '92 and Fred Rogers as '51; the
@@ -27,14 +30,14 @@ answers:
   - id: mindy-kaling
     canonical: Mindy Kaling
     detail: ’01
-    aliases: [kaling]
+    aliases: [kaling, mindy]
     sources: [dhd-2000-present, d-2017-alumni-spotlight, dam-3129]
     signals: [famous_outside, campus_famous]
 
   - id: shonda-rhimes
     canonical: Shonda Rhimes
     detail: ’91
-    aliases: [rhimes]
+    aliases: [rhimes, shonda]
     sources: [dhd-2000-present, d-2017-alumni-spotlight, adm-notable-alumni]
     signals: [famous_outside, campus_famous]
 
@@ -105,13 +108,42 @@ answers:
   - { id: michael-moriarty, canonical: Michael Moriarty, verification: needs_check, sources: [wiki-casque-gauntlet], signals: [known_outside] }
   - { id: rukmini-callimachi, canonical: Rukmini Callimachi, aliases: [callimachi], verification: needs_check, sources: [wiki-casque-gauntlet], signals: [known_outside, hard_to_spot] }
   - { id: charles-starrett, canonical: Charles Starrett, verification: needs_check, sources: [wiki-casque-gauntlet], signals: [archival] }
-  - { id: david-harbour, canonical: David Harbour, aliases: [harbour], verification: needs_check, sources: [list-edurank], signals: [famous_outside] }
   - { id: neal-katyal, canonical: Neal Katyal, aliases: [katyal], verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
   - { id: dinesh-dsouza, canonical: Dinesh D'Souza, aliases: [dsouza, d souza], verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
   - { id: andrew-shue, canonical: Andrew Shue, verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
-  - { id: daniel-webster, canonical: Daniel Webster, aliases: [webster], verification: needs_check, signals: [famous_outside], note: From memory; find a Dartmouth source. }
-  - { id: nelson-rockefeller, canonical: Nelson Rockefeller, aliases: [rockefeller], verification: needs_check, signals: [famous_outside], note: From memory; find a Dartmouth source. }
-  - { id: c-everett-koop, canonical: C. Everett Koop, aliases: [koop, everett koop], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
-  - { id: jake-tapper, canonical: Jake Tapper, aliases: [tapper], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
-  - { id: timothy-geithner, canonical: Timothy Geithner, aliases: [tim geithner, geithner], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
-  - { id: salmon-chase, canonical: Salmon P. Chase, aliases: [salmon chase], verification: needs_check, signals: [known_outside, archival], note: From memory; find a Dartmouth source. }
+
+  # Added in the product audit, each confirmed by a Dartmouth or student-press source.
+  - { id: daniel-webster, canonical: Daniel Webster, detail: Class of 1801, aliases: [webster], sources: [dam-25-influential], signals: [famous_outside, campus_famous] }
+  - { id: nelson-rockefeller, canonical: Nelson Rockefeller, detail: ’30, aliases: [rockefeller, rocky], sources: [dam-25-influential], signals: [famous_outside] }
+  - { id: c-everett-koop, canonical: C. Everett Koop, detail: ’37, aliases: [koop, everett koop, c everett koop], sources: [dam-25-influential], signals: [known_outside] }
+  - { id: salmon-chase, canonical: Salmon P. Chase, detail: Class of 1826, aliases: [salmon chase], sources: [dam-25-influential], signals: [known_outside, archival] }
+  - { id: thaddeus-stevens, canonical: Thaddeus Stevens, detail: Class of 1814, aliases: [stevens], sources: [dam-25-influential], signals: [known_outside, archival] }
+  - { id: robert-smith, canonical: Robert Smith, detail: Class of 1902; cofounded Alcoholics Anonymous, aliases: [dr bob, dr bob smith, bob smith], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: owen-chamberlain, canonical: Owen Chamberlain, detail: ’41; Nobel Prize in Physics, aliases: [chamberlain], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: george-perkins-marsh, canonical: George Perkins Marsh, detail: Class of 1820, aliases: [george marsh], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: samuel-katz, canonical: Samuel Katz, detail: ’48, aliases: [sam katz], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: edward-lorenz, canonical: Edward Lorenz, detail: ’38; chaos theory, aliases: [ed lorenz, lorenz], sources: [dam-25-influential], signals: [known_outside, archival] }
+  - { id: george-bissell, canonical: George Bissell, detail: Class of 1845, aliases: [bissell], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: george-snell, canonical: George Snell, detail: ’26; Nobel Prize in Medicine, aliases: [snell], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: annette-gordon-reed, canonical: Annette Gordon-Reed, detail: ’81, aliases: [gordon reed], sources: [dam-25-influential], signals: [known_outside] }
+  - { id: basil-oconnor, canonical: Basil O’Connor, detail: Class of 1912, aliases: [basil oconnor, basil o connor], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: sylvanus-thayer, canonical: Sylvanus Thayer, detail: Class of 1807, aliases: [thayer], sources: [dam-25-influential], signals: [campus_famous, archival] }
+  - { id: michael-arad, canonical: Michael Arad, detail: ’91; 9/11 Memorial architect, aliases: [arad], sources: [dam-25-influential], signals: [known_outside] }
+  - { id: albert-bickmore, canonical: Albert Bickmore, detail: Class of 1860, aliases: [bickmore], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: grant-tinker, canonical: Grant Tinker, detail: ’47, aliases: [tinker], sources: [dam-25-influential], signals: [archival] }
+  - { id: ee-just, canonical: E.E. Just, detail: Class of 1907, aliases: [ernest everett just, ernest just, e e just], sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: rob-watson, canonical: Rob Watson, detail: ’84; father of LEED, sources: [dam-25-influential], signals: [archival, hard_to_spot] }
+  - { id: james-nachtwey, canonical: James Nachtwey, detail: ’70, aliases: [nachtwey], sources: [dam-25-influential], signals: [known_outside, hard_to_spot] }
+  - { id: leon-black, canonical: Leon Black, detail: ’73, featurable: false, sources: [dn-black-vac-naming], signals: [known_outside], note: 'Valid answer. His name on the arts center is under review over his Epstein ties, so he is never featured.' }
+  - { id: greg-maffei, canonical: Greg Maffei, detail: ’82, aliases: [maffei], sources: [dn-vac-video], signals: [known_outside] }
+  - { id: connie-britton, canonical: Connie Britton, detail: ’89, aliases: [britton], sources: [dam-show-business, dn-hop-alumni-artists], signals: [famous_outside] }
+  - { id: rachel-dratch, canonical: Rachel Dratch, detail: ’88, aliases: [dratch], sources: [dam-show-business, dn-hop-alumni-artists], signals: [famous_outside] }
+  - { id: aisha-tyler, canonical: Aisha Tyler, detail: ’92, sources: [dam-show-business, d-2014-dartbeat-entertainment], signals: [famous_outside] }
+  - { id: david-benioff, canonical: David Benioff, detail: ’92, aliases: [benioff], sources: [dam-show-business], signals: [known_outside] }
+  - { id: sharon-washington, canonical: Sharon Washington, detail: ’81, sources: [dam-show-business], signals: [niche] }
+  - { id: buck-henry, canonical: Buck Henry, detail: ’52, sources: [dn-2012-igniting], signals: [known_outside, dated] }
+  - { id: david-harbour, canonical: David Harbour, detail: ’97, aliases: [harbour], sources: [dn-hop-snohetta, adm-notable-alumni], signals: [famous_outside] }
+  - { id: jake-tapper, canonical: Jake Tapper, detail: ’91, aliases: [tapper], sources: [adm-notable-network], signals: [famous_outside] }
+  - { id: meryl-streep, canonical: Meryl Streep, detail: Exchange term at Dartmouth, aliases: [streep], sources: [adm-notable-alumni], signals: [famous_outside, fun_fact], note: Spent an exchange term; within "graduated or not". }
+  - { id: alexi-pappas, canonical: Alexi Pappas, detail: ’12, sources: [dn-hop-alumni-artists], signals: [known_outside] }
+  - { id: kabir-sehgal, canonical: Kabir Sehgal, detail: ’05, sources: [dn-hop-alumni-artists], signals: [niche] }

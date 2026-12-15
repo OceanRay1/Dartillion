@@ -96,7 +96,7 @@ test('answer flow: accepted, miss, ambiguous, invalid', async () => {
   const accept = (await call(ctx, 'POST', '/api/answer', { token, input: 'food court' })).body as AnswerResponse;
   assert.deepEqual(accept, { kind: 'accepted', answerId: 'foco', canonical: 'FoCo', tier: 'prospie', points: 10, corrected: false });
   assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: 'narp' })).body, { kind: 'miss' });
-  assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: 'clitz' })).body, { kind: 'ambiguous' });
+  assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: 'fxitz' })).body, { kind: 'ambiguous' });
   assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: '' })).body, { kind: 'invalid', reason: 'empty' });
   assert.deepEqual(logged, [`answer 2027-01-04 LIFE-0001 foco ${DEVICE}`, 'miss 2027-01-04 LIFE-0001 narp']);
 });
@@ -132,10 +132,13 @@ test('yesterday’s climb can still be finished just after midnight', async () =
 });
 
 test('reveal needs a token for every prompt and never exposes counts', async () => {
-  const { ctx } = makeCtx();
+  const { ctx, advance: advanceClock } = makeCtx();
   const today = (await call(ctx, 'GET', '/api/today')).body as TodayResponse;
   const tokens: string[] = [];
   for (let i = 0; i < today.prompts.length; i++) tokens.push(await startPrompt(ctx, i));
+  const early = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens, answers: [null, null, null, null, null] });
+  assert.equal(early.status, 403, 'no reveal before the clocks have started');
+  advanceClock(2_000);
 
   const partial = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens: tokens.slice(0, 4), answers: [null, null, null, null] });
   assert.equal(partial.status, 400);
@@ -176,4 +179,19 @@ test('a failing log never breaks an answer', async () => {
   const token = await startPrompt(ctx, 0);
   advance(3_000);
   assert.equal(((await call(ctx, 'POST', '/api/answer', { token, input: 'blitz' })).body as AnswerResponse).kind, 'accepted');
+});
+
+test('guess limiter: excessive guesses per prompt are refused', async () => {
+  const { createLimiter, MAX_ATTEMPTS_PER_PROMPT } = await import('../server/limiter');
+  const { ctx, advance } = makeCtx({ limiter: createLimiter() });
+  const token = await startPrompt(ctx, 0);
+  advance(2_500);
+  for (let i = 0; i < MAX_ATTEMPTS_PER_PROMPT; i++) {
+    assert.equal((await call(ctx, 'POST', '/api/answer', { token, input: 'narp' })).status, 200);
+  }
+  assert.equal((await call(ctx, 'POST', '/api/answer', { token, input: 'blitz' })).status, 429, 'cap reached');
+  // A different prompt has its own budget.
+  const other = await startPrompt(ctx, 1);
+  advance(2_500);
+  assert.equal((await call(ctx, 'POST', '/api/answer', { token: other, input: 'snow sculpture' })).status, 200);
 });

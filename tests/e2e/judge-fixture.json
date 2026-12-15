@@ -1,0 +1,4 @@
+{
+  "hartford village": { "valid": true, "canonical": "Hartford Village", "confidence": 0.95, "signals": ["regional", "niche"], "rationale": "A village in the town of Hartford, Vermont." },
+  "w lebanon nh": { "valid": true, "canonical": "West Lebanon", "confidence": 0.97, "signals": ["campus_famous"], "rationale": "A spelling of West Lebanon." }
+}

@@ -9,7 +9,10 @@ import { layoutFor, paintBackdrop, starField, trailPoint, type Layout } from './
 interface Particle { x: number; y: number; vx: number; vy: number; life: number; max: number; color: string }
 
 const SUMMIT_FT = 4802;
-const CLIMB_MS = 1100;
+const CLIMB_MS = 1500;
+const ZOOM_MS = 450;
+
+export type Mood = 'idle' | 'focus' | 'stamp' | 'summit';
 
 export class Scene {
   private readonly ctx: CanvasRenderingContext2D;
@@ -26,7 +29,12 @@ export class Scene {
   private flashUntil = 0;
   private fireworksUntil = 0;
   private nextBurst = 0;
-  private mood: 'idle' | 'focus' | 'summit' = 'idle';
+  private mood: Mood = 'idle';
+  private zoomFrom = 1;
+  private zoomTo = 1;
+  private zoomStart = 0;
+  private shootingAt = 0;
+  private shooting: { x: number; y: number; t: number } | null = null;
   private raf = 0;
   private dirty = true;
 
@@ -76,10 +84,26 @@ export class Scene {
     this.dirty = true;
   }
 
-  setMood(mood: 'idle' | 'focus' | 'summit'): void {
+  setMood(mood: Mood): void {
     if (mood === this.mood) return;
     this.mood = mood;
+    // After an answer the camera moves in and follows the moose up the trail.
+    const target = mood === 'stamp' ? this.followZoom() : 1;
+    const now = performance.now();
+    this.zoomFrom = this.reducedMotion() ? target : this.currentZoom(now);
+    this.zoomTo = target;
+    this.zoomStart = now;
     this.dirty = true;
+  }
+
+  private followZoom(): number {
+    return 2;
+  }
+
+  private currentZoom(now: number): number {
+    const f = Math.min(1, (now - this.zoomStart) / ZOOM_MS);
+    const stepped = f >= 1 ? 1 : Math.floor(f * 4) / 4;
+    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * stepped;
   }
 
   lonePine(): void {
@@ -130,7 +154,7 @@ export class Scene {
   private loop(now: number): void {
     this.raf = requestAnimationFrame(this.loop);
     const reduced = this.reducedMotion();
-    const animating = now - this.climbStart < CLIMB_MS || now < this.flashUntil || now < this.sitUntil || now < this.fireworksUntil || this.particles.length > 0;
+    const animating = now - this.zoomStart < ZOOM_MS || now - this.climbStart < CLIMB_MS || now < this.flashUntil || now < this.sitUntil || now < this.fireworksUntil || this.particles.length > 0;
     // With reduced motion, draw only when something changed.
     if (reduced && !this.dirty && !animating) return;
     this.dirty = false;
@@ -139,7 +163,23 @@ export class Scene {
 
   private draw(now: number, reduced: boolean): void {
     const { ctx, layout: l } = this;
+    ctx.imageSmoothingEnabled = false;
+    const t = this.currentT(now);
+    const p = this.moosePoint(t);
+    const zoom = this.currentZoom(now);
+    if (zoom > 1) {
+      // Keep the moose in the open space below the stamp card.
+      const vw = l.w / zoom;
+      const vh = l.h / zoom;
+      const anchorY = l.h > l.w ? 0.72 : 0.62;
+      const sx = Math.min(Math.max(p.x - vw / 2, 0), l.w - vw);
+      const sy = Math.min(Math.max(p.y - vh * anchorY, 0), l.h - vh);
+      ctx.setTransform(zoom, 0, 0, zoom, -sx * zoom, -sy * zoom);
+    } else {
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+    }
     ctx.drawImage(this.backdrop, 0, 0);
+    if (!reduced) this.drawAurora(now);
 
     for (const s of this.stars) {
       const on = s.twinkle < 0 || reduced || Math.sin(now / 600 + s.twinkle) > -0.4;
@@ -154,8 +194,6 @@ export class Scene {
     }
 
     // The moose and its lantern glow.
-    const t = this.currentT(now);
-    const p = this.moosePoint(t);
     const climbing = now - this.climbStart < CLIMB_MS && this.toT !== this.fromT;
     const stepFrame = Math.floor(now / 140) % 2 === 0;
     const sitting = now < this.sitUntil;
@@ -201,6 +239,9 @@ export class Scene {
       }
     }
 
+    if (!reduced) this.drawShootingStar(now);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+
     // Lone Pine flash.
     if (now < this.flashUntil) {
       const a = (this.flashUntil - now) / 700;
@@ -212,6 +253,43 @@ export class Scene {
     if (this.mood === 'focus') {
       ctx.fillStyle = 'rgba(4, 12, 8, 0.25)';
       ctx.fillRect(0, 0, l.w, l.h);
+    }
+  }
+
+  /** Slow green and violet ribbons across the sky. */
+  private drawAurora(now: number): void {
+    const { ctx, layout: l } = this;
+    const bands: Array<[string, number, number]> = [
+      ['rgba(95, 181, 133, 0.16)', 0.2, 0],
+      ['rgba(123, 107, 176, 0.13)', 0.29, 2.1],
+      ['rgba(95, 181, 133, 0.10)', 0.36, 4.2],
+    ];
+    for (const [color, base, phase] of bands) {
+      ctx.fillStyle = color;
+      for (let x = 0; x < l.w; x += 2) {
+        const y = Math.round(l.h * base + Math.sin(x * 0.045 + now / 4000 + phase) * 5 + Math.sin(x * 0.11 + now / 2600) * 2);
+        const hgt = 4 + Math.round((Math.sin(x * 0.07 + now / 3000 + phase) + 1) * 3);
+        if (y + hgt < (l.top[x] ?? l.h)) ctx.fillRect(x, y, 2, hgt);
+      }
+    }
+  }
+
+  private drawShootingStar(now: number): void {
+    const { ctx, layout: l } = this;
+    if (!this.shooting && now > this.shootingAt) {
+      this.shooting = { x: Math.random() * l.w * 0.7, y: Math.random() * l.summitY * 0.4, t: now };
+      this.shootingAt = now + 7000 + Math.random() * 9000;
+    }
+    const s = this.shooting;
+    if (!s) return;
+    const age = (now - s.t) / 700;
+    if (age >= 1) {
+      this.shooting = null;
+      return;
+    }
+    for (let i = 0; i < 6; i++) {
+      ctx.fillStyle = `rgba(244, 238, 221, ${(1 - age) * (1 - i / 6)})`;
+      ctx.fillRect(Math.round(s.x + age * 40 - i * 2), Math.round(s.y + age * 14 - i * 0.7), 1, 1);
     }
   }
 

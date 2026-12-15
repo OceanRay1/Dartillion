@@ -18,9 +18,10 @@ import type { AnswerResponse, TodayResponse } from '../../server/protocol';
 import { ApiError, type Api } from './api';
 import type { ClimbRecord, StoredProgress } from './storage';
 
-export const PENDING_GRACE_MS = 4_000;
+/** How long the clock holds for an on-time answer still being checked (the AI judge can take a few seconds). */
+export const PENDING_GRACE_MS = 8_000;
 
-export type Feedback = 'miss' | 'ambiguous' | 'invalid' | 'too_long' | 'network' | null;
+export type Feedback = 'miss' | 'ambiguous' | 'invalid' | 'too_long' | 'network' | 'limit' | null;
 
 export type ClimbEvent =
   | { type: 'change' }
@@ -60,6 +61,8 @@ export class Climb {
   error: string | null = null;
   /** True when a typo-tolerant match produced the last accepted answer. */
   lastCorrected = false;
+  /** True when the AI judge (not the curated bank) accepted the last answer. */
+  lastJudged = false;
   /** True when a refresh turned the on-screen prompt into a timeout. */
   resumedTimeout = false;
   record: ClimbRecord | null = null;
@@ -125,6 +128,11 @@ export class Climb {
     return this.pending !== null;
   }
 
+  /** When the in-flight answer was sent, for a "checking" hint. */
+  get submittedAt(): number | null {
+    return this.pending?.at ?? null;
+  }
+
   get summary() {
     return summarize(this.results, this.prompts.length);
   }
@@ -188,8 +196,7 @@ export class Climb {
     } catch (e) {
       if (this.pending?.seq === seq) {
         this.pending = null;
-        this.setFeedback('network');
-        if (e instanceof ApiError && !e.retryable) this.error = e.message;
+        this.setFeedback(e instanceof ApiError && e.status === 429 ? 'limit' : 'network');
       }
       return 'sent';
     }
@@ -206,7 +213,10 @@ export class Climb {
       res.kind === 'accepted'
         ? { kind: 'accepted', answerId: res.answerId, canonical: res.canonical, tier: res.tier, points: res.points }
         : { kind: res.kind };
-    if (res.kind === 'accepted') this.lastCorrected = res.corrected;
+    if (res.kind === 'accepted') {
+      this.lastCorrected = res.corrected;
+      this.lastJudged = res.judged === true;
+    }
     this.dispatch({ type: 'SUBMIT', now: at, verdict });
     const after = this.state as GameState;
     if (after.phase === 'answering') {
@@ -275,6 +285,7 @@ export class Climb {
     if (next.phase === 'answering' && prev.phase !== 'answering') {
       this.feedback = null;
       this.lastCorrected = false;
+      this.lastJudged = false;
     }
     if (next.phase === 'stamp' && prev.phase === 'answering') {
       const result = next.results[next.results.length - 1]!;

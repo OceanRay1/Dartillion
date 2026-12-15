@@ -53,6 +53,7 @@ A prompt can be scheduled only when it passes all of these. The build checks the
 | `known_outside` | +2 | Recognizable outside Dartmouth to people who follow the field |
 | `glossary` | +1 | In a student guide, orientation glossary or folklore collection |
 | `media_staple` | +1 | In most press coverage of the topic |
+| `dictionary` | +3 | Added mechanically by `content:letters`; holds a word at Trippee until frequency data exists |
 | `regional` | +1 | Known around the Upper Valley or New Hampshire |
 | `fun_fact` | 0 | Usually presented as surprising trivia (the Tour Guide trap) |
 | `niche` | −1 | Attested, but known by a minority |
@@ -87,6 +88,14 @@ Inputs are normalized (case, accents, apostrophes, punctuation, a leading “the
 - Add **`typoTests`** for real misspellings that must match (`dr suess: geisel`). Pull these from the miss queue after launch.
 
 The build fails on alias collisions, a `notAnswer` that matches, or a typo test that doesn’t.
+
+## Coverage matters more than anything
+
+A rare-answer game lives or dies on accepting real answers. If a player types something true and it misses, the game feels broken. Before review, try 25 answers a real student would type and make sure the true ones are accepted. For wordplay prompts, `npm run content:letters -- <ID>` fills in every dictionary word mechanically.
+
+## What the autopilot writes
+
+The nightly job (README, “The nightly autopilot”) appends answers players taught the AI judge, each with a web source it found and `verification: needs_check`, and adds new prompt files marked `status: sourced` with a header comment saying they were researched automatically. Review them like any other content; to remove one, delete the lines and commit.
 
 ## Content policy
 

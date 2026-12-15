@@ -33,7 +33,9 @@ Content changes need a dev-server restart. Client code rebuilds on save; reload 
 | `npm run content:lint` | Content rules; `-- --production` applies launch rules |
 | `npm run content:build` | Writes `generated/public-catalog.json` and `generated/answer-bank.server.json` |
 | `npm run content:report` | Writes `reports/tier-report.md`, the per-answer rarity rationale |
+| `npm run content:letters -- WORD-0001` | Adds every dictionary word that fits a wordplay prompt’s letters (Hunspell `en_US`; `--dict` for another list, `--dry` to preview) |
 | `npm run play` | Terminal version of the game on the real engine |
+| `npm run daily` | The nightly autopilot (normally run by GitHub Actions; see below) |
 
 ## Dev rules vs production rules
 
@@ -51,7 +53,13 @@ With today’s content (no verified prompts), production rules respond to `/api/
 | `DARTILLION_SECRET` | HMAC secret for start tokens. **Set this in production.** A dev default is used otherwise. |
 | `DARTILLION_ALLOW_UNVERIFIED` | `1` serves sourced and draft prompts |
 | `DARTILLION_ALLOW_DATE_OVERRIDE` | `1` honors `?date=` |
-| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Optional answer counting for later rarity tuning. Without them nothing is counted. |
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Answer counts, plus the AI judge’s saved verdicts. Needed in production for the judge to remember verdicts across server instances. |
+| `ANTHROPIC_API_KEY` | Turns on the AI judge (live) and the nightly research. Without it, only the curated bank is used. |
+| `DARTILLION_MIN_STATUS` | Lowest prompt status the server serves: `verified` (default), `sourced` or `draft`. The autopilot setup uses `sourced`. |
+| `DARTILLION_JUDGE_MODEL` | Live judge model (default `claude-haiku-5-5`) |
+| `DARTILLION_RESEARCH_MODEL` | Nightly research model (default `claude-sonnet-5-5`) |
+| `DARTILLION_JUDGE_TIMEOUT_MS` | Give up on a live judgment after this long (default 6000); the answer is then a miss and can be judged again later |
+| `DARTILLION_JUDGE=off` | Disable the judge even with a key |
 | `PORT` | Local server port (default 5173) |
 
 ## How it fits together
@@ -75,6 +83,45 @@ The client is framework-free TypeScript bundled with esbuild. The blueprint call
 - A day is a calendar date in Hanover (America/New_York). It resets at midnight Eastern; yesterday’s climb can still be finished just after midnight.
 - The server uses `content/schedule.yaml` when it lists the date. Otherwise it picks deterministically: same date and content, same five prompts, on every server.
 - The fallback respects slots, distinct families and a 180-day rerun cooldown. When the bank is too small for that, it reuses the least recently used prompts instead of failing.
+
+## How answers are judged
+
+Like Krillion, three layers:
+
+1. **Curated bank.** Each prompt’s YAML lists answers with sources and rarity signals. Matching is instant: spelling, punctuation and word order don’t matter, and small typos are forgiven (never in the first letter, so “W Lebanon” isn’t read as “Lebanon”).
+2. **AI judge for anything else.** A miss goes to Claude with the prompt, its scope note and examples. Claude decides if the answer truly fits and picks rarity *signals*; the same rubric as the curated bank turns them into a tier. It can’t award a Lone Pine. If Claude recognizes a spelling of a curated answer, the curated answer and its tier are used. Code: `server/ai/judge.ts`.
+3. **Saved verdicts.** Every verdict, yes or no, is stored (Upstash in production, `data/judgments.json` locally), so the same guess gets the identical result and score for everyone, and no guess is judged twice. Different spellings of one new answer share its first tier.
+
+The player sees “New one? Checking it…” if the judge takes more than a moment. The clock holds for up to 8 seconds for an answer submitted in time, and server-side timing is checked when the answer arrives, so judging time is never charged as lateness.
+
+## The nightly autopilot
+
+`.github/workflows/daily.yml` runs `npm run daily` every night at about 4 am Hanover time:
+
+1. **Verify what players taught the judge.** Each new answer the judge accepted is re-checked by Claude *with web search*. Confirmed answers are written into the prompt’s YAML with the source URL found (and the spellings players used as aliases); unconfirmed ones are revoked, so they stop scoring.
+2. **Keep a week scheduled.** It fills `content/schedule.yaml` for the next 7 days from prompts that haven’t run in 180 days, one per slot, five different families.
+3. **Research new prompts when the pool runs low.** For each slot it can’t fill, Claude researches a new category with web search and returns 30+ answers, each with a source page. A draft is kept only if it passes every content rule; otherwise it’s discarded.
+4. **Check and commit.** Tier report, production content lint, strict lint, all unit tests and a production build must pass; then it commits `content/` and `reports/`. Vercel redeploys on the push.
+
+Everything it adds is marked `sourced` (AI-researched, with sources) or `needs_check`, never `verified`; a person can review any of it later in git.
+
+### One-time setup
+
+1. Push the repo to GitHub and import it in Vercel (framework preset “Other”).
+2. Create a free Upstash Redis database.
+3. In Vercel, set `DARTILLION_SECRET`, `ANTHROPIC_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, and `DARTILLION_MIN_STATUS=sourced`.
+4. In GitHub → Settings → Secrets → Actions, add `ANTHROPIC_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`. Allow Actions to write (Settings → Actions → Workflow permissions → Read and write).
+5. Run the workflow once by hand (Actions → Daily content → Run workflow) and check its commit.
+
+After that nothing needs doing day to day.
+
+## After each answer
+
+The camera zooms in and follows the moose up the switchbacks, the stamp card counts the elevation gained in steps, and the altimeter names the landmark you passed. Landmarks sit at the climb-rank thresholds plus a few jokes in between (`web/src/landmarks.ts`); only the summit height is a real-world fact.
+
+## Friend challenges
+
+Shared results end with a link like `/?vs=2113&c=14`. Opening it shows “A friend reached 2,113 ft on today’s climb,” and the summit compares your result. Links for another day’s climb are ignored. The value is only a number in the URL, so it can be edited; it’s for fun, not a leaderboard.
 
 ## Scoring
 
@@ -104,22 +151,22 @@ This configuration has **not** been deployed or tested on Vercel. The handlers a
 
 ## Tests
 
-- `npm test`: 94 tests. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
-- `npm run test:e2e`: 8 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, sharing (copied text and a 1080×1350 PNG), refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
+- `npm test`: 114 tests. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
+- `npm run test:e2e`: 12 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, AI-judged answers (offline fixture judge) and their stored scores, the marquee on short laptop screens, the post-answer climb (counter, landmark, altimeter), sharing (copied text and a 1080×1350 PNG), friend challenge links, refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
 
-The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts.
+The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts. They use a fixture judge (`tests/e2e/judge-fixture.json`, via `DARTILLION_FAKE_JUDGE`); the real Anthropic calls are covered by unit tests with a fake `fetch`, and haven’t been run against the live API from this repo’s build environment.
 
 ## Not done yet
 
-- **Content.** Six prompts, none verified; see “Launch checklist.” Production serves nothing until at least five verified prompts from different families exist.
+- **Content.** Six prompts; five are `sourced`, none human-`verified`. With `DARTILLION_MIN_STATUS=sourced` and the autopilot, the site fills itself; without them, production serves nothing until five verified prompts exist.
 - **A schedule generator** to pre-fill `schedule.yaml` within the cooldown is not written; days are scheduled by hand or by the fallback.
-- **Rate limiting** on the API.
+- **Rate limiting** is per prompt (40 guesses) and per server instance only; there’s no IP-level or cross-instance limit.
 - **Open Graph image.** `index.html` references `/og.png`, which doesn’t exist yet.
 
 ## Launch checklist
 
 1. Write and verify prompts: at least 30 answers each, every answer sourced, a named reviewer. One climb needs 5 prompts from 5 families; 30 days without repeats needs about 150.
-2. Today’s drafts: LIFE-0001 and UV-0001 are sourced and need review. TRAD-0001 needs one more answer and three Wikipedia-only items checked. PEOP-0001 needs Dartmouth sources for many class years. WORD-0001 needs a dictionary check. OUT-0001 is too small to schedule.
+2. Today’s prompts: LIFE-0001 (42 answers), UV-0001 (44), PEOP-0001 (52), TRAD-0001 (30) and WORD-0001 (162) are `sourced`; OUT-0001 is a draft too small to schedule. Human review is optional with the autopilot setup, recommended before a big launch.
 3. Pick a launch date and set `launch:` in `content/schedule.yaml`.
 4. `npm run content:lint -- --production` with no errors.
 5. Set `DARTILLION_SECRET` and deploy; play a climb on the live site on a phone.

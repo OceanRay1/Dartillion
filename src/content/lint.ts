@@ -14,8 +14,9 @@ import type { ContentBundle, Prompt } from './schema';
 
 export interface LintOptions {
   config?: GameConfig;
-  /** Production builds require every scheduled prompt to be verified. */
+  /** Production builds require every scheduled prompt to be at least `minStatus` (default verified). */
   production?: boolean;
+  minStatus?: 'verified' | 'sourced';
 }
 
 const STRONG = new Set(['primary', 'student_press', 'secondary', 'internal']);
@@ -33,7 +34,7 @@ export function lintContent(content: ContentBundle, options: LintOptions = {}): 
     issues.push(...lintPrompt(prompt, file, content, config));
   }
 
-  issues.push(...lintSchedule(content, config, options.production ?? false));
+  issues.push(...lintSchedule(content, config, options.production ?? false, options.minStatus ?? 'verified'));
   return issues;
 }
 
@@ -150,7 +151,7 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
   return issues;
 }
 
-function lintSchedule(content: ContentBundle, config: GameConfig, production: boolean): Issue[] {
+function lintSchedule(content: ContentBundle, config: GameConfig, production: boolean, minStatus: 'verified' | 'sourced'): Issue[] {
   const issues: Issue[] = [];
   const file = 'content/schedule.yaml';
   const metas = new Map<string, PromptMeta>(content.prompts.map(({ prompt }) => [prompt.id, prompt]));
@@ -177,8 +178,9 @@ function lintSchedule(content: ContentBundle, config: GameConfig, production: bo
     for (const id of day.prompts) {
       const meta = metas.get(id);
       if (meta && meta.status !== 'verified') {
+        const allowed = minStatus === 'sourced' && meta.status === 'sourced';
         issues.push({
-          level: production ? 'error' : 'warn',
+          level: production && !allowed ? 'error' : 'warn',
           code: 'day-unverified',
           file,
           promptId: id,

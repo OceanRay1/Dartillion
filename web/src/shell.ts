@@ -17,8 +17,10 @@ export const MARQUEE_ITEMS = [
   'NEW CLIMB EVERY MIDNIGHT ET',
 ];
 
+const SIGN_STYLES = ['trail', 'gold', 'parchment', 'ember', 'night', 'violet'] as const;
+
 export function renderMarquee(el: HTMLElement): void {
-  const items = () => MARQUEE_ITEMS.map((t) => h('span', { class: 'marquee__item' }, t));
+  const items = () => MARQUEE_ITEMS.map((t, i) => h('span', { class: `marquee__item sign sign--${SIGN_STYLES[i % SIGN_STYLES.length]}` }, t));
   el.replaceChildren(h('div', { class: 'marquee__track' }, ...items(), ...items()));
 }
 
@@ -72,6 +74,8 @@ export function trackVisualViewport(): void {
   const update = () => {
     const height = vv ? vv.height : window.innerHeight;
     document.documentElement.style.setProperty('--vvh', `${Math.round(height)}px`);
+    // An on-screen keyboard shrinks the visual viewport well below the layout one.
+    document.documentElement.classList.toggle('keyboard-open', height < window.innerHeight * 0.75);
   };
   update();
   vv?.addEventListener('resize', update);

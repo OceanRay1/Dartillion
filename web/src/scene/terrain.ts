@@ -159,6 +159,8 @@ export function paintBackdrop(ctx: CanvasRenderingContext2D, l: Layout): void {
     if (y < yTop + 2 || y > h - 4) continue;
     drawSprite(ctx, PINE, x - 2, y - 6, { g: tr() > 0.5 ? '#0f2a1c' : '#123522', t: '#0a1d13' });
   }
+  paintTown(ctx, l);
+
   // Foreground forest along the bottom.
   for (let x = -2; x < w; x += 4) {
     drawSprite(ctx, PINE, x, h - 6 - ((x * 3) % 3), { g: '#08170f', t: '#06120b' });
@@ -204,4 +206,52 @@ export function starField(l: Layout): Array<{ x: number; y: number; twinkle: num
     stars.push({ x, y, twinkle: r() < 0.25 ? r() * Math.PI * 2 : -1 });
   }
   return stars;
+}
+
+/**
+ * A little town at the foot of the mountain, away from the trailhead:
+ * a clock tower, a white hall with a cupola, lit windows, streetlamps.
+ * Original shapes, not drawings of real buildings.
+ */
+function paintTown(ctx: CanvasRenderingContext2D, l: Layout): void {
+  const { w, h } = l;
+  const ground = h - 5;
+  const start = Math.max(l.trail[0]![0] + 14, Math.round(w * 0.58));
+  if (w - start < 26) return;
+  const px = (x: number, y: number, ww: number, hh: number, color: string) => {
+    ctx.fillStyle = color;
+    ctx.fillRect(Math.round(x), Math.round(y), ww, hh);
+  };
+  let x = start;
+  // A long white hall with a cupola.
+  const hallW = Math.min(30, w - x - 14);
+  if (hallW >= 16) {
+    px(x, ground - 9, hallW, 9, '#bdb6a1');
+    px(x, ground - 10, hallW, 1, '#8d8774');
+    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 7, 1, 2, i % 6 === 2 ? '#f2c14e' : '#4e4b40');
+    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 4, 1, 2, i % 9 === 5 ? '#f2c14e' : '#4e4b40');
+    const cx = x + Math.floor(hallW / 2);
+    px(cx - 2, ground - 13, 5, 3, '#d8d1bb');
+    px(cx - 1, ground - 15, 3, 2, '#d8d1bb');
+    px(cx, ground - 17, 1, 2, '#8d8774');
+    x += hallW + 3;
+  }
+  // A clock tower with a lit face.
+  if (w - x >= 9) {
+    px(x, ground - 22, 6, 22, '#3a3a33');
+    px(x + 1, ground - 26, 4, 4, '#3a3a33');
+    px(x + 2, ground - 29, 2, 3, '#3a3a33');
+    px(x + 2, ground - 31, 2, 2, '#a97c1f');
+    px(x + 2, ground - 19, 2, 2, '#f2c14e');
+    for (let yy = ground - 14; yy < ground - 2; yy += 4) px(x + 2, yy, 2, 2, '#f2c14e');
+    x += 9;
+  }
+  // Streetlamps with a soft glow.
+  for (let lx = start - 4; lx < w - 2; lx += 11) {
+    px(lx, ground - 6, 1, 6, '#2a2a24');
+    px(lx - 1, ground - 7, 3, 1, '#f2c14e');
+    ctx.fillStyle = 'rgba(242, 193, 78, 0.12)';
+    ctx.fillRect(lx - 3, ground - 9, 7, 7);
+  }
+  px(start - 6, ground, w - start + 6, 5, '#0b1d14');
 }

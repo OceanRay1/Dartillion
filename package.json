@@ -19,7 +19,9 @@
     "content:build": "tsx scripts/build-content.ts",
     "content:report": "tsx scripts/tier-report.ts",
     "play": "tsx scripts/play.ts",
-    "check": "npm run lint && npm test && npm run build"
+    "check": "npm run lint && npm test && npm run build",
+    "content:letters": "tsx scripts/letters-from-dictionary.ts",
+    "daily": "tsx scripts/daily.ts"
   },
   "dependencies": {
     "yaml": "^2.6.0",

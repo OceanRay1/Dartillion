@@ -1,6 +1,6 @@
 import type { TierId } from '../../src/engine/tiers';
 import type { Sound } from './audio';
-import type { Scene } from './scene/scene';
+import type { Mood, Scene } from './scene/scene';
 
 /** Sound and scene reactions to game events. */
 export interface Effects {
@@ -11,7 +11,7 @@ export interface Effects {
   lowTime(secondsLeft: number): void;
   summit(rankId: string, elevationFt: number): void;
   setElevation(ft: number, animate: boolean): void;
-  setMood(mood: 'idle' | 'focus' | 'summit'): void;
+  setMood(mood: Mood): void;
 }
 
 export const noEffects: Effects = {

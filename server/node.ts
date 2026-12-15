@@ -4,6 +4,40 @@ import { GAME_CONFIG } from '../src/engine/config';
 import { loadBundles } from './bundles';
 import { route, type ServerContext } from './handlers';
 import { noopLog, upstashLog } from './log';
+import { createLimiter } from './limiter';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { DEFAULT_JUDGE_MODEL, anthropicLlm, fakeLlm, type Llm } from './ai/llm';
+import { fileStore, memoryStore, upstashStore, type JudgmentStore } from './ai/store';
+
+/** Fixture-driven judge for offline tests: { "<answer, lowercased>": { valid, canonical, ... } }. */
+function fixtureLlm(path: string): Llm {
+  const table = JSON.parse(readFileSync(path, 'utf8')) as Record<string, unknown>;
+  return fakeLlm((req) => {
+    const answer = String((JSON.parse(req.user) as { player_answer?: string }).player_answer ?? '').trim().toLowerCase();
+    return JSON.stringify(table[answer] ?? { valid: false, canonical: answer, confidence: 0.9, signals: [], rationale: 'Not a member of the category.' });
+  });
+}
+
+export function judgeFromEnv(env: NodeJS.ProcessEnv): ServerContext['judge'] {
+  if (env.DARTILLION_JUDGE === 'off') return undefined;
+  let llm: Llm | null = null;
+  if (env.DARTILLION_FAKE_JUDGE) llm = fixtureLlm(env.DARTILLION_FAKE_JUDGE);
+  else if (env.ANTHROPIC_API_KEY) llm = anthropicLlm(env.ANTHROPIC_API_KEY);
+  if (!llm) return undefined;
+  let store: JudgmentStore;
+  if (env.UPSTASH_REDIS_REST_URL && env.UPSTASH_REDIS_REST_TOKEN) store = upstashStore(env.UPSTASH_REDIS_REST_URL, env.UPSTASH_REDIS_REST_TOKEN);
+  else if (env.VERCEL) {
+    console.warn('AI judge without Upstash: verdicts are kept in memory and lost between instances.');
+    store = memoryStore();
+  } else store = fileStore(env.DARTILLION_JUDGMENTS_FILE ?? join(process.cwd(), 'data', 'judgments.json'));
+  return {
+    llm,
+    store,
+    model: env.DARTILLION_JUDGE_MODEL ?? DEFAULT_JUDGE_MODEL,
+    timeoutMs: Number(env.DARTILLION_JUDGE_TIMEOUT_MS ?? 6_000),
+  };
+}
 
 const MAX_BODY = 8 * 1024;
 const DEV_SECRET = 'dartillion-dev-secret-change-me';
@@ -22,8 +56,11 @@ export function contextFromEnv(overrides: Partial<ServerContext> = {}): ServerCo
     now: Date.now,
     log: env.UPSTASH_REDIS_REST_URL && env.UPSTASH_REDIS_REST_TOKEN ? upstashLog(env.UPSTASH_REDIS_REST_URL, env.UPSTASH_REDIS_REST_TOKEN) : noopLog,
     allowUnverified: env.DARTILLION_ALLOW_UNVERIFIED === '1',
+    ...(['verified', 'sourced', 'draft'].includes(env.DARTILLION_MIN_STATUS ?? '') ? { minStatus: env.DARTILLION_MIN_STATUS as 'verified' | 'sourced' | 'draft' } : {}),
     allowDateOverride: env.DARTILLION_ALLOW_DATE_OVERRIDE === '1',
     config: GAME_CONFIG,
+    limiter: createLimiter(),
+    judge: judgeFromEnv(env),
     ...overrides,
   };
 }

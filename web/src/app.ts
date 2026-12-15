@@ -6,6 +6,7 @@
 import type { TodayResponse } from '../../server/protocol';
 import { ApiError, type Api } from './api';
 import { Climb, requestReveal, type ClimbEvent } from './climb';
+import type { Altimeter } from './altimeter';
 import type { Effects } from './effects';
 import { renderShareImage } from './share-image';
 import { copyText, canNativeShare, resultText, shareResult } from './share';
@@ -20,6 +21,8 @@ import { trailheadScreen } from './screens/trailhead';
 import type { Screen } from './screens/types';
 import { prefersReducedMotion } from './ui/dom';
 import type { Sheet } from './ui/sheet';
+import { compareToChallenge, type Challenge } from './share-text';
+import { computeStats } from './stats';
 import { toast } from './ui/toast';
 
 export interface AppDeps {
@@ -30,9 +33,12 @@ export interface AppDeps {
   sheet: Sheet;
   topbar: Topbar;
   effects: Effects;
+  altimeter?: Altimeter;
   now?: () => number;
   /** ?date= for local previews; the server ignores it in production. */
   previewDate?: string | null;
+  /** From a friend's shared link (?vs=&c=). */
+  challenge?: Challenge | null;
 }
 
 export class App {
@@ -145,6 +151,16 @@ export class App {
     this.render();
   }
 
+  private streak(): number {
+    return this.today ? computeStats(this.d.store.data.records, this.today.dateKey).currentStreak : 0;
+  }
+
+  /** A friend's challenge, only when it's for today's climb. */
+  private todaysChallenge(): Challenge | null {
+    const c = this.d.challenge;
+    return c && this.today && c.climbNumber === this.today.climbNumber ? c : null;
+  }
+
   private updateMeta(ft: number): void {
     const n = this.today?.climbNumber;
     this.d.topbar.setMeta(n ? (ft > 0 ? `#${n} · ${ft.toLocaleString('en-US')} ft` : `Climb #${n}`) : '');
@@ -165,7 +181,8 @@ export class App {
     const climb = this.climb;
     const phase = this.record ? 'summit' : climb?.phase ?? 'trailhead';
     this.d.root.dataset.phase = phase;
-    this.d.effects.setMood(phase === 'answering' || phase === 'read_in' ? 'focus' : phase === 'summit' ? 'summit' : 'idle');
+    this.d.effects.setMood(phase === 'answering' || phase === 'read_in' ? 'focus' : phase === 'stamp' ? 'stamp' : phase === 'summit' ? 'summit' : 'idle');
+    this.d.altimeter?.set(climb && !this.record ? climb.summary.elevationFt : this.record?.elevationFt ?? 0, phase === 'stamp');
 
     const key = this.record
       ? `summit:${this.record.dateKey}`
@@ -202,6 +219,8 @@ export class App {
         onSaveImage: () => void this.saveImage(),
         onStats: () => this.openStats(),
         onNewDay: () => void this.boot(),
+        streak: this.streak(),
+        challengeLine: this.todaysChallenge() ? compareToChallenge(record.elevationFt, this.todaysChallenge()!.ft) : null,
       });
     }
     if (key === 'trailhead') {
@@ -218,6 +237,9 @@ export class App {
           void climb!.begin();
         },
         onHowTo: () => this.openHowTo(),
+        challengeLine: this.todaysChallenge()
+          ? `A friend reached ${this.todaysChallenge()!.ft.toLocaleString('en-US')} ft on today’s climb. Can you climb higher?`
+          : null,
       });
     }
     if (key.startsWith('stamp:')) {
@@ -284,14 +306,14 @@ export class App {
 
   private async share(): Promise<void> {
     if (!this.record) return;
-    const outcome = await shareResult(this.record);
+    const outcome = await shareResult(this.record, this.streak());
     if (outcome === 'copied') toast('Result copied');
     if (outcome === 'failed') toast('Couldn’t copy. Long-press to select instead.');
   }
 
   private async copy(): Promise<void> {
     if (!this.record) return;
-    toast((await copyText(resultText(this.record))) ? 'Result copied' : 'Couldn’t copy on this browser');
+    toast((await copyText(resultText(this.record, this.streak()))) ? 'Result copied' : 'Couldn’t copy on this browser');
   }
 
   private async saveImage(): Promise<void> {
@@ -301,7 +323,7 @@ export class App {
       const file = new File([blob], `dartillion-${this.record.climbNumber}.png`, { type: 'image/png' });
       if (canNativeShare() && navigator.canShare?.({ files: [file] })) {
         try {
-          await navigator.share({ files: [file], text: resultText(this.record) });
+          await navigator.share({ files: [file], text: resultText(this.record, this.streak()) });
           return;
         } catch (e) {
           if ((e as DOMException).name === 'AbortError') return;

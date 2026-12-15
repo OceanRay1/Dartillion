@@ -22,6 +22,7 @@ export const SIGNALS = {
   known_outside: { weight: 2, label: 'Known outside', description: 'Recognizable outside Dartmouth to people who follow the field.' },
   glossary: { weight: 1, label: 'Glossary', description: 'Documented in a student-written guide, orientation glossary or folklore collection.' },
   media_staple: { weight: 1, label: 'Media staple', description: 'Appears in most press coverage of the topic.' },
+  dictionary: { weight: 3, label: 'Dictionary word', description: 'Added mechanically from a dictionary; held at Trippee until frequency data exists.' },
   regional: { weight: 1, label: 'Regional', description: 'Known around the Upper Valley or New Hampshire.' },
   fun_fact: { weight: 0, label: '“Fun fact”', description: 'Commonly presented as surprising trivia; the obvious “clever” pick.' },
   niche: { weight: -1, label: 'Niche', description: 'Attested, but known or used by a minority of students.' },

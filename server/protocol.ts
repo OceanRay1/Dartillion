@@ -48,7 +48,7 @@ export interface AnswerRequest {
 }
 
 export type AnswerResponse =
-  | { kind: 'accepted'; answerId: string; canonical: string; tier: TierId; points: number; corrected: boolean }
+  | { kind: 'accepted'; answerId: string; canonical: string; tier: TierId; points: number; corrected: boolean; judged?: boolean }
   | { kind: 'miss' }
   | { kind: 'ambiguous' }
   | { kind: 'invalid'; reason: 'empty' | 'too_long' }

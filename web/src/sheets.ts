@@ -55,6 +55,7 @@ export function statsBody(store: Store, todayKey: string): HTMLElement {
       }),
     ),
     s.summits ? h('p', {}, `Summits: ${s.summits}.`) : null,
+    lonePineCollection(store),
     store.persistent ? null : h('p', { class: 'stats__warn' }, 'This browser isn’t saving data, so these reset on reload.'),
   );
 }
@@ -80,5 +81,21 @@ export function settingsBody(settings: Settings, opts: {
       : 'Plus 15 seconds a prompt. Shown on your shared result.',
       settings.relaxed, false, (v) => opts.onChange({ relaxed: v })),
     toggle('set-motion', 'Reduce motion', 'Calms snowfall, shakes and fireworks. Follows your device setting when off.', settings.motion === 'reduce', false, (v) => opts.onChange({ motion: v ? 'reduce' : 'system' })),
+  );
+}
+
+/** Every Lone Pine you've found, newest first: a reason to come back. */
+function lonePineCollection(store: Store): HTMLElement | null {
+  const found: Array<{ date: string; answer: string; prompt: string }> = [];
+  for (const r of Object.values(store.data.records)) {
+    r.reveals?.forEach((rv, i) => {
+      if (rv.lonePine.foundIt) found.push({ date: r.dateKey, answer: rv.lonePine.canonical, prompt: r.prompts[i]?.text ?? '' });
+    });
+  }
+  if (!found.length) return h('p', { class: 'stats__pines-empty' }, 'No Lone Pines yet. Each prompt hides one; the reveal shows where.');
+  found.sort((a, b) => (a.date < b.date ? 1 : -1));
+  return h('div', {},
+    h('h3', {}, 'Your Lone Pines'),
+    h('ul', { class: 'stats__pines' }, ...found.map((f) => h('li', {}, h('strong', {}, f.answer), h('span', {}, ` ${f.prompt}`)))),
   );
 }

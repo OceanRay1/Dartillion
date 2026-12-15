@@ -8,7 +8,7 @@ status: sourced            # every answer sourced; needs a human review to becom
 rarityBasis: estimated
 lonePine: shmenu
 reviewers: []
-notAnswers: [narp, collis, novack, baker, hanover, college]
+notAnswers: [narp, collis, novack, baker, hanover, college, freshman]
 typoTests:
   blitzz: blitz
   food court: foco
@@ -281,3 +281,44 @@ answers:
     sources: [d-1999-slang]
     signals: [glossary, subculture]
     note: Drinking-game name from a 1999 guide. Exact-only; it's an ordinary word.
+
+  # Added in the product audit.
+  - id: sophomore-summer
+    canonical: sophomore summer
+    aliases: [soph summer, sophomore summers, sophsummer]
+    sources: [dn-summer, d-2024-sophomore-summer]
+    signals: [admissions, campus_famous]
+    note: The summer term most of a class spends on campus together.
+  - id: keggy
+    canonical: Keggy the Keg
+    aliases: [keggy, keggy the keg]
+    featurable: false
+    sources: [d-2026-lone-pine]
+    signals: [campus_famous, subculture]
+    note: Unofficial mascot. Valid, never featured (it's a keg).
+  - id: the-d
+    canonical: The D
+    aliases: [the dartmouth]
+    exactOnly: true
+    sources: [d-1993-glossary]
+    signals: [campus_famous, glossary]
+    note: Nickname for The Dartmouth, the student newspaper.
+  - id: big-green
+    canonical: Big Green
+    aliases: [the big green]
+    sources: [sportslogos-lone-pine]
+    signals: [campus_famous, off_prompt]
+    note: The teams' nickname; a valid answer most players won't think of as slang.
+  - id: layup
+    canonical: layup
+    aliases: [layups, lay up]
+    sources: [folklore-fa21-slang]
+    signals: [glossary]
+    note: Listed in the folklore archive's slang collection.
+  - id: bema
+    canonical: the Bema
+    aliases: [bema]
+    sources: [folklore-fa21-slang, d-2026-lone-pine]
+    signals: [glossary, off_prompt]
+    note: The amphitheater in College Park; listed as campus slang in the folklore archive.
+

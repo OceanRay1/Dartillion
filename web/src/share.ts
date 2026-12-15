@@ -1,8 +1,8 @@
-import { shareText } from '../../src/engine/scoring';
+import { resultText as buildText } from './share-text';
 import type { ClimbRecord } from './storage';
 
-export function resultText(record: ClimbRecord, url = location.origin): string {
-  return `${shareText({ climbNumber: record.climbNumber, results: record.results, promptCount: record.results.length, relaxed: record.relaxed })}\n${url}`;
+export function resultText(record: ClimbRecord, streak = 0): string {
+  return buildText(record, { baseUrl: location.origin + location.pathname, streak });
 }
 
 export async function copyText(text: string): Promise<boolean> {
@@ -35,8 +35,8 @@ export const canNativeShare = (): boolean =>
   typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches;
 
 /** Returns 'shared', 'copied', 'cancelled' or 'failed'. */
-export async function shareResult(record: ClimbRecord): Promise<'shared' | 'copied' | 'cancelled' | 'failed'> {
-  const text = resultText(record);
+export async function shareResult(record: ClimbRecord, streak = 0): Promise<'shared' | 'copied' | 'cancelled' | 'failed'> {
+  const text = resultText(record, streak);
   if (canNativeShare()) {
     try {
       await navigator.share({ text });

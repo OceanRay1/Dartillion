@@ -111,6 +111,20 @@ export function promptScreen(climb: Climb, onSubmitted: (input: string) => void)
     }
     const draining = blocks[whole - 1];
     if (draining) draining.style.setProperty('--fill', String(climb.phase === 'answering' ? frac || 1 : 1));
+    // A slow answer is usually the judge looking at something new; say so.
+    const since = climb.submittedAt;
+    const checking = since !== null && now - since > 700;
+    if (checking !== (feedback.dataset.kind === 'checking')) {
+      if (checking) {
+        feedback.textContent = 'New one? Checking it…';
+        feedback.dataset.kind = 'checking';
+      } else if (feedback.dataset.kind === 'checking') {
+        feedback.textContent = '';
+        feedback.dataset.kind = '';
+        lastFeedback = null;
+        refresh();
+      }
+    }
     ready.textContent = climb.phase === 'read_in' ? `Clock starts in ${Math.ceil(climb.readInLeft(now) / 1000)}` : '';
   };
 

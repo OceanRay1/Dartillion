@@ -12,6 +12,7 @@ export interface TrailheadProps {
   status(): { busy: boolean; error: string | null };
   onStart(): void;
   onHowTo(): void;
+  challengeLine: string | null;
 }
 
 export function trailheadScreen(props: TrailheadProps): Screen {
@@ -50,6 +51,7 @@ export function trailheadScreen(props: TrailheadProps): Screen {
       h('p', { class: 'trailhead__kicker' }, 'The daily climb'),
     ),
     h('div', { class: 'frame frame--night trailhead__card' },
+      props.challengeLine ? h('p', { class: 'trailhead__challenge' }, props.challengeLine) : null,
       h('p', { class: 'trailhead__pitch' },
         `${props.promptCount} Dartmouth prompts. ${props.answerSeconds} seconds each. Any right answer climbs; rarer answers climb higher.`),
       props.firstVisit ? ladder : null,

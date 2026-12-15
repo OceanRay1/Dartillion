@@ -8,7 +8,11 @@ import type { ServerBank } from '../src/validate/bank';
 
 export interface ChallengeOptions {
   allowUnverified: boolean;
+  /** Lowest status served. Overrides allowUnverified when set. */
+  minStatus?: PromptStatus;
 }
+
+const ORDER: PromptStatus[] = ['verified', 'sourced', 'draft'];
 
 export interface Challenge {
   dateKey: string;
@@ -20,11 +24,12 @@ export interface Challenge {
 const cache = new Map<string, Challenge>();
 
 export function challengeFor(bank: ServerBank, dateKey: string, options: ChallengeOptions): Challenge {
-  const key = `${bank.contentHash}:${dateKey}:${options.allowUnverified}`;
+  const key = `${bank.contentHash}:${dateKey}:${options.allowUnverified}:${options.minStatus ?? ''}`;
   const hit = cache.get(key);
   if (hit) return hit;
 
-  const allowed: PromptStatus[] = options.allowUnverified ? ['verified', 'sourced', 'draft'] : ['verified'];
+  const min = options.minStatus ?? (options.allowUnverified ? 'draft' : 'verified');
+  const allowed: PromptStatus[] = ORDER.slice(0, ORDER.indexOf(min) + 1);
   const prompts: PromptMeta[] = Object.entries(bank.meta)
     .filter(([, m]) => allowed.includes(m.status as PromptStatus))
     .map(([id, m]) => ({ id, family: m.family as PromptMeta['family'], shape: m.shape as PromptMeta['shape'], slots: m.slots, status: m.status as PromptStatus }));

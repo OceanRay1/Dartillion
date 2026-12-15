@@ -40,6 +40,7 @@ const answers = [
   { id: 'dplan', names: ['D-Plan'] },
   { id: 'blitz', names: ['blitz'] },
   { id: 'flitz', names: ['flitz'] },
+  { id: 'bletz', names: ['bletz'] },
   { id: 'ship', names: ['ship'], exactOnly: true },
   { id: 'hop', names: ['the Hop', 'Hopkins Center'] },
 ];
@@ -66,8 +67,8 @@ test('short inputs never fuzzy-match', () => {
 });
 
 test('equidistant typos are ambiguous, not guessed', () => {
-  // "clitz" is one edit from both blitz and flitz.
-  assert.deepEqual(matchInput(index, 'clitz'), { kind: 'ambiguous', candidates: ['blitz', 'flitz'] });
+  // "blxtz" is one edit from both blitz and bletz.
+  assert.deepEqual(matchInput(index, 'blxtz'), { kind: 'ambiguous', candidates: ['bletz', 'blitz'] });
   // "blits" is closer to blitz.
   assert.equal((matchInput(index, 'blits') as { answerId: string }).answerId, 'blitz');
 });
@@ -97,11 +98,18 @@ test('collisions and near neighbors are reported', () => {
   assert.equal(collisions.length >= 1, true);
   assert.deepEqual(collisions[0]!.answerIds.sort(), ['a', 'b']);
   const near = findNearNeighbors(index);
-  assert.ok(near.some((n) => [n.a, n.b].sort().join() === 'blitz,flitz'));
+  assert.ok(near.some((n) => [n.a, n.b].sort().join() === 'bletz,blitz'));
+  assert.ok(!near.some((n) => [n.a, n.b].sort().join() === 'blitz,flitz'), 'different first letters are not neighbors');
 });
 
 test('the index survives a JSON round trip', () => {
   const revived = JSON.parse(JSON.stringify(index));
   assert.equal((matchInput(revived, 'Baker Library') as { answerId: string }).answerId, 'baker');
   assert.deepEqual(matchInput(revived, 'constructor'), { kind: 'miss' }, 'no prototype keys leak into lookups');
+});
+
+test('typo tolerance never changes the first letter', () => {
+  const { index: idx } = buildIndex([{ id: 'lebanon', names: ['Lebanon', 'Lebanon NH'] }]);
+  assert.deepEqual(matchInput(idx, 'w lebanon nh'), { kind: 'miss' }, 'West Lebanon is not Lebanon');
+  assert.equal((matchInput(idx, 'lebanonn') as { answerId: string }).answerId, 'lebanon');
 });

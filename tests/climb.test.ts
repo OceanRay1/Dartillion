@@ -201,7 +201,7 @@ test('misses give feedback and keep the clock running; timeouts score zero', asy
   await climb.submit('narp');
   assert.equal(climb.feedback, 'miss');
   await h.advance(300);
-  await climb.submit('clitz');
+  await climb.submit('fxitz');
   assert.equal(climb.feedback, 'ambiguous');
   await climb.submit('   ');
   assert.equal(climb.feedback, 'invalid');

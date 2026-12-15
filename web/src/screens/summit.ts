@@ -1,6 +1,7 @@
 import { CLIMB_RANKS, TIERS, type TierId } from '../../../src/engine/tiers';
 import type { PromptReveal } from '../../../src/validate/reveal';
 import { fmtCountdown } from '../copy';
+import { highestReached } from '../landmarks';
 import type { ClimbRecord } from '../storage';
 import { h } from '../ui/dom';
 import type { Screen } from './types';
@@ -16,6 +17,8 @@ export interface SummitProps {
   onStats(): void;
   onNewDay(): void;
   canNativeShare: boolean;
+  streak: number;
+  challengeLine: string | null;
 }
 
 export function summitScreen(props: SummitProps): Screen {
@@ -60,6 +63,8 @@ export function summitScreen(props: SummitProps): Screen {
     h('p', { class: 'summit__rank' }, rank.label),
     h('p', { class: 'summit__points' }, `${record.total} of ${record.maxPoints} points`, record.relaxed ? ', relaxed timer' : ''),
     bars,
+    chips(record, props.streak),
+    props.challengeLine ? h('p', { class: 'summit__challenge' }, props.challengeLine) : null,
     shareButtons,
     h('p', { class: 'summit__next' }, 'Next climb in ', countdown),
     newDay,
@@ -104,6 +109,16 @@ export function summitScreen(props: SummitProps): Screen {
   };
 
   return { key: `summit:${record.dateKey}`, el, refresh, frame, focusTarget: () => heading };
+}
+
+function chips(record: ClimbRecord, streak: number): HTMLElement {
+  const pines = record.results.filter((r) => r.outcome.kind === 'accepted' && r.outcome.tier === 'lone_pine').length;
+  const landmark = highestReached(record.elevationFt);
+  return h('ul', { class: 'summit__chips' },
+    h('li', {}, h('strong', {}, String(Math.max(1, streak))), Math.max(1, streak) === 1 ? ' trail day' : ' trail days in a row'),
+    h('li', {}, h('strong', {}, String(pines)), pines === 1 ? ' Lone Pine' : ' Lone Pines'),
+    landmark.kind === 'start' ? null : h('li', { class: 'summit__chip-wide' }, 'Reached: ', h('strong', {}, landmark.label)),
+  );
 }
 
 function revealRow(rv: PromptReveal, text: string, i: number): HTMLElement {

@@ -66,3 +66,10 @@
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
+
+/* Readability: text on parchment needs darker inks than text on night. */
+:root {
+  --ember-ink: #9e3620;  /* 5.0:1 on parchment */
+  --green-ink: #22573b;  /* 6.4:1 on parchment */
+  --label: 700 0.82rem/1.2 var(--font-body);
+}
