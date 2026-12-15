@@ -1,0 +1,9 @@
+# Launch day is Climb #1. Placeholder until you pick a real date.
+launch: 2027-01-04
+
+# Curated days. Any date not listed falls back to deterministic selection
+# from verified prompts. Production builds require every listed prompt to be
+# verified; dev builds only warn.
+days:
+  - date: 2027-01-04
+    prompts: [LIFE-0001, TRAD-0001, PEOP-0001, UV-0001, WORD-0001]

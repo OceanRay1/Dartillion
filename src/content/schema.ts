@@ -1,0 +1,104 @@
+/**
+ * The content model. Prompts are YAML files in content/prompts; sources and
+ * the schedule live beside them. Every answer documents two separate things:
+ * why it's valid (sources) and why it has its tier (signals).
+ */
+import { z } from 'zod';
+import { SIGNAL_IDS, type SignalId } from '../rarity/rubric';
+import { FAMILIES, SHAPES, STATUSES } from '../schedule/select';
+
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase letters, digits and single hyphens');
+const dateKey = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'YYYY-MM-DD');
+const scoredTier = z.enum(['prospie', 'tour_guide', 'trippee', 'croo', 'rauner']);
+const signal = z.enum(SIGNAL_IDS as [SignalId, ...SignalId[]]);
+
+export const RELIABILITY = ['primary', 'student_press', 'secondary', 'tertiary', 'internal'] as const;
+
+export const SourceSchema = z
+  .object({
+    title: z.string().min(3),
+    publisher: z.string().min(2),
+    url: z.string().url(),
+    accessed: dateKey,
+    /**
+     * primary: Dartmouth or government sources. student_press: The Dartmouth
+     * and similar. secondary: established outside publications. tertiary:
+     * wikis and list sites, never enough on their own. internal: checks the
+     * pipeline itself performs, such as the letter checker.
+     */
+    reliability: z.enum(RELIABILITY),
+  })
+  .strict();
+
+export const SourcesFileSchema = z.record(slug, SourceSchema);
+
+export const FactSchema = z
+  .object({
+    text: z.string().min(10).max(220),
+    sources: z.array(slug).min(1),
+  })
+  .strict();
+
+export const AnswerSchema = z
+  .object({
+    id: slug,
+    canonical: z.string().min(1),
+    /** Optional context shown in the reveal, like a class year. */
+    detail: z.string().optional(),
+    aliases: z.array(z.string().min(1)).default([]),
+    sources: z.array(slug).default([]),
+    signals: z.array(signal).min(1, 'every answer needs at least one rarity signal'),
+    note: z.string().optional(),
+    verification: z.enum(['verified', 'needs_check', 'disputed']).default('verified'),
+    /** False keeps an answer valid but out of reveals and Lone Pine selection. */
+    featurable: z.boolean().default(true),
+    exactOnly: z.boolean().default(false),
+    override: z.object({ tier: scoredTier, reason: z.string().min(15) }).strict().optional(),
+    fact: FactSchema.optional(),
+  })
+  .strict();
+
+export const PromptSchema = z
+  .object({
+    id: z.string().regex(/^[A-Z]+-\d{4}$/, 'like LIFE-0001'),
+    text: z.string().min(8),
+    scope: z.string().optional(),
+    family: z.enum(FAMILIES),
+    shape: z.enum(SHAPES),
+    slots: z.array(z.number().int().min(1).max(5)).min(1),
+    status: z.enum(STATUSES),
+    rarityBasis: z.enum(['estimated', 'blended', 'empirical']).default('estimated'),
+    lonePine: slug,
+    reviewers: z.array(z.string()).default([]),
+    /** Typo tolerance for the whole prompt. Wordplay prompts turn it off. */
+    fuzzy: z.boolean().default(true),
+    /** Wordplay: every answer must be spellable from these letters. */
+    letters: z.string().regex(/^[a-z]+$/).optional(),
+    minLength: z.number().int().min(1).optional(),
+    /** Inputs that must never be accepted. */
+    notAnswers: z.array(z.string()).default([]),
+    /** Real typos that must match a specific answer. */
+    typoTests: z.record(z.string(), slug).default({}),
+    notes: z.string().optional(),
+    answers: z.array(AnswerSchema).min(1),
+  })
+  .strict();
+
+export const ScheduleSchema = z
+  .object({
+    launch: dateKey,
+    days: z.array(z.object({ date: dateKey, prompts: z.array(z.string()).min(1) }).strict()).default([]),
+  })
+  .strict();
+
+export type Source = z.infer<typeof SourceSchema>;
+export type Fact = z.infer<typeof FactSchema>;
+export type Answer = z.infer<typeof AnswerSchema>;
+export type Prompt = z.infer<typeof PromptSchema>;
+export type Schedule = z.infer<typeof ScheduleSchema>;
+
+export interface ContentBundle {
+  sources: Record<string, Source>;
+  prompts: Array<{ file: string; prompt: Prompt }>;
+  schedule: Schedule;
+}

@@ -1,0 +1,408 @@
+# Every source an answer or fact cites. Reliability:
+#   primary        Dartmouth offices, government bodies
+#   student_press  The Dartmouth and other student publications
+#   secondary      established outside publications
+#   tertiary       wikis and list sites; never enough on their own
+#   internal       checks the pipeline performs itself
+
+# Slang and campus vocabulary
+d-1993-glossary:
+  title: "Say what you mean and mean what you say"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/1993/07/say-what-you-meanand-mean-what-you-say
+  accessed: 2026-12-14
+  reliability: student_press
+d-1999-slang:
+  title: Your guide to Dartmouth slang
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/1999/08/your-guide-to-dartmouth-slang
+  accessed: 2026-12-14
+  reliability: student_press
+d-2000-dictionary:
+  title: "The Dartmouth dictionary: what 'shmen need to know"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2000/08/the-dartmouth-dictionary-what-shmen-need-to-know
+  accessed: 2026-12-14
+  reliability: student_press
+d-2015-blitz:
+  title: A blitz by any other name
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2015/08/116621
+  accessed: 2026-12-14
+  reliability: student_press
+d-2016-vocab:
+  title: "Dartmouth vocab guide: how to understand lingo now"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2016/08/dartmouth-vocab-guide-how-to-understand-lingo-now
+  accessed: 2026-12-14
+  reliability: student_press
+d-2017-dictionary:
+  title: Decoding the Dartmouth dictionary
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2017/08/decoding-the-dartmouth-dictionary
+  accessed: 2026-12-14
+  reliability: student_press
+d-2017-dartbeat-lingo:
+  title: A guide to Dartmouth lingo (Dartbeat)
+  publisher: The Dartmouth
+  url: https://thedartmouth.com/blog/dartbeat/2017/04/a-guide-to-dartmouth-lingo
+  accessed: 2026-12-14
+  reliability: student_press
+d-2018-lingo:
+  title: A guide to understanding Dartmouth lingo
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2018/09/a-guide-to-understanding-dartmouth-lingo
+  accessed: 2026-12-14
+  reliability: student_press
+d-2019-lingo:
+  title: The move your Dartmouth lingo now
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2019/08/the-move-your-dartmouth-lingo-now
+  accessed: 2026-12-14
+  reliability: student_press
+d-2021-freshman-issue:
+  title: The Dartmouth freshman issue, 2021 (glossary)
+  publisher: The Dartmouth
+  url: https://issuu.com/thednewspaper/docs/drt_09072021_a1/21
+  accessed: 2026-12-14
+  reliability: student_press
+d-2022-tab:
+  title: The Dartmouth Tab, August 2022 (A to Z guide)
+  publisher: The Dartmouth
+  url: https://issuu.com/thednewspaper/docs/thedarttab_20220831_a01/s/16821349
+  accessed: 2026-12-14
+  reliability: student_press
+d-2023-terminology:
+  title: "Not alone pine: a guide to Dartmouth terminology"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2023/08/not-alone-pine-a-guide-to-dartmouth-terminology
+  accessed: 2026-12-14
+  reliability: student_press
+adm-ballard-terminology:
+  title: All about Dartmouth terminology
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/follow/blog/cooper-ballard/all-about-dartmouth-terminology
+  accessed: 2026-12-14
+  reliability: primary
+adm-ballard-blobby:
+  title: Spots on campus (Blobby)
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/node/53626
+  accessed: 2026-12-14
+  reliability: primary
+adm-dplan-glossary:
+  title: Admissions glossary (D-Plan)
+  publisher: Dartmouth Admissions
+  url: https://admissions.dartmouth.edu/node/52471
+  accessed: 2026-12-14
+  reliability: primary
+adm-halsey-trips:
+  title: "Trippees, Lodj, Croo: what does it mean?"
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean
+  accessed: 2026-12-14
+  reliability: primary
+adm-halsey-hcroo:
+  title: First-Year Trips and H-Croo
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/node/51846
+  accessed: 2026-12-14
+  reliability: primary
+adm-johnson-trips:
+  title: The (first) trip of a lifetime
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/node/38471
+  accessed: 2026-12-14
+  reliability: primary
+fyt-faq:
+  title: First-Year Trips frequently asked questions
+  publisher: Dartmouth Outdoor Programs Office
+  url: https://outdoors.dartmouth.edu/first-year-trips/faqs
+  accessed: 2026-12-14
+  reliability: primary
+folklore-slang-2016:
+  title: Dartmouth slang (folklore archive entry)
+  publisher: Dartmouth Folklore Archive
+  url: https://journeys.dartmouth.edu/folklorearchive/?p=4215
+  accessed: 2026-12-14
+  reliability: primary
+folklore-fa21-slang:
+  title: Dartmouth slang collection, fall 2021
+  publisher: Dartmouth Folklore Archive
+  url: https://journeys.dartmouth.edu/folklorearchive/category/fa21/fa21-grp-03/page/3
+  accessed: 2026-12-14
+  reliability: primary
+
+# Winter Carnival
+dn-2014-carnival:
+  title: Five things you should know about Winter Carnival history
+  publisher: Dartmouth News
+  url: https://home.dartmouth.edu/news/2014/02/five-things-you-should-know-about-winter-carnival-history
+  accessed: 2026-12-14
+  reliability: primary
+d-1994-carnival:
+  title: From 1911 to present
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/1994/02/from-1911-to-present
+  accessed: 2026-12-14
+  reliability: student_press
+d-1996-carnival:
+  title: Carnival has provided many memories in 86-year history
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/1996/02/carnival-has-provided-many-memories-in-86-year-history
+  accessed: 2026-12-14
+  reliability: student_press
+d-2001-carnival:
+  title: "Winter Carnival: ninety-one years in the making"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2001/02/winter-carnival-ninety-one-years-in-the-making
+  accessed: 2026-12-14
+  reliability: student_press
+d-2003-carnival:
+  title: From Snow Queens to movie cameras to icy swims, time has altered Dartmouth's traditions
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2003/02/from-snow-queens-to-movie-cameras-to-icy-swims-time-has-altered-dartmouths-traditions
+  accessed: 2026-12-14
+  reliability: student_press
+d-2005-carnival:
+  title: "The 95th Winter Carnival: a Dartmouth tradition"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2005/02/the-95th-winter-carnival-a-dartmouth-tradition
+  accessed: 2026-12-14
+  reliability: student_press
+d-2006-carnival:
+  title: From small winter ski meet to Mardi Gras of the North
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2006/02/from-small-winter-ski-meet-to-mardi-gras-of-the-north-winter-carnival-story-traditions-transform-ove
+  accessed: 2026-12-14
+  reliability: student_press
+d-2008-carnival:
+  title: A look back at the 98-year history of Winter Carnival
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2008/02/a-look-back-at-the-98-year-history-of-winter-carnival
+  accessed: 2026-12-14
+  reliability: student_press
+d-2009-carnival:
+  title: Carnival traditions remain after 99 storied years
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2009/02/carnival-traditions-remain-after-99-storied-years
+  accessed: 2026-12-14
+  reliability: student_press
+d-2019-carnival:
+  title: "“The Broken Country and Long Winter”: the history of the Winter Carnival"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2019/02/rhodes-carnival-history
+  accessed: 2026-12-14
+  reliability: student_press
+d-2026-carnival:
+  title: "From ski jumps to snow games: Winter Carnival then and now"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2026/02/alvito-kahn-ehrlich-from-ski-jumps-to-snow-games-winter-carnival-then-and-now
+  accessed: 2026-12-14
+  reliability: student_press
+ne-carnival:
+  title: Celebrating the Dartmouth Winter Carnival
+  publisher: New England Today (Yankee)
+  url: https://newengland.com/travel/new-hampshire/dartmouth-winter-carnival/
+  accessed: 2026-12-14
+  reliability: secondary
+wiki-carnival:
+  title: Dartmouth Winter Carnival
+  publisher: Wikipedia
+  url: https://Www.wikipedia.org/wiki/Dartmouth_Winter_Carnival
+  accessed: 2026-12-14
+  reliability: tertiary
+
+# People
+dhd-2000-present:
+  title: Dartmouth honorary degree recipients, 2000–present
+  publisher: Office of the President, Dartmouth
+  url: https://president.dartmouth.edu/sites/president.prod/files/president/wysiwyg/hd_recipients_2000-present.pdf
+  accessed: 2026-12-14
+  reliability: primary
+dam-3129:
+  title: Dartmouth Alumni Magazine (alumni roll call essay)
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/node/3129
+  accessed: 2026-12-14
+  reliability: primary
+d-2017-alumni-spotlight:
+  title: "Alumni spotlight: where are they now"
+  publisher: The Dartmouth
+  url: https://www.thedartmouth.com/article/2017/08/alumni-spotlight-where-are-they-now
+  accessed: 2026-12-14
+  reliability: student_press
+dn-2010-geisel:
+  title: And to think that it happened at Dartmouth
+  publisher: Dartmouth News
+  url: https://home.dartmouth.edu/news/2010/06/and-think-it-happened-dartmouth
+  accessed: 2026-12-14
+  reliability: primary
+adm-notable-alumni:
+  title: Notable alumni (student blog)
+  publisher: Dartmouth Admissions (student blog)
+  url: https://admissions.dartmouth.edu/node/55311
+  accessed: 2026-12-14
+  reliability: primary
+dn-2021-trips:
+  title: First-year trips come roaring back with joy
+  publisher: Dartmouth News
+  url: https://home.dartmouth.edu/news/2021/09/first-year-trips-come-roaring-back-joy
+  accessed: 2026-12-14
+  reliability: primary
+wiki-casque-gauntlet:
+  title: List of Casque and Gauntlet members
+  publisher: Wikipedia
+  url: https://wikipedia.com/wiki/List_of_Casque_and_Gauntlet_members
+  accessed: 2026-12-14
+  reliability: tertiary
+list-edurank:
+  title: 100 notable alumni of Dartmouth College
+  publisher: EduRank
+  url: https://edurank.org/uni/dartmouth-college/alumni/
+  accessed: 2026-12-14
+  reliability: tertiary
+list-famouspeople:
+  title: Famous people from Dartmouth College
+  publisher: The Famous People
+  url: https://www.thefamouspeople.com/dartmouth-college.php
+  accessed: 2026-12-14
+  reliability: tertiary
+
+# Moosilauke and the outdoors
+outdoors-moosilauke:
+  title: Moosilauke natural area
+  publisher: Dartmouth Outdoor Programs Office
+  url: https://outdoors.dartmouth.edu:443/activities/natural_areas/moosilauke
+  accessed: 2026-12-14
+  reliability: primary
+library-moosilauke:
+  title: Moosilauke exhibit
+  publisher: Dartmouth Library
+  url: https://www.library.dartmouth.edu/exhibits/moosilauke
+  accessed: 2026-12-14
+  reliability: primary
+dam-greenest-mountain:
+  title: The greenest mountain in the Whites
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/index%2Ephp/articles/greenest-mountain-whites
+  accessed: 2026-12-14
+  reliability: primary
+dam-campus-2015:
+  title: Campus by the numbers (Moosilauke bunkhouse)
+  publisher: Dartmouth Alumni Magazine
+  url: https://dartmouthalumnimagazine.com/sites/default/files/ja_15_campus_con_w.pdf
+  accessed: 2026-12-14
+  reliability: primary
+adm-fyt-photos:
+  title: In the field with First-Year Trips
+  publisher: Dartmouth Admissions
+  url: https://admissions.dartmouth.edu/node/58551
+  accessed: 2026-12-14
+  reliability: primary
+dn-2012-at:
+  title: August marks 75th anniversary of the Appalachian Trail
+  publisher: Dartmouth News
+  url: https://news.dartmouth.edu/news/2012/08/august-marks-75th-anniversary-appalachian-trail
+  accessed: 2026-12-14
+  reliability: primary
+wiki-moosilauke:
+  title: Mount Moosilauke
+  publisher: Wikipedia
+  url: https://EN.wikipedia.com/wiki/Mount_Moosilauke
+  accessed: 2026-12-14
+  reliability: tertiary
+wiki-ravine-lodge:
+  title: Moosilauke Ravine Lodge
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Moosilauke_Ravine_Lodge
+  accessed: 2026-12-14
+  reliability: tertiary
+vnews-gorge-brook:
+  title: Gorge Brook and the route up Moosilauke
+  publisher: Valley News
+  url: https://vnews.com/?p=37608
+  accessed: 2026-12-14
+  reliability: secondary
+
+# Upper Valley
+crjc-upper-valley:
+  title: Upper Valley region maps and towns
+  publisher: Connecticut River Joint Commissions
+  url: https://crjc.org/?p=74
+  accessed: 2026-12-14
+  reliability: primary
+nh-dhhs-regions:
+  title: Regional public health networks, Upper Valley region towns
+  publisher: New Hampshire Department of Health and Human Services
+  url: https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/inline-documents/sonh/rfp-2022-bdas-05-peerr-app-f_1.pdf
+  accessed: 2026-12-14
+  reliability: primary
+dartmouth-archives-uv:
+  title: Upper Valley towns and villages photograph collection
+  publisher: Dartmouth Archives and Manuscripts
+  url: https://archives-manuscripts.dartmouth.edu/repositories/2/archival_objects/822865
+  accessed: 2026-12-14
+  reliability: primary
+tuck-surrounding-towns:
+  title: Dartmouth surrounding towns
+  publisher: Tuck School of Business
+  url: https://www.tuck.dartmouth.edu/uploads/admitted/downloads/dartmouth-surrounding-towns.pdf
+  accessed: 2026-12-14
+  reliability: primary
+hartford-plan-2019:
+  title: "Hartford town plan, chapter XI: adjacent towns"
+  publisher: Town of Hartford, Vermont
+  url: https://norwich.vt.us/wp-content/uploads/2019/04/Chapter-XI-H-ford-D-2019-Plan-Adjacent-towns-.pdf
+  accessed: 2026-12-14
+  reliability: primary
+uv-community-guide:
+  title: Upper Valley community guide 2023
+  publisher: Upper Valley Business Alliance
+  url: https://issuu.com/uvbanh/docs/2023_uv_community_guide_final
+  accessed: 2026-12-14
+  reliability: secondary
+uvba-two-states:
+  title: The Upper Valley, two states, one region
+  publisher: Upper Valley Business Alliance
+  url: https://uppervalleybusinessalliance.com/?p=56462
+  accessed: 2026-12-14
+  reliability: secondary
+greater-uv-charms:
+  title: Unique and scenic, the Upper Valley has many charms
+  publisher: Greater Upper Valley
+  url: https://greateruppervalley.com/2012/08/28/51169/unique-and-scenic-the-upper-valley-has-many-charms
+  accessed: 2026-12-14
+  reliability: secondary
+ne-upper-valley:
+  title: The “Upper Valley” of Vermont and New Hampshire
+  publisher: New England Today (Yankee)
+  url: https://newengland.com/travel/new-england/upper-valley-vermont-new-hampshire/
+  accessed: 2026-12-14
+  reliability: secondary
+vt-leg-uv-housing:
+  title: Upper Valley real estate update (testimony)
+  publisher: Vermont Legislature
+  url: https://legislature.vermont.gov/Documents/2020/WorkGroups/Senate%20Economic%20Development/Housing%20Issues/W~Buff%20McLaughry~Upper%20Valley%20Real%20Estate%20Update~9-18-2019.pdf
+  accessed: 2026-12-14
+  reliability: primary
+dh-vnh-service-area:
+  title: VNH service area towns
+  publisher: Dartmouth Health
+  url: https://www.dartmouth-health.org/vnh/service-area
+  accessed: 2026-12-14
+  reliability: secondary
+
+# Wordplay
+mw-dictionary:
+  title: Merriam-Webster Dictionary
+  publisher: Merriam-Webster
+  url: https://www.merriam-webster.com/
+  accessed: 2026-12-14
+  reliability: secondary
+letters-check:
+  title: Dartillion letter checker
+  publisher: Dartillion content pipeline
+  url: https://example.com/dartillion/letters-check
+  accessed: 2026-12-14
+  reliability: internal

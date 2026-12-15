@@ -1,0 +1,59 @@
+id: WORD-0001
+text: Name a word you can spell with the letters in MOOSILAUKE
+scope: Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.
+family: word
+shape: wordplay
+slots: [5]
+status: draft              # every word needs a dictionary check before this can be sourced
+letters: moosilauke
+minLength: 4
+fuzzy: false               # mile, mole, male and mule are all valid and one letter apart
+lonePine: muesli
+notAnswers: [moosilauke, mousse, koala, salmon]
+notes: >
+  Validity is mechanical (the letter checker runs at build time) plus a
+  dictionary check. Rarity uses the rubric for now; a word-frequency list
+  would make it fully mechanical later.
+answers:
+  - { id: moose, canonical: moose, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [signature, everyday], note: Sitting right there in the name. }
+  - { id: moos, canonical: moos, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [signature], note: The first four letters. }
+  - { id: mouse, canonical: mouse, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: smile, canonical: smile, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: mile, canonical: mile, aliases: [miles], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: lime, canonical: lime, aliases: [limes], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: slime, canonical: slime, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: mole, canonical: mole, aliases: [moles], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: lake, canonical: lake, aliases: [lakes], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: like, canonical: like, aliases: [likes], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: make, canonical: make, aliases: [makes], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: male, canonical: male, aliases: [males], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: meal, canonical: meal, aliases: [meals], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: mail, canonical: mail, aliases: [mails], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: email, canonical: email, aliases: [emails], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: soul, canonical: soul, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: milk, canonical: milk, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: silk, canonical: silk, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: smoke, canonical: smoke, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: look, canonical: look, aliases: [looks], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday] }
+  - { id: sake, canonical: sake, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: soak, canonical: soak, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: kale, canonical: kale, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: aloe, canonical: aloe, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: mule, canonical: mule, aliases: [mules], sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: amuse, canonical: amuse, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: aisle, canonical: aisle, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: sumo, canonical: sumo, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: maul, canonical: maul, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: kilo, canonical: kilo, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: silo, canonical: silo, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [everyday, hard_to_spot] }
+  - { id: louse, canonical: louse, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [hard_to_spot] }
+  - { id: slake, canonical: slake, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [hard_to_spot] }
+  - { id: souk, canonical: souk, sources: [letters-check, mw-dictionary], verification: needs_check, signals: [hard_to_spot] }
+  - id: muesli
+    canonical: muesli
+    sources: [letters-check, mw-dictionary]
+    verification: needs_check
+    signals: [hard_to_spot, niche]
+    fact:
+      text: Muesli uses six different letters of MOOSILAUKE and needs none of them twice.
+      sources: [letters-check]

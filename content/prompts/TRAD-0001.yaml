@@ -1,0 +1,231 @@
+id: TRAD-0001
+text: Name a Winter Carnival event or tradition
+scope: Past or present both count. Parties and general winter activities don't.
+family: trad
+shape: recall
+slots: [2, 3]
+status: draft              # 29 answers; needs 30+ and the three needs_check items resolved
+lonePine: queen-of-the-snows
+notAnswers: [green key, homecoming, bonfire, sledding]
+typoTests:
+  snow sculpure: snow-sculpture
+  dogsled race: human-dogsled-race
+  queen of snows: queen-of-the-snows
+  polar plunge: polar-bear-swim
+notes: >
+  Conflicting dates kept out of facts on purpose. The Polar Bear Swim's first
+  year is 1994 in most student-press histories and 1995 in one; the first
+  meet was February 1910, but sources differ on when it was first called
+  Winter Carnival.
+answers:
+  - id: snow-sculpture
+    canonical: snow sculpture
+    aliases: [snow sculptures, the sculpture, snow statue]
+    sources: [dn-2014-carnival, d-2003-carnival, d-2019-carnival]
+    signals: [signature, campus_famous, media_staple]
+    note: The Carnival centerpiece; the first, in 1925, was a medieval castle.
+
+  - id: polar-bear-swim
+    canonical: Polar Bear Swim
+    aliases: [polar bear plunge, polar plunge, polar bear, polar bear swimming]
+    sources: [d-2003-carnival, d-2008-carnival, d-1996-carnival]
+    signals: [signature, campus_famous, media_staple]
+    note: The jump into Occom Pond. Start year disputed (1994 vs 1995), so no fact card.
+
+  - id: human-dogsled-race
+    canonical: human dogsled race
+    aliases: [human dog sled race, dogsled race, dog sled race, human dogsled, human dog sled]
+    sources: [d-2009-carnival, d-2005-carnival, ne-carnival]
+    signals: [campus_famous, media_staple, fun_fact]
+    note: The quirky event every Carnival explainer mentions. The obvious "clever" pick.
+
+  - id: ski-races
+    canonical: ski races
+    aliases: [ski race, skiing, ski racing, ski competition, ski meet, intercollegiate skiing]
+    sources: [d-2003-carnival, d-2026-carnival, d-2009-carnival]
+    signals: [campus_famous, media_staple]
+    note: Carnival began as a ski and snowshoe meet; racing remains part of it.
+
+  - id: ski-jump
+    canonical: ski jump
+    aliases: [ski jumping, ski jumps]
+    sources: [d-2026-carnival, d-2006-carnival]
+    signals: [media_staple]
+    note: A historic Carnival image; fewer current students name it.
+
+  - id: ice-sculpture-contest
+    canonical: ice sculpture contest
+    aliases: [ice sculpture, ice sculptures, ice sculpture competition, ice sculpting]
+    sources: [d-2019-carnival, d-2026-carnival]
+    signals: [media_staple]
+    note: Separate from the big snow sculpture.
+
+  - id: occom-pond-party
+    canonical: Occom Pond Party
+    aliases: [pond party]
+    sources: [d-2001-carnival, dn-2014-carnival]
+    signals: [regional, media_staple]
+    note: The community celebration Hanover residents started alongside Carnival.
+
+  - id: queen-of-the-snows
+    canonical: Queen of the Snows
+    aliases: [queen of the snow, queen of snows, snow queen, snow queens, carnival queen, beauty pageant]
+    sources: [d-1994-carnival, d-1996-carnival, d-2003-carnival]
+    signals: [dated, media_staple]
+    note: A pageant from the 1920s until coeducation. Surprising, sourced three ways.
+    fact:
+      text: Starting in 1923, Carnival crowned a Queen of the Snows in a pageant, a tradition that faded after coeducation.
+      sources: [d-1994-carnival, d-1996-carnival, d-2003-carnival]
+
+  - id: hockey-game
+    canonical: hockey game
+    aliases: [hockey, ice hockey]
+    sources: [d-2003-carnival, d-2006-carnival]
+    signals: [off_prompt]
+    note: Part of the very first meet; rarely thought of as Carnival now.
+
+  - id: snowshoe-races
+    canonical: snowshoe races
+    aliases: [snowshoe race, snowshoeing, snowshoes]
+    sources: [d-2003-carnival]
+    signals: [archival]
+    note: Also from the first meet.
+
+  - id: ice-palace
+    canonical: ice palace
+    aliases: [ice castle]
+    sources: [d-2026-carnival]
+    signals: [archival]
+    note: Mentioned in 1920s coverage.
+
+  - id: toboggan-slide
+    canonical: toboggan slide
+    aliases: [toboggan, toboggan run, tobogganing]
+    sources: [d-2026-carnival]
+    signals: [archival]
+    note: A long slide on Occom Pond in 1920s coverage.
+
+  - id: skijoring
+    canonical: skijoring
+    aliases: [ski joring]
+    sources: [d-2019-carnival]
+    signals: [dated, hard_to_spot]
+    note: Listed among traditions that came and went.
+
+  - id: keg-jump
+    canonical: keg jump
+    aliases: [psi u keg jump, keg jumping]
+    featurable: false
+    sources: [d-2005-carnival, d-2006-carnival]
+    signals: [dated, subculture]
+    note: Discontinued fraternity event. Valid, never featured.
+
+  - id: luge-run
+    canonical: luge run
+    aliases: [luge, tdx luge]
+    featurable: false
+    sources: [d-2006-carnival]
+    signals: [dated, subculture]
+    note: Discontinued fraternity event. Valid, never featured.
+
+  - id: carnival-ball
+    canonical: Carnival ball
+    aliases: [formal ball, formal dance, winter carnival ball]
+    sources: [dn-2014-carnival, d-2026-carnival]
+    signals: [dated]
+    note: A formal dance that is no longer held.
+
+  - id: outdoor-evening
+    canonical: Outdoor Evening
+    aliases: []
+    sources: [d-2008-carnival]
+    signals: [archival]
+    note: A defunct evening event at Occom Pond.
+
+  - id: fireworks
+    canonical: fireworks
+    aliases: [firework show, fireworks show]
+    sources: [d-2008-carnival]
+    signals: [dated]
+    note: Part of the defunct Outdoor Evening.
+
+  - id: skating-show
+    canonical: figure skating show
+    aliases: [figure skating, skating show, skating exhibition, ice skating show]
+    sources: [d-2019-carnival, d-2026-carnival]
+    signals: [media_staple]
+    note: Elaborate shows in the past; an exhibition in recent programs.
+
+  - id: aca-lympics
+    canonical: Aca-lympics
+    aliases: [acalympics, aca lympics]
+    sources: [d-2026-carnival]
+    signals: [niche]
+    note: A recent a cappella event.
+
+  - id: ozdust-ball
+    canonical: OzDust ball
+    aliases: [ozdust, oz dust ball]
+    sources: [d-2026-carnival]
+    signals: [niche]
+    note: A recent dance at the Hop.
+
+  - id: frost-lights
+    canonical: Frost Lights
+    aliases: []
+    sources: [d-2026-carnival]
+    signals: [media_staple]
+    note: A recent light and sound installation.
+
+  - id: film-showings
+    canonical: film showings
+    aliases: [film screenings, film screening, movie screenings, movies]
+    sources: [d-2026-carnival]
+    signals: [off_prompt]
+    note: In recent programs; few think of it.
+
+  - id: dancing-princess
+    canonical: The Dancing Princess
+    aliases: [dancing princess]
+    sources: [d-2026-carnival]
+    signals: [archival, hard_to_spot]
+    note: A play performed at 1920s Carnivals.
+
+  - id: winter-meet
+    canonical: Winter Meet
+    aliases: [field day, outing club field day]
+    sources: [d-2003-carnival, d-2006-carnival]
+    signals: [archival]
+    note: The original 1910 name for the event.
+
+  - id: downhill-canoe-race
+    canonical: downhill canoe race
+    aliases: [downhill canoe, canoe race]
+    verification: needs_check
+    sources: [ne-carnival]
+    signals: [hard_to_spot]
+    note: One magazine mentions it; confirm in student press.
+
+  - id: drag-ball
+    canonical: drag ball
+    aliases: [drag show]
+    verification: needs_check
+    sources: [wiki-carnival]
+    signals: [niche]
+    note: Wikipedia only so far.
+
+  - id: a-cappella-concert
+    canonical: a cappella concert
+    aliases: [a cappella, acapella, acapella concert, a capella]
+    verification: needs_check
+    sources: [wiki-carnival]
+    signals: [off_prompt]
+    note: Wikipedia only so far.
+
+  - id: jazz-concert
+    canonical: jazz concert
+    aliases: [jazz]
+    verification: needs_check
+    sources: [wiki-carnival]
+    signals: [off_prompt]
+    note: Wikipedia only so far.

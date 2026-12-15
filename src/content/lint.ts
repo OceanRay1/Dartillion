@@ -1,0 +1,199 @@
+/**
+ * Content rules. Errors fail the build; warnings are shown and allowed.
+ * Rules tighten as a prompt's status moves draft → sourced → verified.
+ */
+import { buildIndex, findNearNeighbors, matchInput } from '../answers/matcher';
+import { normalizeKey } from '../answers/normalize';
+import { GAME_CONFIG, type GameConfig } from '../engine/config';
+import { estimateTier, ladderDistance, resolveTier } from '../rarity/rubric';
+import { addDays, daysBetween, isDateKey } from '../schedule/dateKey';
+import { FAMILY_PREFIX, checkComposition, type PromptMeta } from '../schedule/select';
+import type { Issue } from './issues';
+import { fitsLetters } from './letters';
+import type { ContentBundle, Prompt } from './schema';
+
+export interface LintOptions {
+  config?: GameConfig;
+  /** Production builds require every scheduled prompt to be verified. */
+  production?: boolean;
+}
+
+const STRONG = new Set(['primary', 'student_press', 'secondary', 'internal']);
+
+export function lintContent(content: ContentBundle, options: LintOptions = {}): Issue[] {
+  const config = options.config ?? GAME_CONFIG;
+  const issues: Issue[] = [];
+  const seenIds = new Map<string, string>();
+
+  for (const { file, prompt } of content.prompts) {
+    if (seenIds.has(prompt.id)) {
+      issues.push({ level: 'error', code: 'duplicate-prompt', file, promptId: prompt.id, message: `Also defined in ${seenIds.get(prompt.id)}.` });
+    }
+    seenIds.set(prompt.id, file);
+    issues.push(...lintPrompt(prompt, file, content, config));
+  }
+
+  issues.push(...lintSchedule(content, config, options.production ?? false));
+  return issues;
+}
+
+function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config: GameConfig): Issue[] {
+  const issues: Issue[] = [];
+  const at = (level: Issue['level'], code: string, message: string, answerId?: string) =>
+    issues.push({ level, code, file, promptId: prompt.id, ...(answerId ? { answerId } : {}), message });
+  const strict = prompt.status === 'sourced' || prompt.status === 'verified';
+  const gate = (code: string, message: string, answerId?: string) => at(strict ? 'error' : 'warn', code, message, answerId);
+
+  if (prompt.status === 'retired') return issues;
+
+  const prefix = FAMILY_PREFIX[prompt.family];
+  if (!prompt.id.startsWith(`${prefix}-`)) at('error', 'id-prefix', `Family "${prompt.family}" prompts start with ${prefix}-.`);
+  if (file && !file.endsWith(`${prompt.id}.yaml`)) at('warn', 'file-name', `File name should be ${prompt.id}.yaml.`);
+
+  // Answers: ids, sources, rationale, overrides.
+  const answerIds = new Set<string>();
+  for (const a of prompt.answers) {
+    if (answerIds.has(a.id)) at('error', 'duplicate-answer', 'Answer id used twice.', a.id);
+    answerIds.add(a.id);
+
+    for (const s of [...a.sources, ...(a.fact?.sources ?? [])]) {
+      if (!content.sources[s]) at('error', 'unknown-source', `Source "${s}" is not in sources.yaml.`, a.id);
+    }
+    const strong = a.sources.some((s) => STRONG.has(content.sources[s]?.reliability ?? ''));
+    if (a.verification === 'verified' && !strong) {
+      at('error', 'weak-source', 'Marked verified but has no primary, student-press or secondary source.', a.id);
+    }
+    if (a.sources.length === 0) gate('no-source', 'Every answer needs at least one source before a prompt is sourced.', a.id);
+    if (a.verification === 'disputed') gate('disputed', 'Disputed answers block sourced and verified status.', a.id);
+    if (prompt.status === 'verified' && a.verification !== 'verified') at('error', 'unverified', 'Verified prompts may only contain verified answers.', a.id);
+
+    if (a.override) {
+      const estimate = estimateTier(a.signals).tier;
+      if (a.override.tier === 'tour_guide' || estimate === 'tour_guide') {
+        at('error', 'override-tour-guide', 'Tour Guide comes only from the fun_fact signal, never from an override.', a.id);
+      } else if (ladderDistance(estimate, a.override.tier) > 1) {
+        at('error', 'override-distance', `Override moves ${estimate} → ${a.override.tier}; overrides may move one rung.`, a.id);
+      } else if (estimate === a.override.tier) {
+        at('warn', 'override-noop', 'Override matches the rubric; remove it.', a.id);
+      }
+    }
+
+    if (prompt.letters) {
+      for (const name of [a.canonical, ...a.aliases]) {
+        const word = normalizeKey(name).replace(/ /g, '');
+        if (!fitsLetters(word, prompt.letters)) at('error', 'letters', `"${name}" can't be spelled from ${prompt.letters.toUpperCase()}.`, a.id);
+        if (prompt.minLength && word.length < prompt.minLength) at('error', 'min-length', `"${name}" is shorter than ${prompt.minLength} letters.`, a.id);
+      }
+    }
+  }
+
+  // Lone Pine.
+  const lone = prompt.answers.find((a) => a.id === prompt.lonePine);
+  if (!lone) {
+    at('error', 'lone-pine-missing', `Lone Pine "${prompt.lonePine}" is not an answer.`);
+  } else {
+    const estimate = estimateTier(lone.signals).tier;
+    if (estimate !== 'croo' && estimate !== 'rauner') gate('lone-pine-tier', `Lone Pine must estimate as Croo or Rauner Regular, not ${estimate}.`, lone.id);
+    if (!lone.fact) gate('lone-pine-fact', 'Lone Pine needs a sourced fact for the reveal.', lone.id);
+    if (!lone.featurable) at('error', 'lone-pine-featurable', 'Lone Pine must be featurable.', lone.id);
+    if (lone.verification !== 'verified') gate('lone-pine-unverified', 'Lone Pine must be verified.', lone.id);
+    if (lone.fact && strict) {
+      const factStrong = lone.fact.sources.some((s) => STRONG.has(content.sources[s]?.reliability ?? ''));
+      if (!factStrong) at('error', 'lone-pine-fact-source', 'Lone Pine fact needs a non-tertiary source.', lone.id);
+    }
+  }
+
+  // Pool size and distribution.
+  const count = prompt.answers.length;
+  if (count < config.minPoolSize) gate('pool-size', `${count} answers; schedulable prompts need ${config.minPoolSize}.`);
+
+  const tiers = prompt.answers.map((a) =>
+    resolveTier({ signals: a.signals, override: a.override, isLonePine: a.id === prompt.lonePine }).final,
+  );
+  const tally = (t: string) => tiers.filter((x) => x === t).length;
+  const deep = tally('croo') + tally('rauner');
+  const distLevel = prompt.status === 'verified' ? 'error' : 'warn';
+  if (tally('prospie') < 1) at(distLevel, 'no-floor', 'Needs at least one Prospie answer so everyone has a way in.');
+  if (tally('trippee') < 2) at(distLevel, 'thin-middle', 'Needs at least two Trippee answers.');
+  if (deep < 3) at(distLevel, 'thin-deep', 'Needs at least three Croo or Rauner Regular answers besides the Lone Pine.');
+  if (prompt.status === 'verified' && prompt.reviewers.length === 0) at('error', 'no-reviewer', 'Verified prompts need a named reviewer.');
+
+  // Matching: collisions, near neighbors, must-miss and must-match tests.
+  const { index, collisions } = buildIndex(
+    prompt.answers.map((a) => ({ id: a.id, names: [a.canonical, ...a.aliases], exactOnly: a.exactOnly })),
+    { fuzzy: prompt.fuzzy },
+  );
+  for (const c of collisions) {
+    at('error', 'alias-collision', `Answers ${c.answerIds.join(' and ')} share the ${c.stage} key "${c.key}".`);
+  }
+  for (const n of findNearNeighbors(index)) {
+    at('warn', 'near-neighbors', `"${n.keyA}" (${n.a}) and "${n.keyB}" (${n.b}) are ${n.distance} edit apart; typos between them return "be more specific."`);
+  }
+  for (const input of prompt.notAnswers) {
+    const r = matchInput(index, input);
+    if (r.kind === 'match' || r.kind === 'ambiguous') {
+      at('error', 'not-answer-matched', `"${input}" must miss but matched ${r.kind === 'match' ? r.answerId : r.candidates.join(', ')}.`);
+    }
+  }
+  for (const [input, expected] of Object.entries(prompt.typoTests)) {
+    if (!answerIds.has(expected)) {
+      at('error', 'typo-test-target', `Typo test "${input}" expects unknown answer ${expected}.`);
+      continue;
+    }
+    const r = matchInput(index, input);
+    if (r.kind !== 'match' || r.answerId !== expected) {
+      const got = r.kind === 'match' ? r.answerId : r.kind;
+      at('error', 'typo-test-failed', `"${input}" should match ${expected} but got ${got}.`);
+    }
+  }
+
+  return issues;
+}
+
+function lintSchedule(content: ContentBundle, config: GameConfig, production: boolean): Issue[] {
+  const issues: Issue[] = [];
+  const file = 'content/schedule.yaml';
+  const metas = new Map<string, PromptMeta>(content.prompts.map(({ prompt }) => [prompt.id, prompt]));
+  const lastSeen = new Map<string, string>();
+  const dates = new Set<string>();
+  const days = [...content.schedule.days].sort((a, b) => (a.date < b.date ? -1 : 1));
+
+  if (!isDateKey(content.schedule.launch)) issues.push({ level: 'error', code: 'launch', file, message: `Launch "${content.schedule.launch}" is not a real date.` });
+
+  for (const day of days) {
+    if (!isDateKey(day.date)) {
+      issues.push({ level: 'error', code: 'date', file, message: `"${day.date}" is not a real date.` });
+      continue;
+    }
+    if (dates.has(day.date)) issues.push({ level: 'error', code: 'duplicate-date', file, message: `${day.date} is scheduled twice.` });
+    dates.add(day.date);
+    if (daysBetween(content.schedule.launch, day.date) < 0) {
+      issues.push({ level: 'warn', code: 'before-launch', file, message: `${day.date} is before launch (${content.schedule.launch}).` });
+    }
+
+    for (const ci of checkComposition(day.prompts, metas, config.promptsPerDay)) {
+      issues.push({ level: ci.level, code: `day-${ci.code}`, file, message: `${day.date}: ${ci.message}` });
+    }
+    for (const id of day.prompts) {
+      const meta = metas.get(id);
+      if (meta && meta.status !== 'verified') {
+        issues.push({
+          level: production ? 'error' : 'warn',
+          code: 'day-unverified',
+          file,
+          promptId: id,
+          message: `${day.date}: ${id} is ${meta.status}; production builds only schedule verified prompts.`,
+        });
+      }
+      const last = lastSeen.get(id);
+      if (last && daysBetween(last, day.date) < config.rerunCooldownDays) {
+        issues.push({
+          level: 'error', code: 'rerun-too-soon', file, promptId: id,
+          message: `${id} runs on ${last} and ${day.date}; earliest rerun is ${addDays(last, config.rerunCooldownDays)}.`,
+        });
+      }
+      lastSeen.set(id, day.date);
+    }
+  }
+  return issues;
+}

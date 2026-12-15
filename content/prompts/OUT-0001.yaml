@@ -1,0 +1,32 @@
+id: OUT-0001
+text: Name a peak, trail or building on Mount Moosilauke
+scope: Anything on Dartmouth's mountain, past or present.
+family: out
+shape: recall
+slots: [4, 5]
+status: draft              # fails the 30-answer gate; fold into a wider Outing Club prompt
+lonePine: summit-camp
+notes: >
+  Kept as a draft to show the pool-size gate working. South Peak elevation
+  conflicts between sources (4,523 ft vs 4,560 ft), so no elevation facts.
+answers:
+  - id: ravine-lodge
+    canonical: Moosilauke Ravine Lodge
+    aliases: [ravine lodge, the lodj, lodj, mrl]
+    sources: [outdoors-moosilauke, fyt-faq, library-moosilauke]
+    signals: [signature, orientation, campus_famous]
+  - { id: appalachian-trail, canonical: Appalachian Trail, aliases: [the at, at, appalachian], sources: [dn-2012-at], signals: [known_outside, campus_famous] }
+  - { id: south-peak, canonical: South Peak, sources: [vnews-gorge-brook, wiki-moosilauke], signals: [media_staple] }
+  - { id: east-peak, canonical: East Peak, sources: [adm-fyt-photos], signals: [niche] }
+  - { id: mount-blue, canonical: Mount Blue, aliases: [mt blue], verification: needs_check, sources: [wiki-moosilauke], signals: [niche, hard_to_spot] }
+  - { id: carriage-road, canonical: Carriage Road, verification: needs_check, sources: [wiki-moosilauke], signals: [niche] }
+  - { id: glencliff-trail, canonical: Glencliff Trail, aliases: [glencliff], verification: needs_check, sources: [wiki-moosilauke], signals: [niche] }
+  - { id: bunkhouse-1965, canonical: Class of 1965 Bunkhouse, aliases: [1965 bunkhouse, the bunkhouse], sources: [dam-campus-2015], signals: [niche, hard_to_spot] }
+  - { id: ravine-camp, canonical: Ravine Camp, verification: needs_check, sources: [wiki-ravine-lodge], signals: [archival] }
+  - id: summit-camp
+    canonical: Summit Camp
+    sources: [dam-greenest-mountain]
+    signals: [archival]
+    fact:
+      text: Moosilauke once had a Summit Camp, whose staff told visitors the spooky story that later became a Trips hallmark.
+      sources: [dam-greenest-mountain]

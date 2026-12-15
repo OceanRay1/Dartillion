@@ -1,0 +1,117 @@
+id: PEOP-0001
+text: Name a notable person who attended Dartmouth
+scope: Graduated or not. Faculty and presidents count only if they were also students.
+family: people
+shape: recall
+slots: [3]
+status: draft              # needs 30+ answers with Dartmouth-sourced class years
+lonePine: fred-harris
+notAnswers: [eleazar wheelock]
+typoTests:
+  dr suess: geisel
+  mr rogers: fred-rogers
+  shonda rimes: shonda-rhimes
+notes: >
+  Class years come only from Dartmouth sources. While researching this prompt,
+  list sites gave Shonda Rhimes as '81 and '92 and Fred Rogers as '51; the
+  honorary-degree list gives 1991 and 1950.
+answers:
+  - id: geisel
+    canonical: Dr. Seuss
+    detail: Theodor Geisel ’25
+    aliases: [dr seuss, doctor seuss, seuss, theodor geisel, ted geisel, theodor seuss geisel, geisel]
+    sources: [dn-2010-geisel, d-2017-alumni-spotlight, dam-3129]
+    signals: [famous_outside, campus_famous]
+    note: The medical school bears his name.
+
+  - id: mindy-kaling
+    canonical: Mindy Kaling
+    detail: ’01
+    aliases: [kaling]
+    sources: [dhd-2000-present, d-2017-alumni-spotlight, dam-3129]
+    signals: [famous_outside, campus_famous]
+
+  - id: shonda-rhimes
+    canonical: Shonda Rhimes
+    detail: ’91
+    aliases: [rhimes]
+    sources: [dhd-2000-present, d-2017-alumni-spotlight, adm-notable-alumni]
+    signals: [famous_outside, campus_famous]
+
+  - id: robert-frost
+    canonical: Robert Frost
+    detail: Class of 1896; left early
+    aliases: [frost]
+    sources: [dam-3129, list-famouspeople]
+    signals: [famous_outside, fun_fact]
+    note: The classic "did you know he went here" pick.
+
+  - id: fred-rogers
+    canonical: Fred Rogers
+    detail: Class of 1950
+    aliases: [mister rogers, mr rogers, fred rogers]
+    sources: [dhd-2000-present, dam-3129]
+    signals: [famous_outside, fun_fact]
+    note: Another "did you know" pick.
+
+  - id: kirsten-gillibrand
+    canonical: Kirsten Gillibrand
+    detail: ’88
+    aliases: [gillibrand]
+    sources: [dam-3129]
+    signals: [known_outside]
+
+  - id: louise-erdrich
+    canonical: Louise Erdrich
+    detail: ’76
+    aliases: [erdrich]
+    sources: [dam-3129]
+    signals: [known_outside]
+
+  - id: henry-paulson
+    canonical: Henry Paulson
+    aliases: [hank paulson, paulson]
+    sources: [adm-notable-alumni]
+    signals: [known_outside]
+
+  - id: ann-kuster
+    canonical: Ann McLane Kuster
+    detail: ’78
+    aliases: [annie kuster, ann kuster, kuster]
+    sources: [dn-2021-trips]
+    signals: [regional]
+
+  - id: fred-harris
+    canonical: Fred Harris
+    detail: Class of 1911
+    aliases: [harris]
+    sources: [d-2019-carnival, d-2008-carnival, d-2006-carnival]
+    signals: [media_staple, subculture]
+    note: Mentioned in Carnival coverage, unknown to most students otherwise.
+    fact:
+      text: As a student, Fred Harris, Class of 1911, founded the Outing Club and pushed for the winter meet that grew into Winter Carnival.
+      sources: [d-2019-carnival, d-2008-carnival, d-2006-carnival]
+
+  - id: pennington-haile
+    canonical: Pennington Haile
+    detail: Class of 1924
+    aliases: [haile]
+    sources: [outdoors-moosilauke, library-moosilauke]
+    signals: [archival]
+    note: Credited with Dartmouth's Moosilauke holdings.
+
+  # Below: plausible, not yet confirmed by a Dartmouth or student-press source.
+  - { id: phil-lord, canonical: Phil Lord, verification: needs_check, sources: [wiki-casque-gauntlet], signals: [known_outside] }
+  - { id: michael-moriarty, canonical: Michael Moriarty, verification: needs_check, sources: [wiki-casque-gauntlet], signals: [known_outside] }
+  - { id: rukmini-callimachi, canonical: Rukmini Callimachi, aliases: [callimachi], verification: needs_check, sources: [wiki-casque-gauntlet], signals: [known_outside, hard_to_spot] }
+  - { id: charles-starrett, canonical: Charles Starrett, verification: needs_check, sources: [wiki-casque-gauntlet], signals: [archival] }
+  - { id: david-harbour, canonical: David Harbour, aliases: [harbour], verification: needs_check, sources: [list-edurank], signals: [famous_outside] }
+  - { id: neal-katyal, canonical: Neal Katyal, aliases: [katyal], verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
+  - { id: dinesh-dsouza, canonical: Dinesh D'Souza, aliases: [dsouza, d souza], verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
+  - { id: andrew-shue, canonical: Andrew Shue, verification: needs_check, sources: [list-famouspeople], signals: [known_outside] }
+  - { id: daniel-webster, canonical: Daniel Webster, aliases: [webster], verification: needs_check, signals: [famous_outside], note: From memory; find a Dartmouth source. }
+  - { id: nelson-rockefeller, canonical: Nelson Rockefeller, aliases: [rockefeller], verification: needs_check, signals: [famous_outside], note: From memory; find a Dartmouth source. }
+  - { id: c-everett-koop, canonical: C. Everett Koop, aliases: [koop, everett koop], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
+  - { id: jake-tapper, canonical: Jake Tapper, aliases: [tapper], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
+  - { id: timothy-geithner, canonical: Timothy Geithner, aliases: [tim geithner, geithner], verification: needs_check, signals: [known_outside], note: From memory; find a Dartmouth source. }
+  - { id: salmon-chase, canonical: Salmon P. Chase, aliases: [salmon chase], verification: needs_check, signals: [known_outside, archival], note: From memory; find a Dartmouth source. }

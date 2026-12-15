@@ -1,0 +1,53 @@
+/**
+ * Shapes of the two generated bundles. The public catalog is safe to ship to
+ * browsers. The server bank must only ever be imported by server code.
+ */
+import type { MatchIndex } from '../answers/matcher';
+import type { TierId } from '../engine/tiers';
+
+export interface PublicPrompt {
+  id: string;
+  text: string;
+  scope?: string;
+  family: string;
+  shape: string;
+}
+
+export interface PublicCatalog {
+  version: 1;
+  contentHash: string;
+  prompts: Record<string, PublicPrompt>;
+}
+
+export interface BankAnswer {
+  canonical: string;
+  detail?: string;
+  tier: TierId;
+}
+
+export interface RevealSource {
+  title: string;
+  url: string;
+}
+
+export interface BankReveal {
+  lonePine: { answerId: string; canonical: string; detail?: string; fact: string; sources: RevealSource[] };
+  /** Up to two featurable, verified examples per tier, chosen at build time. */
+  samples: Partial<Record<TierId, Array<{ answerId: string; canonical: string }>>>;
+}
+
+export interface BankPrompt {
+  id: string;
+  index: MatchIndex;
+  answers: Record<string, BankAnswer>;
+  reveal: BankReveal;
+}
+
+export interface ServerBank {
+  version: 1;
+  contentHash: string;
+  launch: string;
+  schedule: Array<{ date: string; prompts: string[] }>;
+  meta: Record<string, { family: string; shape: string; slots: number[]; status: string }>;
+  prompts: Record<string, BankPrompt>;
+}

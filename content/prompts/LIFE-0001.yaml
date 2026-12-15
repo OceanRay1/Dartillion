@@ -1,0 +1,283 @@
+id: LIFE-0001
+text: Name a piece of Dartmouth slang
+scope: Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.
+family: life
+shape: recall
+slots: [1, 2]
+status: sourced            # every answer sourced; needs a human review to become verified
+rarityBasis: estimated
+lonePine: shmenu
+reviewers: []
+notAnswers: [narp, collis, novack, baker, hanover, college]
+typoTests:
+  blitzz: blitz
+  food court: foco
+  dplan: d-plan
+  facetimy: facetimey
+  first floor berry: ffb
+  shmen: shmen
+  sklodge: sklodj
+  late night collis: lnc
+answers:
+  - id: blitz
+    canonical: blitz
+    aliases: [blitzmail, blitzes, blitzed, blitzing]
+    sources: [d-2016-vocab, d-2017-dictionary, adm-ballard-terminology]
+    signals: [everyday, campus_famous, glossary]
+    note: Campus word for email, from the old BlitzMail system. In every orientation glossary.
+
+  - id: foco
+    canonical: FoCo
+    aliases: [food court, class of 1953 commons, 53 commons, class of 53 commons]
+    sources: [d-2016-vocab, d-2023-terminology, d-2022-tab]
+    signals: [everyday, campus_famous, glossary]
+    note: The main dining hall; nobody uses the official name.
+
+  - id: d-plan
+    canonical: D-Plan
+    aliases: [dartmouth plan]
+    sources: [adm-dplan-glossary, d-2022-tab, d-2019-lingo]
+    signals: [admissions, orientation, campus_famous, glossary]
+    note: Dartmouth's flexible enrollment plan; explained to every prospective student.
+
+  - id: hop
+    canonical: the Hop
+    aliases: [hopkins center, hopkins center for the arts]
+    sources: [d-2023-terminology, folklore-slang-2016]
+    signals: [everyday, campus_famous, glossary]
+    note: Nickname for the Hopkins Center, also home to a dining spot.
+
+  - id: flitz
+    canonical: flitz
+    aliases: [flirty blitz, flitzes, flitzed]
+    sources: [d-2017-dictionary, adm-ballard-terminology, folklore-slang-2016]
+    signals: [campus_famous, glossary, fun_fact]
+    note: A flirty blitz. The term every guide and tour leads with when showing off Dartmouth slang.
+
+  - id: fritz
+    canonical: fritz
+    aliases: [friendly blitz]
+    sources: [adm-ballard-terminology, d-2021-freshman-issue]
+    signals: [glossary]
+    note: A friendly blitz. Documented, but far less used than flitz.
+
+  - id: shmen
+    canonical: "'shmen"
+    aliases: [shmen, schmen]
+    exactOnly: true
+    sources: [d-1999-slang, d-2000-dictionary, d-1993-glossary]
+    signals: [campus_famous, glossary]
+    note: First-years. Exact-only to keep it apart from 'shmenu and 'shmob.
+
+  - id: prospie
+    canonical: prospie
+    aliases: [prospies, prospy]
+    sources: [d-2016-vocab]
+    signals: [campus_famous, glossary]
+    note: A prospective student. Also the name of the lowest Dartillion tier.
+
+  - id: facetimey
+    canonical: facetimey
+    aliases: [facetime, face time, facetimeyness]
+    sources: [d-2016-vocab, d-2017-dictionary, d-2015-blitz]
+    signals: [campus_famous, glossary]
+    note: Describes someone who likes to be seen, or a place where you will be.
+
+  - id: big-weekend
+    canonical: Big Weekend
+    aliases: [big weekends]
+    sources: [d-2016-vocab]
+    signals: [campus_famous, glossary]
+    note: Homecoming, Winter Carnival or Green Key.
+
+  - id: dark-side
+    canonical: dark side
+    aliases: [dark side foco, foco dark side, darkside]
+    sources: [d-2017-dictionary, d-2015-blitz, d-2022-tab]
+    signals: [campus_famous, glossary]
+    note: The dim half of FoCo, the more talked-about half.
+
+  - id: light-side
+    canonical: light side
+    aliases: [light side foco, foco light side, lightside]
+    sources: [d-2017-dictionary, d-2022-tab]
+    signals: [glossary]
+    note: The bright half of FoCo; mentioned mostly as dark side's counterpart.
+
+  - id: ffb
+    canonical: FFB
+    aliases: [first floor berry]
+    sources: [d-2018-lingo, d-2015-blitz]
+    signals: [campus_famous, glossary]
+    note: First Floor Berry, the facetimey study floor.
+
+  - id: kaf
+    canonical: KAF
+    aliases: [king arthur flour, king arthur, king arthur cafe, king arthur flour cafe]
+    sources: [d-2018-lingo]
+    signals: [campus_famous, glossary]
+    note: The King Arthur Flour café, listed among facetimey spots in 2018. Check whether it still operates; if not, add dated.
+
+  - id: dba
+    canonical: DBA
+    aliases: [declining balance, declining balance account]
+    sources: [d-2000-dictionary, d-2023-terminology, d-2022-tab]
+    signals: [everyday, campus_famous, glossary, off_prompt]
+    note: Dining dollars. Used daily, but few players think of it as slang.
+
+  - id: lodj
+    canonical: the Lodj
+    aliases: [lodj]
+    sources: [fyt-faq, adm-halsey-trips]
+    signals: [orientation, glossary]
+    note: Trips name for the Moosilauke Ravine Lodge.
+
+  - id: sklodj
+    canonical: the Sklodj
+    aliases: [sklodj, sklodge]
+    sources: [fyt-faq, adm-halsey-trips, adm-johnson-trips]
+    signals: [orientation, glossary]
+    note: Trips name for the Dartmouth Skiway lodge, where half of trips end.
+
+  - id: sunrike
+    canonical: sunrike
+    aliases: [sunrikes, sunriking, sunriked]
+    sources: [adm-halsey-trips, adm-johnson-trips]
+    signals: [orientation, glossary]
+    note: Sunrise plus hike, the predawn Trips climb.
+
+  - id: trippee
+    canonical: trippee
+    aliases: [trippees]
+    sources: [adm-halsey-trips, fyt-faq]
+    signals: [orientation, glossary]
+    note: A first-year on Trips. Also the name of a Dartillion tier.
+
+  - id: tl
+    canonical: TL
+    aliases: [trip leader, trip leaders, co tl, cotl]
+    sources: [adm-halsey-trips]
+    signals: [orientation, glossary]
+    note: Trip leader.
+
+  - id: croo
+    canonical: Croo
+    aliases: [croos, lodj croo, lodge croo]
+    sources: [adm-halsey-trips, folklore-fa21-slang]
+    signals: [orientation, glossary]
+    note: Trips support crews. Also the name of a Dartillion tier.
+
+  - id: crooling
+    canonical: crooling
+    aliases: [croolings]
+    sources: [adm-halsey-trips]
+    signals: [glossary]
+    note: One member of a Croo; a step deeper than knowing "Croo".
+
+  - id: h-croo
+    canonical: H-Croo
+    aliases: [hcroo, hanover croo]
+    sources: [adm-halsey-hcroo, adm-halsey-trips]
+    signals: [orientation, glossary]
+    note: The Hanover crew that greets every arriving first-year.
+
+  - id: flair
+    canonical: flair
+    aliases: []
+    sources: [adm-halsey-hcroo, dn-2021-trips]
+    signals: [orientation, glossary]
+    note: The costumes H-Croo and Trips crews wear.
+
+  - id: off-term
+    canonical: off-term
+    aliases: [off term, offterm, off terms]
+    sources: [d-2019-lingo, adm-dplan-glossary]
+    signals: [campus_famous, glossary]
+    note: A term not on campus under the D-Plan.
+
+  - id: lnc
+    canonical: LNC
+    aliases: [late night collis]
+    sources: [d-2016-vocab]
+    signals: [glossary]
+    note: Late Night Collis. Appears in passing in one guide.
+
+  - id: blobby
+    canonical: Blobby
+    aliases: [baker lobby]
+    sources: [adm-ballard-blobby, d-2021-freshman-issue]
+    signals: [glossary]
+    note: Baker plus lobby, the first floor of Baker.
+
+  - id: robo
+    canonical: Robo
+    aliases: [robinson hall]
+    sources: [d-2016-vocab]
+    signals: [glossary]
+    note: Robinson Hall, next to Collis.
+
+  - id: a-side-b-side
+    canonical: A-side / B-side
+    aliases: [a side, b side, aside, bside, a side b side]
+    featurable: false
+    sources: [d-2017-dictionary, d-2018-lingo]
+    signals: [glossary]
+    note: Defined in two student guides; confirm the exact meaning before featuring it in a reveal.
+
+  - id: shmob
+    canonical: "'shmob"
+    aliases: [shmob, schmob]
+    exactOnly: true
+    sources: [folklore-slang-2016]
+    signals: [glossary, niche]
+    note: A mob of first-years moving together. One folklore entry.
+
+  - id: colly-p
+    canonical: Colly P
+    aliases: [collyp, collis pasta]
+    sources: [folklore-fa21-slang]
+    signals: [glossary, niche]
+    note: Collis pasta, shortened further. Folklore archive only.
+
+  - id: mdf
+    canonical: MDF
+    aliases: [moving dartmouth forward]
+    sources: [d-2016-vocab]
+    signals: [glossary, dated]
+    note: A 2010s policy plan; faded from conversation.
+
+  - id: shmenu
+    canonical: "'shmenu"
+    aliases: [shmenu, schmenu]
+    exactOnly: true
+    sources: [d-1993-glossary, d-2000-dictionary]
+    signals: [glossary, dated, archival]
+    note: The printed first-year photo book. Gone, but documented across a decade of guides.
+    fact:
+      text: In the 1990s and 2000s, students called the printed book of first-year photos and hometowns the ’shmenu.
+      sources: [d-1993-glossary, d-2000-dictionary]
+
+  - id: golden-treed
+    canonical: golden tree'd
+    aliases: [golden tree, golden treed, golden trees]
+    featurable: false
+    sources: [d-2017-dartbeat-lingo]
+    signals: [glossary, subculture]
+    note: Drinking-game term. Valid, never featured.
+
+  - id: silver-treed
+    canonical: silver tree'd
+    aliases: [silver tree, silver treed]
+    featurable: false
+    sources: [d-2017-dartbeat-lingo]
+    signals: [glossary, subculture]
+    note: Drinking-game term. Valid, never featured.
+
+  - id: ship
+    canonical: ship
+    aliases: []
+    exactOnly: true
+    featurable: false
+    sources: [d-1999-slang]
+    signals: [glossary, subculture]
+    note: Drinking-game name from a 1999 guide. Exact-only; it's an ordinary word.

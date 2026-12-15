@@ -1,0 +1,104 @@
+id: UV-0001
+text: Name a town or village in the Upper Valley
+scope: Either side of the Connecticut River. Hanover itself doesn't count; you're already there.
+family: hanover
+shape: recall
+slots: [4]
+status: sourced
+lonePine: orange
+notAnswers: [hanover, boston, burlington, concord, manchester, montpelier, dartmouth]
+typoTests:
+  west leb: west-lebanon
+  white river jct: white-river-junction
+  norwhich: norwich
+  pompanoosic: pompanoosuc
+notes: >
+  "Upper Valley" has no single legal boundary. Accepted answers appear in at
+  least one regional, government or Dartmouth definition of the region;
+  edge-of-region towns are marked hard_to_spot or niche.
+answers:
+  - id: lebanon
+    canonical: Lebanon
+    aliases: [lebanon nh]
+    sources: [crjc-upper-valley, nh-dhhs-regions, hartford-plan-2019, uv-community-guide]
+    signals: [signature, campus_famous, regional]
+    note: One of the four core towns of the region.
+
+  - id: norwich
+    canonical: Norwich
+    aliases: [norwich vt]
+    sources: [crjc-upper-valley, hartford-plan-2019, uv-community-guide, tuck-surrounding-towns]
+    signals: [signature, campus_famous, regional]
+    note: Directly across the river; a core town.
+
+  - id: white-river-junction
+    canonical: White River Junction
+    aliases: [wrj, white river jct, white river]
+    sources: [dartmouth-archives-uv, tuck-surrounding-towns]
+    signals: [campus_famous, regional]
+    note: Well known, but thought of after Lebanon and Norwich.
+
+  - id: west-lebanon
+    canonical: West Lebanon
+    aliases: [west leb, w leb]
+    sources: [dartmouth-archives-uv, tuck-surrounding-towns]
+    signals: [campus_famous, regional]
+
+  - id: woodstock
+    canonical: Woodstock
+    aliases: [woodstock vt]
+    sources: [vt-leg-uv-housing, hartford-plan-2019]
+    signals: [known_outside, regional]
+    note: Known to visitors; on the western edge of the region.
+
+  - { id: hartford, canonical: Hartford, aliases: [hartford vt], sources: [crjc-upper-valley, hartford-plan-2019, uv-community-guide], signals: [regional], note: A core town; students usually say White River Junction instead. }
+  - { id: wilder, canonical: Wilder, sources: [tuck-surrounding-towns, dartmouth-archives-uv], signals: [regional] }
+  - { id: lyme, canonical: Lyme, sources: [crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv], signals: [regional] }
+  - { id: enfield, canonical: Enfield, sources: [nh-dhhs-regions, tuck-surrounding-towns, uvba-two-states], signals: [regional] }
+  - { id: canaan, canonical: Canaan, sources: [nh-dhhs-regions, uvba-two-states, dartmouth-archives-uv], signals: [regional] }
+  - { id: plainfield, canonical: Plainfield, sources: [nh-dhhs-regions, uvba-two-states], signals: [regional] }
+  - { id: grantham, canonical: Grantham, sources: [nh-dhhs-regions, uvba-two-states], signals: [regional] }
+  - { id: orford, canonical: Orford, sources: [crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv], signals: [regional] }
+  - { id: piermont, canonical: Piermont, sources: [crjc-upper-valley, nh-dhhs-regions, dartmouth-archives-uv], signals: [regional] }
+  - { id: thetford, canonical: Thetford, sources: [crjc-upper-valley, tuck-surrounding-towns, dartmouth-archives-uv], signals: [regional] }
+  - { id: fairlee, canonical: Fairlee, sources: [crjc-upper-valley, greater-uv-charms, dartmouth-archives-uv], signals: [regional] }
+  - { id: bradford, canonical: Bradford, sources: [crjc-upper-valley, dartmouth-archives-uv], signals: [regional] }
+  - { id: quechee, canonical: Quechee, sources: [dartmouth-archives-uv], signals: [regional] }
+  - { id: windsor, canonical: Windsor, sources: [ne-upper-valley, vt-leg-uv-housing], signals: [regional] }
+  - { id: cornish, canonical: Cornish, sources: [ne-upper-valley], signals: [regional] }
+  - { id: claremont, canonical: Claremont, sources: [vt-leg-uv-housing], signals: [regional] }
+  - { id: hartland, canonical: Hartland, sources: [dartmouth-archives-uv, hartford-plan-2019], signals: [regional] }
+  - { id: sharon, canonical: Sharon, sources: [dartmouth-archives-uv, hartford-plan-2019], signals: [regional] }
+  - { id: strafford, canonical: Strafford, sources: [dartmouth-archives-uv], signals: [regional] }
+  - { id: royalton, canonical: Royalton, sources: [dartmouth-archives-uv], signals: [regional] }
+  - { id: south-royalton, canonical: South Royalton, aliases: [soroya], sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: west-fairlee, canonical: West Fairlee, sources: [dartmouth-archives-uv, greater-uv-charms], signals: [niche] }
+  - { id: east-thetford, canonical: East Thetford, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: lyme-center, canonical: Lyme Center, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: meriden, canonical: Meriden, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: charlestown, canonical: Charlestown, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: ascutney, canonical: Ascutney, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: post-mills, canonical: Post Mills, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: union-village, canonical: Union Village, sources: [dartmouth-archives-uv], signals: [niche] }
+  - { id: pompanoosuc, canonical: Pompanoosuc, sources: [dartmouth-archives-uv], signals: [niche, hard_to_spot] }
+  - { id: dorchester, canonical: Dorchester, sources: [nh-dhhs-regions], signals: [niche] }
+  - { id: grafton, canonical: Grafton, sources: [nh-dhhs-regions], signals: [niche] }
+  - { id: walpole, canonical: Walpole, sources: [greater-uv-charms], signals: [niche, hard_to_spot], note: Southern edge of the broadest definition. }
+  - { id: westminster, canonical: Westminster, sources: [greater-uv-charms], signals: [niche, hard_to_spot], note: Southern edge of the broadest definition. }
+  - { id: bath, canonical: Bath, sources: [greater-uv-charms], signals: [niche, hard_to_spot], note: Northern edge of the broadest definition. }
+  - { id: ryegate, canonical: Ryegate, sources: [greater-uv-charms], signals: [niche, hard_to_spot], note: Northern edge of the broadest definition. }
+  - id: etna
+    canonical: Etna
+    verification: needs_check
+    sources: [dh-vnh-service-area]
+    signals: [niche]
+    note: A village within Hanover; the scope excludes the town of Hanover, not its villages. Confirm with a town source.
+
+  - id: orange
+    canonical: Orange
+    sources: [nh-dhhs-regions]
+    signals: [regional, niche, hard_to_spot]
+    note: A small town most students never visit, with a name nobody expects.
+    fact:
+      text: New Hampshire’s health department counts the town of Orange as part of its Upper Valley region.
+      sources: [nh-dhhs-regions]

@@ -1,0 +1,26 @@
+{
+  "name": "dartillion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A daily Dartmouth rare-answer game. Milestone 1: game engine and content pipeline.",
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "content:lint": "tsx scripts/lint-content.ts",
+    "content:build": "tsx scripts/build-content.ts",
+    "content:report": "tsx scripts/tier-report.ts",
+    "play": "tsx scripts/play.ts",
+    "check": "npm run typecheck && npm test && npm run content:build"
+  },
+  "dependencies": {
+    "yaml": "^2.6.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
