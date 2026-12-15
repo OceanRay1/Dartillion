@@ -5,7 +5,7 @@ family: hanover
 shape: recall
 slots: [4]
 status: draft
-lonePine: tourtiere
+lonePine: grafton-village-cheese
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -15,21 +15,21 @@ harvest:
   - { source: "wiki-cuisine-ne", kind: "wikipedia", page: "Cuisine of New England", sections: ["New Hampshire", "Vermont"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: tourtiere, canonical: "tourtière", aliases: [], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "tourtière is listed in Cuisine of New England.", sources: [wiki-cuisine-ne] } }
-  - { id: maple-syrup, canonical: "maple syrup", aliases: ["maple syrups"], sources: [wiki-cuisine-ne, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: grafton-village-cheese, canonical: "Grafton Village cheese", aliases: ["Grafton Village cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Grafton Village cheese is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: maple-syrup, canonical: "maple syrup", aliases: ["maple syrups"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ben-jerrys, canonical: "Ben & Jerry’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cheddar-cheese, canonical: "cheddar cheese", aliases: ["cheddar cheeses"], sources: [wiki-cuisine-ne, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cheddar-cheese, canonical: "cheddar cheese", aliases: ["cheddar cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: apple-cider, canonical: "apple cider", aliases: ["apple ciders"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cider-donuts, canonical: "cider donuts", aliases: ["cider donut"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: king-arthur-flour, canonical: "King Arthur flour", aliases: ["King Arthur flours"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cabot-cheese, canonical: "Cabot cheese", aliases: ["Cabot cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: maple-creemee, canonical: "maple creemee", aliases: ["maple creemees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lobster-roll, canonical: "lobster roll", aliases: ["lobster rolls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: clam-chowder, canonical: "clam chowder", aliases: ["clam chowders"], sources: [wiki-cuisine-ne, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: clam-chowder, canonical: "clam chowder", aliases: ["clam chowders"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: apple-pie, canonical: "apple pie", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: maple-candy, canonical: "maple candy", aliases: ["maple candies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sugar-on-snow, canonical: "sugar on snow", aliases: ["sugar on snows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: baked-beans, canonical: "baked beans", aliases: ["baked bean"], sources: [wiki-cuisine-ne, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: baked-beans, canonical: "baked beans", aliases: ["baked bean"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: new-england-boiled-dinner, canonical: "New England boiled dinner", aliases: ["New England boiled dinners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: moxie, canonical: "Moxie", aliases: ["Moxies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: heady-topper, canonical: "Heady Topper", aliases: ["Heady Toppers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -50,16 +50,3 @@ answers:
   - { id: apple-crisp, canonical: "apple crisp", aliases: ["apple crisps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fried-clams, canonical: "fried clams", aliases: ["fried clam"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: necco-wafers, canonical: "Necco wafers", aliases: ["Necco wafer"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: grafton-village-cheese, canonical: "Grafton Village cheese", aliases: ["Grafton Village cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chicken-tenders, canonical: "Chicken Tenders", aliases: ["Chicken Tender"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: christmas-eve, canonical: "Christmas Eve", aliases: [], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: cold-cuts, canonical: "cold cuts", aliases: ["cold cut"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: corn-chowder, canonical: "Corn chowder", aliases: ["Corn chowders"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: crowley-cheese-factory, canonical: "Crowley Cheese Factory", aliases: ["Crowley Cheese Factories"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: french-canadian, canonical: "French-Canadian", aliases: [], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: grafton-village-cheese-company, canonical: "Grafton Village Cheese Company", aliases: ["Grafton Village Cheese Companies"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: new-hampshire, canonical: "New Hampshire", aliases: ["New Hampshires"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: portsmouth, canonical: "Portsmouth", aliases: ["Portsmouths"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: poutine, canonical: "poutine", aliases: ["poutines"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: rhubarb-pie, canonical: "Rhubarb pie", aliases: [], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: shelburne-farms, canonical: "Shelburne Farms", aliases: ["Shelburne Farm"], sources: [wiki-cuisine-ne], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

@@ -4,8 +4,8 @@ scope: "Any language taught in Dartmouth courses, modern or ancient."
 family: life
 shape: recall
 slots: [1]
-status: sourced
-lonePine: ukrainian
+status: draft
+lonePine: indonesian
 notAnswers: ["english"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,20 +16,20 @@ harvest:
   - { source: "adm-languages", kind: "page", pick: "bold", maxWords: 3, url: "https://admissions.dartmouth.edu/majors-minors/languages-dartmouth" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: ukrainian, canonical: "Ukrainian", aliases: ["Ukrainians"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Ukrainian is listed in Languages at Dartmouth.", sources: [adm-languages] } }
-  - { id: spanish, canonical: "Spanish", aliases: ["Spanishs"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: chinese, canonical: "Chinese", aliases: ["Chineses"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: japanese, canonical: "Japanese", aliases: ["Japaneses"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: indonesian, canonical: "Indonesian", aliases: ["Indonesians"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Indonesian is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: spanish, canonical: "Spanish", aliases: ["Spanishs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chinese, canonical: "Chinese", aliases: ["Chineses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: japanese, canonical: "Japanese", aliases: ["Japaneses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: german, canonical: "German", aliases: ["Germans"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: italian, canonical: "Italian", aliases: ["Italians"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: arabic, canonical: "Arabic", aliases: ["Arabics"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: russian, canonical: "Russian", aliases: ["Russians"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: portuguese, canonical: "Portuguese", aliases: ["Portugueses"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: latin, canonical: "Latin", aliases: ["Latins"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: italian, canonical: "Italian", aliases: ["Italians"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: arabic, canonical: "Arabic", aliases: ["Arabics"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: russian, canonical: "Russian", aliases: ["Russians"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: portuguese, canonical: "Portuguese", aliases: ["Portugueses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: latin, canonical: "Latin", aliases: ["Latins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ancient-greek, canonical: "Ancient Greek", aliases: ["Ancient Greeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hebrew, canonical: "Hebrew", aliases: ["Hebrews"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: korean, canonical: "Korean", aliases: ["Koreans"], sources: [adm-languages, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hebrew, canonical: "Hebrew", aliases: ["Hebrews"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: korean, canonical: "Korean", aliases: ["Koreans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hindi, canonical: "Hindi", aliases: ["Hindis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: turkish, canonical: "Turkish", aliases: ["Turkishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: swahili, canonical: "Swahili", aliases: ["Swahilis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -49,6 +49,7 @@ answers:
   - { id: irish, canonical: "Irish", aliases: ["Irishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: yiddish, canonical: "Yiddish", aliases: ["Yiddishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: polish, canonical: "Polish", aliases: ["Polishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ukrainian, canonical: "Ukrainian", aliases: ["Ukrainians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wolof, canonical: "Wolof", aliases: ["Wolofs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: american-sign-language, canonical: "American Sign Language", aliases: ["American Sign Languages"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: quechua, canonical: "Quechua", aliases: ["Quechuas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
@@ -56,21 +57,3 @@ answers:
   - { id: bengali, canonical: "Bengali", aliases: ["Bengalis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: vietnamese, canonical: "Vietnamese", aliases: ["Vietnameses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: thai, canonical: "Thai", aliases: ["Thais"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: indonesian, canonical: "Indonesian", aliases: ["Indonesians"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: batuhan-saridede-2026, canonical: "Batuhan Saridede 2026", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: courseload-chronicles, canonical: "Courseload Chronicles", aliases: ["Courseload Chronicle"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: german-studies, canonical: "German Studies", aliases: ["German Study", "German Studie"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: greek, canonical: "Greek", aliases: ["Greeks"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: green-city-berlin, canonical: "Green City Berlin", aliases: ["Green City Berlins"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: kalina-duncheva-2027, canonical: "Kalina Duncheva 2027", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: latin-at-dartmouth, canonical: "Latin at Dartmouth", aliases: ["Latin at Dartmouths"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lauren-groulx-2027, canonical: "Lauren Groulx 2027", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lauren-halsey-2026, canonical: "Lauren Halsey 2026", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lily-johnson-2027, canonical: "Lily Johnson 2027", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: luana-neves-2028, canonical: "Luana Neves 2028", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: nuna-agbodza-2028, canonical: "Nuna Agbodza 2028", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: undergraduate-admissions, canonical: "Undergraduate Admissions", aliases: ["Undergraduate Admission"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: visit-the-blog, canonical: "Visit the Blog", aliases: ["Visit the Blogs"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: welcome-to-berlin, canonical: "Welcome to Berlin!", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: yehalah-fernando-2026, canonical: "Yehalah Fernando 2026", aliases: [], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: your-dartmouth-dictionary, canonical: "Your Dartmouth Dictionary", aliases: ["Your Dartmouth Dictionaries"], sources: [adm-languages], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

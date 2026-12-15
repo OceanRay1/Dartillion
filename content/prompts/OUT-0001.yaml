@@ -4,7 +4,7 @@ scope: Anything on Dartmouth's mountain, past or present.
 family: out
 shape: recall
 slots: [3, 4, 5]
-status: sourced              # fails the 30-answer gate; fold into a wider Outing Club prompt
+status: draft              # fails the 30-answer gate; fold into a wider Outing Club prompt
 lonePine: summit-camp
 notes: >
   Kept as a draft to show the pool-size gate working. South Peak elevation
@@ -49,10 +49,3 @@ answers:
   - { id: mount-jim, canonical: "Mount Jim", aliases: ["Mt Jim"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-summit, canonical: "the summit", aliases: ["the summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: moosilauke-summit, canonical: "Moosilauke summit", aliases: ["Moosilauke summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: green-mountains, canonical: "Green Mountains", aliases: ["Green Mountain"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: kinsman-notch, canonical: "Kinsman Notch", aliases: ["Kinsman Notchs"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: mountain, canonical: "mountain", aliases: ["mountains"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: ski-lodge, canonical: "ski lodge", aliases: ["ski lodges"], sources: [wiki-ravine-lodge], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: white-mountain-national-forest, canonical: "White Mountain National Forest", aliases: ["White Mountain National Forests"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [wiki-moosilauke], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

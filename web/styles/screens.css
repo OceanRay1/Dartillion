@@ -412,3 +412,141 @@
 .stats__pines-empty { color: var(--slate-soft); }
 .stamp__judged { margin: 4px 0 0; font: 600 0.85rem/1.35 var(--font-body); color: var(--slate-soft); }
 .answer__feedback[data-kind='checking'] { color: var(--slate-soft); }
+
+/* ---------- Smooth transitions (cards move over a scene that never changes) ---------- */
+.stage { position: relative; }
+.screen--enter { animation: screen-in 380ms cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes screen-in {
+  from { opacity: 0; transform: translateY(14px) scale(.985); }
+  to { opacity: 1; transform: none; }
+}
+.screen--leave {
+  position: absolute; inset: 0; pointer-events: none;
+  animation: screen-out 240ms cubic-bezier(.4, 0, 1, 1) both;
+}
+@keyframes screen-out { to { opacity: 0; transform: translateY(-10px) scale(.99); } }
+
+/* After an answer: the moose climbs, the tier line sweeps, then the card arrives. */
+.screen--stamp .stamp { animation: card-in 420ms cubic-bezier(.2, .8, .2, 1) 900ms both; }
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+.sweep {
+  position: fixed; left: 0; right: 0; top: var(--moose-y, 62vh); height: 0;
+  z-index: 1; pointer-events: none;
+}
+.sweep__line {
+  position: absolute; left: 0; right: 0; top: 0; height: 3px;
+  background: var(--chip);
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .35), 0 0 14px var(--chip);
+  transform-origin: left center;
+  animation: sweep 700ms cubic-bezier(.3, .7, .2, 1) 350ms both, sweep-dim 900ms ease 1800ms forwards;
+}
+@keyframes sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes sweep-dim { to { opacity: .35; } }
+.sweep__label {
+  position: absolute; top: 8px; padding: 3px 7px;
+  font: 700 0.78rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase;
+  color: var(--parchment, #f4eedd); background: rgb(10 22 15 / .85);
+  border: 2px solid var(--chip);
+  animation: label-in 300ms ease 800ms both;
+}
+.sweep__label--left { left: 12px; }
+.sweep__label--right { right: 56px; }
+@keyframes label-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.sweep__pop {
+  position: absolute; left: var(--moose-x, 50vw); top: -46px; transform: translateX(-50%);
+  padding: 4px 8px; font: 400 1.25rem/1 var(--font-pixel); color: #1a120a;
+  background: var(--chip); border: 2px solid #1a120a; box-shadow: 0 0 0 2px var(--chip);
+  animation: pop 1100ms cubic-bezier(.2, .9, .3, 1.2) 250ms both;
+}
+@keyframes pop {
+  0% { opacity: 0; transform: translate(-50%, 10px) scale(.6); }
+  25% { opacity: 1; transform: translate(-50%, -6px) scale(1.08); }
+  45% { transform: translate(-50%, 0) scale(1); }
+  100% { opacity: 1; transform: translate(-50%, -4px); }
+}
+@media (max-width: 40rem) { .sweep__label--right { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .screen--stamp .stamp, .sweep__line, .sweep__label, .sweep__pop { animation: none; }
+  .screen--leave { display: none; }
+}
+
+/* ---------- Summit dashboard ---------- */
+.summit__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; text-align: left; }
+.summit__head .summit__elev { margin: 2px 0 0; }
+.summit__badge { text-align: right; margin-left: auto; }
+.summit__badge .summit__rank { margin: 0; }
+.summit__top { margin: 4px 0 0; font: 700 0.85rem/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--gold, #d9a93e); }
+.summit .summit__points { margin: 4px 0 0; text-align: left; }
+
+.hist { margin: 18px 0 6px; }
+.hist__bars {
+  display: grid; grid-template-columns: repeat(20, 1fr); align-items: end; gap: 3px;
+  height: 120px; padding: 0 2px; border-bottom: 2px solid rgb(244 238 221 / .35);
+}
+.hist__bar {
+  position: relative; height: var(--h); background: #6c6aa8;
+  box-shadow: inset 0 2px 0 rgb(255 255 255 / .18), inset -2px 0 0 rgb(0 0 0 / .18);
+  animation: hist-grow 600ms cubic-bezier(.2, .8, .2, 1) calc(var(--i) * 25ms) both;
+  transform-origin: bottom;
+}
+.hist__bar--you { background: var(--gold, #d9a93e); box-shadow: inset 0 2px 0 rgb(255 255 255 / .35), 0 0 10px rgb(217 169 62 / .5); }
+.hist__you {
+  position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  font: 700 0.72rem/1 var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--gold, #d9a93e);
+  white-space: nowrap;
+}
+.hist__you::after { content: ''; position: absolute; left: 50%; top: 100%; width: 2px; height: 5px; background: var(--gold, #d9a93e); }
+@keyframes hist-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.hist__axis { display: flex; justify-content: space-between; margin-top: 6px; font: 700 0.72rem/1 var(--font-body); color: rgb(244 238 221 / .6); letter-spacing: .06em; }
+.hist__caption { margin: 10px 0 0; font: 700 0.9rem/1.2 var(--font-body); letter-spacing: .12em; text-transform: uppercase; text-align: left; }
+.hist__note { margin: 4px 0 0; font: 600 0.78rem/1.3 var(--font-body); color: rgb(244 238 221 / .55); text-align: left; }
+
+.climblog__title { margin: 18px 0 8px; font: 700 0.85rem/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; text-align: left; }
+.climblog__title span { color: rgb(244 238 221 / .55); letter-spacing: .06em; text-transform: none; font-weight: 600; }
+.climblog {
+  list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+  height: 170px; border-top: 2px dashed rgb(244 238 221 / .25);
+  background: repeating-linear-gradient(to bottom, transparent 0 41px, rgb(244 238 221 / .07) 41px 42px);
+}
+.climblog__col { position: relative; }
+.climblog__pin {
+  position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; color: inherit;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+}
+.climblog__pin:hover .climblog__flag, .climblog__pin:focus-visible .climblog__flag { transform: translateY(-3px); }
+.climblog__rope {
+  position: absolute; bottom: 38px; width: 3px; height: calc((100% - 70px) * var(--h) / 100);
+  background: var(--chip); box-shadow: 0 0 8px var(--chip);
+  animation: hist-grow 700ms cubic-bezier(.2, .8, .2, 1) calc(400ms + var(--i) * 90ms) both; transform-origin: bottom;
+}
+.climblog__flag {
+  position: absolute; bottom: calc(38px + (100% - 70px) * var(--h) / 100); padding: 3px 6px;
+  font: 400 0.9rem/1 var(--font-pixel); color: #1a120a; background: var(--chip); border: 2px solid #1a120a;
+  transition: transform 120ms ease;
+  animation: label-in 300ms ease calc(900ms + var(--i) * 90ms) both;
+}
+.climblog__name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 0.78rem/1.2 var(--font-body); }
+.climblog__tier { font: 700 0.66rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; color: var(--chip); }
+
+.reveal { position: relative; }
+.reveal__all { position: absolute; top: 10px; right: 10px; font-size: .8rem; }
+
+.bank__summary { margin: 0 0 8px; }
+.bank__summary span { color: var(--slate-soft); }
+.bank__filter { width: 100%; margin: 0 0 12px; padding: 8px 10px; font: 600 1rem var(--font-body); border: 2px solid var(--ink, #1a120a); background: var(--parchment, #f4eedd); }
+.bank__tier { margin: 0 0 14px; }
+.bank__tier h3 { margin: 0 0 6px; font: 700 0.9rem/1.3 var(--font-body); }
+.bank__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; max-height: 260px; overflow: auto; }
+.bank__list li { padding: 3px 7px; font: 600 0.85rem/1.2 var(--font-body); border: 2px solid var(--chip); background: rgb(255 255 255 / .5); }
+.bank__list li.bank__mine { background: var(--chip); color: #1a120a; font-weight: 800; }
+.bank__hidden { margin: 4px 0 0; font-size: .8rem; color: var(--slate-soft); }
+@media (max-width: 40rem) {
+  .hist__bars { height: 90px; gap: 2px; }
+  .climblog { height: 150px; }
+  .climblog__name { font-size: .7rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hist__bar, .climblog__rope, .climblog__flag { animation: none; } }
+.sweep--out { opacity: 0; transition: opacity 250ms ease; }

@@ -4,8 +4,8 @@ scope: "Holidays, heritage months and cultural festivals that Dartmouth students
 family: people
 shape: recall
 slots: [5]
-status: sourced
-lonePine: central-student-affairs
+status: draft
+lonePine: tet
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -15,7 +15,7 @@ harvest:
   - { source: "student-life", kind: "page", pick: "links", maxWords: 6, url: "https://student-affairs.dartmouth.edu/departments-programs/units-student-affairs/student-life" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: central-student-affairs, canonical: "Central Student Affairs", aliases: ["Central Student Affair"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Central Student Affairs is listed in Dartmouth undergraduate student life.", sources: [student-life] } }
+  - { id: tet, canonical: "Tet", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Tet is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Dartmouth Powwows"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: diwali, canonical: "Diwali", aliases: ["Diwalis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lunar-new-year, canonical: "Lunar New Year", aliases: ["Lunar New Years"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -48,13 +48,3 @@ answers:
   - { id: purim, canonical: "Purim", aliases: ["Purims"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sukkot, canonical: "Sukkot", aliases: ["Sukkots"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chuseok, canonical: "Chuseok", aliases: ["Chuseoks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tet, canonical: "Tet", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: collis-center, canonical: "Collis Center", aliases: ["Collis Centre", "Collis Centers"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-center-for-social-impact, canonical: "Dartmouth Center for Social Impact", aliases: ["Dartmouth Centre for Social Impact", "Dartmouth Center for Social Impacts"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-forensic-union, canonical: "Dartmouth Forensic Union", aliases: ["Dartmouth Forensic Unions"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: new-student-orientation, canonical: "New Student Orientation", aliases: ["New Student Orientations"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: office-of-community-standards-accountability, canonical: "Office of Community Standards & Accountability", aliases: ["Office of Community Standards & Accountabilities"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: office-of-student-life, canonical: "Office of Student Life", aliases: ["Office of Student Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: residential-life, canonical: "Residential Life", aliases: ["Residential Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: student-life, canonical: "Student Life", aliases: ["Student Lifes"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: units, canonical: "Units", aliases: ["Unit"], sources: [student-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

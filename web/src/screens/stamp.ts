@@ -6,7 +6,7 @@ import { h, prefersReducedMotion } from '../ui/dom';
 import type { Screen } from './types';
 
 const AUTO_ADVANCE_MS = 3_800;
-const COUNT_MS = 1_500;
+const COUNT_MS = 1_700;
 
 export function stampScreen(climb: Climb, opts: { autoAdvance: boolean; onNext(): void }): Screen {
   const index = climb.index;
@@ -70,10 +70,19 @@ export function stampScreen(climb: Climb, opts: { autoAdvance: boolean; onNext()
     meter,
     error,
   );
+  // The tier line sweeps across the mountain at the moose's new height, then the card follows.
+  const sweep = h('div', { class: 'sweep', 'aria-hidden': 'true', style: `--chip: var(--tier-${accepted?.tier ?? 'timeout'})` },
+    h('span', { class: 'sweep__line' }),
+    h('span', { class: 'sweep__label sweep__label--left' }, tier ? tier.label : 'Out of time'),
+    h('span', { class: 'sweep__label sweep__label--right' }, `${after.toLocaleString('en-US')} ft`),
+    h('span', { class: 'sweep__pop' }, accepted ? `+${accepted.points}` : '+0'),
+  );
   const el = h('section', {
     class: 'screen screen--stamp',
     'aria-label': `${tier ? tier.label : 'Out of time'}. Now at ${after.toLocaleString('en-US')} feet.`,
   }, card);
+  // On the page itself: a transformed screen would otherwise clip a fixed-position line.
+  document.body.append(sweep);
 
   let autoTimer: ReturnType<typeof setTimeout> | undefined;
   const cancelAuto = () => {
@@ -97,19 +106,26 @@ export function stampScreen(climb: Climb, opts: { autoAdvance: boolean; onNext()
   };
   refresh();
 
-  // The counter climbs in eight steps alongside the moose.
+  // The counter climbs alongside the moose.
   const startedAt = performance.now();
   const reduced = prefersReducedMotion();
   let lastShown = -1;
   const frame = () => {
     const f = reduced ? 1 : Math.min(1, (performance.now() - startedAt) / COUNT_MS);
-    const value = Math.round(before + gained * (f >= 1 ? 1 : Math.floor(f * 8) / 8));
+    const eased = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+    const value = Math.round(before + gained * eased);
     if (value !== lastShown) {
       lastShown = value;
       counter.textContent = value.toLocaleString('en-US');
-      if (f >= 1) card.dataset.landed = 'true';
     }
+    // Easing reaches the final number a little early, so check landing every frame.
+    if (f >= 1 && card.dataset.landed !== 'true') card.dataset.landed = 'true';
   };
 
-  return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy: cancelAuto };
+  const destroy = () => {
+    cancelAuto();
+    sweep.classList.add('sweep--out');
+    setTimeout(() => sweep.remove(), 300);
+  };
+  return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy };
 }

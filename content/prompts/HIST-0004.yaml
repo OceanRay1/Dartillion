@@ -5,7 +5,7 @@ family: history
 shape: recall
 slots: [5]
 status: draft
-lonePine: alumni-and-affiliates-files
+lonePine: kiewit
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "d-2009-dartspeak", kind: "page", pick: "bold", url: "https://www.thedartmouth.com/article/2009/07/here-lies-the-life-death-and-legacy-of-dartspeak" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: alumni-and-affiliates-files, canonical: "Alumni and Affiliates Files", aliases: ["Alumni and Affiliates File"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Alumni and Affiliates Files is listed in Dartmouth College history research resources.", sources: [dartmouth-college-history] } }
+  - { id: kiewit, canonical: "Kiewit", aliases: ["Kiewits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Kiewit is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: thayer-dining-hall, canonical: "Thayer Dining Hall", aliases: ["Thayer Dining Halls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: food-court, canonical: "Food Court", aliases: ["Food Courts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: blitzmail, canonical: "BlitzMail", aliases: ["BlitzMails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -28,12 +28,3 @@ answers:
   - { id: dartmouth-medical-school, canonical: "Dartmouth Medical School", aliases: ["Dartmouth Medical Schools"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: amos-tuck-school, canonical: "Amos Tuck School", aliases: ["Amos Tuck Schools"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: indians, canonical: "Indians", aliases: ["Indian"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kiewit, canonical: "Kiewit", aliases: ["Kiewits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: general-catalog-1769-1940, canonical: "General Catalog 1769-1940", aliases: [], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: histories-of-the-college, canonical: "Histories of the College", aliases: ["Histories of the Colleges"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: information-on-buildings, canonical: "Information on Buildings", aliases: ["Information on Building"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: moors-charity-school-crib-sheet, canonical: "Moors Charity School Crib Sheet", aliases: ["Moors Charity School Crib Sheets"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: secondary-sources, canonical: "Secondary Sources", aliases: ["Secondary Source"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: subjects, canonical: "Subjects", aliases: ["Subject"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: vertical-files, canonical: "Vertical Files", aliases: ["Vertical File"], sources: [dartmouth-college-history], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

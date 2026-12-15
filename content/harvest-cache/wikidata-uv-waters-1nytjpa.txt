@@ -9,13 +9,6 @@ Ledge Pond
 Little Stocker Pond
 Rockybound Pond
 Stocker Pond
-The Pogue
-Silver Lake
-Line Pond
-Clark Pond
-Derby Pond
-Miller Pond
-Pout Pond
 Line Pond
 Rocky Pond
 Brackett Pond
@@ -23,7 +16,37 @@ Lake Morey
 Mason Pond
 Mudgetts Pond
 Post Pond
+Indian Pond
+Lake Katherine
+School Pond
+Lake Armington
+Lower Baker Pond
+Waukeena Lake
+Miller Pond
+Pout Pond
+Boutwell Brook
+Blaisdell Brook
+Ottauquechee River
+Beaver Brook
+North Branch Sugar River
+East Branch Beaver Brook
+Whitewater Brook
+South Branch Sugar River
+Bog Brook
+Cutts Brook
+Dodge Brook
+White Brook
+Ash Swamp Brook
+Hetty Brook
+West Branch Beaver Brook
+Silver Lake
+Line Pond
+The Pogue
+Sugar River
 Bryant Pond
+Walker Brook
+Gully Brook
+Blood Brook
 Crystal Lake
 Goose Pond
 Canaan Street Lake
@@ -34,60 +57,37 @@ Mascoma Lake
 Mirror Lake
 Mud Pond
 Spectacle Pond
+Clark Pond
 Grass Pond
 Kolelemook Lake
 Chase Pond
 Cole Pond
+Derby Pond
 Tewksbury Pond
 Three Thousand Acre Pond
-Sugar River
-Walker Brook
-Gully Brook
-Blood Brook
-Indian Pond
-Lake Katherine
-School Pond
-Lake Armington
-Lower Baker Pond
-Waukeena Lake
-Boutwell Brook
-Ottauquechee River
-Bog Brook
-White Brook
-Ash Swamp Brook
-Beaver Brook
-North Branch Sugar River
-East Branch Beaver Brook
-Whitewater Brook
-South Branch Sugar River
-Cutts Brook
-Dodge Brook
-Hetty Brook
-West Branch Beaver Brook
-Blaisdell Brook
+Bloody Brook
+Mascoma River
 Hibbard Brook
+Blodgett Brook
 Bloods Brook
+Girl Brook
 Beaver Brook
 Clay Brook
 Burr Brook
 Wine Brook
-Mascoma River
-Blodgett Brook
-Bloody Brook
-Girl Brook
+Hoyt Brook
 Knox River
 Bog Brook
 Butternut Brook
 Bicknell Brook
 Eastman Brook
 Grove Brook
+Hewes Brook
 Indian River (New Hampshire)
 Gulf Brook
 Crystal Lake Brook
 Haines Brook
 Hinkson Brook
-Hoyt Brook
-Hewes Brook
 Hewes Brook
 Blood Brook
 Clay Brook
@@ -101,8 +101,6 @@ Hoyt Brook
 Clifford Brook
 Atwell Brook
 Knapp Brook Pond Number 2
-Goose Pond
-Red Leaf Pond
 Cockermouth River
 Brown Brook
 South Branch Baker River
@@ -111,6 +109,8 @@ Atwell Brook
 Hoyt Brook
 Wise Brook
 Templeton Brook
+Goose Pond
+Red Leaf Pond
 Vondell Reservoir
 Connecticut River Reservoir
 Boston Lot Lake
@@ -141,19 +141,6 @@ Quabbinnight Brook
 Long Pond Brook
 Stone Brook
 Littlefield Brook
-Stony Brook
-Cold Brook
-Mink Brook
-Richmond Brook
-Windfall Brook
-Kedron Brook
-Lulls Brook
-North Branch Ottauquechee River
-North Bridgewater Brook
-Washburn Brook
-Beaver Brook
-Bailey Brook
-Dimick Brook
 Johnson Brook
 Taylor Brook
 Johnson Brook
@@ -161,16 +148,29 @@ Whetstone Brook
 Quimby Brook
 Roaring Brook
 Shaw Hill Brook
+Windfall Brook
 Madden Brook
 Pinney Hollow Brook
 Reservoir Brook
 Reading Pond Brook
 Taggart Brook
+Washburn Brook
 Kidder Brook
 Barker Brook
 Broad Brook
 Falls Brook
 Brimstone Brook
+Stony Brook
+Cold Brook
+Mink Brook
+Richmond Brook
+Kedron Brook
+Lulls Brook
+North Branch Ottauquechee River
+North Bridgewater Brook
+Beaver Brook
+Bailey Brook
+Dimick Brook
 Mill Brook
 Perkins Brook
 Pond Brook
@@ -185,30 +185,6 @@ Dalton Brook
 Broughton Brook
 Davis Hill Brook
 Gulf Stream
-Happy Valley Brook
-Quechee Gorge
-Whitman Brook
-Stockwell Brook
-Babcock Brook
-Cold Brook
-Cleveland Brook
-Whitewater Brook
-Sewall Brook
-Tweed River
-Second Branch White River
-Stoddard Brook
-Third Branch White River
-Bartlett Brook
-Broad Brook
-Brown Brook
-Locust Creek
-Camp Brook
-Gilead Brook
-Lilliesville Brook
-Little Stony Brook
-Mink Brook
-Stony Brook
-Bragg Brook
 Halfway Brook
 Trout Brook
 Hubbard Brook
@@ -226,6 +202,27 @@ Cady Brook
 Farnham Branch
 First Branch White River
 Smith Brook
+Cold Brook
+Cleveland Brook
+Whitewater Brook
+Sewall Brook
+Tweed River
+Second Branch White River
+Stoddard Brook
+Third Branch White River
+Bartlett Brook
+Broad Brook
+Brown Brook
+Locust Creek
+Camp Brook
+Gilead Brook
+Lilliesville Brook
+Little Stony Brook
+Happy Valley Brook
+Quechee Gorge
+Whitman Brook
+Stockwell Brook
+Babcock Brook
 Harlow Brook
 McArthur Brook
 Shepherd Brook
@@ -242,39 +239,42 @@ Podunk Brook
 Tigertown Brook
 Dimick Brook
 Dothan Brook
-Smith Brook
-Lovejoy Brook
+Mink Brook
+Stony Brook
+Bragg Brook
 New Boston Brook
 Stocker Brook
 Stroing Brook
 Charles Brown Brook
+Smith Brook
+Lovejoy Brook
 High Pole Branch
 Quation Brook
 Pressey Brook
 Straw Brook
 Elmers Brook
 Fay Brook
-Copperas Brook
-Jackson Brook
-Old City Brook
-West Branch Ompompanoosuc River
-Avery Brook
-Abbott Brook
-Lord Brook
-Alger Brook
-Fullon Brook
 Meadow Brook
 Jenkins Brook
 Cram Brook
 Gunn Brook
 Jail Brook
+Old City Brook
 Roaring Brook
+West Branch Ompompanoosuc River
 Zebedee Brook
 Barker Brook
 Beaver Meadow Brook
 Bicknell Brook
 Dickerman Brook
 Middle Brook
+Copperas Brook
+Jackson Brook
+Avery Brook
+Abbott Brook
+Lord Brook
+Alger Brook
+Fullon Brook
 Cookville Brook
 South Branch Waits River
 Smith Mountain Brook

@@ -1,3 +1,4 @@
+import type { AnswerBankView, Distribution } from '../../server/protocol';
 /**
  * The climb controller: the engine's state machine plus the network and the
  * clock. No DOM here, so it's tested directly in Node.
@@ -355,13 +356,17 @@ export class Climb {
 }
 
 /** Also used to fill in a stored record whose reveal never loaded. */
+/** Today's histogram and answer banks, from the last reveal per day. Too big for local storage, so kept in memory. */
+export const revealExtras = new Map<string, { banks?: AnswerBankView[]; distribution?: Distribution }>();
+
 export async function requestReveal(api: Pick<Api, 'reveal'>, record: ClimbRecord): Promise<PromptReveal[]> {
   if (record.tokens.some((t) => !t)) throw new ApiError('incomplete', 'This climb can’t show its reveal.', 400);
-  const { reveals } = await api.reveal({
+  const { reveals, banks, distribution } = await api.reveal({
     dateKey: record.dateKey,
     tokens: record.tokens as string[],
     answers: record.results.map((r) => (r.outcome.kind === 'accepted' ? r.outcome.answerId : null)),
   });
+  revealExtras.set(record.dateKey, { ...(banks ? { banks } : {}), ...(distribution ? { distribution } : {}) });
   return reveals;
 }
 

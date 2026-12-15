@@ -9,8 +9,10 @@ import { layoutFor, paintBackdrop, starField, trailPoint, type Layout } from './
 interface Particle { x: number; y: number; vx: number; vy: number; life: number; max: number; color: string }
 
 const SUMMIT_FT = 4802;
-const CLIMB_MS = 1500;
-const ZOOM_MS = 450;
+const CLIMB_MS = 1700;
+const ZOOM_MS = 750;
+const easeInOut = (f: number) => (f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2);
+const easeOut = (f: number) => 1 - Math.pow(1 - f, 3);
 
 export type Mood = 'idle' | 'focus' | 'stamp' | 'summit';
 
@@ -102,8 +104,7 @@ export class Scene {
 
   private currentZoom(now: number): number {
     const f = Math.min(1, (now - this.zoomStart) / ZOOM_MS);
-    const stepped = f >= 1 ? 1 : Math.floor(f * 4) / 4;
-    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * stepped;
+    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * easeOut(f);
   }
 
   lonePine(): void {
@@ -137,9 +138,8 @@ export class Scene {
 
   private currentT(now: number): number {
     const f = Math.min(1, (now - this.climbStart) / CLIMB_MS);
-    // Eight discrete steps: it should feel like a sprite walking, not a tween.
-    const stepped = Math.floor(f * 8) / 8;
-    return this.fromT + (this.toT - this.fromT) * (f >= 1 ? 1 : stepped);
+    // Smooth along the trail; the sprite still steps between walking frames.
+    return this.fromT + (this.toT - this.fromT) * easeInOut(f);
   }
 
   private burst(at: { x: number; y: number }, colors: string[], n: number, speed = 0.9): void {
@@ -174,11 +174,14 @@ export class Scene {
       const anchorY = l.h > l.w ? 0.72 : 0.62;
       const sx = Math.min(Math.max(p.x - vw / 2, 0), l.w - vw);
       const sy = Math.min(Math.max(p.y - vh * anchorY, 0), l.h - vh);
-      ctx.setTransform(zoom, 0, 0, zoom, -sx * zoom, -sy * zoom);
+      // Whole-pixel offsets keep the art crisp while the camera glides.
+      this.view = { zoom, ox: Math.round(-sx * zoom), oy: Math.round(-sy * zoom) };
     } else {
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      this.view = { zoom: 1, ox: 0, oy: 0 };
     }
+    ctx.setTransform(this.view.zoom, 0, 0, this.view.zoom, this.view.ox, this.view.oy);
     ctx.drawImage(this.backdrop, 0, 0);
+    if (!reduced) this.drawClouds(now);
     if (!reduced) this.drawAurora(now);
 
     for (const s of this.stars) {
@@ -208,7 +211,20 @@ export class Scene {
       ctx.fillStyle = `rgba(242, 193, 78, ${glow * (1.4 - r / 9)})`;
       ctx.fillRect(lanternX - r, my + 8 - r, r * 2 + 1, r * 2 + 1);
     }
-    drawSprite(ctx, frame, mx, my, PALETTE, flip);
+    drawSprite(ctx, frame, Math.round(mx), Math.round(my), PALETTE, flip);
+    this.publishMoose(p.x, my);
+
+    // Chimney smoke from the Lodj.
+    if (!reduced) {
+      const [lx, ly] = l.trail[0]!;
+      for (let i = 0; i < 6; i++) {
+        const age = ((now / 900 + i / 6) % 1);
+        const sx = Math.round(lx - 7 + Math.sin(age * 5 + i) * 1.5 + age * 4);
+        const sy = Math.round(ly - 9 - age * 14);
+        ctx.fillStyle = `rgba(207, 214, 204, ${0.45 * (1 - age)})`;
+        ctx.fillRect(sx, sy, age > 0.5 ? 2 : 1, 1);
+      }
+    }
 
     // Particles.
     this.particles = this.particles.filter((q) => q.life < q.max);
@@ -253,6 +269,39 @@ export class Scene {
     if (this.mood === 'focus') {
       ctx.fillStyle = 'rgba(4, 12, 8, 0.25)';
       ctx.fillRect(0, 0, l.w, l.h);
+    }
+  }
+
+  private view = { zoom: 1, ox: 0, oy: 0 };
+  private lastPublished = '';
+
+  /** Where the moose is on screen, as CSS variables, for the tier sweep line. */
+  private publishMoose(x: number, y: number): void {
+    const scale = this.canvas.clientWidth / Math.max(1, this.canvas.width);
+    const sx = Math.round((x * this.view.zoom + this.view.ox) * scale);
+    const sy = Math.round((y * this.view.zoom + this.view.oy) * scale);
+    const key = `${sx},${sy}`;
+    if (key === this.lastPublished) return;
+    this.lastPublished = key;
+    const root = document.documentElement.style;
+    root.setProperty('--moose-x', `${sx}px`);
+    root.setProperty('--moose-y', `${sy}px`);
+  }
+
+  /** Three slow pixel clouds drifting across the upper sky. */
+  private drawClouds(now: number): void {
+    const { ctx, layout: l } = this;
+    for (let i = 0; i < 3; i++) {
+      const speed = 0.004 + i * 0.0015;
+      const width = 14 + i * 6;
+      const x = Math.round(((now * speed + i * l.w * 0.4) % (l.w + width * 2)) - width);
+      const y = Math.round(l.h * (0.08 + i * 0.09));
+      ctx.fillStyle = i === 0 ? 'rgba(46, 72, 74, 0.55)' : 'rgba(36, 60, 62, 0.5)';
+      ctx.fillRect(x, y, width, 2);
+      ctx.fillRect(x + 3, y - 1, width - 7, 1);
+      ctx.fillRect(x + 5, y - 2, Math.max(2, width - 12), 1);
+      ctx.fillStyle = 'rgba(120, 150, 140, 0.25)';
+      ctx.fillRect(x + 4, y - 2, Math.max(2, width - 12), 1);
     }
   }
 

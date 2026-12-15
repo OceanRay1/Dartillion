@@ -4,8 +4,8 @@ scope: "Gyms, fields, rinks, courts, pools and trails that Dartmouth students us
 family: place
 shape: recall
 slots: [1]
-status: sourced
-lonePine: all-news
+status: draft
+lonePine: ledyard-canoe-club
 notAnswers: []
 aliasRules: { stripSuffixes: [" Center", " Field", " Arena", " Pool", " Gym"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "adm-athletics-rec", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/student-groups-activities/athletics-recreation" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: all-news, canonical: "All News", aliases: ["All New"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "All News is listed in Dartmouth Athletics facilities.", sources: [athletics-facilities] } }
+  - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Ledyard Canoe Club is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: alumni-gym, canonical: "Alumni Gym", aliases: ["Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: zimmerman-fitness-center, canonical: "Zimmerman Fitness Center", aliases: ["Zimmerman Fitness Centre", "Zimmerman Fitness Centers", "Zimmerman Fitness"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: memorial-field, canonical: "Memorial Field", aliases: ["Memorial Fields", "Memorial", "Memorials"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -43,9 +43,3 @@ answers:
   - { id: sachem-fields, canonical: "Sachem Fields", aliases: ["Sachem Field"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kresge-fitness-center, canonical: "Kresge Fitness Center", aliases: ["Kresge Fitness Centre", "Kresge Fitness Centers", "Kresge Fitness"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gile-mountain, canonical: "Gile Mountain", aliases: ["Gile Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: all-videos, canonical: "All Videos", aliases: ["All Video"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: berry-squash-courts, canonical: "Berry Squash Courts", aliases: ["Berry Squash Court"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lewinstein-athletic-center, canonical: "Lewinstein Athletic Center", aliases: ["Lewinstein Athletic Centre", "Lewinstein Athletic Centers", "Lewinstein Athletic", "Lewinstein Athletics"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: skip-ad, canonical: "Skip Ad", aliases: [], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: tim-and-barbara-michels-family-boathouse, canonical: "Tim and Barbara Michels Family Boathouse", aliases: ["Tim and Barbara Michels Family Boathouses"], sources: [athletics-facilities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

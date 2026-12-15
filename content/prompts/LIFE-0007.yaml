@@ -4,8 +4,8 @@ scope: "Cities, countries or programs offered as Dartmouth FSPs, LSAs or exchang
 family: life
 shape: recall
 slots: [1]
-status: sourced
-lonePine: a-curriculum-designed-for-explorers
+status: draft
+lonePine: ghana
 notAnswers: ["abroad"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "adm-study-world", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/majors-minors/study-around-world" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: a-curriculum-designed-for-explorers, canonical: "A Curriculum Designed for Explorers", aliases: ["A Curriculum Designed for Explorer"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "A Curriculum Designed for Explorers is listed in Study Around the World.", sources: [adm-study-world] } }
+  - { id: ghana, canonical: "Ghana", aliases: ["Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Ghana is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: london, canonical: "London", aliases: ["Londons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: barcelona, canonical: "Barcelona", aliases: ["Barcelonas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rome, canonical: "Rome", aliases: ["Romes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -70,30 +70,3 @@ answers:
   - { id: ecuador, canonical: "Ecuador", aliases: ["Ecuadors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: galapagos, canonical: "Galápagos", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senegal, canonical: "Senegal", aliases: ["Senegals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ghana, canonical: "Ghana", aliases: ["Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: all-news-stories, canonical: "All News Stories", aliases: ["All News Story", "All News Storie"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: apply-to-dartmouth, canonical: "Apply to Dartmouth", aliases: ["Apply to Dartmouths"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: ariana-thornton-2029, canonical: "Ariana Thornton 2029", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-spring-break, canonical: "Dartmouth Spring Break!", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: exchange, canonical: "Exchange", aliases: ["Exchanges"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: experience-dartmouth, canonical: "Experience Dartmouth", aliases: ["Experience Dartmouths"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: foreign-study-programs, canonical: "Foreign Study Programs", aliases: ["FSPs", "Foreign Study Program"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: internships-and-fellowships, canonical: "Internships and Fellowships", aliases: ["Internships and Fellowship"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: language-study-abroad, canonical: "Language Study Abroad", aliases: ["LSA", "Language Study Abroads"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lauren-groulx-2027, canonical: "Lauren Groulx 2027", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: madison-wuu-2028, canonical: "Madison Wuu 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: mario-lopez-2028, canonical: "Mario Lopez 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: michal-demeter-tvrdon-2027, canonical: "Michal Demeter Tvrdoň 2027", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: off-campus-programs, canonical: "Off-Campus programs", aliases: ["Off-Campus program"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: rika-masuda-singh-2028, canonical: "Rika Masuda Singh 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: serena-goldstein-2028, canonical: "Serena Goldstein 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: study-abroad-and-transfer-aid, canonical: "Study abroad and transfer aid", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-d-plan, canonical: "The D-Plan", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-dining-table, canonical: "The Dining Table", aliases: ["The Dining Tables", "Dining Tables"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-pantheon, canonical: "The Pantheon!", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: transfer-term, canonical: "Transfer Term", aliases: ["Transfer Terms"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: una-vita-piena, canonical: "Una Vita Piena", aliases: ["Una Vita Pienas"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: undergraduate-admissions, canonical: "Undergraduate Admissions", aliases: ["Undergraduate Admission"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: vic-cosmo-2028, canonical: "Vic Cosmo 2028", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: visit-the-blog, canonical: "Visit the Blog", aliases: ["Visit the Blogs"], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: whats-the-d-plan, canonical: "What's the D-Plan?", aliases: [], sources: [adm-study-world], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

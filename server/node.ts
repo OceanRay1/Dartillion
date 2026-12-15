@@ -5,6 +5,7 @@ import { loadBundles } from './bundles';
 import { route, type ServerContext } from './handlers';
 import { noopLog, upstashLog } from './log';
 import { createLimiter } from './limiter';
+import { memoryScores, upstashScores } from './distribution';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DEFAULT_JUDGE_MODEL, anthropicLlm, fakeLlm, type Llm } from './ai/llm';
@@ -18,6 +19,9 @@ function fixtureLlm(path: string): Llm {
     return JSON.stringify(table[answer] ?? { valid: false, canonical: answer, confidence: 0.9, signals: [], rationale: 'Not a member of the category.' });
   });
 }
+
+/** One in-memory store per process, so local climbs accumulate across requests. */
+const sharedMemoryScores = memoryScores();
 
 export function judgeFromEnv(env: NodeJS.ProcessEnv): ServerContext['judge'] {
   if (env.DARTILLION_JUDGE === 'off') return undefined;
@@ -60,6 +64,7 @@ export function contextFromEnv(overrides: Partial<ServerContext> = {}): ServerCo
     allowDateOverride: env.DARTILLION_ALLOW_DATE_OVERRIDE === '1',
     config: GAME_CONFIG,
     limiter: createLimiter(),
+    scores: env.UPSTASH_REDIS_REST_URL && env.UPSTASH_REDIS_REST_TOKEN ? upstashScores(env.UPSTASH_REDIS_REST_URL, env.UPSTASH_REDIS_REST_TOKEN) : sharedMemoryScores,
     judge: judgeFromEnv(env),
     ...overrides,
   };

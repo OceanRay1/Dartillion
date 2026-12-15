@@ -5,7 +5,7 @@ family: hanover
 shape: recall
 slots: [3]
 status: draft
-lonePine: robert-frost-farm-the-gully
+lonePine: squam-lake
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: ["Mount ", "The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "wiki-nhl-vt", kind: "wikipedia", page: "List of National Historic Landmarks in Vermont", pick: "cells", maxWords: 7 }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: robert-frost-farm-the-gully, canonical: "Robert Frost Farm, The Gully", aliases: ["Robert Frost Farm, The Gullies"], sources: [wiki-nhl-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Robert Frost Farm, The Gully is listed in List of National Historic Landmarks in Vermont.", sources: [wiki-nhl-vt] } }
+  - { id: squam-lake, canonical: "Squam Lake", aliases: ["Squam Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Squam Lake is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: mount-washington, canonical: "Mount Washington", aliases: ["Mt Washington", "Mount Washingtons", "Washington", "Washingtons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: old-man-of-the-mountain, canonical: "Old Man of the Mountain", aliases: ["Old Man of the Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: franconia-notch, canonical: "Franconia Notch", aliases: ["Franconia Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -54,7 +54,3 @@ answers:
   - { id: cathedral-of-the-pines, canonical: "Cathedral of the Pines", aliases: ["Cathedral of the Pine"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: americas-stonehenge, canonical: "America’s Stonehenge", aliases: ["America’s Stonehenges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: castle-in-the-clouds, canonical: "Castle in the Clouds", aliases: ["Castle in the Cloud"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: squam-lake, canonical: "Squam Lake", aliases: ["Squam Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: delisted-landmark, canonical: "Delisted Landmark", aliases: ["Delisted Landmarks"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }
-  - { id: national-historic-landmark, canonical: "National Historic Landmark", aliases: ["National Historic Landmarks"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }
-  - { id: national-historic-landmark-district, canonical: "National Historic Landmark District", aliases: ["National Historic Landmark Districts"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }

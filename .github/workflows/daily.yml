@@ -1,0 +1,58 @@
+name: Nightly Autopilot
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # Daily at 06:17 UTC (avoiding top-of-hour jitter)
+  workflow_dispatch:
+    inputs:
+      ahead:
+        description: "Days ahead to schedule"
+        required: false
+        default: "7"
+      no_generate:
+        description: "Skip generating new prompts (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+
+      - name: Run daily autopilot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          DARTILLION_RESEARCH_MODEL: ${{ vars.DARTILLION_RESEARCH_MODEL }}
+        run: |
+          AHEAD="${{ github.event.inputs.ahead || '7' }}"
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.no_generate }}" = "true" ]; then
+            EXTRA_FLAGS="--no-generate"
+          fi
+          npm run daily -- --ahead "$AHEAD" $EXTRA_FLAGS
+
+      - name: Open PR with content updates
+        uses: peter-evans/create-pull-request@v8
+        with:
+          add-paths: |
+            content/**
+          branch: chore/daily-content
+          delete-branch: true
+          title: "chore(content): daily autopilot updates"
+          commit-message: "chore(content): daily autopilot updates"
+          body: "Automated updates from `npm run daily`."

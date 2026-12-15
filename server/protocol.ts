@@ -62,8 +62,28 @@ export interface RevealRequest {
   answers: Array<string | null>;
 }
 
+export interface AnswerBankView {
+  /** Answers per tier, listed tiers only; counts include answers kept out of lists. */
+  tiers: Array<{ tier: TierId; count: number; answers: string[] }>;
+  total: number;
+}
+
+export interface Distribution {
+  binSize: number;
+  max: number;
+  /** Players per bin (estimate plus real climbs), rounded. */
+  bins: number[];
+  /** Real climbs recorded today. */
+  players: number;
+  /** Share of today's players below you, 0 to 100. */
+  percentile: number;
+  points: number;
+}
+
 export interface RevealResponse {
   reveals: PromptReveal[];
+  banks?: AnswerBankView[];
+  distribution?: Distribution;
 }
 
 export interface ErrorResponse {

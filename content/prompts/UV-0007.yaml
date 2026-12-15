@@ -5,7 +5,7 @@ family: hanover
 shape: recall
 slots: [4]
 status: draft
-lonePine: white-mountains-insurance-group
+lonePine: hanover-consumer-cooperative
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: ["The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -15,7 +15,7 @@ harvest:
   - { source: "wiki-hanover-nh", kind: "wikipedia", page: "Hanover, New Hampshire", sections: ["Economy", "Culture", "Arts"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: white-mountains-insurance-group, canonical: "White Mountains Insurance Group", aliases: ["White Mountains Insurance Groups"], sources: [wiki-hanover-nh], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "White Mountains Insurance Group is listed in Hanover, New Hampshire.", sources: [wiki-hanover-nh] } }
+  - { id: hanover-consumer-cooperative, canonical: "Hanover Consumer Cooperative", aliases: ["Hanover Consumer Cooperatives"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hanover Consumer Cooperative is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: dartmouth-co-op, canonical: "Dartmouth Co-op", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-bookstore, canonical: "Dartmouth Bookstore", aliases: ["Dartmouth Bookstores"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: left-bank-books, canonical: "Left Bank Books", aliases: ["Left Bank Book"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -36,5 +36,3 @@ answers:
   - { id: bank-of-america, canonical: "Bank of America", aliases: ["Bank of Americas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: td-bank, canonical: "TD Bank", aliases: ["TD Banks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: citizens-bank, canonical: "Citizens Bank", aliases: ["Citizens Banks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hanover-consumer-cooperative, canonical: "Hanover Consumer Cooperative", aliases: ["Hanover Consumer Cooperatives"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hypertherm, canonical: "Hypertherm", aliases: ["Hypertherms"], sources: [wiki-hanover-nh], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

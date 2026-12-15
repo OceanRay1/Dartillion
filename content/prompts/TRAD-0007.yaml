@@ -4,8 +4,8 @@ scope: "The kinds of trips trippees can choose: hiking, paddling, cabin camping 
 family: trad
 shape: recall
 slots: [2]
-status: sourced
-lonePine: croo
+status: draft
+lonePine: birding
 notAnswers: []
 aliasRules: { stripSuffixes: [" trip", " trips"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -17,7 +17,7 @@ harvest:
   - { source: "dartmouth-outdoor-programs", kind: "page", pick: "links", maxWords: 4, url: "https://outdoors.dartmouth.edu/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: croo, canonical: "Croo", aliases: ["Croos"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Croo is listed in Trippees, Lodj, Croo: what does it mean?.", sources: [adm-halsey-trips] } }
+  - { id: birding, canonical: "birding", aliases: ["birdings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "birding is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: hiking, canonical: "hiking", aliases: ["hikings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: canoeing, canonical: "canoeing", aliases: ["canoeings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kayaking, canonical: "kayaking", aliases: ["kayakings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -36,25 +36,3 @@ answers:
   - { id: mountain-biking, canonical: "mountain biking", aliases: ["mountain bikings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: road-biking, canonical: "road biking", aliases: ["road bikings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: paddling, canonical: "paddling", aliases: ["paddlings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: birding, canonical: "birding", aliases: ["birdings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: croolings, canonical: "Croolings", aliases: ["Crooling"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["Dartmouth Outing Clubs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: doc, canonical: "DOC", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip", "First-Year"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: flair, canonical: "Flair", aliases: ["Flairs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: gilmans-island, canonical: "Gilman's Island", aliases: ["Gilman's Islands"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: ledyard-docks, canonical: "Ledyard Docks", aliases: ["Ledyard Dock"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lodj, canonical: "Lodj", aliases: ["Lodjs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["Moosilauke Ravine Lodges"], sources: [adm-halsey-trips, dartmouth-outdoor-programs], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }
-  - { id: note, canonical: "NOTE", aliases: ["NOTEs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: quick-terminology-recap, canonical: "Quick terminology recap", aliases: ["Quick terminology recaps"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: reserve-a-cabin, canonical: "Reserve a Cabin", aliases: ["Reserve a Cabins"], sources: [dartmouth-outdoor-programs], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: second-college-grant, canonical: "Second College Grant", aliases: ["Second College Grants"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: sklodj, canonical: "Sklodj", aliases: ["Sklodjs"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: sunrike, canonical: "Sunrike", aliases: ["Sunrikes"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: tls, canonical: "TLs", aliases: [], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: trailhead, canonical: "Trailhead", aliases: ["Trailheads"], sources: [dartmouth-outdoor-programs], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: trippees, canonical: "Trippees", aliases: ["Trippee"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: trips, canonical: "Trips", aliases: ["Trip"], sources: [adm-halsey-trips], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: watch-video-watch-video, canonical: "Watch Video Watch Video", aliases: ["Watch Video Watch Videos"], sources: [dartmouth-outdoor-programs], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

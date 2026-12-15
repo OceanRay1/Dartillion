@@ -23,6 +23,8 @@ export interface BankAnswer {
   canonical: string;
   detail?: string;
   tier: TierId;
+  /** Valid, but never listed in reveals or the answer bank. */
+  hidden?: true;
 }
 
 export interface RevealSource {

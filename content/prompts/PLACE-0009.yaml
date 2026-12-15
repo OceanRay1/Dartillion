@@ -5,7 +5,7 @@ family: place
 shape: recall
 slots: [3]
 status: draft
-lonePine: asian-art-at-dartmouth-exhibition-opening
+lonePine: the-lone-pine
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,32 +16,10 @@ harvest:
   - { source: "wiki-hood", kind: "wikipedia", page: "Hood Museum of Art", pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: asian-art-at-dartmouth-exhibition-opening, canonical: "ASIAN ART AT DARTMOUTH EXHIBITION OPENING", aliases: ["ASIAN ART AT DARTMOUTH EXHIBITION OPENINGs"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "ASIAN ART AT DARTMOUTH EXHIBITION OPENING is listed in Hood Museum of Art.", sources: [hood-museum] } }
+  - { id: the-lone-pine, canonical: "The Lone Pine", aliases: ["The Lone Pines", "Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Lone Pine is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: the-orozco-murals, canonical: "the Orozco murals", aliases: ["the Orozco mural", "Orozco mural"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-epic-of-american-civilization, canonical: "The Epic of American Civilization", aliases: ["The Epic of American Civilizations", "Epic of American Civilizations"], sources: [wiki-hood, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-epic-of-american-civilization, canonical: "The Epic of American Civilization", aliases: ["The Epic of American Civilizations", "Epic of American Civilizations"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hovey-murals, canonical: "Hovey Murals", aliases: ["Hovey Mural"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: allen-fountain, canonical: "Allen Fountain", aliases: ["Allen Fountains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lone-pine-stump, canonical: "Lone Pine stump", aliases: ["Lone Pine stumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-bema, canonical: "the Bema", aliases: ["the Bemas", "Bemas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-lone-pine, canonical: "The Lone Pine", aliases: ["The Lone Pines", "Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: art-museum, canonical: "art museum", aliases: ["art museums"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: ashurnasirpal-ii, canonical: "Ashurnasirpal II", aliases: [], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: assyria, canonical: "Assyria", aliases: ["Assyrias"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: chad-floyd, canonical: "Chad Floyd", aliases: ["Chad Floyds"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: charles-willard-moore, canonical: "Charles Willard Moore", aliases: ["Charles Willard Moores"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: exhibition-tour, canonical: "EXHIBITION TOUR", aliases: ["EXHIBITION TOURs"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hanover-new-hampshire, canonical: "Hanover, New Hampshire", aliases: ["Hanover, New Hampshires"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hood, canonical: "HOOD", aliases: ["HOODs"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hood-highlights-tour, canonical: "HOOD HIGHLIGHTS TOUR", aliases: ["HOOD HIGHLIGHTS TOURs"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: james-nachtwey, canonical: "James Nachtwey", aliases: ["James Nachtweys"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: jose-clemente-orozco, canonical: "José Clemente Orozco", aliases: ["José Clemente Orozcos"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: learn-more, canonical: "Learn More >", aliases: [], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: maker-drop-in, canonical: "MAKER DROP-IN", aliases: [], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: national-historic-landmark, canonical: "National Historic Landmark", aliases: ["National Historic Landmarks"], sources: [wiki-hood], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: storytime-in-the-galleries, canonical: "STORYTIME IN THE GALLERIES", aliases: ["STORYTIME IN THE GALLERy", "STORYTIME IN THE GALLERIE"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-john-kobal-foundation-collection-lecture, canonical: "THE JOHN KOBAL FOUNDATION COLLECTION LECTURE", aliases: ["THE JOHN KOBAL FOUNDATION COLLECTION LECTUREs", "JOHN KOBAL FOUNDATION COLLECTION LECTUREs"], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: view-all-events, canonical: "View All Events >", aliases: [], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: view-all-exhibitions, canonical: "View All Exhibitions >", aliases: [], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: view-all-news, canonical: "View All News >", aliases: [], sources: [hood-museum], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

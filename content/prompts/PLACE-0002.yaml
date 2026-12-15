@@ -86,6 +86,7 @@ answers:
   - { id: forbes, canonical: "Forbes", aliases: ["Forbe"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: house-communities, canonical: "House Communities", aliases: ["House Community", "House Communitie"], sources: [dartmouth-residential-life], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: image, canonical: "Image", aliases: ["Images"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: image-lottiefile, canonical: "Image Lottiefile", aliases: ["Image Lottiefiles"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: image-thumbnail, canonical: "Image Thumbnail", aliases: ["Image Thumbnails"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: residential-college, canonical: "residential college", aliases: ["residential colleges"], sources: [wiki-dartmouth-college], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: see-photos, canonical: "See Photos", aliases: ["See Photo"], sources: [dartmouth-house-communities], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

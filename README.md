@@ -89,6 +89,13 @@ The client is framework-free TypeScript bundled with esbuild. The blueprint call
 - The server uses `content/schedule.yaml` when it lists the date. Otherwise it picks deterministically: same date and content, same five prompts, on every server.
 - The fallback respects slots, distinct families and a 180-day rerun cooldown. When the bank is too small for that, it reuses the least recently used prompts instead of failing.
 
+## The summit screen
+
+After the last prompt the server sends, along with the reveal:
+
+- **Today's distribution.** It starts as a bell curve estimated from how common the day's answers are (`server/distribution.ts`), counted as 120 imaginary players. Every finished climb is added once per device, so the curve moves toward how people really play. With the Upstash variables set, real climbs are shared across server instances; without them, each instance counts its own.
+- **Each prompt's answer bank,** grouped by tier with counts, so players can tap a prompt and see what else would have counted. Answers kept out of reveals are counted but not listed.
+
 ## Answer banks: one command, no AI, no keys
 
 Every prompt says where its answers live, and one command fills them in:
@@ -221,7 +228,7 @@ This configuration has **not** been deployed or tested on Vercel. The handlers a
 
 ## Tests
 
-- `npm test`: 155 tests, including `tests/harvest.test.ts` (the populate pipeline end to end, with caching and the offline fallback) and including `tests/answer-coverage.test.ts`, which plays the checker like a person: real answers, typos and nicknames that must be accepted and read correctly, famous non-alumni that must be rejected, and 3,000 random strings that must almost never score. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
+- `npm test`: 158 tests, including `tests/harvest.test.ts` (the populate pipeline end to end, with caching and the offline fallback) and including `tests/answer-coverage.test.ts`, which plays the checker like a person: real answers, typos and nicknames that must be accepted and read correctly, famous non-alumni that must be rejected, and 3,000 random strings that must almost never score. Engine and content rules, server handlers with a fake clock, the client controller played against the real handlers (double submits, answers in flight at the deadline, network failures, refresh and resume), storage and streaks.
 - `npm run test:e2e`: 12 browser tests on phone (390×844) and desktop (1440×900). Full climb with misses and typo correction, AI-judged answers (offline fixture judge) and their stored scores, the marquee on short laptop screens, the post-answer climb (counter, landmark, altimeter), sharing (copied text and a 1080×1350 PNG), friend challenge links, refresh mid-prompt, a finished day staying finished, settings persistence, keyboard-only play, menus hidden during prompts, and server-error recovery.
 
 The browser tests block Google Fonts (they run offline), so they exercise the fallback fonts. They use a fixture judge (`tests/e2e/judge-fixture.json`, via `DARTILLION_FAKE_JUDGE`); the real Anthropic calls are covered by unit tests with a fake `fetch`, and haven’t been run against the live API from this repo’s build environment.

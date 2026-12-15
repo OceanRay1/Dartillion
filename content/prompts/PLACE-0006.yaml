@@ -4,8 +4,8 @@ scope: "Academic buildings with classrooms, labs or lecture halls, past or prese
 family: place
 shape: recall
 slots: [4]
-status: sourced
-lonePine: advance-transit
+status: draft
+lonePine: baker-berry-library
 notAnswers: []
 aliasRules: { stripSuffixes: [" Hall", " Center", " Laboratory", " Lab"], stripPrefixes: [], person: false, acronyms: true }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "campus-map", kind: "page", pick: "links", maxWords: 6, url: "https://home.dartmouth.edu/about/campus-map" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: advance-transit, canonical: "Advance Transit", aliases: ["Advance Transits"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Advance Transit is listed in Official Dartmouth campus map.", sources: [campus-map] } }
+  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Baker-Berry Library is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls", "Dartmouth", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kemeny-hall, canonical: "Kemeny Hall", aliases: ["Kemeny Halls", "Kemeny", "Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: silsby-hall, canonical: "Silsby Hall", aliases: ["Silsby Halls", "Silsby", "Silsbies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -50,23 +50,3 @@ answers:
   - { id: raven-house, canonical: "Raven House", aliases: ["Raven Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rollins-chapel, canonical: "Rollins Chapel", aliases: ["Rollins Chapels"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wentworth-hall, canonical: "Wentworth Hall", aliases: ["Wentworth Halls", "Wentworth", "Wentworths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: airport-information, canonical: "airport information", aliases: ["airport informations"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: amtrak, canonical: "Amtrak", aliases: ["Amtraks"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: bradley-international-airport, canonical: "Bradley International Airport", aliases: ["Bradley International Airports", "BIA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: bus, canonical: "bus", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-and-the-upper-valley, canonical: "Dartmouth and the Upper Valley", aliases: ["Dartmouth and the Upper Valleys", "DUV"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-coach, canonical: "Dartmouth Coach", aliases: ["Dartmouth Coachs"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: greyhound, canonical: "Greyhound", aliases: ["Greyhounds"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lebanon-airport, canonical: "Lebanon Airport", aliases: ["Lebanon Airports"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: logan-international-airport, canonical: "Logan International Airport", aliases: ["Logan International Airports", "LIA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: manchester-boston-regional-airport, canonical: "Manchester-Boston Regional Airport", aliases: ["Manchester-Boston Regional Airports", "MRA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: office-of-undergraduate-admissions, canonical: "Office of Undergraduate Admissions", aliases: ["Office of Undergraduate Admission", "OUA"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: online-map, canonical: "Online map", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: printable-map, canonical: "Printable map", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: rental-car, canonical: "rental car", aliases: [], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: sedan-services, canonical: "sedan services", aliases: ["sedan service"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: train, canonical: "train", aliases: ["trains"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: transportation-options, canonical: "Transportation Options", aliases: ["Transportation Option"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: virtual-visit, canonical: "Virtual visit", aliases: ["Virtual visits"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: visiting-campus, canonical: "Visiting campus", aliases: ["Visiting campu"], sources: [campus-map], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

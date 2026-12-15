@@ -32,7 +32,7 @@ export function compilePrompt(prompt: Prompt, content: ContentBundle): BankPromp
   const byTier = new Map<TierId, Array<{ answerId: string; canonical: string }>>();
   for (const a of prompt.answers) {
     const tier = resolveTier({ signals: a.signals, override: a.override, isLonePine: a.id === prompt.lonePine }).final;
-    answers[a.id] = { canonical: a.canonical, ...(a.detail ? { detail: a.detail } : {}), tier };
+    answers[a.id] = { canonical: a.canonical, ...(a.detail ? { detail: a.detail } : {}), tier, ...(a.featurable ? {} : { hidden: true as const }) };
     if (a.featurable && a.verification === 'verified' && a.id !== prompt.lonePine) {
       const list = byTier.get(tier) ?? [];
       list.push({ answerId: a.id, canonical: a.canonical });

@@ -4,8 +4,8 @@ scope: "Classes that count toward the physical education requirement, or intramu
 family: athletics
 shape: recall
 slots: [3]
-status: sourced
-lonePine: alumni-gym
+status: draft
+lonePine: cpr
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "athletics-main", kind: "page", pick: "links", maxWords: 4, keep: "Intramural|Rec|Club|PE|Physical", url: "https://dartmouthsports.com/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: alumni-gym, canonical: "Alumni Gym", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Alumni Gym is listed in My Favorite Requirement: Wellness Education at Dartmouth.", sources: [adm-wellness-pe] } }
+  - { id: cpr, canonical: "CPR", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "CPR is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: yoga, canonical: "yoga", aliases: ["yogas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: swimming, canonical: "swimming", aliases: ["swimmings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: skiing, canonical: "skiing", aliases: ["skiings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -60,13 +60,3 @@ answers:
   - { id: cycling, canonical: "cycling", aliases: ["cyclings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lifeguarding, canonical: "lifeguarding", aliases: ["lifeguardings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: first-aid, canonical: "first aid", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cpr, canonical: "CPR", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: collis, canonical: "Collis", aliases: ["Colli"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dozens-of-options-to-choose-from, canonical: "dozens of options to choose from", aliases: ["dozens of options to choose froms"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: second-college-grant, canonical: "Second College Grant", aliases: ["Second College Grants"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: skiing-class, canonical: "skiing class", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: students-have-to-take-three-courses, canonical: "Students have to take three courses", aliases: ["Students have to take three course"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: theyre-59-for-first-years, canonical: "they're $59 for first-years!", aliases: [], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: trip-leader, canonical: "Trip Leader", aliases: ["Trip Leaders"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: wellness-education, canonical: "Wellness Education", aliases: ["Wellness Educations"], sources: [adm-wellness-pe], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

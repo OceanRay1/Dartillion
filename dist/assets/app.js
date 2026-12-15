@@ -570,13 +570,15 @@ var Climb = class {
     }
   }
 };
+var revealExtras = /* @__PURE__ */ new Map();
 async function requestReveal(api, record) {
   if (record.tokens.some((t) => !t)) throw new ApiError("incomplete", "This climb can\u2019t show its reveal.", 400);
-  const { reveals } = await api.reveal({
+  const { reveals, banks, distribution } = await api.reveal({
     dateKey: record.dateKey,
     tokens: record.tokens,
     answers: record.results.map((r2) => r2.outcome.kind === "accepted" ? r2.outcome.answerId : null)
   });
+  revealExtras.set(record.dateKey, { ...banks ? { banks } : {}, ...distribution ? { distribution } : {} });
   return reveals;
 }
 function resultsOf(state) {
@@ -738,60 +740,120 @@ function trailPoint(l, t) {
   return { x: l.cx, y: l.summitY, dir: 1 };
 }
 var SKY = ["#040d08", "#06120b", "#08170f", "#0b1e14", "#0e2419"];
+var BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+function dither(x, y, mix) {
+  return mix * 16 > BAYER[(y & 3) * 4 + (x & 3)] + 0.5;
+}
+function hexToRgb(h2) {
+  const n = parseInt(h2.slice(1), 16);
+  return [n >> 16 & 255, n >> 8 & 255, n & 255];
+}
 function paintBackdrop(ctx, l) {
   const { w, h: h2 } = l;
-  const band = Math.ceil(l.summitY / SKY.length) + 2;
-  for (let i = 0; i < SKY.length; i++) {
-    ctx.fillStyle = SKY[i];
-    ctx.fillRect(0, i * band, w, band);
-    if (i + 1 < SKY.length) {
-      ctx.fillStyle = SKY[i + 1];
-      for (let x = i % 2; x < w; x += 2) ctx.fillRect(x, (i + 1) * band - 1, 1, 1);
-    }
-  }
-  ctx.fillStyle = SKY[SKY.length - 1];
-  ctx.fillRect(0, SKY.length * band, w, h2);
-  const mx = Math.round(w * 0.2);
-  const my = Math.round(h2 * 0.13);
-  ctx.fillStyle = "#e6dab8";
-  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26) ctx.fillRect(mx + x, my + y, 1, 1);
-  ctx.fillStyle = "#cfc19b";
-  ctx.fillRect(mx - 2, my - 1, 2, 2);
-  ctx.fillRect(mx + 2, my + 2, 1, 1);
-  const r2 = rng(1769);
-  const ridge = (base, amp, color, freq) => {
-    ctx.fillStyle = color;
-    let phase = r2() * 6;
+  const skyH = Math.max(1, l.summitY + (l.baseY - l.summitY) * 0.5);
+  for (let y = 0; y < h2; y++) {
+    const f = Math.min(1, y / skyH) * (SKY.length - 1);
+    const i = Math.min(SKY.length - 2, Math.floor(f));
+    const mix = f - i;
     for (let x = 0; x < w; x++) {
-      const y = Math.round((base + Math.sin(x * freq + phase) * amp + Math.sin(x * freq * 2.7) * amp * 0.4) / 2) * 2;
-      ctx.fillRect(x, y, 1, h2 - y);
-    }
-    phase += 1;
-  };
-  ridge(l.summitY + (l.baseY - l.summitY) * 0.35, 6, "#0f2a1d", 0.045);
-  ridge(l.summitY + (l.baseY - l.summitY) * 0.6, 5, "#12301f", 0.06);
-  for (let x = 0; x < w; x++) {
-    const y = l.top[x];
-    ctx.fillStyle = "#1b3f2c";
-    ctx.fillRect(x, y, 1, h2 - y);
-    if (x < l.cx) {
-      ctx.fillStyle = "#24513a";
+      ctx.fillStyle = dither(x, y, mix) ? SKY[i + 1] : SKY[i];
       ctx.fillRect(x, y, 1, 1);
     }
+  }
+  const mx = Math.round(w * 0.2);
+  const my = Math.round(h2 * 0.13);
+  for (let y = -16; y <= 16; y++) {
+    for (let x = -16; x <= 16; x++) {
+      const d = Math.sqrt(x * x + y * y);
+      if (d > 5.2 && d < 16 && dither(mx + x, my + y, 0.42 * (1 - (d - 5) / 11))) {
+        ctx.fillStyle = d < 9 ? "rgba(230, 218, 184, 0.22)" : "rgba(230, 218, 184, 0.12)";
+        ctx.fillRect(mx + x, my + y, 1, 1);
+      }
+    }
+  }
+  ctx.fillStyle = "#efe5c6";
+  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26) ctx.fillRect(mx + x, my + y, 1, 1);
+  ctx.fillStyle = "#d6c79f";
+  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26 && x + y > 3) ctx.fillRect(mx + x, my + y, 1, 1);
+  ctx.fillStyle = "#c4b48a";
+  ctx.fillRect(mx - 2, my - 1, 2, 2);
+  ctx.fillRect(mx + 2, my + 2, 1, 1);
+  ctx.fillRect(mx - 1, my + 3, 1, 1);
+  const r2 = rng(1769);
+  const ridge = (base, amp, fill, rim, freq, snow) => {
+    const phase = r2() * 6;
+    for (let x = 0; x < w; x++) {
+      const y = Math.round(base + Math.sin(x * freq + phase) * amp + Math.sin(x * freq * 2.7 + phase) * amp * 0.45);
+      ctx.fillStyle = fill;
+      ctx.fillRect(x, y, 1, h2 - y);
+      ctx.fillStyle = rim;
+      ctx.fillRect(x, y, 1, 1);
+      if (y < base - amp * snow) {
+        ctx.fillStyle = "rgba(207, 214, 204, 0.55)";
+        ctx.fillRect(x, y, 1, Math.max(1, Math.round(base - amp * snow - y)));
+      }
+    }
+  };
+  const span = l.baseY - l.summitY;
+  ridge(l.summitY + span * 0.22, 7, "#132a2a", "#24423f", 0.035, 0.7);
+  ridge(l.summitY + span * 0.4, 6, "#123026", "#24493a", 0.05, 2);
+  ridge(l.summitY + span * 0.62, 5, "#0f281c", "#1d4430", 0.07, 2);
+  const face = hexToRgb("#1b3f2c");
+  const lit = "#1f4730";
+  const sr = rng(4802);
+  for (let x = 0; x < w; x++) {
+    const y = l.top[x];
+    const westness = Math.max(0, Math.min(1, (l.cx - x) / (l.w * 0.35)));
+    for (let yy = y; yy < h2; yy++) {
+      const depth = (yy - y) / Math.max(1, h2 - y);
+      const on = dither(x, yy, westness * (1 - depth) * 0.7);
+      ctx.fillStyle = on ? lit : `rgb(${face[0]}, ${face[1]}, ${face[2]})`;
+      ctx.fillRect(x, yy, 1, 1);
+    }
+    if (sr() < 0.08) {
+      ctx.fillStyle = "#14301f";
+      ctx.fillRect(x, y + 3 + Math.floor(sr() * Math.max(1, l.treeLine - y)), 1, 1);
+    }
+    ctx.fillStyle = x < l.cx ? "#3a6b4c" : "#24513a";
+    ctx.fillRect(x, y, 1, 1);
     if (y < l.snowLine) {
-      const jag = x * 7 % 5 - 2;
-      ctx.fillStyle = x < l.cx ? "#f4eedd" : "#cfd6cc";
-      ctx.fillRect(x, y, 1, Math.max(1, Math.round(l.snowLine + jag - y)));
+      const jag = x * 7 % 5 - 2 + x * 13 % 3;
+      const depthSnow = Math.max(1, Math.round(l.snowLine + jag - y));
+      for (let k = 0; k < depthSnow; k++) {
+        const shade = x < l.cx ? dither(x, y + k, k / depthSnow * 0.6) ? "#e4e3d6" : "#f4eedd" : dither(x, y + k, 0.3 + k / depthSnow / 3) ? "#bcc6bd" : "#cfd6cc";
+        ctx.fillStyle = shade;
+        ctx.fillRect(x, y + k, 1, 1);
+      }
+      if (sr() < 0.05) {
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(x, y + 1, 1, 1);
+      }
     }
   }
   const tr = rng(1911);
-  const count = Math.round(w * 0.9);
+  const count = Math.round(w * 1.1);
   for (let i = 0; i < count; i++) {
     const x = Math.floor(tr() * w);
     const yTop = l.top[x] ?? h2;
     const y = Math.round(Math.max(yTop + 2, l.treeLine) + tr() * (h2 - Math.max(yTop, l.treeLine)));
     if (y < yTop + 2 || y > h2 - 4) continue;
-    drawSprite(ctx, PINE, x - 2, y - 6, { g: tr() > 0.5 ? "#0f2a1c" : "#123522", t: "#0a1d13" });
+    const far = (y - l.treeLine) / Math.max(1, h2 - l.treeLine) < 0.3;
+    drawSprite(ctx, PINE, x - 2, y - 6, { g: far ? "#163a28" : tr() > 0.5 ? "#0f2a1c" : "#123522", t: "#0a1d13" });
+    if (x < l.cx + 10) {
+      ctx.fillStyle = far ? "#2c5c42" : "#1f4a33";
+      ctx.fillRect(x - 1, y - 4, 1, 1);
+      ctx.fillRect(x - 2, y - 2, 1, 1);
+    }
+  }
+  const mistY = Math.round(l.baseY - (l.baseY - l.treeLine) * 0.18);
+  for (let yy = mistY - 4; yy < mistY + 4; yy++) {
+    const m = 1 - Math.abs(yy - mistY) / 4;
+    for (let x = 0; x < w; x++) {
+      if (dither(x, yy, m * 0.35)) {
+        ctx.fillStyle = "rgba(180, 200, 190, 0.18)";
+        ctx.fillRect(x, yy, 1, 1);
+      }
+    }
   }
   paintTown(ctx, l);
   for (let x = -2; x < w; x += 4) {
@@ -874,8 +936,10 @@ function paintTown(ctx, l) {
 
 // web/src/scene/scene.ts
 var SUMMIT_FT = 4802;
-var CLIMB_MS = 1500;
-var ZOOM_MS = 450;
+var CLIMB_MS = 1700;
+var ZOOM_MS = 750;
+var easeInOut = (f) => f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+var easeOut = (f) => 1 - Math.pow(1 - f, 3);
 var Scene = class {
   constructor(canvas, reducedMotion) {
     this.canvas = canvas;
@@ -902,6 +966,8 @@ var Scene = class {
     __publicField(this, "shooting", null);
     __publicField(this, "raf", 0);
     __publicField(this, "dirty", true);
+    __publicField(this, "view", { zoom: 1, ox: 0, oy: 0 });
+    __publicField(this, "lastPublished", "");
     const ctx = canvas.getContext("2d", { alpha: false });
     if (!ctx) throw new Error("Canvas unavailable");
     this.ctx = ctx;
@@ -955,8 +1021,7 @@ var Scene = class {
   }
   currentZoom(now) {
     const f = Math.min(1, (now - this.zoomStart) / ZOOM_MS);
-    const stepped = f >= 1 ? 1 : Math.floor(f * 4) / 4;
-    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * stepped;
+    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * easeOut(f);
   }
   lonePine() {
     this.flashUntil = performance.now() + 700;
@@ -984,8 +1049,7 @@ var Scene = class {
   }
   currentT(now) {
     const f = Math.min(1, (now - this.climbStart) / CLIMB_MS);
-    const stepped = Math.floor(f * 8) / 8;
-    return this.fromT + (this.toT - this.fromT) * (f >= 1 ? 1 : stepped);
+    return this.fromT + (this.toT - this.fromT) * easeInOut(f);
   }
   burst(at, colors, n, speed = 0.9) {
     if (this.reducedMotion()) return;
@@ -1015,11 +1079,13 @@ var Scene = class {
       const anchorY = l.h > l.w ? 0.72 : 0.62;
       const sx = Math.min(Math.max(p.x - vw / 2, 0), l.w - vw);
       const sy = Math.min(Math.max(p.y - vh * anchorY, 0), l.h - vh);
-      ctx.setTransform(zoom, 0, 0, zoom, -sx * zoom, -sy * zoom);
+      this.view = { zoom, ox: Math.round(-sx * zoom), oy: Math.round(-sy * zoom) };
     } else {
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      this.view = { zoom: 1, ox: 0, oy: 0 };
     }
+    ctx.setTransform(this.view.zoom, 0, 0, this.view.zoom, this.view.ox, this.view.oy);
     ctx.drawImage(this.backdrop, 0, 0);
+    if (!reduced) this.drawClouds(now);
     if (!reduced) this.drawAurora(now);
     for (const s of this.stars) {
       const on = s.twinkle < 0 || reduced || Math.sin(now / 600 + s.twinkle) > -0.4;
@@ -1045,7 +1111,18 @@ var Scene = class {
       ctx.fillStyle = `rgba(242, 193, 78, ${glow * (1.4 - r2 / 9)})`;
       ctx.fillRect(lanternX - r2, my + 8 - r2, r2 * 2 + 1, r2 * 2 + 1);
     }
-    drawSprite(ctx, frame, mx, my, PALETTE, flip);
+    drawSprite(ctx, frame, Math.round(mx), Math.round(my), PALETTE, flip);
+    this.publishMoose(p.x, my);
+    if (!reduced) {
+      const [lx, ly] = l.trail[0];
+      for (let i = 0; i < 6; i++) {
+        const age = (now / 900 + i / 6) % 1;
+        const sx = Math.round(lx - 7 + Math.sin(age * 5 + i) * 1.5 + age * 4);
+        const sy = Math.round(ly - 9 - age * 14);
+        ctx.fillStyle = `rgba(207, 214, 204, ${0.45 * (1 - age)})`;
+        ctx.fillRect(sx, sy, age > 0.5 ? 2 : 1, 1);
+      }
+    }
     this.particles = this.particles.filter((q) => q.life < q.max);
     for (const q of this.particles) {
       q.life += 1;
@@ -1082,6 +1159,34 @@ var Scene = class {
     if (this.mood === "focus") {
       ctx.fillStyle = "rgba(4, 12, 8, 0.25)";
       ctx.fillRect(0, 0, l.w, l.h);
+    }
+  }
+  /** Where the moose is on screen, as CSS variables, for the tier sweep line. */
+  publishMoose(x, y) {
+    const scale = this.canvas.clientWidth / Math.max(1, this.canvas.width);
+    const sx = Math.round((x * this.view.zoom + this.view.ox) * scale);
+    const sy = Math.round((y * this.view.zoom + this.view.oy) * scale);
+    const key = `${sx},${sy}`;
+    if (key === this.lastPublished) return;
+    this.lastPublished = key;
+    const root = document.documentElement.style;
+    root.setProperty("--moose-x", `${sx}px`);
+    root.setProperty("--moose-y", `${sy}px`);
+  }
+  /** Three slow pixel clouds drifting across the upper sky. */
+  drawClouds(now) {
+    const { ctx, layout: l } = this;
+    for (let i = 0; i < 3; i++) {
+      const speed = 4e-3 + i * 15e-4;
+      const width = 14 + i * 6;
+      const x = Math.round((now * speed + i * l.w * 0.4) % (l.w + width * 2) - width);
+      const y = Math.round(l.h * (0.08 + i * 0.09));
+      ctx.fillStyle = i === 0 ? "rgba(46, 72, 74, 0.55)" : "rgba(36, 60, 62, 0.5)";
+      ctx.fillRect(x, y, width, 2);
+      ctx.fillRect(x + 3, y - 1, width - 7, 1);
+      ctx.fillRect(x + 5, y - 2, Math.max(2, width - 12), 1);
+      ctx.fillStyle = "rgba(120, 150, 140, 0.25)";
+      ctx.fillRect(x + 4, y - 2, Math.max(2, width - 12), 1);
     }
   }
   /** Slow green and violet ribbons across the sky. */
@@ -1751,7 +1856,7 @@ function promptScreen(climb, onSubmitted) {
 
 // web/src/screens/stamp.ts
 var AUTO_ADVANCE_MS = 3800;
-var COUNT_MS = 1500;
+var COUNT_MS = 1700;
 function stampScreen(climb, opts) {
   const index = climb.index;
   const result = climb.results[index];
@@ -1813,10 +1918,19 @@ function stampScreen(climb, opts) {
     meter,
     error
   );
+  const sweep = h(
+    "div",
+    { class: "sweep", "aria-hidden": "true", style: `--chip: var(--tier-${accepted?.tier ?? "timeout"})` },
+    h("span", { class: "sweep__line" }),
+    h("span", { class: "sweep__label sweep__label--left" }, tier ? tier.label : "Out of time"),
+    h("span", { class: "sweep__label sweep__label--right" }, `${after.toLocaleString("en-US")} ft`),
+    h("span", { class: "sweep__pop" }, accepted ? `+${accepted.points}` : "+0")
+  );
   const el = h("section", {
     class: "screen screen--stamp",
     "aria-label": `${tier ? tier.label : "Out of time"}. Now at ${after.toLocaleString("en-US")} feet.`
   }, card);
+  document.body.append(sweep);
   let autoTimer;
   const cancelAuto = () => {
     clearTimeout(autoTimer);
@@ -1842,35 +1956,48 @@ function stampScreen(climb, opts) {
   let lastShown = -1;
   const frame = () => {
     const f = reduced ? 1 : Math.min(1, (performance.now() - startedAt) / COUNT_MS);
-    const value = Math.round(before + gained * (f >= 1 ? 1 : Math.floor(f * 8) / 8));
+    const eased = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+    const value = Math.round(before + gained * eased);
     if (value !== lastShown) {
       lastShown = value;
       counter.textContent = value.toLocaleString("en-US");
-      if (f >= 1) card.dataset.landed = "true";
     }
+    if (f >= 1 && card.dataset.landed !== "true") card.dataset.landed = "true";
   };
-  return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy: cancelAuto };
+  const destroy = () => {
+    cancelAuto();
+    sweep.classList.add("sweep--out");
+    setTimeout(() => sweep.remove(), 300);
+  };
+  return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy };
 }
 
 // web/src/screens/summit.ts
 function summitScreen(props) {
   const { record } = props;
   const rank = CLIMB_RANKS.find((r2) => r2.id === record.rankId) ?? CLIMB_RANKS[0];
-  const bars = h(
+  const log = h(
     "ol",
-    { class: "profile", "aria-label": "Your climb, prompt by prompt" },
+    { class: "climblog", "aria-label": "Your climb, prompt by prompt. Higher is rarer." },
     ...record.results.map((r2, i) => {
       const tier = r2.outcome.kind === "accepted" ? r2.outcome.tier : "timeout";
       const pts = r2.outcome.kind === "accepted" ? r2.outcome.points : 0;
       const label = tier === "timeout" ? "Out of time" : TIERS[tier].label;
-      return h(
-        "li",
-        { class: "profile__col", style: `--chip: var(--tier-${tier}); --h: ${Math.max(6, pts)}%; --i: ${i}` },
-        h("span", { class: "profile__bar" }),
-        h("span", { class: "profile__label" }, h("span", { class: "sr-only" }, `Prompt ${i + 1}: `), label)
+      const answer = r2.outcome.kind === "accepted" ? r2.outcome.canonical : "\u2014";
+      const pin = h(
+        "button",
+        { class: "climblog__pin", type: "button", style: `--chip: var(--tier-${tier}); --h: ${Math.max(4, pts)}; --i: ${i}`, "aria-label": `Prompt ${i + 1}: ${label}, ${answer}. See every answer.` },
+        h("span", { class: "climblog__rope" }),
+        h("span", { class: "climblog__flag" }, `+${pts}`),
+        h("span", { class: "climblog__name" }, answer),
+        h("span", { class: "climblog__tier" }, label)
       );
+      pin.addEventListener("click", () => props.onAnswers(i));
+      return h("li", { class: "climblog__col" }, pin);
     })
   );
+  const histogram = h("div", { class: "hist", hidden: true });
+  const rankLine = h("p", { class: "summit__top" });
   const btn = (label, cls, fn) => {
     const b = h("button", { class: `btn ${cls}`, type: "button" }, label);
     b.addEventListener("click", fn);
@@ -1896,11 +2023,26 @@ function summitScreen(props) {
   const card = h(
     "div",
     { class: "frame frame--night summit", "data-rank": rank.id },
-    h("p", { class: "summit__kicker" }, `Climb #${record.climbNumber}`),
-    heading,
-    h("p", { class: "summit__rank" }, rank.label),
-    h("p", { class: "summit__points" }, `${record.total} of ${record.maxPoints} points`, record.relaxed ? ", relaxed timer" : ""),
-    bars,
+    h(
+      "div",
+      { class: "summit__head" },
+      h(
+        "div",
+        {},
+        h("p", { class: "summit__kicker" }, `Climb #${record.climbNumber}`),
+        heading,
+        h("p", { class: "summit__points" }, `${record.total} of ${record.maxPoints} points`, record.relaxed ? ", relaxed timer" : "")
+      ),
+      h(
+        "div",
+        { class: "summit__badge" },
+        h("p", { class: "summit__rank" }, rank.label),
+        rankLine
+      )
+    ),
+    histogram,
+    h("p", { class: "climblog__title" }, "Climb log", h("span", {}, " \xB7 higher = rarer \xB7 tap one to see every answer")),
+    log,
     chips(record, props.streak),
     props.challengeLine ? h("p", { class: "summit__challenge" }, props.challengeLine) : null,
     shareButtons,
@@ -1916,11 +2058,18 @@ function summitScreen(props) {
     h("p", { class: "summit__footer" }, btn("Your stats", "btn--quiet", props.onStats))
   );
   let rendered = false;
+  let histDone = false;
   const refresh = () => {
+    const x = props.extras();
+    if (x?.distribution && !histDone) {
+      histDone = true;
+      renderHistogram(histogram, x.distribution, record.elevationFt);
+      rankLine.textContent = `Top ${Math.max(1, 100 - x.distribution.percentile)}% today`;
+    }
     const st = props.revealState();
     if (st.reveals && !rendered) {
       rendered = true;
-      revealList.replaceChildren(...st.reveals.map((rv, i) => revealRow(rv, record.prompts[i]?.text ?? "", i)));
+      revealList.replaceChildren(...st.reveals.map((rv, i) => revealRow(rv, record.prompts[i]?.text ?? "", i, () => props.onAnswers(i))));
     } else if (!st.reveals) {
       const retry = btn("Try again", "btn--parchment", props.onRetryReveal);
       revealList.replaceChildren(
@@ -1955,12 +2104,15 @@ function chips(record, streak) {
     landmark.kind === "start" ? null : h("li", { class: "summit__chip-wide" }, "Reached: ", h("strong", {}, landmark.label))
   );
 }
-function revealRow(rv, text, i) {
+function revealRow(rv, text, i, onAnswers) {
   const yours = rv.yours ? h("span", { class: "tier-chip", "data-tier": rv.yours.tier, style: `--chip: var(--tier-${rv.yours.tier})` }, TIERS[rv.yours.tier].label) : h("span", { class: "tier-chip", "data-tier": "timeout", style: "--chip: var(--tier-timeout); color: var(--snow)" }, "Out of time");
   const source = rv.lonePine.sources[0];
+  const all = h("button", { class: "btn btn--quiet reveal__all", type: "button" }, "See every answer");
+  all.addEventListener("click", onAnswers);
   return h(
     "article",
     { class: "frame reveal" },
+    all,
     h("p", { class: "reveal__num" }, String(i + 1)),
     h("h3", { class: "reveal__prompt" }, text),
     h("p", { class: "reveal__yours" }, "You: ", h("strong", {}, rv.yours ? rv.yours.canonical : "no answer"), " ", yours),
@@ -1978,6 +2130,53 @@ function revealRow(rv, text, i) {
       h("p", { class: "reveal__rarer-label" }, "Rarer ones you might have known"),
       h("ul", {}, ...rv.rarer.map((r2) => h("li", {}, r2.canonical, " ", h("span", { class: "tier-chip", "data-tier": r2.tier, style: `--chip: var(--tier-${r2.tier})` }, TIERS[r2.tier].label))))
     ) : null
+  );
+}
+function renderHistogram(el, d, youFt) {
+  const peak = Math.max(...d.bins, 1);
+  const youBin = Math.min(d.bins.length - 1, Math.floor(d.points / d.binSize));
+  const bars = h(
+    "div",
+    { class: "hist__bars", role: "img", "aria-label": `Higher than ${d.percentile}% of today\u2019s climbers.` },
+    ...d.bins.map((v, i) => h(
+      "span",
+      { class: `hist__bar${i === youBin ? " hist__bar--you" : ""}`, style: `--h: ${Math.max(2, v / peak * 100)}%; --i: ${i}` },
+      i === youBin ? h("span", { class: "hist__you" }, "You") : null
+    ))
+  );
+  const max = elevationFt(d.max, d.max);
+  el.hidden = false;
+  el.replaceChildren(
+    bars,
+    h("div", { class: "hist__axis", "aria-hidden": "true" }, h("span", {}, "0"), h("span", {}, `${Math.round(max / 2).toLocaleString("en-US")} ft`), h("span", {}, `${max.toLocaleString("en-US")} ft`)),
+    h("p", { class: "hist__caption" }, `Higher than ${d.percentile}% of today\u2019s climbers`),
+    h("p", { class: "hist__note" }, d.players ? `Estimate shifted by ${d.players.toLocaleString("en-US")} real climb${d.players === 1 ? "" : "s"} today.` : "Estimated from how common today\u2019s answers are, until real climbs come in.")
+  );
+}
+function answerBankBody(bank, mine) {
+  const yours = mine?.outcome.kind === "accepted" ? mine.outcome.canonical : null;
+  const filter = h("input", { class: "bank__filter", type: "search", placeholder: `Search ${bank.total.toLocaleString("en-US")} answers`, "aria-label": "Search answers" });
+  const sections = bank.tiers.slice().reverse().map((t) => {
+    const items = t.answers.map((a) => h("li", { class: a === yours ? "bank__mine" : "" }, a));
+    const hiddenCount = t.count - t.answers.length;
+    return h(
+      "section",
+      { class: "bank__tier", style: `--chip: var(--tier-${t.tier})` },
+      h("h3", {}, h("span", { class: "tier-chip", "data-tier": t.tier, style: `--chip: var(--tier-${t.tier})` }, TIERS[t.tier].label), ` ${t.count} answer${t.count === 1 ? "" : "s"} \xB7 +${TIERS[t.tier].points} each`),
+      h("ul", { class: "bank__list" }, ...items),
+      hiddenCount ? h("p", { class: "bank__hidden" }, `${hiddenCount} more not listed (valid, but kept out of reveals).`) : null
+    );
+  });
+  filter.addEventListener("input", () => {
+    const q = filter.value.trim().toLowerCase();
+    for (const li of [...filter.parentElement?.querySelectorAll(".bank__list li") ?? []]) li.hidden = !!q && !li.textContent.toLowerCase().includes(q);
+  });
+  return h(
+    "div",
+    { class: "bank" },
+    h("p", { class: "bank__summary" }, `${bank.total.toLocaleString("en-US")} accepted answers. Rarer tiers first.`, yours ? h("span", {}, " Yours is highlighted.") : null),
+    filter,
+    ...sections
   );
 }
 
@@ -2060,6 +2259,7 @@ var App = class {
     __publicField(this, "climb", null);
     /** A finished climb being shown (just now, or earlier today). */
     __publicField(this, "record", null);
+    __publicField(this, "extrasPending", /* @__PURE__ */ new Set());
     __publicField(this, "revealLoading", false);
     __publicField(this, "revealError", null);
     __publicField(this, "screen", null);
@@ -2203,6 +2403,19 @@ var App = class {
           return { loading: this.revealLoading, error: this.revealError, reveals: r2?.reveals ?? null };
         },
         onRetryReveal: () => climb?.record ? void climb.retryReveal() : void this.loadStoredReveal(record),
+        extras: () => {
+          const x = revealExtras.get(record.dateKey);
+          if (!x && record.reveals && record.tokens.every(Boolean) && !this.extrasPending.has(record.dateKey)) {
+            this.extrasPending.add(record.dateKey);
+            void requestReveal(this.d.api, record).then(() => this.screen?.refresh?.(), () => void 0);
+          }
+          return x ?? null;
+        },
+        onAnswers: (i) => {
+          const bank = revealExtras.get(record.dateKey)?.banks?.[i];
+          const prompt = record.prompts[i];
+          if (bank && prompt) this.d.sheet.open(prompt.text, answerBankBody(bank, record.results[i]), () => this.refocus());
+        },
         onShare: () => void this.share(),
         onCopy: () => void this.copy(),
         onSaveImage: () => void this.saveImage(),
@@ -2247,7 +2460,18 @@ var App = class {
     const stage = this.d.stage;
     stage.dataset.screen = screen.key.split(":")[0];
     screen.el.classList.add("screen--enter");
-    stage.replaceChildren(screen.el);
+    const old = [...stage.children].filter((c) => !c.classList.contains("screen--leave"));
+    for (const o of old) {
+      if (prefersReducedMotion() || !o.classList.contains("screen")) {
+        o.remove();
+        continue;
+      }
+      o.classList.add("screen--leave");
+      o.setAttribute("aria-hidden", "true");
+      o.inert = true;
+      setTimeout(() => o.remove(), 260);
+    }
+    stage.append(screen.el);
     const target = screen.focusTarget?.();
     if (target && !this.d.sheet.isOpen) requestAnimationFrame(() => target.focus({ preventScroll: true }));
     if (screen.key.startsWith("summit")) window.scrollTo({ top: 0 });

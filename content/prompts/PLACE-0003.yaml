@@ -4,8 +4,8 @@ scope: "Libraries, reading rooms and the spaces students actually study in."
 family: place
 shape: recall
 slots: [2]
-status: sourced
-lonePine: book-a-study-room-calendar-add-on
+status: draft
+lonePine: robo
 notAnswers: ["bed", "room"]
 aliasRules: { stripSuffixes: [" Library", " Room", " Hall"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -16,7 +16,7 @@ harvest:
   - { source: "wiki-baker-berry", kind: "wikipedia", page: "Baker-Berry Library", pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: book-a-study-room-calendar-add-on, canonical: "Book a Study Room calendar_add_on", aliases: [], sources: [dartmouth-libraries], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Book a Study Room calendar_add_on is listed in Dartmouth Libraries.", sources: [dartmouth-libraries] } }
+  - { id: robo, canonical: "Robo", aliases: ["Robos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Robo is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries", "Baker-Berry"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ffb, canonical: "FFB", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: blobby, canonical: "Blobby", aliases: ["Blobbies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -38,18 +38,3 @@ answers:
   - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: life-sciences-center, canonical: "Life Sciences Center", aliases: ["Life Sciences Centre", "Life Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: carson-hall, canonical: "Carson Hall", aliases: ["Carson Halls", "Carson", "Carsons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: robo, canonical: "Robo", aliases: ["Robos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: fresco, canonical: "fresco", aliases: ["frescos"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: george-fisher-baker, canonical: "George Fisher Baker", aliases: ["George Fisher Bakers"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hanover, canonical: "Hanover", aliases: ["Hanovers"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: independence-hall, canonical: "Independence Hall", aliases: ["Independence Halls", "Independence", "Independences"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: jens-fredrick-larson, canonical: "Jens Fredrick Larson", aliases: ["Jens Fredrick Larsons"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: jose-clemente-orozco, canonical: "José Clemente Orozco", aliases: ["José Clemente Orozcos"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: library, canonical: "library", aliases: ["libraries"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: national-historic-landmark, canonical: "National Historic Landmark", aliases: ["National Historic Landmarks"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: new-hampshire, canonical: "New Hampshire", aliases: ["New Hampshires"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: philadelphia, canonical: "Philadelphia", aliases: ["Philadelphias"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: research-guides-library-books, canonical: "Research Guides library_books", aliases: [], sources: [dartmouth-libraries], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: robert-venturi, canonical: "Robert Venturi", aliases: ["Robert Venturis"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: the-epic-of-american-civilization, canonical: "The Epic of American Civilization", aliases: ["The Epic of American Civilizations", "Epic of American Civilizations"], sources: [wiki-baker-berry], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

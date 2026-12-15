@@ -13,6 +13,9 @@ import { isOnTime } from '../src/validate/timing';
 import { challengeFor, type Challenge } from './challenge';
 import { bestEffort, type AnswerLog } from './log';
 import type { Limiter } from './limiter';
+import { PRIOR_PLAYERS, percentile, priorBins, priorFor, type ScoreStore } from './distribution';
+import { TIER_IDS } from '../src/engine/tiers';
+import type { AnswerBankView } from './protocol';
 import { compactKey, normalizeKey } from '../src/answers/normalize';
 import { matchInput } from '../src/answers/matcher';
 import { judgeAnswer, type Judgment } from './ai/judge';
@@ -42,6 +45,8 @@ export interface ServerContext {
   config?: GameConfig;
   /** Per-prompt attempt limiter; omitted in tests that don't need it. */
   limiter?: Limiter;
+  /** Finished-climb scores for the summit histogram. */
+  scores?: ScoreStore;
   /** AI fallback for answers the curated bank doesn't have. */
   judge?: { llm: Llm; store: JudgmentStore; model: string; timeoutMs: number };
 }
@@ -242,6 +247,7 @@ export async function reveal(ctx: ServerContext, body: Record<string, unknown>):
     return fail(400, 'incomplete', 'Finish every prompt to see the reveal.');
   }
   let device: string | null = null;
+  let total = 0;
   // Answers the AI judge accepted aren't in the bank; look them up first.
   const judged = await Promise.all(c.promptIds.map(async (promptId, i) => {
     const id = answers[i];
@@ -276,9 +282,46 @@ export async function reveal(ctx: ServerContext, body: Record<string, unknown>):
       ambiguous: 0,
       msToAnswer: null,
     };
+    total += result.outcome.kind === 'accepted' ? result.outcome.points : 0;
     return buildReveal(prompt, result);
   });
-  const res: RevealResponse = { reveals };
+
+  // Every accepted answer per tier, for the "see every answer" view. Hidden ones count but aren't listed.
+  const banks: AnswerBankView[] = c.promptIds.map((promptId) => {
+    const all = Object.values(ctx.bank.prompts[promptId]!.answers);
+    return {
+      total: all.length,
+      tiers: TIER_IDS.map((tier) => {
+        const inTier = all.filter((a) => a.tier === tier);
+        return { tier, count: inTier.length, answers: inTier.filter((a) => !a.hidden).map((a) => a.canonical).sort((x, y) => x.localeCompare(y)) };
+      }).filter((t) => t.count > 0),
+    };
+  });
+
+  // Today's distribution: an estimate from the day's answers, shifted by real climbs.
+  const prior = priorFor(c.promptIds.map((p) => ctx.bank.prompts[p]!));
+  let real = new Array<number>(20).fill(0);
+  if (ctx.scores && device) {
+    await bestEffort(ctx.scores.record(dateKey as string, device, total));
+    try {
+      real = await ctx.scores.bins(dateKey as string);
+    } catch {
+      /* the estimate alone is fine */
+    }
+  }
+  const combined = priorBins(prior.mean, prior.sd, PRIOR_PLAYERS).map((v, i) => v + (real[i] ?? 0));
+  const res: RevealResponse = {
+    reveals,
+    banks,
+    distribution: {
+      binSize: 25,
+      max: 500,
+      bins: combined.map((v) => Math.round(v * 10) / 10),
+      players: real.reduce((a, b) => a + b, 0),
+      percentile: percentile(combined, total),
+      points: total,
+    },
+  };
   return ok(res, { 'Cache-Control': 'no-store' });
 }
 

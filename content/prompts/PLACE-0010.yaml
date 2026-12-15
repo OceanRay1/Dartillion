@@ -5,7 +5,7 @@ family: place
 shape: recall
 slots: [2]
 status: draft
-lonePine: wallace-k-harrison
+lonePine: alumni-hall
 notAnswers: []
 aliasRules: { stripSuffixes: [" Theater", " Auditorium", " Gallery", " Hall"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -17,7 +17,7 @@ harvest:
   - { source: "hopkins-center", kind: "page", pick: "links", maxWords: 5, keep: "Theater|Theatre|Auditorium|Hall|Gallery|Studio|Garage|Room", url: "https://hop.dartmouth.edu/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: wallace-k-harrison, canonical: "Wallace K. Harrison", aliases: ["Wallace K. Harrisons"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Wallace K. Harrison is listed in Hopkins Center for the Arts.", sources: [wiki-hop] } }
+  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Alumni Hall is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: spaulding-auditorium, canonical: "Spaulding Auditorium", aliases: ["Spaulding Auditoriums", "Spaulding", "Spauldings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: moore-theater, canonical: "Moore Theater", aliases: ["Moore Theaters", "Moore", "Moores"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bentley-theater, canonical: "Bentley Theater", aliases: ["Bentley Theaters", "Bentley", "Bentleys"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -31,18 +31,3 @@ answers:
   - { id: jewelry-studio, canonical: "Jewelry Studio", aliases: ["Jewelry Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ceramics-studio, canonical: "Ceramics Studio", aliases: ["Ceramics Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: loew-auditorium, canonical: "Loew Auditorium", aliases: ["Loew Auditoriums", "Loew", "Loews"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bruce-springsteen, canonical: "Bruce Springsteen", aliases: ["Bruce Springsteens"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: chick-corea, canonical: "Chick Corea", aliases: ["Chick Coreas"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: ernest-martin-hopkins, canonical: "Ernest Martin Hopkins", aliases: ["Ernest Martin Hopkin"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hanover-new-hampshire, canonical: "Hanover, New Hampshire", aliases: ["Hanover, New Hampshires"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: hood-museum-of-art, canonical: "Hood Museum of Art", aliases: [], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: joshua-bell, canonical: "Joshua Bell", aliases: ["Joshua Bells"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: lincoln-center, canonical: "Lincoln Center", aliases: ["Lincoln Centre", "Lincoln Centers"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: luciano-pavarotti, canonical: "Luciano Pavarotti", aliases: ["Luciano Pavarottis"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: metropolitan-opera-house, canonical: "Metropolitan Opera House", aliases: ["Metropolitan Opera Houses"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: nelson-a-rockefeller, canonical: "Nelson A. Rockefeller", aliases: ["Nelson A. Rockefellers"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: performing-arts-center, canonical: "performing arts center", aliases: ["performing arts centers"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: reggie-watts, canonical: "Reggie Watts", aliases: ["Reggie Watt"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: wallace-harrison, canonical: "Wallace Harrison", aliases: ["Wallace Harrisons"], sources: [wiki-hop], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

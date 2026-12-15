@@ -5,7 +5,7 @@
  */
 import type { TodayResponse } from '../../server/protocol';
 import { ApiError, type Api } from './api';
-import { Climb, requestReveal, type ClimbEvent } from './climb';
+import { Climb, requestReveal, type ClimbEvent , revealExtras} from './climb';
 import type { Altimeter } from './altimeter';
 import type { Effects } from './effects';
 import { renderShareImage } from './share-image';
@@ -20,6 +20,7 @@ import { summitScreen } from './screens/summit';
 import { trailheadScreen } from './screens/trailhead';
 import type { Screen } from './screens/types';
 import { prefersReducedMotion } from './ui/dom';
+import { answerBankBody } from './screens/summit';
 import type { Sheet } from './ui/sheet';
 import { compareToChallenge, type Challenge } from './share-text';
 import { computeStats } from './stats';
@@ -46,6 +47,7 @@ export class App {
   private climb: Climb | null = null;
   /** A finished climb being shown (just now, or earlier today). */
   private record: ClimbRecord | null = null;
+  private extrasPending = new Set<string>();
   private revealLoading = false;
   private revealError: string | null = null;
   private screen: Screen | null = null;
@@ -214,6 +216,20 @@ export class App {
           return { loading: this.revealLoading, error: this.revealError, reveals: r?.reveals ?? null };
         },
         onRetryReveal: () => (climb?.record ? void climb.retryReveal() : void this.loadStoredReveal(record)),
+        extras: () => {
+          const x = revealExtras.get(record.dateKey);
+          // After a reload the histogram and answer banks aren't stored; ask again quietly.
+          if (!x && record.reveals && record.tokens.every(Boolean) && !this.extrasPending.has(record.dateKey)) {
+            this.extrasPending.add(record.dateKey);
+            void requestReveal(this.d.api, record).then(() => this.screen?.refresh?.(), () => undefined);
+          }
+          return x ?? null;
+        },
+        onAnswers: (i: number) => {
+          const bank = revealExtras.get(record.dateKey)?.banks?.[i];
+          const prompt = record.prompts[i];
+          if (bank && prompt) this.d.sheet.open(prompt.text, answerBankBody(bank, record.results[i]), () => this.refocus());
+        },
         onShare: () => void this.share(),
         onCopy: () => void this.copy(),
         onSaveImage: () => void this.saveImage(),
@@ -261,7 +277,19 @@ export class App {
     const stage = this.d.stage;
     stage.dataset.screen = screen.key.split(':')[0]!;
     screen.el.classList.add('screen--enter');
-    stage.replaceChildren(screen.el);
+    // The old card slides away while the new one comes in; the scene never changes.
+    const old = [...stage.children].filter((c) => !c.classList.contains('screen--leave')) as HTMLElement[];
+    for (const o of old) {
+      if (prefersReducedMotion() || !o.classList.contains('screen')) {
+        o.remove();
+        continue;
+      }
+      o.classList.add('screen--leave');
+      o.setAttribute('aria-hidden', 'true');
+      o.inert = true;
+      setTimeout(() => o.remove(), 260);
+    }
+    stage.append(screen.el);
     const target = screen.focusTarget?.();
     // Don't yank focus out of an open dialog.
     if (target && !this.d.sheet.isOpen) requestAnimationFrame(() => target.focus({ preventScroll: true }));

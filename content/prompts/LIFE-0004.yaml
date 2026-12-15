@@ -5,7 +5,7 @@ family: life
 shape: recall
 slots: [2]
 status: draft
-lonePine: complexions-contemporary-ballet-dance-workshop
+lonePine: dartmouth-bhangra
 notAnswers: []
 aliasRules: { stripSuffixes: [], stripPrefixes: ["Dartmouth ", "The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
@@ -17,7 +17,7 @@ harvest:
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Performing arts", "Arts", "Music"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: complexions-contemporary-ballet-dance-workshop, canonical: "Complexions Contemporary Ballet Dance Workshop", aliases: ["Complexions Contemporary Ballet Dance Workshops"], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source.", fact: { text: "Complexions Contemporary Ballet Dance Workshop is listed in Hopkins Center for the Arts.", sources: [hopkins-center] } }
+  - { id: dartmouth-bhangra, canonical: "Dartmouth Bhangra", aliases: ["Dartmouth Bhangras", "Bhangra", "Bhangras"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Dartmouth Bhangra is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: dartmouth-aires, canonical: "Dartmouth Aires", aliases: ["Dartmouth Aire", "Aires", "Aire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-dodecaphonics, canonical: "Dartmouth Dodecaphonics", aliases: ["Dartmouth Dodecaphonic", "Dodecaphonics", "Dodecaphonic"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-cords, canonical: "Dartmouth Cords", aliases: ["Dartmouth Cord", "Cords", "Cord"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -41,6 +41,3 @@ answers:
   - { id: street-soul, canonical: "Street Soul", aliases: ["Street Souls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-chamber-singers, canonical: "Dartmouth Chamber Singers", aliases: ["Dartmouth Chamber Singer", "Chamber Singers", "Chamber Singer"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: taiko-drumming, canonical: "Taiko Drumming", aliases: ["Taiko Drummings"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-bhangra, canonical: "Dartmouth Bhangra", aliases: ["Dartmouth Bhangras", "Bhangra", "Bhangras"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ensembles, canonical: "Ensembles", aliases: ["Ensemble"], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: performance-dartmouth-symphony-orchestra-trees, canonical: "Performance Dartmouth Symphony Orchestra ### 'Trees", aliases: [], sources: [hopkins-center], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

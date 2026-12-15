@@ -153,7 +153,9 @@ test('reveal needs a token for every prompt and never exposes counts', async () 
   assert.equal(reveals[1]!.yours, null);
   assert.equal(reveals[2]!.yours, null, 'unknown answer ids are treated as timeouts');
   assert.ok(reveals.every((r) => r.lonePine.canonical));
-  assert.ok(!JSON.stringify(res.body).match(/"(count|share|percent)\w*":/i), "no frequency fields");
+  // Per-answer data never says how often an answer was picked. (The tier sizes and the
+  // player histogram elsewhere in the response are about the bank and the day, not answers.)
+  assert.ok(!JSON.stringify(reveals).match(/"(count|share|percent)\w*":/i), "no answer frequency fields");
 });
 
 test('upstash log speaks the REST pipeline format', async () => {
