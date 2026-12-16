@@ -1,0 +1,16 @@
+id: OUT-0117
+text: "Name a ski area in New Hampshire or Vermont"
+family: out
+shape: recall
+slots: [2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-nh-ski"}
+  - {"use": "cat-vt-ski"}
+  - {"use": "wiki-ski-areas-us"}
+  - {"use": "wd-uv-ski"}
+answers: []

@@ -1,0 +1,13 @@
+id: ATH-0103
+text: "Name an Ivy League team nickname"
+family: athletics
+shape: recall
+slots: [2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wiki-ivy-mascots"}
+answers: []

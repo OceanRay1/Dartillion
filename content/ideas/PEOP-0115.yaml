@@ -1,0 +1,15 @@
+id: PEOP-0115
+text: "Name a Dartmouth alum who made it in business"
+family: people
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-business"}
+  - {"use": "cat-tuck-alumni"}
+  - {"use": "wiki-tuck-alumni"}
+answers: []

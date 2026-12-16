@@ -1,0 +1,16 @@
+id: HIST-0105
+text: "Name a person or place in Dartmouth’s founding story"
+family: history
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-wheelock"}
+  - {"use": "wiki-occom"}
+  - {"use": "wiki-dc-history"}
+answers: []

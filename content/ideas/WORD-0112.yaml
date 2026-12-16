@@ -1,0 +1,16 @@
+id: WORD-0112
+text: "Name a word that contains CREW"
+scope: "Any dictionary word containing “crew”. Not “crew” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 6
+fuzzy: false
+notAnswers: ["crew"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "crew"}
+answers: []

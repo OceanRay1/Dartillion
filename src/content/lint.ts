@@ -35,6 +35,27 @@ export function lintContent(content: ContentBundle, options: LintOptions = {}): 
   }
 
   issues.push(...lintSchedule(content, config, options.production ?? false, options.minStatus ?? 'verified'));
+  issues.push(...lintLibrary(content));
+  return issues;
+}
+
+/** Library entries cite real sources; prompts only use entries that exist. */
+export function lintLibrary(content: ContentBundle): Issue[] {
+  const issues: Issue[] = [];
+  const library = content.library ?? {};
+  const file = 'content/harvest-library.yaml';
+  for (const [id, entry] of Object.entries(library)) {
+    const src = entry.source ?? id;
+    if (!content.sources[src]) issues.push({ level: 'error', code: 'library-source', file, message: `${id} cites "${src}", which isn't in sources.yaml.` });
+    if (!entry.kind) issues.push({ level: 'error', code: 'library-kind', file, message: `${id} needs a kind.` });
+  }
+  for (const { file: pf, prompt } of content.prompts) {
+    for (const h of prompt.harvest) {
+      if ('use' in h && h.use && !library[h.use]) {
+        issues.push({ level: 'error', code: 'harvest-unknown', file: pf, promptId: prompt.id, message: `harvest uses "${h.use}", which isn't in content/harvest-library.yaml.` });
+      }
+    }
+  }
   return issues;
 }
 

@@ -1,0 +1,15 @@
+id: OUT-0112
+text: "Name a tributary of the Connecticut River"
+family: out
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wiki-ct-river-tributaries"}
+  - {"use": "cat-nh-rivers"}
+  - {"use": "cat-vt-rivers"}
+answers: []

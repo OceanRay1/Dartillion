@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse } from 'yaml';
 import type { ZodError } from 'zod';
-import { PromptSchema, ScheduleSchema, SourcesFileSchema, type ContentBundle } from './schema';
+import { PromptSchema, ScheduleSchema, SourcesFileSchema, type ContentBundle, LibraryFileSchema } from './schema';
 import type { Issue } from './issues';
 
 function zodIssues(file: string, error: ZodError): Issue[] {
@@ -33,6 +33,11 @@ export function loadContent(dir: string): { content: ContentBundle; issues: Issu
   const sources = SourcesFileSchema.safeParse(sourcesRaw ?? {});
   if (!sources.success) issues.push(...zodIssues(rel(sourcesPath), sources.error));
 
+  const libraryPath = join(dir, 'harvest-library.yaml');
+  const libraryRaw = existsSync(libraryPath) ? readYaml(libraryPath, rel(libraryPath), issues) : {};
+  const library = LibraryFileSchema.safeParse(libraryRaw ?? {});
+  if (!library.success) issues.push(...zodIssues(rel(libraryPath), library.error));
+
   const schedulePath = join(dir, 'schedule.yaml');
   const scheduleRaw = existsSync(schedulePath) ? readYaml(schedulePath, rel(schedulePath), issues) : undefined;
   const schedule = ScheduleSchema.safeParse(scheduleRaw ?? { launch: '2027-01-01', days: [] });
@@ -56,6 +61,7 @@ export function loadContent(dir: string): { content: ContentBundle; issues: Issu
   return {
     content: {
       sources: sources.success ? sources.data : {},
+      library: library.success ? library.data : {},
       prompts,
       schedule: schedule.success ? schedule.data : { launch: '2027-01-01', days: [] },
     },

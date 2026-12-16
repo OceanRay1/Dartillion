@@ -1,0 +1,14 @@
+id: UV-0135
+text: "Name a landmark in Norwich, VT"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-norwich"}
+answers: []

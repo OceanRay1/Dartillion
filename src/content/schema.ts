@@ -100,6 +100,39 @@ export const HarvestSchema = z
   })
   .strict();
 
+/**
+ * A harvest rule from the shared library (content/harvest-library.yaml),
+ * with optional per-prompt overrides: { use: dartmouth-buildings, keep: "Hall" }.
+ */
+export const HarvestRefSchema = HarvestSchema.partial().extend({ use: slug }).strict();
+export type HarvestRef = z.infer<typeof HarvestRefSchema>;
+
+/** One library entry: a harvest rule plus what it covers, for people choosing sources. */
+export const LibraryEntrySchema = HarvestSchema.partial({ source: true })
+  .extend({
+    /** One line: what names this source yields. */
+    about: z.string().min(8),
+    /** Words to find it by: "dining", "buildings", "alumni". */
+    topics: z.array(z.string()).min(1),
+  })
+  .strict();
+export type LibraryEntry = z.infer<typeof LibraryEntrySchema>;
+export const LibraryFileSchema = z.record(slug, LibraryEntrySchema);
+
+const OVERRIDE_DEFAULTS = new Set(['pick', 'depth', 'exclude', 'maxWords', 'splitOn']);
+
+/** A library reference → a full harvest rule. Explicit overrides win; the source id defaults to the entry id. */
+export function resolveHarvest(h: Harvest | HarvestRef, library: Record<string, LibraryEntry>): Harvest {
+  if (!('use' in h) || !h.use) return h as Harvest;
+  const entry = library[h.use];
+  if (!entry) throw new Error(`harvest uses "${h.use}", which isn't in content/harvest-library.yaml`);
+  const { about: _a, topics: _t, ...rule } = entry;
+  const { use, ...overrides } = h;
+  // Only fields written in the prompt override; schema defaults on the ref don't.
+  const written = Object.fromEntries(Object.entries(overrides).filter(([k, v]) => v !== undefined && !(OVERRIDE_DEFAULTS.has(k) && v === undefined)));
+  return HarvestSchema.parse({ source: use, ...rule, ...written });
+}
+
 export const AliasRulesSchema = z
   .object({
     /** Also accept the name without these endings: [" Hall", " House"]. */
@@ -138,7 +171,7 @@ export const PromptSchema = z
     typoTests: z.record(z.string(), slug).default({}),
     notes: z.string().optional(),
     /** Sources for `npm run content:populate`. */
-    harvest: z.array(HarvestSchema).default([]),
+    harvest: z.array(z.union([HarvestSchema, HarvestRefSchema])).default([]),
     /** Starter answers, most common first; their order sets their rarity. */
     seed: z.array(z.string().min(1)).default([]),
     aliasRules: AliasRulesSchema.default({ stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }),
@@ -164,6 +197,8 @@ export type Schedule = z.infer<typeof ScheduleSchema>;
 
 export interface ContentBundle {
   sources: Record<string, Source>;
+  /** Shared harvest rules (content/harvest-library.yaml). */
+  library?: Record<string, LibraryEntry>;
   prompts: Array<{ file: string; prompt: Prompt }>;
   schedule: Schedule;
 }

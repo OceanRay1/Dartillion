@@ -1,0 +1,15 @@
+id: PEOP-0142
+text: "Name a Dartmouth alum who served in the Cabinet or as a governor"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+notes: "The politicians query is broad; seed the cabinet secretaries and governors you want, so it only confirms them."
+seed: []
+harvest:
+  - {"use": "wd-alumni-politicians"}
+answers: []

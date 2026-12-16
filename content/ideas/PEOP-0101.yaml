@@ -1,0 +1,13 @@
+id: PEOP-0101
+text: "Name a Dartmouth alum who became a writer"
+family: people
+shape: recall
+slots: [3, 4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-writers"}
+answers: []

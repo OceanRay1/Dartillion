@@ -1,0 +1,14 @@
+id: PEOP-0130
+text: "Name a president of Dartmouth"
+family: people
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-presidents"}
+  - {"use": "wiki-presidents-table"}
+answers: []

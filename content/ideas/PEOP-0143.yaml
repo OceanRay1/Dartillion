@@ -1,0 +1,15 @@
+id: PEOP-0143
+text: "Name a Dr. Seuss book"
+family: people
+shape: recall
+slots: [1, 2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+notes: "Theodor Geisel, class of 1925, first used the name Seuss at the Jack-O-Lantern."
+seed: []
+harvest:
+  - {"use": "cat-seuss-books"}
+  - {"use": "wiki-seuss-bibliography"}
+answers: []

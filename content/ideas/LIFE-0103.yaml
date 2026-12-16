@@ -1,0 +1,15 @@
+id: LIFE-0103
+text: "Name a Dartmouth fraternity, sorority or coed house"
+family: life
+shape: recall
+slots: [2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-greek"}
+  - {"use": "wiki-greek-table"}
+  - {"use": "page-greek-societies"}
+answers: []

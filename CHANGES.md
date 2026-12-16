@@ -44,3 +44,29 @@
 ## Tests
 161 unit tests (new: evidence rule, trust defaults, junk filter, curve shape)
 and 12 browser tests (now confirm typo fixes and use the new reveal list).
+
+# Shared sources and prompt ideas
+
+- `content/harvest-library.yaml`: 219 shared sources, each with `about:` and
+  `topics:`, cited in sources.yaml. Use one in a prompt with
+  `harvest: [{ use: <id> }]`, and override any field
+  (`{ use: page-osm-uv-amenities, keep: "pizz" }`). They cover:
+  - Wikidata queries: alumni by occupation, senators, Olympians, Nobel
+    laureates, faculty, and Upper Valley mountains, waters, bridges,
+    museums, towns and historic places.
+  - Wikipedia categories and list tables.
+  - OpenStreetMap lists of Upper Valley food, shops, trails and campus buildings.
+  - Dartmouth pages.
+- Fame signal: Wikidata queries return how many Wikipedia languages cover each
+  answer. A prompt without seeds uses that for rarity and for its Lone Pine,
+  so famous answers are common and obscure ones are deep.
+- `content/ideas/`: 171 prompt ideas built on the library, outside the game
+  and the lint. 25 of them need a seed list and are marked in the file.
+- `npm run content:promote -- <ID>|--all [--dry]` fills an idea and moves it
+  into content/prompts/ only if it passes.
+- `npm run content:library [-- --search x | --markdown | --check]` lists,
+  documents and live-checks sources (report: reports/library-check.md).
+- The nightly workflow dry-runs every idea and lists the ready ones in its summary.
+- Docs: docs/ADDING-PROMPTS.md (how, plus an LLM template) and docs/source-library.md.
+- None of the new sources could be fetched here (no internet). Run
+  `npm run content:library -- --check` once to see which work.

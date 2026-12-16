@@ -1,0 +1,262 @@
+--- /mnt/user-data/uploads/summit.ts	2026-12-16 01:07:20.319740000 +0000
++++ web/src/screens/summit.ts	2026-12-16 01:12:09.194547302 +0000
+@@ -7,6 +7,7 @@
+ import { highestReached } from '../landmarks';
+ import type { ClimbRecord } from '../storage';
+ import { h } from '../ui/dom';
++import { revealList, type RevealState } from './reveal-list';
+ import type { Screen } from './types';
+ 
+ export interface SummitProps {
+@@ -24,11 +25,28 @@
+   challengeLine: string | null;
+   /** Today's histogram and answer banks, once the reveal has them. */
+   extras(): { banks?: AnswerBankView[]; distribution?: Distribution } | null;
+-  onAnswers(promptIndex: number): void;
++  /** No longer used: the climb log now opens that prompt's row in the reveal list. */
++  onAnswers?(promptIndex: number): void;
+ }
+ 
+ export function summitScreen(props: SummitProps): Screen {
+   const { record } = props;
++
++  const revealState = (): RevealState => {
++    const st = props.revealState();
++    const banks = props.extras()?.banks;
++    return {
++      loading: st.loading,
++      error: st.error ?? (st.reveals && !banks ? 'The answer list isn’t available for this climb.' : null),
++      rounds: record.results.map((r, i) => ({
++        promptText: record.prompts[i]?.text ?? '',
++        yours: r.outcome.kind === 'accepted' ? { canonical: r.outcome.canonical, tier: r.outcome.tier, points: r.outcome.points } : null,
++        bank: banks?.[i] ?? null,
++        lonePine: st.reveals?.[i]?.lonePine ?? null,
++      })),
++    };
++  };
++  const reveals = revealList(revealState(), props.onRetryReveal);
+   const rank = CLIMB_RANKS.find((r) => r.id === record.rankId) ?? CLIMB_RANKS[0]!;
+ 
+   // Climb log: one pin per answer, higher = rarer. Tap a pin for that prompt's whole answer bank.
+@@ -44,7 +62,7 @@
+         h('span', { class: 'climblog__name' }, answer),
+         h('span', { class: 'climblog__tier' }, label),
+       );
+-      pin.addEventListener('click', () => props.onAnswers(i));
++      pin.addEventListener('click', () => reveals.open(i));
+       return h('li', { class: 'climblog__col' }, pin);
+     }),
+   );
+@@ -60,7 +78,6 @@
+   const newDay = btn('Start today’s climb', 'btn--wide', props.onNewDay);
+   newDay.hidden = true;
+ 
+-  const revealList = h('div', { class: 'reveals' });
+   const shareButtons = h('div', { class: 'summit__share' },
+     props.canNativeShare ? btn('Share', '', props.onShare) : btn('Copy result', '', props.onCopy),
+     props.canNativeShare ? btn('Copy', 'btn--parchment', props.onCopy) : null,
+@@ -94,11 +111,12 @@
+   const el = h('section', { class: 'screen screen--summit', 'aria-labelledby': 'summit-title' },
+     card,
+     h('h2', { class: 'reveals__title' }, 'The reveal'),
+-    revealList,
++    h('p', { class: 'reveals__hint' }, 'Tap a prompt for every answer'),
++    reveals.el,
+     h('p', { class: 'summit__footer' }, btn('Your stats', 'btn--quiet', props.onStats)),
+   );
+ 
+-  let rendered = false;
++  let lastReveal = '';
+   let histDone = false;
+   const refresh = () => {
+     const x = props.extras();
+@@ -107,17 +125,13 @@
+       renderHistogram(histogram, x.distribution, record.elevationFt);
+       rankLine.textContent = `Top ${Math.max(1, 100 - x.distribution.percentile)}% today`;
+     }
++    // Only re-render the list when the reveal's state actually changes,
++    // so an open row's scroll position and search box survive other updates.
+     const st = props.revealState();
+-    if (st.reveals && !rendered) {
+-      rendered = true;
+-      revealList.replaceChildren(...st.reveals.map((rv, i) => revealRow(rv, record.prompts[i]?.text ?? '', i, () => props.onAnswers(i))));
+-    } else if (!st.reveals) {
+-      const retry = btn('Try again', 'btn--parchment', props.onRetryReveal);
+-      revealList.replaceChildren(
+-        st.loading
+-          ? h('p', { class: 'reveals__status' }, h('span', { class: 'loader', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), ' Unrolling the trail map…')
+-          : h('div', { class: 'reveals__status' }, h('p', {}, st.error ?? 'The reveal didn’t load.'), retry),
+-      );
++    const key = `${st.loading}|${st.error}|${!!st.reveals}|${!!x?.banks}`;
++    if (key !== lastReveal) {
++      lastReveal = key;
++      reveals.update(revealState());
+     }
+   };
+   refresh();
+@@ -149,33 +163,6 @@
+   );
+ }
+ 
+-function revealRow(rv: PromptReveal, text: string, i: number, onAnswers: () => void): HTMLElement {
+-  const yours = rv.yours
+-    ? h('span', { class: 'tier-chip', 'data-tier': rv.yours.tier, style: `--chip: var(--tier-${rv.yours.tier})` }, TIERS[rv.yours.tier].label)
+-    : h('span', { class: 'tier-chip', 'data-tier': 'timeout', style: '--chip: var(--tier-timeout); color: var(--snow)' }, 'Out of time');
+-  const source = rv.lonePine.sources[0];
+-  const all = h('button', { class: 'btn btn--quiet reveal__all', type: 'button' }, 'See every answer');
+-  all.addEventListener('click', onAnswers);
+-  return h('article', { class: 'frame reveal' },
+-    all,
+-    h('p', { class: 'reveal__num' }, String(i + 1)),
+-    h('h3', { class: 'reveal__prompt' }, text),
+-    h('p', { class: 'reveal__yours' }, 'You: ', h('strong', {}, rv.yours ? rv.yours.canonical : 'no answer'), ' ', yours),
+-    h('div', { class: 'reveal__pine', 'data-found': String(rv.lonePine.foundIt) },
+-      h('p', { class: 'reveal__pine-label' }, rv.lonePine.foundIt ? 'You found the Lone Pine' : 'The Lone Pine'),
+-      h('p', { class: 'reveal__pine-answer' }, rv.lonePine.canonical, rv.lonePine.detail ? h('span', { class: 'reveal__detail' }, ` ${rv.lonePine.detail}`) : null),
+-      rv.lonePine.fact ? h('p', { class: 'reveal__fact' }, rv.lonePine.fact) : null,
+-      source ? h('p', { class: 'reveal__source' }, 'Source: ', h('a', { href: source.url, target: '_blank', rel: 'noopener noreferrer' }, source.title)) : null,
+-    ),
+-    rv.rarer.length
+-      ? h('div', { class: 'reveal__rarer' },
+-          h('p', { class: 'reveal__rarer-label' }, 'Rarer ones you might have known'),
+-          h('ul', {}, ...rv.rarer.map((r) => h('li', {}, r.canonical, ' ', h('span', { class: 'tier-chip', 'data-tier': r.tier, style: `--chip: var(--tier-${r.tier})` }, TIERS[r.tier].label)))),
+-        )
+-      : null,
+-  );
+-}
+-
+ /** Today's players as a pixel bar chart, with the player's bar marked. */
+ function renderHistogram(el: HTMLElement, d: Distribution, youFt: number): void {
+   const peak = Math.max(...d.bins, 1);
+--- /mnt/user-data/uploads/screens.css	2026-12-16 01:10:37.616600000 +0000
++++ web/styles/screens.css	2026-12-16 01:12:31.082997813 +0000
+@@ -223,29 +223,6 @@
+   margin: var(--s5) 0 0; text-align: center; color: var(--snow);
+   text-shadow: 0 3px 0 var(--green);
+ }
+-.reveals { display: flex; flex-direction: column; gap: var(--s4); }
+-.reveals__status { text-align: center; color: var(--mist); font-family: var(--font-pixel); }
+-.reveal { padding: var(--s4) var(--s4) var(--s4) var(--s7); position: relative; }
+-.reveal__num {
+-  position: absolute; left: var(--s3); top: var(--s4); margin: 0;
+-  font-family: var(--font-display); font-size: var(--step-2); line-height: 1; color: var(--parchment-deep);
+-}
+-.reveal__prompt { font-size: var(--step-1); line-height: 1.2; margin: 0 0 var(--s2); }
+-.reveal__yours { margin: 0 0 var(--s3); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+-.reveal__pine { background: var(--slate); color: var(--snow); padding: var(--s3) var(--s4); margin: 0 0 var(--s3); }
+-.reveal__pine[data-found='true'] { background: var(--gold); color: var(--slate); }
+-.reveal__pine-label { font-family: var(--font-pixel); font-size: 0.85rem; color: var(--gold); margin: 0; letter-spacing: 0.04em; }
+-.reveal__pine[data-found='true'] .reveal__pine-label { color: var(--slate); }
+-.reveal__pine-answer { font-family: var(--font-display); font-size: var(--step-1); margin: 2px 0 var(--s1); }
+-.reveal__detail { font-family: var(--font-body); font-size: var(--step--1); color: var(--mist); }
+-.reveal__pine[data-found='true'] .reveal__detail { color: var(--slate-soft); }
+-.reveal__fact { margin: 0; font-size: var(--step--1); line-height: 1.45; }
+-.reveal__source { margin: var(--s2) 0 0; font-size: 0.8rem; color: var(--mist); }
+-.reveal__source a { color: inherit; }
+-.reveal__pine[data-found='true'] .reveal__source { color: var(--slate-soft); }
+-.reveal__rarer-label { font-family: var(--font-pixel); font-size: 0.85rem; color: var(--slate-soft); margin: 0 0 var(--s1); }
+-.reveal__rarer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+-.reveal__rarer li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+ 
+ /* ---------- Sheets ---------- */
+ .howto__rules li { margin: 8px 0; }
+@@ -293,8 +270,7 @@
+ .mini-ladder__label,
+ .profile__label,
+ .stats__tier-label,
+-.howto__ranks,
+-.reveal__rarer-label {
++.howto__ranks {
+   font: var(--label);
+   letter-spacing: 0.01em;
+ }
+@@ -303,8 +279,6 @@
+ .mini-ladder__pts { font-size: 1rem; }
+ .prompt-card__count { font: 700 0.9rem/1 var(--font-body); color: var(--slate-soft); }
+ .stat__label { font: 700 0.85rem/1.2 var(--font-body); color: var(--slate); }
+-.reveal__pine-label { font: 700 0.8rem/1.2 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; }
+-.reveal__rarer-label { color: var(--slate-soft); }
+ .answer__feedback { font: 700 1rem/1.4 var(--font-body); }
+ .answer__feedback[data-kind='miss'], .answer__feedback[data-kind='network'] { color: var(--ember-ink); }
+ .stamp__line { color: var(--green-ink); font-size: var(--step-1); }
+@@ -531,8 +505,6 @@
+ .climblog__name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 0.78rem/1.2 var(--font-body); }
+ .climblog__tier { font: 700 0.66rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; color: var(--chip); }
+ 
+-.reveal { position: relative; }
+-.reveal__all { position: absolute; top: 10px; right: 10px; font-size: .8rem; }
+ 
+ .bank__summary { margin: 0 0 8px; }
+ .bank__summary span { color: var(--slate-soft); }
+@@ -550,3 +522,71 @@
+ }
+ @media (prefers-reduced-motion: reduce) { .hist__bar, .climblog__rope, .climblog__flag { animation: none; } }
+ .sweep--out { opacity: 0; transition: opacity 250ms ease; }
++
++/* ---------- The reveal: one row per prompt, tap to open every answer ---------- */
++.reveals__hint { align-self: center; margin: var(--s1) 0 var(--s3); font: var(--label); color: var(--mist); background: rgba(8, 23, 15, 0.85); padding: 2px var(--s2); }
++
++.rv { list-style: none; padding: 0; margin: var(--px) var(--px) var(--s3); }
++.rv__round + .rv__round { border-top: 2px solid var(--parchment-deep); }
++
++.rv__row {
++  display: grid; grid-template-columns: 1.6rem minmax(0, 1fr) auto 14px; align-items: center; gap: var(--s3);
++  width: 100%; padding: var(--s3) var(--s4); border: 0; background: none; color: var(--slate); text-align: left;
++}
++.rv__row:hover, .rv__round[data-open='true'] .rv__row { background: rgb(36 39 42 / .06); }
++.rv__row:focus-visible { outline: 3px solid var(--green); outline-offset: -3px; }
++.rv__num { font-family: var(--font-display); font-size: var(--step-1); line-height: 1; color: var(--slate-soft); }
++.rv__main { display: grid; gap: 4px; min-width: 0; }
++.rv__prompt {
++  font: 600 0.84rem/1.3 var(--font-body); color: var(--slate-soft);
++  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
++}
++.rv__line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px var(--s2); }
++.rv__yours { font-weight: 700; font-size: var(--step-1); line-height: 1.2; overflow-wrap: anywhere; }
++.rv__yours--none { font-weight: 400; font-style: italic; color: var(--slate-soft); }
++.rv__pts { font: 400 var(--step-1)/1 var(--font-pixel); font-variant-numeric: tabular-nums; }
++.rv__chev { width: 9px; height: 9px; border-right: 3px solid var(--slate-soft); border-bottom: 3px solid var(--slate-soft); transform: translateY(-3px) rotate(45deg); }
++.rv__round[data-open='true'] .rv__chev { transform: translateY(2px) rotate(-135deg); }
++
++.rv__panel { padding: 0 var(--s4) var(--s4) calc(var(--s4) + 1.6rem + var(--s3)); }
++.rv__status { margin: 0 0 var(--s2); color: var(--slate-soft); }
++
++.rv__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--s2); }
++.rv__chip {
++  display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px;
++  border: 2px solid var(--parchment-deep); background: transparent; color: var(--slate); font: 700 0.84rem/1 var(--font-body);
++}
++.rv__chip::before { content: ''; width: 8px; height: 8px; background: var(--chip, var(--slate)); }
++.rv__chip-n { font-weight: 600; color: var(--slate-soft); font-variant-numeric: tabular-nums; }
++.rv__chip[aria-pressed='true'] { background: var(--slate); border-color: var(--slate); color: var(--snow); }
++.rv__chip[aria-pressed='true'] .rv__chip-n { color: var(--mist); }
++.rv__chip:focus-visible { outline: 3px solid var(--green); outline-offset: 1px; }
++
++.rv__search {
++  width: 100%; margin: 0 0 var(--s1); padding: 9px 12px;
++  border: 2px solid var(--slate); background: var(--snow); color: var(--slate); font: 600 1rem var(--font-body);
++}
++.rv__search:focus-visible { outline: 3px solid var(--green); outline-offset: 1px; }
++
++.rv__answers { list-style: none; margin: 0; padding: 0; max-height: min(55vh, 26rem); overflow-y: auto; overscroll-behavior: contain; }
++.rv__answer {
++  display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: var(--s3); align-items: start;
++  padding: var(--s2) var(--s1); border-bottom: 1px solid var(--parchment-deep);
++}
++.rv__answer[data-mine='true'] { background: rgb(46 107 74 / .12); }
++.rv__mark { width: 10px; height: 10px; margin-top: .45em; background: var(--chip); box-shadow: inset 0 0 0 2px rgb(0 0 0 / .2); }
++.rv__answer-main { display: grid; gap: 2px; min-width: 0; }
++.rv__answer-name { overflow-wrap: anywhere; }
++.rv__detail { font-size: var(--step--1); color: var(--slate-soft); }
++.rv__you { margin-left: var(--s2); padding: 2px 6px; background: var(--green-ink); color: var(--snow); font: 800 0.7rem/1 var(--font-body); text-transform: uppercase; letter-spacing: .06em; vertical-align: 2px; }
++.rv__fact { font-size: var(--step--1); line-height: 1.45; color: var(--slate-soft); }
++.rv__source { font-size: 0.8rem; color: var(--slate-soft); }
++.rv__source a { color: var(--green-ink); }
++.rv__answer-pts { font: 700 0.86rem/1.5 var(--font-body); color: var(--slate-soft); font-variant-numeric: tabular-nums; }
++
++.rv__foot { display: flex; justify-content: space-between; gap: var(--s3); margin: var(--s2) 0 0; font: 600 0.8rem/1.3 var(--font-body); color: var(--slate-soft); }
++
++@media (max-width: 30rem) {
++  .rv__row { padding: var(--s3); gap: var(--s2); }
++  .rv__panel { padding: 0 var(--s3) var(--s3); }
++}

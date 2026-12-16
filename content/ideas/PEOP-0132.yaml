@@ -1,0 +1,13 @@
+id: PEOP-0132
+text: "Name a scientist who taught at Dartmouth"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-faculty-scientists"}
+answers: []

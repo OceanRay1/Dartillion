@@ -1,0 +1,13 @@
+id: PEOP-0144
+text: "Name a Dr. Seuss character"
+family: people
+shape: recall
+slots: [2, 3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-seuss-characters"}
+answers: []

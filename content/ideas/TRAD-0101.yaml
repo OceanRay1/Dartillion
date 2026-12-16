@@ -1,0 +1,14 @@
+id: TRAD-0101
+text: "Name a place Dartmouth shows up in books, film or TV"
+family: trad
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-dartmouth-in-culture"}
+answers: []

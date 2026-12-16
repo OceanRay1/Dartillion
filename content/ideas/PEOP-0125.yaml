@@ -1,0 +1,14 @@
+id: PEOP-0125
+text: "Name a Dartmouth basketball player"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-basketball"}
+  - {"use": "cat-mbb-players"}
+answers: []

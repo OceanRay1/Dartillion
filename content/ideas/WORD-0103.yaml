@@ -1,0 +1,16 @@
+id: WORD-0103
+text: "Name a word that contains HIKE"
+scope: "Any dictionary word containing “hike”. Not “hike” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 6
+fuzzy: false
+notAnswers: ["hike"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "hike"}
+answers: []

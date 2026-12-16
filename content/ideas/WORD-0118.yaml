@@ -1,0 +1,16 @@
+id: WORD-0118
+text: "Name a word that contains ELM"
+scope: "Any dictionary word containing “elm”. Not “elm” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 5
+fuzzy: false
+notAnswers: ["elm"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "elm"}
+answers: []

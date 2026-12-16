@@ -1,0 +1,14 @@
+id: PEOP-0127
+text: "Name a Dartmouth skier"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-skiers"}
+  - {"use": "cat-skiers"}
+answers: []

@@ -1,0 +1,17 @@
+id: WORD-0136
+text: "Name a word you can spell with the letters in SKIWAY"
+scope: "Four or more letters. Use each letter only as often as it appears. No names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+letters: "skiway"
+minLength: 4
+fuzzy: false
+notAnswers: ["skiway"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary"}
+answers: []

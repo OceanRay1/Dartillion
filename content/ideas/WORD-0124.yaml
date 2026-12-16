@@ -1,0 +1,16 @@
+id: WORD-0124
+text: "Name a word that ends in FIELD"
+scope: "Any dictionary word ending in “field”. Not “field” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 7
+fuzzy: false
+notAnswers: ["field"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "endsWith": "field"}
+answers: []

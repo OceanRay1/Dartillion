@@ -1,0 +1,170 @@
+Dartillion prompts, by category
+Generated 2026-12-16. 75 prompts.
+
+== Place (14) ==
+PLACE-0001  [draft]  Name a place to eat on campus or in downtown Hanover
+    Lone Pine: The Pavilion   Answers: 23
+PLACE-0002  [draft]  Name a residence hall at Dartmouth
+    Lone Pine: Choates   Answers: 35
+PLACE-0003  [draft]  Name a library or study spot on campus
+    Lone Pine: Robo   Answers: 22
+PLACE-0004  [draft]  Name a research center or institute at Dartmouth
+    Lone Pine: Wright Center   Answers: 30
+PLACE-0005  [draft]  Name a place on campus to work out or play sports
+    Lone Pine: Ledyard Canoe Club   Answers: 27
+PLACE-0006  [draft]  Name a building at Dartmouth where you’d go to class
+    Lone Pine: Baker-Berry Library   Answers: 34
+PLACE-0007  [draft]  Name a building on or facing the Green
+    Lone Pine: Wheeler Hall   Answers: 15
+PLACE-0008  [draft]  Name a dorm cluster, house community or quad
+    Lone Pine: Living Learning Communities   Answers: 26
+PLACE-0009  [draft]  Name a statue, sculpture or piece of public art on campus
+    Lone Pine: The Lone Pine   Answers: 7
+PLACE-0010  [draft]  Name a room, stage, gallery or space in the Hop or the Hood
+    Lone Pine: Alumni Hall   Answers: 14
+PLACE-0011  [draft]  Name a building at Dartmouth with “Hall” in its name
+    Lone Pine: Faulkner Recital Hall   Answers: 48
+PLACE-0012  [draft]  Name a pond, field or open space on campus
+    Lone Pine: Burnham Field   Answers: 17
+PLACE-0013  [draft]  Name something called “Dartmouth ___”
+    Lone Pine: Dartmouth Winter Carnival   Answers: 43
+PLACE-0014  [draft]  Name something you’d see on a Dartmouth campus tour
+    Lone Pine: Wilson Hall   Answers: 27
+
+== Trad (12) ==
+TRAD-0001  [sourced]  Name a Winter Carnival event or tradition
+    Lone Pine: Queen of the Snows   Answers: 30
+TRAD-0002  [draft]  Name a Big Weekend or other annual campus event
+    Lone Pine: Dartmouth Powwow   Answers: 23
+TRAD-0003  [draft]  Name something on a First-Year Trips packing list
+    Lone Pine: Swimsuit   Answers: 33
+TRAD-0004  [draft]  Name something students do on the Green
+    Lone Pine: Hammocking   Answers: 26
+TRAD-0005  [draft]  Name a Homecoming tradition
+    Lone Pine: Alma Mater   Answers: 13
+TRAD-0006  [draft]  Name a Dartmouth symbol or mascot, official or not
+    Lone Pine: Green and white   Answers: 17
+TRAD-0007  [draft]  Name a type of First-Year Trip
+    Lone Pine: Birding   Answers: 19
+TRAD-0008  [draft]  Name a Commencement or senior-year tradition
+    Lone Pine: The class gift   Answers: 18
+TRAD-0009  [draft]  Name something that happens on First-Year Trips
+    Lone Pine: Square dancing   Answers: 20
+TRAD-0010  [draft]  Name a Green Key tradition or event
+    Lone Pine: Hums   Answers: 8
+TRAD-0011  [draft]  Name a tradition tied to your class year
+    Lone Pine: Class reunions   Answers: 15
+TRAD-0012  [draft]  Name a Dartmouth tradition from any season
+    Lone Pine: Family Weekend   Answers: 33
+
+== Life (12) ==
+LIFE-0001  [sourced]  Name a piece of Dartmouth slang
+    Lone Pine: 'shmenu   Answers: 68
+LIFE-0002  [sourced]  Name a major or minor offered at Dartmouth
+    Lone Pine: Middle Eastern Studies   Answers: 87
+LIFE-0003  [draft]  Name a Dartmouth acronym or abbreviation
+    Lone Pine: TA   Answers: 38
+LIFE-0004  [draft]  Name a student performing arts group
+    Lone Pine: Dartmouth Bhangra   Answers: 24
+LIFE-0005  [draft]  Name a job a student can have on campus
+    Lone Pine: radio DJ   Answers: 30
+LIFE-0006  [draft]  Name something served at a Dartmouth dining location
+    Lone Pine: Theme dinner   Answers: 46
+LIFE-0007  [draft]  Name a place Dartmouth students go for an off-campus study term
+    Lone Pine: Ghana   Answers: 54
+LIFE-0008  [draft]  Name something you have to do to graduate from Dartmouth
+    Lone Pine: Wellness requirement   Answers: 28
+LIFE-0009  [draft]  Name a student club or organization at Dartmouth
+    Lone Pine: Club Running   Answers: 48
+LIFE-0010  [draft]  Name a campus newspaper, magazine, radio station or other student media
+    Lone Pine: The Tab   Answers: 25
+LIFE-0011  [draft]  Name a Greek house or undergraduate society at Dartmouth
+    Lone Pine: Phi Sigma Psi   Answers: 43
+LIFE-0012  [draft]  Name a language you can study at Dartmouth
+    Lone Pine: Indonesian   Answers: 41
+
+== Out (11) ==
+OUT-0001  [draft]  Name a peak, trail or building on Mount Moosilauke
+    Lone Pine: Summit Camp   Answers: 24
+OUT-0002  [draft]  Name a lake, pond, river or brook within 30 minutes of campus
+    Lone Pine: Reservoir Pond   Answers: 267
+OUT-0003  [draft]  Name a museum or gallery within an hour of Hanover
+    Lone Pine: Shelburne Museum   Answers: 344
+OUT-0004  [draft]  Name an animal you might spot around Hanover
+    Lone Pine: Turkey vulture   Answers: 49
+OUT-0005  [draft]  Name a ski area within two hours of Hanover
+    Lone Pine: Woodstock Nordic Center   Answers: 38
+OUT-0006  [draft]  Name a river in New Hampshire or Vermont
+    Lone Pine: Neshobe River   Answers: 45
+OUT-0007  [draft]  Name a hiking trail or mountain within an hour of campus
+    Lone Pine: Franconia Ridge   Answers: 32
+OUT-0008  [draft]  Name a kind of tree you’d see around campus
+    Lone Pine: Lilac   Answers: 49
+OUT-0009  [draft]  Name a winter activity you can do near Hanover
+    Lone Pine: Downhill skiing   Answers: 30
+OUT-0010  [draft]  Name a DOC club, cabin or trip
+    Lone Pine: Organic Farm Club   Answers: 15
+OUT-0011  [draft]  Name a state park or state forest in New Hampshire or Vermont
+    Lone Pine: Kill Kare State Park   Answers: 46
+
+== People (4) ==
+PEOP-0001  [sourced]  Name a notable person who attended Dartmouth
+    Lone Pine: Fred Harris   Answers: 811
+PEOP-0002  [draft]  Name a cultural celebration or heritage event on campus
+    Lone Pine: Tet   Answers: 33
+PEOP-0003  [draft]  Name a movie, show or book made by a Dartmouth alum or set at Dartmouth
+    Lone Pine: Confessions of an Ivy League Frat Boy   Answers: 36
+PEOP-0004  [draft]  Name a fellowship, scholarship or prize Dartmouth students win
+    Lone Pine: Keasbey Scholarship   Answers: 29
+
+== History (5) ==
+HIST-0001  [draft]  Name a Dartmouth tradition that no longer exists
+    Lone Pine: Luge run   Answers: 13
+HIST-0002  [draft]  Name a person a Dartmouth building, school or hall is named after
+    Lone Pine: David McLaughlin   Answers: 22
+HIST-0003  [draft]  Name a covered bridge in New Hampshire or Vermont
+    Lone Pine: Twin Covered Bridges   Answers: 43
+HIST-0004  [draft]  Name a former name of a Dartmouth building, place or program
+    Lone Pine: Kiewit   Answers: 12
+HIST-0005  [draft]  Name a Dartmouth invention, discovery or first
+    Lone Pine: First graduate school of business   Answers: 14
+
+== Athletics (4) ==
+ATH-0001  [draft]  Name a varsity or club sport at Dartmouth
+    Lone Pine: Ultimate frisbee   Answers: 37
+ATH-0002  [draft]  Name a PE class or intramural sport at Dartmouth
+    Lone Pine: CPR   Answers: 44
+ATH-0003  [draft]  Name a Dartmouth athletics venue
+    Lone Pine: Davis Varsity House   Answers: 19
+ATH-0004  [draft]  Name a team the Big Green plays against
+    Lone Pine: Rhode Island   Answers: 44
+
+== Hanover (9) ==
+UV-0001  [sourced]  Name a town or village in the Upper Valley
+    Lone Pine: Orange   Answers: 44
+UV-0002  [sourced]  Name a street or road in Hanover
+    Lone Pine: Tuck Mall   Answers: 562
+UV-0003  [draft]  Name a New England city or town worth a road trip
+    Lone Pine: Brunswick   Answers: 49
+UV-0004  [draft]  Name a weather or seasonal word every Hanover student learns
+    Lone Pine: Thunderstorm   Answers: 36
+UV-0005  [draft]  Name a famous New Hampshire or Vermont landmark
+    Lone Pine: Squam Lake   Answers: 38
+UV-0006  [draft]  Name a food or drink New England is known for
+    Lone Pine: Grafton Village cheese   Answers: 35
+UV-0007  [draft]  Name a shop or business in downtown Hanover (not a restaurant)
+    Lone Pine: Hanover Consumer Cooperative   Answers: 21
+UV-0008  [draft]  Name a college or university in New England
+    Lone Pine: Granite State College   Answers: 65
+UV-0009  [draft]  Name an off-campus spot students drive to on weekends
+    Lone Pine: Ben & Jerry’s factory   Answers: 35
+
+== Word (4) ==
+WORD-0001  [sourced]  Name a word you can spell with the letters in MOOSILAUKE
+    Lone Pine: muesli   Answers: 162
+WORD-0002  [sourced]  Name a word you can spell with the letters in DARTMOUTH
+    Lone Pine: mahout   Answers: 68
+WORD-0003  [sourced]  Name a word that contains GREEN
+    Lone Pine: greensickness   Answers: 31
+WORD-0004  [sourced]  Name a word that starts with SNOW
+    Lone Pine: snowboarding   Answers: 30

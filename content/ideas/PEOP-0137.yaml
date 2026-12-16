@@ -1,0 +1,13 @@
+id: PEOP-0137
+text: "Name a Geisel School of Medicine alum"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-geisel-alumni"}
+answers: []

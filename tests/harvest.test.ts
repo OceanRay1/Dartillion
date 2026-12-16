@@ -1,17 +1,17 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { htmlToText, pickPage, pickWikitext, wikiSections } from '../scripts/harvest/extract';
 import { cleanName, expandAliases, looksLikeJunk } from '../scripts/harvest/names';
-import { MARKER, displayCase, isTrusted, populatePrompt, seedScore, signalsFor } from '../scripts/harvest/build';
+import { MARKER, displayCase, fameScore, isTrusted, populatePrompt, seedlessPick, seedScore, signalsFor } from '../scripts/harvest/build';
 import { cacheKey } from '../scripts/harvest/fetch';
 import { compileContent } from '../src/content/compile';
-import { lintContent } from '../src/content/lint';
+import { lintContent, lintLibrary } from '../src/content/lint';
 import { loadContent } from '../src/content/load';
-import { HarvestSchema, PromptSchema } from '../src/content/schema';
+import { HarvestRefSchema, HarvestSchema, LibraryEntrySchema, PromptSchema, resolveHarvest } from '../src/content/schema';
 import { checkAnswer } from '../src/validate/check';
 
 const H = (o: object) => HarvestSchema.parse({ source: 'x', kind: 'wikipedia', ...o });
@@ -200,4 +200,54 @@ test('trust defaults: lists are trusted, links and web pages are not', () => {
   assert.equal(looksLikeJunk('A Cappella'), false);
   assert.equal(displayCase('ice hockey'), 'Ice hockey');
   assert.equal(displayCase('FoCo'), 'FoCo');
+});
+
+test('library references resolve: entry fields, then the prompt’s overrides; source defaults to the entry id', () => {
+  const library = { 'cat-x': LibraryEntrySchema.parse({ kind: 'category', category: 'Things', about: 'Some things', topics: ['t'] }) };
+  const plain = resolveHarvest({ use: 'cat-x' }, library);
+  assert.equal(plain.source, 'cat-x');
+  assert.equal(plain.kind, 'category');
+  assert.equal(plain.category, 'Things');
+  assert.equal(plain.maxWords, 6, 'schema defaults still apply');
+  const narrowed = resolveHarvest(HarvestRefSchema.parse({ use: 'cat-x', keep: 'Hall' }), library);
+  assert.equal(narrowed.keep, 'Hall');
+  assert.equal(narrowed.category, 'Things');
+  assert.throws(() => resolveHarvest({ use: 'nope' }, library), /isn't in content\/harvest-library.yaml/);
+});
+
+test('lint catches a library entry without a citation and a prompt using a missing entry', () => {
+  const { content } = loadContent(resolve('content'));
+  const bad = { ...content, library: { ...content.library, 'lib-orphan': LibraryEntrySchema.parse({ kind: 'category', category: 'X', about: 'Orphan entry', topics: ['t'] }) } };
+  const first = content.prompts[0]!;
+  const prompts = [{ ...first, prompt: { ...first.prompt, harvest: [{ use: 'not-in-library' }] } }, ...content.prompts.slice(1)];
+  const codes = lintLibrary({ ...bad, prompts }).map((i) => i.code);
+  assert.ok(codes.includes('library-source'));
+  assert.ok(codes.includes('harvest-unknown'));
+  assert.deepEqual(lintLibrary(content), [], 'the real library is clean');
+});
+
+test('the real library and every idea fit together', () => {
+  const { content } = loadContent(resolve('content'));
+  const library = content.library ?? {};
+  assert.ok(Object.keys(library).length >= 150, 'a broad shared library');
+  const ideas = readdirSync(resolve('content/ideas')).filter((f) => f.endsWith('.yaml'));
+  assert.ok(ideas.length >= 100, 'plenty of ideas');
+  for (const f of ideas) {
+    const raw = parse(readFileSync(resolve('content/ideas', f), 'utf8')) as { id: string; harvest: unknown[] };
+    assert.equal(`${raw.id}.yaml`, f);
+    for (const h of raw.harvest) {
+      const ref = HarvestRefSchema.safeParse(h);
+      const spec = ref.success && ref.data.use ? resolveHarvest(ref.data, library) : HarvestSchema.parse(h);
+      assert.ok(spec.source && (content.sources[spec.source] || spec.source === 'hunspell-en-us'), `${f}: ${spec.source} is cited`);
+    }
+  }
+});
+
+test('a seedless Lone Pine is the best-known deep answer, and stable without fame data', () => {
+  const a = (id: string) => ({ id, canonical: id, aliases: [], sources: ['s'], signals: ['niche' as const], verification: 'needs_check' as const, featurable: true, exactOnly: false });
+  const pool = [a('alpha'), a('bravo'), a('charlie')];
+  assert.equal(seedlessPick(pool, new Map([['alpha', 3], ['charlie', 40]]), 'X-0001')!.id, 'charlie');
+  assert.equal(seedlessPick(pool, new Map(), 'X-0001')!.id, seedlessPick(pool, new Map(), 'X-0001')!.id);
+  assert.equal(fameScore(100, [1, 2, 3, 4, 5, 6, 7, 8, 9, 100]), 4);
+  assert.equal(fameScore(1, [1, 2, 3, 4, 5, 6, 7, 8, 9, 100]), 0);
 });

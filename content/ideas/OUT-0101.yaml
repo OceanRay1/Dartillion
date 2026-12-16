@@ -1,0 +1,15 @@
+id: OUT-0101
+text: "Name a DOC club, cabin or program"
+family: out
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wiki-doc-bullets"}
+  - {"use": "wiki-doc"}
+  - {"use": "page-outdoors"}
+answers: []

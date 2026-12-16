@@ -1,0 +1,13 @@
+id: PEOP-0116
+text: "Name a Dartmouth alum who became an economist"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-economists"}
+answers: []

@@ -1,0 +1,14 @@
+id: OUT-0103
+text: "Name a trail or lift at the Dartmouth Skiway"
+family: out
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-skiway"}
+answers: []

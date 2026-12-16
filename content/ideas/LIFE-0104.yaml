@@ -1,0 +1,15 @@
+id: LIFE-0104
+text: "Name a Dartmouth a cappella group"
+family: life
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-acappella"}
+  - {"use": "page-student-orgs"}
+  - {"use": "wiki-aires"}
+answers: []

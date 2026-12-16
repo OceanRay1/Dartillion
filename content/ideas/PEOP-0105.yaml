@@ -1,0 +1,13 @@
+id: PEOP-0105
+text: "Name a Dartmouth alum who is a comedian or TV host"
+family: people
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-comedians"}
+answers: []

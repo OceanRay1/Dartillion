@@ -1,0 +1,13 @@
+id: PEOP-0120
+text: "Name a Dartmouth alum who became a philosopher or historian"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-philosophy-history"}
+answers: []

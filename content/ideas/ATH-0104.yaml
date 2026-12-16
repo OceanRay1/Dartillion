@@ -1,0 +1,14 @@
+id: ATH-0104
+text: "Name something about the Ivy League’s history or rivalries"
+family: athletics
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wiki-ivy-rivalries"}
+  - {"use": "cat-ivy-league"}
+answers: []

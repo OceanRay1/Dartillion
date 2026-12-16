@@ -22,10 +22,11 @@ import { parse } from 'yaml';
 import { compactKey, normalizeKey } from '../../src/answers/normalize';
 import { lintContent } from '../../src/content/lint';
 import { loadContent } from '../../src/content/load';
-import { AnswerSchema, PromptSchema, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
+import { AnswerSchema, PromptSchema, resolveHarvest, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
 import type { SignalId } from '../../src/rarity/rubric';
 import { estimateTier } from '../../src/rarity/rubric';
 import { slugify } from '../../server/ai/slug';
+import { fnv1a } from '../../src/schedule/select';
 import { pickPage, pickWikitext } from './extract';
 import { fetchSource, type FetchOptions } from './fetch';
 import { cleanName, expandAliases } from './names';
@@ -63,6 +64,8 @@ export interface PopulateReport {
   review: ReviewItem[];
   /** Why the prompt is draft rather than sourced. */
   blockers: string[];
+  /** Every accepted answer's canonical name, Lone Pine first. */
+  accepted: string[];
 }
 
 interface Group {
@@ -71,6 +74,32 @@ interface Group {
   extraAliases: Set<string>;
   sources: Set<string>;
   seedRank: number | null;
+  /** How well known the thing is (Wikipedia language editions), when a source says. */
+  fame?: number;
+}
+
+/**
+ * Rarity for answers without a seed position: rank by fame within the prompt.
+ * The best-known tenth reads as common, the obscure half as deep cuts.
+ */
+export function fameScore(fame: number, all: readonly number[]): number {
+  if (!all.length) return 0;
+  const below = all.filter((f) => f < fame).length / all.length;
+  return below >= 0.9 ? 4 : below >= 0.7 ? 3 : below >= 0.4 ? 1 : 0;
+}
+
+/**
+ * Lone Pine for a prompt with no seed list: among the deep answers, the best
+ * known one (a deep cut people could still find). Without fame data, a fixed
+ * pick by prompt id, so it's stable night to night and not just "last
+ * alphabetically".
+ */
+export function seedlessPick(pool: readonly Answer[], fame: ReadonlyMap<string, number>, promptId: string): Answer | undefined {
+  if (!pool.length) return undefined;
+  const known = pool.filter((a) => fame.has(a.id));
+  if (known.length) return [...known].sort((x, y) => fame.get(y.id)! - fame.get(x.id)! || x.canonical.localeCompare(y.canonical))[0];
+  const sorted = [...pool].sort((x, y) => x.canonical.localeCompare(y.canonical));
+  return sorted[fnv1a(promptId) % sorted.length];
 }
 
 /** A source whose every name is an answer: a curated list, not a web page's links. */
@@ -155,6 +184,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   };
   const groupOf = (n: string) => stem(n).join('');
   const sortedOf = (n: string) => stem(n).sort().join('');
+  const fameOf = new Map<string, number>();
   const addName = (name: string, aliases: string[], source: string, seedRank: number | null) => {
     const k = keyOf(name);
     if (!k || taken.has(k) || blocked.has(k) || taken.has(groupOf(name))) return;
@@ -185,16 +215,20 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   });
 
   const reports: SourceReport[] = [];
-  const specOf = new Map(draft.harvest.map((h) => [h.source, h]));
-  for (const spec of draft.harvest) {
+  const harvest = draft.harvest.map((h) => resolveHarvest(h, content.library ?? {}));
+  const specOf = new Map(harvest.map((h) => [h.source, h]));
+  for (const spec of harvest) {
     try {
       const got = await fetchSource(spec, { ...o, ...(draft.letters ? { letters: draft.letters } : {}), ...(draft.minLength ? { minLength: draft.minLength } : {}) });
       let n = 0;
-      for (const rawName of namesFrom(spec, got.text)) {
-        const c = cleanName(rawName, spec);
+      for (const line of namesFrom(spec, got.text)) {
+        const [rawName, fameText] = line.split('\t');
+        const c = cleanName(rawName ?? '', spec);
         if (!c) continue;
         n += 1;
         addName(c.name, c.aliases, spec.source, null);
+        const fame = Number(fameText);
+        if (fameText && Number.isFinite(fame)) fameOf.set(groupOf(c.name), Math.max(fameOf.get(groupOf(c.name)) ?? 0, fame));
       }
       reports.push({ source: spec.source, kind: spec.kind, ok: true, from: got.from, names: n, ...(got.warning ? { warning: got.warning } : {}) });
     } catch (e) {
@@ -213,13 +247,16 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     return false;
   });
   for (const g of admitted) if (!isWord) g.canonical = displayCase(g.canonical);
+  for (const [key, g] of groups) if (fameOf.has(key)) g.fame = fameOf.get(key);
+  const fames = admitted.filter((g) => g.seedRank === null && g.fame !== undefined).map((g) => g.fame!);
 
   // Score, spell, and settle alias collisions across the whole prompt.
   const strong = (id: string) => ['primary', 'student_press', 'secondary', 'internal'].includes(content.sources[id]?.reliability ?? '');
   const seedTotal = draft.seed.length;
   const built = admitted.map((g) => {
     const harvestSources = [...g.sources].filter((s) => s !== STARTER).length;
-    const score = (g.seedRank === null ? 0 : seedScore(g.seedRank, seedTotal)) + Math.min(2, Math.max(0, harvestSources - 1)) + (g.seedRank !== null && harvestSources > 0 ? 1 : 0);
+    const base = g.seedRank !== null ? seedScore(g.seedRank, seedTotal) : g.fame !== undefined ? fameScore(g.fame, fames) : 0;
+    const score = base + Math.min(2, Math.max(0, harvestSources - 1)) + (g.seedRank !== null && harvestSources > 0 ? 1 : 0);
     const aliases = new Set([...g.variants, ...g.extraAliases, ...expandAliases(g.canonical, draft.aliasRules, [...g.extraAliases])]);
     aliases.delete(g.canonical);
     return { g, score, aliases, verified: [...g.sources].some(strong) };
@@ -238,6 +275,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   }
   const usedIds = new Set(draft.answers.map((a) => a.id));
   const answers: Answer[] = [];
+  const fameById = new Map<string, number>();
   for (const b of built.sort((x, y) => (x.g.seedRank ?? 1e9) - (y.g.seedRank ?? 1e9) || x.g.canonical.localeCompare(y.g.canonical))) {
     const aliases = [...b.aliases].filter((a) => {
       const k = keyOf(a);
@@ -246,6 +284,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     let id = slugify(b.g.canonical) || 'answer';
     for (let n = 2; usedIds.has(id); n++) id = `${slugify(b.g.canonical)}-${n}`;
     usedIds.add(id);
+    if (b.g.fame !== undefined) fameById.set(id, b.g.fame);
     const sources = [...b.g.sources].sort((x, y) => Number(x === STARTER) - Number(y === STARTER));
     const listed = sources.filter((s) => s !== STARTER).length;
     answers.push({
@@ -281,8 +320,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
       rarestFirst.find((a) => seeded(a) && confirmed(a) && a.sources.some(strong)) ??
       rarestFirst.find((a) => seeded(a) && confirmed(a)) ??
       rarestFirst.find(seeded) ??
-      rarestFirst.find((a) => a.verification === 'verified' && deep(a)) ??
-      rarestFirst[0];
+      seedlessPick(answers.filter(deep).length ? answers.filter(deep) : answers, fameById, draft.id);
     if (pick) {
       const src = pick.sources.find(strong) ?? pick.sources.find((s) => s !== STARTER) ?? pick.sources[0]!;
       const title = content.sources[src]?.title ?? src;
@@ -344,5 +382,6 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     errors: errors.map((e) => `${e.code}: ${e.message}`),
     blockers,
     review,
+    accepted: answers.map((a) => a.canonical),
   };
 }

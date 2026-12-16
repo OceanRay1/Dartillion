@@ -1,0 +1,1799 @@
+# Shared harvest rules. A prompt uses one with  harvest: [{ use: <id> }],
+# optionally overriding fields:  { use: cat-alumni, keep: "Senator" }.
+# List and check them:  npm run content:library  (add -- --check to fetch live).
+# Trusted by default: sparql, category, Wikipedia cells/bullets/table, or trust: true.
+# Others (links, pages) only confirm seeds or a second website.
+wd-alumni-writers:
+  about: Dartmouth alumni who are writers, poets or novelists
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q36180 wd:Q49757 wd:Q6625963 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-journalists:
+  about: Dartmouth alumni who are journalists
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q1930187 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-actors:
+  about: Dartmouth alumni who are actors
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q33999 wd:Q10800557 wd:Q10798782 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-film:
+  about: Dartmouth alumni who are film or TV directors and screenwriters
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q2526255 wd:Q28389 wd:Q3455803 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-comedians:
+  about: Dartmouth alumni who are comedians or TV presenters
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q245068 wd:Q947873 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-musicians:
+  about: Dartmouth alumni who are musicians, singers or composers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q639669 wd:Q177220 wd:Q36834 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-artists:
+  about: Dartmouth alumni who are painters, cartoonists, illustrators or photographers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q1028181 wd:Q1114448 wd:Q644687 wd:Q33231 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-architects:
+  about: Dartmouth alumni who are architects
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q42973 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-politicians:
+  about: Dartmouth alumni who are politicians
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q82955 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-lawyers-judges:
+  about: Dartmouth alumni who are lawyers or judges
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q40348 wd:Q16533 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-diplomats:
+  about: Dartmouth alumni who are diplomats
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q193391 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-military:
+  about: Dartmouth alumni who are military officers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q189290 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-business:
+  about: Dartmouth alumni who are businesspeople or entrepreneurs
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q43845 wd:Q131524 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-economists:
+  about: Dartmouth alumni who are economists
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q188094 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-scientists:
+  about: Dartmouth alumni who are physicists, chemists, biologists or mathematicians
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q169470 wd:Q593644 wd:Q864503 wd:Q170790 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-computing:
+  about: Dartmouth alumni who are computer scientists or engineers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q82594 wd:Q81096 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-physicians:
+  about: Dartmouth alumni who are physicians
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q39631 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-philosophy-history:
+  about: Dartmouth alumni who are philosophers or historians
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q4964182 wd:Q201788 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-astronauts:
+  about: Dartmouth alumni who flew in space
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q11631 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-football:
+  about: Dartmouth alumni who played American football
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q19204627 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-hockey:
+  about: Dartmouth alumni who played ice hockey
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q11774891 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-basketball:
+  about: Dartmouth alumni who played basketball
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q3665646 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-baseball:
+  about: Dartmouth alumni who played baseball
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q10871364 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-skiers:
+  about: Dartmouth alumni who are alpine or cross-country skiers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q4144610 wd:Q13382608 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-rowers:
+  about: Dartmouth alumni who are rowers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q13382576 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-athletes:
+  about: Dartmouth alumni who are track and field athletes or swimmers
+  topics:
+  - people
+  - alumni
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 . VALUES ?occ { wd:Q11513337 wd:Q10843402 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-alumni-senators:
+  about: Dartmouth alumni who served as US senators
+  topics:
+  - people
+  - alumni
+  - politics
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 ; wdt:P39 wd:Q4416090 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-alumni-congress:
+  about: Dartmouth alumni who served in the US House
+  topics:
+  - people
+  - alumni
+  - politics
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 ; wdt:P39 wd:Q13218630 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-alumni-olympians:
+  about: Dartmouth alumni who competed in the Olympics
+  topics:
+  - people
+  - alumni
+  - athletics
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69 wd:Q49116 ; wdt:P1344 ?g . ?g wdt:P31/wdt:P279* wd:Q159821 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-dartmouth-nobel:
+  about: Nobel laureates who studied or taught at Dartmouth
+  topics:
+  - people
+  - alumni
+  - faculty
+  - awards
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P69|wdt:P108 wd:Q49116 ; wdt:P166/wdt:P279* wd:Q7191 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } }
+wd-faculty:
+  about: People who worked at Dartmouth (faculty and staff)
+  topics:
+  - people
+  - faculty
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P108 wd:Q49116 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-faculty-scientists:
+  about: Dartmouth faculty who are scientists or mathematicians
+  topics:
+  - people
+  - faculty
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P108 wd:Q49116 . VALUES ?occ { wd:Q169470 wd:Q593644 wd:Q864503 wd:Q170790 wd:Q82594 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-faculty-writers:
+  about: Dartmouth faculty who are writers or poets
+  topics:
+  - people
+  - faculty
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P108 wd:Q49116 . VALUES ?occ { wd:Q36180 wd:Q49757 wd:Q6625963 } ?item wdt:P106 ?occ . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 5000
+wd-dartmouth-named-after:
+  about: Things named after Dartmouth College or its people
+  topics:
+  - places
+  - buildings
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { ?item wdt:P138 ?who . ?who wdt:P69|wdt:P108 wd:Q49116 . ?item wdt:P625 ?c . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 2000
+wd-dartmouth-owned:
+  about: Buildings and places owned or run by Dartmouth
+  topics:
+  - buildings
+  - campus
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { { ?item wdt:P127 wd:Q49116 } UNION { ?item wdt:P137 wd:Q49116 } UNION { ?item wdt:P361 wd:Q49116 } ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 2000
+wd-dartmouth-subsidiaries:
+  about: Schools, units and organizations of Dartmouth
+  topics:
+  - academics
+  - organizations
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { { ?item wdt:P749 wd:Q49116 } UNION { wd:Q49116 wdt:P355 ?item } UNION { ?item wdt:P1830 wd:Q49116 } ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 2000
+wd-uv-mountains:
+  about: Mountains, hills and summits within 50 km of Hanover
+  topics:
+  - outdoors
+  - mountains
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "50" . } VALUES ?type { wd:Q8502 wd:Q54050 wd:Q207326 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-lakes:
+  about: Lakes, ponds and reservoirs within 40 km of Hanover
+  topics:
+  - outdoors
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "40" . } VALUES ?type { wd:Q23397 wd:Q3253281 wd:Q131681 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-rivers:
+  about: Rivers and brooks within 40 km of Hanover
+  topics:
+  - outdoors
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "40" . } VALUES ?type { wd:Q4022 wd:Q47521 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-waterfalls:
+  about: Waterfalls within 60 km of Hanover
+  topics:
+  - outdoors
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "60" . } VALUES ?type { wd:Q34038 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-trails:
+  about: Hiking trails within 60 km of Hanover
+  topics:
+  - outdoors
+  - trails
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "60" . } VALUES ?type { wd:Q2143825 wd:Q628179 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-ski:
+  about: Ski areas within 100 km of Hanover
+  topics:
+  - outdoors
+  - skiing
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "100" . } VALUES ?type { wd:Q130003 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-parks:
+  about: Parks, forests and nature reserves within 40 km of Hanover
+  topics:
+  - outdoors
+  - parks
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "40" . } VALUES ?type { wd:Q22698 wd:Q4421 wd:Q179049 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-covered-bridges:
+  about: Covered bridges within 60 km of Hanover
+  topics:
+  - places
+  - bridges
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "60" . } VALUES ?type { wd:Q1825472 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-bridges:
+  about: Bridges within 25 km of Hanover
+  topics:
+  - places
+  - bridges
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "25" . } VALUES ?type { wd:Q12280 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-museums:
+  about: Museums within 60 km of Hanover
+  topics:
+  - places
+  - museums
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "60" . } VALUES ?type { wd:Q33506 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-churches:
+  about: Churches and meeting houses within 30 km of Hanover
+  topics:
+  - places
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "30" . } VALUES ?type { wd:Q16970 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-schools:
+  about: Schools within 30 km of Hanover
+  topics:
+  - places
+  - schools
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "30" . } VALUES ?type { wd:Q3914 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-settlements:
+  about: Towns, villages and hamlets within 35 km of Hanover
+  topics:
+  - places
+  - towns
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "35" . } VALUES ?type { wd:Q486972 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-cemeteries:
+  about: Cemeteries within 30 km of Hanover
+  topics:
+  - places
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "30" . } VALUES ?type { wd:Q39614 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-farms:
+  about: Farms within 50 km of Hanover
+  topics:
+  - places
+  - food
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "50" . } VALUES ?type { wd:Q131596 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-dams:
+  about: Dams within 50 km of Hanover
+  topics:
+  - places
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "50" . } VALUES ?type { wd:Q12323 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-islands:
+  about: Islands within 60 km of Hanover
+  topics:
+  - outdoors
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "60" . } VALUES ?type { wd:Q23442 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-historic-districts:
+  about: Historic districts within 50 km of Hanover
+  topics:
+  - places
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "50" . } VALUES ?type { wd:Q15243209 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-restaurants:
+  about: Restaurants, cafés and breweries on Wikidata within 25 km of Hanover
+  topics:
+  - places
+  - food
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "25" . } VALUES ?type { wd:Q11707 wd:Q30022 wd:Q131734 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-theatres:
+  about: Theatres and performance venues within 40 km of Hanover
+  topics:
+  - places
+  - arts
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "40" . } VALUES ?type { wd:Q24354 wd:Q153562 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-transport:
+  about: Airports and railway stations within 50 km of Hanover
+  topics:
+  - places
+  - transport
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "50" . } VALUES ?type { wd:Q1248784 wd:Q55488 } ?item wdt:P31/wdt:P279* ?type . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+wd-uv-nrhp:
+  about: Places on the National Register of Historic Places within 30 km of Hanover
+  topics:
+  - places
+  - history
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label ?fame WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "30" . } ?item wdt:P1435 wd:Q19558910 . ?item rdfs:label ?label . FILTER(LANG(?label) = "en") OPTIONAL { ?item wikibase:sitelinks ?fame . } } LIMIT 3000
+cat-alumni:
+  about: Every Wikipedia article in the Dartmouth alumni category
+  topics:
+  - people
+  - alumni
+  kind: category
+  category: Dartmouth College alumni
+cat-faculty:
+  about: Dartmouth faculty with Wikipedia articles
+  topics:
+  - people
+  - faculty
+  kind: category
+  category: Dartmouth College faculty
+cat-presidents:
+  about: Dartmouth presidents
+  topics:
+  - people
+  - history
+  - presidents
+  kind: category
+  category: Presidents of Dartmouth College
+cat-buildings:
+  about: Dartmouth buildings with Wikipedia articles
+  topics:
+  - buildings
+  - campus
+  kind: category
+  category: Dartmouth College buildings
+  depth: 1
+cat-big-green:
+  about: Dartmouth teams, venues and athletics topics
+  topics:
+  - athletics
+  kind: category
+  category: Dartmouth Big Green
+  depth: 1
+cat-football-players:
+  about: Dartmouth football players
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green football players
+cat-football-coaches:
+  about: Dartmouth football coaches
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green football coaches
+cat-mbb-players:
+  about: Dartmouth men’s basketball players
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green men's basketball players
+cat-mhockey-players:
+  about: Dartmouth men’s hockey players
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green men's ice hockey players
+cat-whockey-players:
+  about: Dartmouth women’s hockey players
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green women's ice hockey players
+cat-baseball-players:
+  about: Dartmouth baseball players
+  topics:
+  - athletics
+  - people
+  kind: category
+  category: Dartmouth Big Green baseball players
+cat-skiers:
+  about: Dartmouth skiers
+  topics:
+  - athletics
+  - people
+  - skiing
+  kind: category
+  category: Dartmouth Big Green skiers
+cat-geisel-alumni:
+  about: Geisel (Dartmouth medical school) alumni
+  topics:
+  - people
+  - alumni
+  - medicine
+  kind: category
+  category: Geisel School of Medicine alumni
+cat-tuck-alumni:
+  about: Tuck alumni
+  topics:
+  - people
+  - alumni
+  - business
+  kind: category
+  category: Tuck School of Business alumni
+cat-thayer-alumni:
+  about: Thayer alumni
+  topics:
+  - people
+  - alumni
+  - engineering
+  kind: category
+  category: Thayer School of Engineering alumni
+cat-publications:
+  about: Student and college publications
+  topics:
+  - organizations
+  - media
+  kind: category
+  category: Dartmouth College publications
+cat-student-orgs:
+  about: Student organizations with Wikipedia articles
+  topics:
+  - organizations
+  kind: category
+  category: Dartmouth College student organizations
+  depth: 1
+cat-greek:
+  about: Fraternities and sororities at Dartmouth
+  topics:
+  - greek
+  - organizations
+  kind: category
+  category: Dartmouth College Greek organizations
+cat-acappella:
+  about: Dartmouth a cappella groups
+  topics:
+  - music
+  - organizations
+  kind: category
+  category: Dartmouth College a cappella groups
+cat-hanover-people:
+  about: People from Hanover
+  topics:
+  - people
+  - hanover
+  kind: category
+  category: People from Hanover, New Hampshire
+cat-hanover-buildings:
+  about: Buildings in Hanover
+  topics:
+  - buildings
+  - hanover
+  kind: category
+  category: Buildings and structures in Hanover, New Hampshire
+cat-grafton-towns:
+  about: Towns in Grafton County, NH
+  topics:
+  - towns
+  - places
+  kind: category
+  category: Towns in Grafton County, New Hampshire
+cat-sullivan-towns:
+  about: Towns in Sullivan County, NH
+  topics:
+  - towns
+  - places
+  kind: category
+  category: Towns in Sullivan County, New Hampshire
+cat-windsor-towns:
+  about: Towns in Windsor County, VT
+  topics:
+  - towns
+  - places
+  kind: category
+  category: Towns in Windsor County, Vermont
+cat-orange-towns:
+  about: Towns in Orange County, VT
+  topics:
+  - towns
+  - places
+  kind: category
+  category: Towns in Orange County, Vermont
+cat-nh-covered-bridges:
+  about: Covered bridges in NH
+  topics:
+  - bridges
+  - places
+  kind: category
+  category: Covered bridges in New Hampshire
+cat-vt-covered-bridges:
+  about: Covered bridges in VT
+  topics:
+  - bridges
+  - places
+  kind: category
+  category: Covered bridges in Vermont
+cat-nh-ski:
+  about: Ski areas in NH
+  topics:
+  - skiing
+  - outdoors
+  kind: category
+  category: Ski areas and resorts in New Hampshire
+cat-vt-ski:
+  about: Ski areas in VT
+  topics:
+  - skiing
+  - outdoors
+  kind: category
+  category: Ski areas and resorts in Vermont
+cat-grafton-mountains:
+  about: Mountains in Grafton County
+  topics:
+  - mountains
+  - outdoors
+  kind: category
+  category: Mountains of Grafton County, New Hampshire
+cat-white-mountains:
+  about: White Mountains peaks
+  topics:
+  - mountains
+  - outdoors
+  kind: category
+  category: Mountains of the White Mountains (New Hampshire)
+cat-nh-lakes:
+  about: Lakes in NH
+  topics:
+  - water
+  - outdoors
+  kind: category
+  category: Lakes of New Hampshire
+  depth: 1
+cat-vt-lakes:
+  about: Lakes in VT
+  topics:
+  - water
+  - outdoors
+  kind: category
+  category: Lakes of Vermont
+  depth: 1
+cat-nh-rivers:
+  about: Rivers in NH
+  topics:
+  - water
+  - outdoors
+  kind: category
+  category: Rivers of New Hampshire
+  depth: 1
+cat-vt-rivers:
+  about: Rivers in VT
+  topics:
+  - water
+  - outdoors
+  kind: category
+  category: Rivers of Vermont
+  depth: 1
+cat-nh-state-parks:
+  about: NH state parks
+  topics:
+  - parks
+  - outdoors
+  kind: category
+  category: State parks of New Hampshire
+cat-vt-state-parks:
+  about: VT state parks
+  topics:
+  - parks
+  - outdoors
+  kind: category
+  category: State parks of Vermont
+cat-grafton-museums:
+  about: Museums in Grafton County
+  topics:
+  - museums
+  - places
+  kind: category
+  category: Museums in Grafton County, New Hampshire
+cat-windsor-museums:
+  about: Museums in Windsor County
+  topics:
+  - museums
+  - places
+  kind: category
+  category: Museums in Windsor County, Vermont
+cat-nh-breweries:
+  about: NH breweries
+  topics:
+  - food
+  - places
+  kind: category
+  category: Beer brewing companies based in New Hampshire
+cat-vt-breweries:
+  about: VT breweries
+  topics:
+  - food
+  - places
+  kind: category
+  category: Beer brewing companies based in Vermont
+cat-vt-companies:
+  about: Vermont companies
+  topics:
+  - business
+  - places
+  kind: category
+  category: Companies based in Vermont
+cat-ivy-league:
+  about: Ivy League topics, schools and rivalries
+  topics:
+  - athletics
+  - ivy
+  kind: category
+  category: Ivy League
+cat-seuss-books:
+  about: Books by Dr. Seuss (Theodor Geisel, class of 1925)
+  topics:
+  - books
+  - seuss
+  kind: category
+  category: Books by Dr. Seuss
+cat-seuss-characters:
+  about: Dr. Seuss characters
+  topics:
+  - books
+  - seuss
+  kind: category
+  category: Dr. Seuss characters
+cat-frost-poems:
+  about: Poems by Robert Frost (attended Dartmouth)
+  topics:
+  - books
+  - poetry
+  kind: category
+  category: Poems by Robert Frost
+cat-nh-films:
+  about: Films set in New Hampshire
+  topics:
+  - film
+  - culture
+  kind: category
+  category: Films set in New Hampshire
+cat-nh-symbols:
+  about: New Hampshire state symbols
+  topics:
+  - nh
+  - culture
+  kind: category
+  category: Symbols of New Hampshire
+cat-vt-symbols:
+  about: Vermont state symbols
+  topics:
+  - vt
+  - culture
+  kind: category
+  category: Symbols of Vermont
+cat-at-nh:
+  about: Appalachian Trail topics
+  topics:
+  - trails
+  - outdoors
+  kind: category
+  category: Appalachian Trail
+wiki-alumni-bullets:
+  about: The big alumni list, one person per bullet
+  topics:
+  - people
+  - alumni
+  kind: wikipedia
+  page: List of Dartmouth College alumni
+  pick: bullets
+  source: wiki-alumni-list
+wiki-faculty-bullets:
+  about: Notable Dartmouth faculty
+  topics:
+  - people
+  - faculty
+  kind: wikipedia
+  page: List of Dartmouth College faculty
+  pick: bullets
+wiki-presidents-table:
+  about: Every Dartmouth president, from the presidents table
+  topics:
+  - people
+  - presidents
+  - history
+  kind: wikipedia
+  page: President of Dartmouth College
+  pick: cells
+wiki-greek-table:
+  about: Dartmouth fraternities, sororities and coed houses (table)
+  topics:
+  - greek
+  - organizations
+  kind: wikipedia
+  page: Greek life at Dartmouth College
+  pick: table
+wiki-dc-traditions:
+  about: Links in the Traditions section of the Dartmouth article
+  topics:
+  - traditions
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Traditions
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dc-student-life:
+  about: Links in the Student life section of the Dartmouth article
+  topics:
+  - student life
+  - organizations
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Student life
+  - Student groups
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dc-campus:
+  about: Links in the Campus section of the Dartmouth article
+  topics:
+  - campus
+  - buildings
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Campus
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dc-academics:
+  about: Links in the Academics section of the Dartmouth article
+  topics:
+  - academics
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Academics
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dc-history:
+  about: Links in the History section of the Dartmouth article
+  topics:
+  - history
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - History
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dc-athletics:
+  about: Links in the Athletics section of the Dartmouth article
+  topics:
+  - athletics
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Athletics
+  pick: links
+  source: wiki-dartmouth-college
+wiki-big-green-varsity:
+  about: Every varsity sport (both columns of the varsity table)
+  topics:
+  - athletics
+  - sports
+  kind: wikipedia
+  page: Dartmouth Big Green
+  sections:
+  - Varsity teams
+  pick: table
+  source: wiki-big-green
+  trust: true
+  exclude:
+  - Men's sports
+  - Women's sports
+  - Co-ed sports
+wiki-big-green-headings:
+  about: One heading per varsity and notable club sport
+  topics:
+  - athletics
+  - sports
+  kind: wikipedia
+  page: Dartmouth Big Green
+  sections:
+  - Varsity teams
+  - Notable club sports
+  pick: headings
+  source: wiki-big-green
+  trust: true
+  pattern: ^===\s*(?:Men's |Women's |Club )?(?<name>[^=]+?)\s*===\s*$
+wiki-big-green-facilities:
+  about: Links in the Facilities section (stadiums, rinks, boathouses)
+  topics:
+  - athletics
+  - buildings
+  kind: wikipedia
+  page: Dartmouth Big Green
+  sections:
+  - Facilities
+  pick: links
+  source: wiki-big-green
+wiki-big-green-championships:
+  about: Links in the Championships section
+  topics:
+  - athletics
+  - history
+  kind: wikipedia
+  page: Dartmouth Big Green
+  sections:
+  - Championships
+  pick: links
+  source: wiki-big-green
+wiki-football-coaches-table:
+  about: Dartmouth head football coaches (table)
+  topics:
+  - athletics
+  - people
+  kind: wikipedia
+  page: List of Dartmouth Big Green head football coaches
+  pick: cells
+wiki-carnival:
+  about: Winter Carnival events and history
+  topics:
+  - traditions
+  - winter
+  kind: wikipedia
+  page: Dartmouth Winter Carnival
+  pick: links
+  source: wiki-carnival
+wiki-doc:
+  about: DOC clubs, cabins, trails and history
+  topics:
+  - outdoors
+  - organizations
+  kind: wikipedia
+  page: Dartmouth Outing Club
+  pick: links
+wiki-doc-bullets:
+  about: Bulleted lists in the DOC article (cabins, clubs)
+  topics:
+  - outdoors
+  - organizations
+  kind: wikipedia
+  page: Dartmouth Outing Club
+  pick: bullets
+  source: wiki-doc
+wiki-moosilauke-links:
+  about: Mount Moosilauke trails, peaks and lodge
+  topics:
+  - outdoors
+  - moosilauke
+  kind: wikipedia
+  page: Mount Moosilauke
+  pick: links
+  source: wiki-moosilauke
+wiki-ravine-lodge-links:
+  about: The Ravine Lodge and its history
+  topics:
+  - outdoors
+  - moosilauke
+  kind: wikipedia
+  page: Moosilauke Ravine Lodge
+  pick: links
+  source: wiki-ravine-lodge
+wiki-skiway:
+  about: 'The Skiway: trails, lifts, history'
+  topics:
+  - skiing
+  - outdoors
+  kind: wikipedia
+  page: Dartmouth Skiway
+  pick: links
+wiki-hood:
+  about: Hood Museum collections, artists and works
+  topics:
+  - arts
+  - museums
+  kind: wikipedia
+  page: Hood Museum of Art
+  pick: links
+wiki-hop:
+  about: 'The Hop: venues, programs, performers'
+  topics:
+  - arts
+  kind: wikipedia
+  page: Hopkins Center for the Arts
+  pick: links
+wiki-orozco:
+  about: Panels of the Orozco murals in Baker Library
+  topics:
+  - arts
+  - history
+  - library
+  kind: wikipedia
+  page: The Epic of American Civilization
+  pick: links
+wiki-library:
+  about: Dartmouth libraries and collections
+  topics:
+  - library
+  - buildings
+  kind: wikipedia
+  page: Dartmouth College Library
+  pick: links
+wiki-baker-berry:
+  about: 'Baker-Berry Library: rooms, features, history'
+  topics:
+  - library
+  - buildings
+  kind: wikipedia
+  page: Baker-Berry Library
+  pick: links
+wiki-rauner:
+  about: Rauner collections and history
+  topics:
+  - library
+  - history
+  kind: wikipedia
+  page: Rauner Special Collections Library
+  pick: links
+wiki-dartmouth-hall:
+  about: Dartmouth Hall history
+  topics:
+  - buildings
+  - history
+  kind: wikipedia
+  page: Dartmouth Hall
+  pick: links
+wiki-geisel:
+  about: 'Geisel: programs, history, notable people'
+  topics:
+  - academics
+  - medicine
+  kind: wikipedia
+  page: Geisel School of Medicine
+  pick: links
+wiki-tuck:
+  about: 'Tuck: programs, history, notable alumni'
+  topics:
+  - academics
+  - business
+  kind: wikipedia
+  page: Tuck School of Business
+  pick: links
+wiki-tuck-alumni:
+  about: Notable Tuck alumni (bullets)
+  topics:
+  - people
+  - alumni
+  - business
+  kind: wikipedia
+  page: Tuck School of Business
+  sections:
+  - Notable alumni
+  - Alumni
+  pick: bullets
+  source: wiki-tuck
+wiki-thayer:
+  about: 'Thayer: programs, history, notable people'
+  topics:
+  - academics
+  - engineering
+  kind: wikipedia
+  page: Thayer School of Engineering
+  pick: links
+wiki-the-dartmouth:
+  about: 'The student newspaper: history, notable alumni'
+  topics:
+  - media
+  - organizations
+  kind: wikipedia
+  page: The Dartmouth
+  pick: links
+wiki-the-dartmouth-alumni:
+  about: Notable alumni of The Dartmouth (bullets)
+  topics:
+  - people
+  - media
+  kind: wikipedia
+  page: The Dartmouth
+  sections:
+  - Notable alumni
+  - alumni
+  pick: bullets
+  source: wiki-the-dartmouth
+wiki-dartmouth-review:
+  about: 'The Dartmouth Review: history, notable alumni'
+  topics:
+  - media
+  - organizations
+  kind: wikipedia
+  page: The Dartmouth Review
+  pick: links
+wiki-jack-o-lantern:
+  about: 'The Jacko humor magazine: history and contributors'
+  topics:
+  - media
+  - organizations
+  - humor
+  kind: wikipedia
+  page: Dartmouth Jack-O-Lantern
+  pick: links
+wiki-aires:
+  about: The Aires a cappella group
+  topics:
+  - music
+  - organizations
+  kind: wikipedia
+  page: Dartmouth Aires
+  pick: links
+wiki-wdcr:
+  about: Dartmouth student radio
+  topics:
+  - media
+  - organizations
+  kind: wikipedia
+  page: WDCR
+  pick: links
+wiki-film-society:
+  about: The Dartmouth Film Society
+  topics:
+  - film
+  - organizations
+  kind: wikipedia
+  page: Dartmouth Film Society
+  pick: links
+wiki-woodward:
+  about: The 1819 Supreme Court case
+  topics:
+  - history
+  - law
+  kind: wikipedia
+  page: Dartmouth College v. Woodward
+  pick: links
+wiki-wheelock:
+  about: Dartmouth’s founder
+  topics:
+  - history
+  - people
+  kind: wikipedia
+  page: Eleazar Wheelock
+  pick: links
+wiki-occom:
+  about: Samson Occom and the founding of Dartmouth
+  topics:
+  - history
+  - people
+  kind: wikipedia
+  page: Samson Occom
+  pick: links
+wiki-animal-house:
+  about: 'The Dartmouth-inspired film: cast, characters, details'
+  topics:
+  - film
+  - culture
+  kind: wikipedia
+  page: National Lampoon's Animal House
+  pick: links
+wiki-animal-house-cast:
+  about: Animal House cast list (bullets)
+  topics:
+  - film
+  - culture
+  - people
+  kind: wikipedia
+  page: National Lampoon's Animal House
+  sections:
+  - Cast
+  pick: bullets
+  source: wiki-animal-house
+wiki-seuss-bibliography:
+  about: Every Dr. Seuss book (bibliography table)
+  topics:
+  - books
+  - seuss
+  kind: wikipedia
+  page: Dr. Seuss bibliography
+  pick: cells
+wiki-frost-works:
+  about: Links in the Robert Frost article (poems, places, books)
+  topics:
+  - books
+  - poetry
+  kind: wikipedia
+  page: Robert Frost
+  sections:
+  - Works
+  - Poetry
+  - Bibliography
+  pick: links
+wiki-ivy-table:
+  about: The eight Ivy League schools (members table)
+  topics:
+  - ivy
+  - athletics
+  kind: wikipedia
+  page: Ivy League
+  sections:
+  - Members
+  pick: cells
+wiki-ivy-rivalries:
+  about: Links about Ivy rivalries and history
+  topics:
+  - ivy
+  - athletics
+  - history
+  kind: wikipedia
+  page: Ivy League
+  sections:
+  - Rivalries
+  - History
+  pick: links
+wiki-dhmc:
+  about: 'DHMC: hospitals, clinics, history'
+  topics:
+  - medicine
+  - places
+  kind: wikipedia
+  page: Dartmouth–Hitchcock Medical Center
+  pick: links
+wiki-dartmouth-coach:
+  about: 'The bus company: routes and stops'
+  topics:
+  - transport
+  - places
+  kind: wikipedia
+  page: Dartmouth Coach
+  pick: links
+wiki-hanover-links:
+  about: Links in the Hanover article
+  topics:
+  - hanover
+  - places
+  kind: wikipedia
+  page: Hanover, New Hampshire
+  pick: links
+  source: wiki-hanover-nh
+wiki-hanover-economy:
+  about: Hanover economy and culture links
+  topics:
+  - hanover
+  - places
+  - food
+  kind: wikipedia
+  page: Hanover, New Hampshire
+  sections:
+  - Economy
+  - Culture
+  pick: links
+  source: wiki-hanover-nh
+wiki-upper-valley-links:
+  about: Links in the Upper Valley article
+  topics:
+  - places
+  - towns
+  kind: wikipedia
+  page: Upper Valley
+  pick: links
+  source: wiki-upper-valley
+wiki-lebanon:
+  about: 'Lebanon: neighborhoods, landmarks, businesses'
+  topics:
+  - places
+  - towns
+  kind: wikipedia
+  page: Lebanon, New Hampshire
+  pick: links
+wiki-norwich:
+  about: 'Norwich: landmarks, institutions, people'
+  topics:
+  - places
+  - towns
+  kind: wikipedia
+  page: Norwich, Vermont
+  pick: links
+wiki-wrj:
+  about: White River Junction landmarks and history
+  topics:
+  - places
+  - towns
+  kind: wikipedia
+  page: White River Junction, Vermont
+  pick: links
+wiki-woodstock:
+  about: Woodstock landmarks and history
+  topics:
+  - places
+  - towns
+  kind: wikipedia
+  page: Woodstock, Vermont
+  pick: links
+wiki-connecticut-river:
+  about: Connecticut River tributaries, dams and towns
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: Connecticut River
+  pick: links
+wiki-ct-river-tributaries:
+  about: Tributaries of the Connecticut (bullets)
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: Connecticut River
+  sections:
+  - Tributaries
+  pick: bullets
+  source: wiki-connecticut-river
+wiki-at:
+  about: Places and features of the Appalachian Trail
+  topics:
+  - trails
+  - outdoors
+  kind: wikipedia
+  page: Appalachian Trail
+  pick: links
+wiki-white-mountains:
+  about: White Mountains ranges, notches and peaks
+  topics:
+  - mountains
+  - outdoors
+  kind: wikipedia
+  page: White Mountains (New Hampshire)
+  pick: links
+wiki-nh-4000-footers:
+  about: The New Hampshire 4,000-footers (table)
+  topics:
+  - mountains
+  - outdoors
+  kind: wikipedia
+  page: Four-thousand footers
+  pick: cells
+wiki-nh-mountains:
+  about: Mountains of New Hampshire (table)
+  topics:
+  - mountains
+  - outdoors
+  kind: wikipedia
+  page: List of mountains in New Hampshire
+  pick: cells
+wiki-nh-lakes-list:
+  about: Lakes of New Hampshire (list)
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: List of lakes in New Hampshire
+  pick: bullets
+wiki-vt-lakes-list:
+  about: Lakes of Vermont (list)
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: List of lakes of Vermont
+  pick: bullets
+wiki-nh-rivers-list:
+  about: Rivers of New Hampshire (list)
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: List of rivers of New Hampshire
+  pick: bullets
+  source: wiki-rivers-nh
+wiki-vt-rivers-list:
+  about: Rivers of Vermont (list)
+  topics:
+  - water
+  - outdoors
+  kind: wikipedia
+  page: List of rivers of Vermont
+  pick: bullets
+  source: wiki-rivers-vt
+wiki-ski-areas-us:
+  about: US ski areas, New England sections
+  topics:
+  - skiing
+  - outdoors
+  kind: wikipedia
+  page: List of ski areas and resorts in the United States
+  sections:
+  - New Hampshire
+  - Vermont
+  pick: bullets
+  source: wiki-ski-areas
+wiki-ben-jerrys-flavors:
+  about: Ben & Jerry's ice cream flavors (Vermont)
+  topics:
+  - food
+  - vermont
+  kind: wikipedia
+  page: List of Ben & Jerry's flavors
+  pick: cells
+wiki-nh-symbols-list:
+  about: New Hampshire state symbols (table)
+  topics:
+  - nh
+  - culture
+  kind: wikipedia
+  page: List of New Hampshire state symbols
+  pick: cells
+wiki-vt-symbols-list:
+  about: Vermont state symbols (table)
+  topics:
+  - vt
+  - culture
+  kind: wikipedia
+  page: List of Vermont state symbols
+  pick: cells
+wiki-king-arthur:
+  about: 'King Arthur (Norwich, VT): products and history'
+  topics:
+  - food
+  - vermont
+  - business
+  kind: wikipedia
+  page: King Arthur Baking Company
+  pick: links
+wiki-ivy-mascots:
+  about: Ivy League teams and nicknames (members table, all cells)
+  topics:
+  - ivy
+  - athletics
+  kind: wikipedia
+  page: Ivy League
+  sections:
+  - Members
+  pick: table
+  source: wiki-ivy-table
+wiki-dartmouth-in-culture:
+  about: Dartmouth in books, film and TV
+  topics:
+  - culture
+  - film
+  - books
+  kind: wikipedia
+  page: Dartmouth College in popular culture
+  pick: links
+wiki-dartmouth-songs:
+  about: Dartmouth songs and the alma mater
+  topics:
+  - traditions
+  - music
+  kind: wikipedia
+  page: Alma Mater (Dartmouth College)
+  pick: links
+wiki-keggy:
+  about: Keggy and other unofficial mascots
+  topics:
+  - traditions
+  - mascots
+  kind: wikipedia
+  page: Keggy the Keg
+  pick: links
+wiki-dartmouth-mascots:
+  about: Nickname, symbol and mascot section
+  topics:
+  - traditions
+  - mascots
+  - athletics
+  kind: wikipedia
+  page: Dartmouth Big Green
+  sections:
+  - Nickname, symbol, and mascot
+  pick: links
+  source: wiki-big-green
+wiki-eleazar-songs:
+  about: Links in the Dartmouth article about songs and symbols
+  topics:
+  - traditions
+  - symbols
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Symbols
+  - Mascot
+  - Colors
+  - Seal
+  - Motto
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dartmouth-trips:
+  about: Orientation and First-Year Trips links
+  topics:
+  - traditions
+  - outdoors
+  kind: wikipedia
+  page: Dartmouth College
+  sections:
+  - Orientation
+  - Trips
+  - First-Year
+  pick: links
+  source: wiki-dartmouth-college
+wiki-dartmouth-arctic:
+  about: Stefansson and Dartmouth’s polar collections
+  topics:
+  - history
+  - library
+  - people
+  kind: wikipedia
+  page: Vilhjalmur Stefansson
+  pick: links
+wiki-dartmouth-ai:
+  about: The 1956 Dartmouth workshop that named AI
+  topics:
+  - history
+  - computing
+  kind: wikipedia
+  page: Dartmouth workshop
+  pick: links
+wiki-dartmouth-basic:
+  about: BASIC, created at Dartmouth in 1964
+  topics:
+  - history
+  - computing
+  kind: wikipedia
+  page: BASIC
+  pick: links
+wiki-dtss:
+  about: DTSS and early Dartmouth computing
+  topics:
+  - history
+  - computing
+  kind: wikipedia
+  page: Dartmouth Time Sharing System
+  pick: links
+page-dining-home:
+  about: Dartmouth Dining home page (menus, nav, venue names)
+  topics:
+  - food
+  - dining
+  kind: page
+  url: https://dining.dartmouth.edu/
+  pick: links
+  source: dartmouth-dining
+page-hop:
+  about: 'Hopkins Center site: venues and programs'
+  topics:
+  - arts
+  kind: page
+  url: https://hop.dartmouth.edu/
+  pick: links
+  source: hopkins-center
+page-hood:
+  about: 'Hood Museum site: exhibitions and collections'
+  topics:
+  - arts
+  - museums
+  kind: page
+  url: https://hoodmuseum.dartmouth.edu/
+  pick: links
+  source: hood-museum
+page-library:
+  about: 'Dartmouth Library site: libraries and collections'
+  topics:
+  - library
+  kind: page
+  url: https://www.library.dartmouth.edu/
+  pick: links
+  source: dartmouth-libraries
+page-rauner:
+  about: Rauner collections page
+  topics:
+  - library
+  - history
+  kind: page
+  url: https://www.library.dartmouth.edu/rauner/collections
+  pick: links
+  source: rauner-collections
+page-outdoors:
+  about: 'Outdoor Programs and DOC site: clubs, cabins, trips'
+  topics:
+  - outdoors
+  - organizations
+  kind: page
+  url: https://outdoors.dartmouth.edu/
+  pick: links
+  source: dartmouth-outing-club
+page-moosilauke:
+  about: Moosilauke natural area page
+  topics:
+  - outdoors
+  - moosilauke
+  kind: page
+  url: https://outdoors.dartmouth.edu:443/activities/natural_areas/moosilauke
+  pick: links
+  source: outdoors-moosilauke
+page-athletics:
+  about: Dartmouth Athletics site (news-heavy; nav removed)
+  topics:
+  - athletics
+  kind: page
+  url: https://dartmouthsports.com/
+  pick: links
+  source: athletics-main
+page-athletics-facilities:
+  about: Athletics facilities list
+  topics:
+  - athletics
+  - buildings
+  kind: page
+  url: https://dartmouthsports.com/facilities
+  pick: links
+  source: athletics-facilities
+page-student-orgs:
+  about: Student organization directory
+  topics:
+  - organizations
+  kind: page
+  url: https://sites.dartmouth.edu/studentorganizations/organizations/
+  pick: links
+  source: student-organizations
+page-student-groups:
+  about: Student groups and activities overview
+  topics:
+  - organizations
+  - student life
+  kind: page
+  url: https://home.dartmouth.edu/campus-life/student-groups-activities
+  pick: links
+  source: student-groups
+page-greek-societies:
+  about: Undergraduate Greek societies list
+  topics:
+  - greek
+  - organizations
+  kind: page
+  url: https://students.dartmouth.edu/greek-life/councils/undergraduate-societies
+  pick: links
+  source: greek-life-societies
+page-centers:
+  about: Centers and institutes list
+  topics:
+  - academics
+  kind: page
+  url: https://home.dartmouth.edu/academics/centers-institutes
+  pick: links
+  source: academic-centers-institutes
+page-academics:
+  about: Academics overview
+  topics:
+  - academics
+  kind: page
+  url: https://home.dartmouth.edu/academics
+  pick: links
+  source: academic-programs
+page-departments:
+  about: Departments and programs list
+  topics:
+  - academics
+  kind: page
+  url: https://home.dartmouth.edu/academics/departments-programs
+  pick: links
+  source: academic-departments
+page-campus-map:
+  about: Campus map page
+  topics:
+  - campus
+  - buildings
+  kind: page
+  url: https://home.dartmouth.edu/about/campus-map
+  pick: links
+  source: campus-map
+page-arts:
+  about: Arts at Dartmouth overview
+  topics:
+  - arts
+  kind: page
+  url: https://home.dartmouth.edu/campus-life/arts
+  pick: links
+  source: dartmouth-arts
+page-house-communities:
+  about: House communities
+  topics:
+  - housing
+  - student life
+  kind: page
+  url: https://students.dartmouth.edu/house-communities/
+  pick: links
+  source: dartmouth-house-communities
+page-hanover-town:
+  about: Town of Hanover site
+  topics:
+  - hanover
+  - places
+  kind: page
+  url: https://www.hanovernh.org/
+  pick: links
+  source: hanover-town
+page-the-dartmouth:
+  about: The Dartmouth (news; good for corroboration)
+  topics:
+  - media
+  kind: page
+  url: https://www.thedartmouth.com/
+  pick: links
+  source: dartmouth-newspaper
+page-history-traditions:
+  about: 'Admissions: history and traditions'
+  topics:
+  - traditions
+  - history
+  kind: page
+  url: https://admissions.dartmouth.edu/dartmouth-values/history-traditions
+  pick: bold
+  source: history-traditions
+page-majors-list:
+  about: Admissions A–Z list of majors and minors
+  topics:
+  - academics
+  kind: page
+  url: https://admissions.dartmouth.edu/majors-minors
+  pick: links
+  source: adm-majors
+  between:
+  - minor only
+  - Big Green News Feed
+  pattern: ^[#\s]*\[?(?<name>[A-Z][^\[\]\n*]*?)(?:\s*\[m\])?\]*\s*$
+  trust: true
+  maxWords: 8
+page-osm-streets:
+  about: Every named street and path in Hanover (OpenStreetMap)
+  topics:
+  - places
+  - streets
+  - hanover
+  kind: page
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.66%2C-72.30%2C43.80%2C-72.16)%5Bhighway%5D%5Bname%5D%3Bout%3B
+  pick: lines
+  source: osm-hanover-streets
+  trust: true
+  maxWords: 5
+page-osm-uv-amenities:
+  about: Named restaurants, cafés, bars and ice cream shops in the Upper Valley (OpenStreetMap)
+  topics:
+  - food
+  - places
+  kind: page
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bnode(43.55%2C-72.45%2C43.85%2C-72.10)%5Bamenity~%22restaurant%7Ccafe%7Cbar%7Cpub%7Cfast_food%7Cice_cream%22%5D%5Bname%5D%3Bout%3B
+  pick: lines
+  trust: true
+  maxWords: 6
+page-osm-uv-shops:
+  about: Named shops in Hanover, Lebanon and Norwich (OpenStreetMap)
+  topics:
+  - places
+  - shops
+  kind: page
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bnode(43.62%2C-72.36%2C43.75%2C-72.22)%5Bshop%5D%5Bname%5D%3Bout%3B
+  pick: lines
+  trust: true
+  maxWords: 6
+page-osm-campus-buildings:
+  about: Every named building on and around campus (OpenStreetMap)
+  topics:
+  - buildings
+  - campus
+  kind: page
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.695%2C-72.300%2C43.715%2C-72.275)%5Bbuilding%5D%5Bname%5D%3Bout%3B
+  pick: lines
+  trust: true
+  maxWords: 6
+page-osm-uv-trails:
+  about: Named footpaths and trails in the Upper Valley (OpenStreetMap)
+  topics:
+  - trails
+  - outdoors
+  kind: page
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.60%2C-72.40%2C43.85%2C-72.10)%5Bhighway~%22path%7Cfootway%7Ctrack%22%5D%5Bname%5D%3Bout%3B
+  pick: lines
+  trust: true
+  maxWords: 6
+wd-uv-waters-40km:
+  about: Lakes, ponds, rivers and brooks within 40 km (the OUT-0002 query)
+  topics:
+  - outdoors
+  - water
+  kind: sparql
+  query: SELECT DISTINCT ?item ?label WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center "Point(-72.2896 43.7022)"^^geo:wktLiteral ; wikibase:radius "40" . } VALUES ?type { wd:Q23397 wd:Q4022 wd:Q131681 wd:Q47521 wd:Q3253281 } ?item wdt:P31 ?type ; rdfs:label ?label . FILTER(LANG(?label) = "en") }
+  source: wikidata-uv-waters

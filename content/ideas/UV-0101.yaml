@@ -1,0 +1,13 @@
+id: UV-0101
+text: "Name a film set in New Hampshire"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-nh-films"}
+answers: []

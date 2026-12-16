@@ -1,0 +1,13 @@
+id: OUT-0105
+text: "Name a New Hampshire 4,000-footer"
+family: out
+shape: recall
+slots: [3, 4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wiki-nh-4000-footers"}
+answers: []

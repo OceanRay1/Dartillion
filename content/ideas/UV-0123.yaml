@@ -1,0 +1,13 @@
+id: UV-0123
+text: "Name a school in the Upper Valley"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-uv-schools"}
+answers: []

@@ -1,0 +1,13 @@
+id: ATH-0102
+text: "Name an Ivy League school"
+family: athletics
+shape: recall
+slots: [1]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wiki-ivy-table"}
+answers: []

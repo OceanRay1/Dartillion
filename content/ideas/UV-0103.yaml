@@ -1,0 +1,14 @@
+id: UV-0103
+text: "Name a New Hampshire state symbol"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-nh-symbols"}
+  - {"use": "wiki-nh-symbols-list"}
+answers: []

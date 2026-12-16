@@ -1,0 +1,13 @@
+id: PEOP-0139
+text: "Name a notable alum who wrote for The Dartmouth"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wiki-the-dartmouth-alumni"}
+answers: []

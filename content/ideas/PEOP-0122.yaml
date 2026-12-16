@@ -1,0 +1,13 @@
+id: PEOP-0122
+text: "Name a Dartmouth alum who competed in the Olympics"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-olympians"}
+answers: []

@@ -1,0 +1,16 @@
+id: WORD-0116
+text: "Name a word that contains MOOSE"
+scope: "Any dictionary word containing “moose”. Not “moose” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 7
+fuzzy: false
+notAnswers: ["moose"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "moose"}
+answers: []

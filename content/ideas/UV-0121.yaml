@@ -1,0 +1,15 @@
+id: UV-0121
+text: "Name a museum within an hour of Hanover"
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-uv-museums"}
+  - {"use": "cat-grafton-museums"}
+  - {"use": "cat-windsor-museums"}
+answers: []

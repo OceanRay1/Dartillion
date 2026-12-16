@@ -1,0 +1,13 @@
+id: UV-0115
+text: "Name a bookstore, outfitter or gear shop near Hanover"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "page-osm-uv-shops", "keep": "book|outfit|gear|sport|ski|bike|cycle|mountain|outdoor|board"}
+answers: []

@@ -1,0 +1,15 @@
+id: LIFE-0101
+text: "Name a Dartmouth publication"
+family: life
+shape: recall
+slots: [2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-publications"}
+  - {"use": "wiki-the-dartmouth"}
+  - {"use": "page-student-orgs"}
+answers: []

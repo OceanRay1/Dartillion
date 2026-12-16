@@ -26,7 +26,11 @@
     "content:populate": "tsx scripts/populate.ts",
     "content:new": "tsx scripts/new-prompt.ts",
     "content:add": "tsx scripts/add-answer.ts",
-    "content:misses": "tsx scripts/misses.ts"
+    "content:misses": "tsx scripts/misses.ts",
+    "content:library": "tsx scripts/library.ts",
+    "content:promote": "tsx scripts/promote.ts",
+    "content:golden": "tsx scripts/golden.ts",
+    "content:list": "tsx scripts/list-prompts.ts"
   },
   "dependencies": {
     "yaml": "^2.6.0",

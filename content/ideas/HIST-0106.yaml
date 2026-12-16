@@ -1,0 +1,14 @@
+id: HIST-0106
+text: "Name something connected to Dartmouth College v. Woodward"
+family: history
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-woodward"}
+answers: []

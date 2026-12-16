@@ -1,0 +1,16 @@
+id: OUT-0102
+text: "Name a trail, peak or building on Mount Moosilauke"
+family: out
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-moosilauke-links"}
+  - {"use": "wiki-ravine-lodge-links"}
+  - {"use": "page-moosilauke"}
+answers: []

@@ -1,0 +1,14 @@
+id: UV-0132
+text: "Name a theater or performance venue in the Upper Valley"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-uv-theatres"}
+  - {"use": "wiki-hop"}
+answers: []

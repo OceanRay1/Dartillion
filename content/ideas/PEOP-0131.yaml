@@ -1,0 +1,15 @@
+id: PEOP-0131
+text: "Name someone who taught at Dartmouth"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-faculty"}
+  - {"use": "cat-faculty"}
+  - {"use": "wiki-faculty-bullets"}
+answers: []

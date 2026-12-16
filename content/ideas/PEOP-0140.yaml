@@ -1,0 +1,14 @@
+id: PEOP-0140
+text: "Name an actor in Animal House"
+family: people
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+notes: "Animal House was co-written by Chris Miller (class of 1963) from his Dartmouth fraternity stories."
+seed: []
+harvest:
+  - {"use": "wiki-animal-house-cast"}
+answers: []

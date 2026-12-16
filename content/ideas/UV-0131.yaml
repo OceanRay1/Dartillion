@@ -1,0 +1,13 @@
+id: UV-0131
+text: "Name an Upper Valley place on the National Register of Historic Places"
+family: hanover
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-uv-nrhp"}
+answers: []

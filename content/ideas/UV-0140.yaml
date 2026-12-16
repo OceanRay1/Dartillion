@@ -1,0 +1,13 @@
+id: UV-0140
+text: "Name a named trail or path in Hanover"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "page-osm-streets", "keep": "\\b(Trail|Path|Connector)\\b"}
+answers: []

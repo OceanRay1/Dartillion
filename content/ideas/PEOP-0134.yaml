@@ -1,0 +1,14 @@
+id: PEOP-0134
+text: "Name a Dartmouth head football coach"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wiki-football-coaches-table"}
+  - {"use": "cat-football-coaches"}
+answers: []

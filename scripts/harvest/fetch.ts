@@ -71,8 +71,13 @@ async function live(spec: Harvest, o: FetchOptions): Promise<string> {
     case 'sparql': {
       const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(spec.query ?? '')}`;
       const json = (await (await get(url, o.fetchImpl, 'application/sparql-results+json')).json()) as { results: { bindings: Array<Record<string, { value: string }>> } };
+      // An optional ?fame column (e.g. wikibase:sitelinks) rides along after a tab
+      // and becomes the rarity signal for prompts without a seed list.
       return json.results.bindings
-        .map((b) => (b.label ?? b.itemLabel ?? Object.entries(b).find(([k]) => /label$/i.test(k))?.[1])?.value ?? '')
+        .map((b) => {
+          const label = (b.label ?? b.itemLabel ?? Object.entries(b).find(([k]) => /label$/i.test(k))?.[1])?.value ?? '';
+          return label && b.fame?.value ? `${label}\t${b.fame.value}` : label;
+        })
         .filter((v) => v && !/^Q\d+$/.test(v))
         .join('\n');
     }

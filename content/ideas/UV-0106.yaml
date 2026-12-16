@@ -1,0 +1,14 @@
+id: UV-0106
+text: "Name a brewery in New Hampshire or Vermont"
+family: hanover
+shape: recall
+slots: [3, 4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-nh-breweries"}
+  - {"use": "cat-vt-breweries"}
+answers: []

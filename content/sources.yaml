@@ -1253,3 +1253,977 @@ adm-wellness-pe:
   url: https://admissions.dartmouth.edu/follow/blog/lauren-groulx/my-favorite-requirement-wellness-education-dartmouth
   accessed: 2026-12-15
   reliability: primary
+
+# --- Sources for content/harvest-library.yaml ---
+wd-alumni-writers:
+  title: 'Wikidata query: Dartmouth alumni who are writers, poets or novelists'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-journalists:
+  title: 'Wikidata query: Dartmouth alumni who are journalists'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-actors:
+  title: 'Wikidata query: Dartmouth alumni who are actors'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-film:
+  title: 'Wikidata query: Dartmouth alumni who are film or TV directors and screenwriters'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-comedians:
+  title: 'Wikidata query: Dartmouth alumni who are comedians or TV presenters'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-musicians:
+  title: 'Wikidata query: Dartmouth alumni who are musicians, singers or composers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-artists:
+  title: 'Wikidata query: Dartmouth alumni who are painters, cartoonists, illustrators or photographers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-architects:
+  title: 'Wikidata query: Dartmouth alumni who are architects'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-politicians:
+  title: 'Wikidata query: Dartmouth alumni who are politicians'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-lawyers-judges:
+  title: 'Wikidata query: Dartmouth alumni who are lawyers or judges'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-diplomats:
+  title: 'Wikidata query: Dartmouth alumni who are diplomats'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-military:
+  title: 'Wikidata query: Dartmouth alumni who are military officers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-business:
+  title: 'Wikidata query: Dartmouth alumni who are businesspeople or entrepreneurs'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-economists:
+  title: 'Wikidata query: Dartmouth alumni who are economists'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-scientists:
+  title: 'Wikidata query: Dartmouth alumni who are physicists, chemists, biologists or mathematicians'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-computing:
+  title: 'Wikidata query: Dartmouth alumni who are computer scientists or engineers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-physicians:
+  title: 'Wikidata query: Dartmouth alumni who are physicians'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-philosophy-history:
+  title: 'Wikidata query: Dartmouth alumni who are philosophers or historians'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-astronauts:
+  title: 'Wikidata query: Dartmouth alumni who flew in space'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-football:
+  title: 'Wikidata query: Dartmouth alumni who played American football'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-hockey:
+  title: 'Wikidata query: Dartmouth alumni who played ice hockey'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-basketball:
+  title: 'Wikidata query: Dartmouth alumni who played basketball'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-baseball:
+  title: 'Wikidata query: Dartmouth alumni who played baseball'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-skiers:
+  title: 'Wikidata query: Dartmouth alumni who are alpine or cross-country skiers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-rowers:
+  title: 'Wikidata query: Dartmouth alumni who are rowers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-athletes:
+  title: 'Wikidata query: Dartmouth alumni who are track and field athletes or swimmers'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-senators:
+  title: 'Wikidata query: Dartmouth alumni who served as US senators'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-congress:
+  title: 'Wikidata query: Dartmouth alumni who served in the US House'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-alumni-olympians:
+  title: 'Wikidata query: Dartmouth alumni who competed in the Olympics'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-dartmouth-nobel:
+  title: 'Wikidata query: Nobel laureates who studied or taught at Dartmouth'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-faculty:
+  title: 'Wikidata query: People who worked at Dartmouth (faculty and staff)'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-faculty-scientists:
+  title: 'Wikidata query: Dartmouth faculty who are scientists or mathematicians'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-faculty-writers:
+  title: 'Wikidata query: Dartmouth faculty who are writers or poets'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-dartmouth-named-after:
+  title: 'Wikidata query: Things named after Dartmouth College or its people'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-dartmouth-owned:
+  title: 'Wikidata query: Buildings and places owned or run by Dartmouth'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-dartmouth-subsidiaries:
+  title: 'Wikidata query: Schools, units and organizations of Dartmouth'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-mountains:
+  title: 'Wikidata query: Mountains, hills and summits within 50 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-lakes:
+  title: 'Wikidata query: Lakes, ponds and reservoirs within 40 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-rivers:
+  title: 'Wikidata query: Rivers and brooks within 40 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-waterfalls:
+  title: 'Wikidata query: Waterfalls within 60 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-trails:
+  title: 'Wikidata query: Hiking trails within 60 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-ski:
+  title: 'Wikidata query: Ski areas within 100 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-parks:
+  title: 'Wikidata query: Parks, forests and nature reserves within 40 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-covered-bridges:
+  title: 'Wikidata query: Covered bridges within 60 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-bridges:
+  title: 'Wikidata query: Bridges within 25 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-museums:
+  title: 'Wikidata query: Museums within 60 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-churches:
+  title: 'Wikidata query: Churches and meeting houses within 30 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-schools:
+  title: 'Wikidata query: Schools within 30 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-settlements:
+  title: 'Wikidata query: Towns, villages and hamlets within 35 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-cemeteries:
+  title: 'Wikidata query: Cemeteries within 30 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-farms:
+  title: 'Wikidata query: Farms within 50 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-dams:
+  title: 'Wikidata query: Dams within 50 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-islands:
+  title: 'Wikidata query: Islands within 60 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-historic-districts:
+  title: 'Wikidata query: Historic districts within 50 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-restaurants:
+  title: 'Wikidata query: Restaurants, cafés and breweries on Wikidata within 25 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-theatres:
+  title: 'Wikidata query: Theatres and performance venues within 40 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-transport:
+  title: 'Wikidata query: Airports and railway stations within 50 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+wd-uv-nrhp:
+  title: 'Wikidata query: Places on the National Register of Historic Places within 30 km of Hanover'
+  publisher: Wikidata
+  url: https://query.wikidata.org/
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-alumni:
+  title: 'Wikipedia category: Dartmouth College alumni'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_alumni
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-faculty:
+  title: 'Wikipedia category: Dartmouth College faculty'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_faculty
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-presidents:
+  title: 'Wikipedia category: Presidents of Dartmouth College'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3APresidents_of_Dartmouth_College
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-buildings:
+  title: 'Wikipedia category: Dartmouth College buildings'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_buildings
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-big-green:
+  title: 'Wikipedia category: Dartmouth Big Green'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-football-players:
+  title: 'Wikipedia category: Dartmouth Big Green football players'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_football_players
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-football-coaches:
+  title: 'Wikipedia category: Dartmouth Big Green football coaches'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_football_coaches
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-mbb-players:
+  title: 'Wikipedia category: Dartmouth Big Green men''s basketball players'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_men%27s_basketball_players
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-mhockey-players:
+  title: 'Wikipedia category: Dartmouth Big Green men''s ice hockey players'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_men%27s_ice_hockey_players
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-whockey-players:
+  title: 'Wikipedia category: Dartmouth Big Green women''s ice hockey players'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_women%27s_ice_hockey_players
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-baseball-players:
+  title: 'Wikipedia category: Dartmouth Big Green baseball players'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_baseball_players
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-skiers:
+  title: 'Wikipedia category: Dartmouth Big Green skiers'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_Big_Green_skiers
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-geisel-alumni:
+  title: 'Wikipedia category: Geisel School of Medicine alumni'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AGeisel_School_of_Medicine_alumni
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-tuck-alumni:
+  title: 'Wikipedia category: Tuck School of Business alumni'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ATuck_School_of_Business_alumni
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-thayer-alumni:
+  title: 'Wikipedia category: Thayer School of Engineering alumni'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AThayer_School_of_Engineering_alumni
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-publications:
+  title: 'Wikipedia category: Dartmouth College publications'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_publications
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-student-orgs:
+  title: 'Wikipedia category: Dartmouth College student organizations'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_student_organizations
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-greek:
+  title: 'Wikipedia category: Dartmouth College Greek organizations'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_Greek_organizations
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-acappella:
+  title: 'Wikipedia category: Dartmouth College a cappella groups'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADartmouth_College_a_cappella_groups
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-hanover-people:
+  title: 'Wikipedia category: People from Hanover, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3APeople_from_Hanover%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-hanover-buildings:
+  title: 'Wikipedia category: Buildings and structures in Hanover, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ABuildings_and_structures_in_Hanover%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-grafton-towns:
+  title: 'Wikipedia category: Towns in Grafton County, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ATowns_in_Grafton_County%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-sullivan-towns:
+  title: 'Wikipedia category: Towns in Sullivan County, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ATowns_in_Sullivan_County%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-windsor-towns:
+  title: 'Wikipedia category: Towns in Windsor County, Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ATowns_in_Windsor_County%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-orange-towns:
+  title: 'Wikipedia category: Towns in Orange County, Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ATowns_in_Orange_County%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-covered-bridges:
+  title: 'Wikipedia category: Covered bridges in New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ACovered_bridges_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-covered-bridges:
+  title: 'Wikipedia category: Covered bridges in Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ACovered_bridges_in_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-ski:
+  title: 'Wikipedia category: Ski areas and resorts in New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ASki_areas_and_resorts_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-ski:
+  title: 'Wikipedia category: Ski areas and resorts in Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ASki_areas_and_resorts_in_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-grafton-mountains:
+  title: 'Wikipedia category: Mountains of Grafton County, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AMountains_of_Grafton_County%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-white-mountains:
+  title: 'Wikipedia category: Mountains of the White Mountains (New Hampshire)'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AMountains_of_the_White_Mountains_%28New_Hampshire%29
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-lakes:
+  title: 'Wikipedia category: Lakes of New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ALakes_of_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-lakes:
+  title: 'Wikipedia category: Lakes of Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ALakes_of_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-rivers:
+  title: 'Wikipedia category: Rivers of New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ARivers_of_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-rivers:
+  title: 'Wikipedia category: Rivers of Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ARivers_of_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-state-parks:
+  title: 'Wikipedia category: State parks of New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AState_parks_of_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-state-parks:
+  title: 'Wikipedia category: State parks of Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AState_parks_of_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-grafton-museums:
+  title: 'Wikipedia category: Museums in Grafton County, New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AMuseums_in_Grafton_County%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-windsor-museums:
+  title: 'Wikipedia category: Museums in Windsor County, Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AMuseums_in_Windsor_County%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-breweries:
+  title: 'Wikipedia category: Beer brewing companies based in New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ABeer_brewing_companies_based_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-breweries:
+  title: 'Wikipedia category: Beer brewing companies based in Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ABeer_brewing_companies_based_in_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-companies:
+  title: 'Wikipedia category: Companies based in Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ACompanies_based_in_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-ivy-league:
+  title: 'Wikipedia category: Ivy League'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AIvy_League
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-seuss-books:
+  title: 'Wikipedia category: Books by Dr. Seuss'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ABooks_by_Dr._Seuss
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-seuss-characters:
+  title: 'Wikipedia category: Dr. Seuss characters'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ADr._Seuss_characters
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-frost-poems:
+  title: 'Wikipedia category: Poems by Robert Frost'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3APoems_by_Robert_Frost
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-films:
+  title: 'Wikipedia category: Films set in New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AFilms_set_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-nh-symbols:
+  title: 'Wikipedia category: Symbols of New Hampshire'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ASymbols_of_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-vt-symbols:
+  title: 'Wikipedia category: Symbols of Vermont'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3ASymbols_of_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+cat-at-nh:
+  title: 'Wikipedia category: Appalachian Trail'
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Category%3AAppalachian_Trail
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-faculty-bullets:
+  title: List of Dartmouth College faculty (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_Dartmouth_College_faculty
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-presidents-table:
+  title: President of Dartmouth College (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/President_of_Dartmouth_College
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-greek-table:
+  title: Greek life at Dartmouth College (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Greek_life_at_Dartmouth_College
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-football-coaches-table:
+  title: List of Dartmouth Big Green head football coaches (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_Dartmouth_Big_Green_head_football_coaches
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-skiway:
+  title: Dartmouth Skiway (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Skiway
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-orozco:
+  title: The Epic of American Civilization (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/The_Epic_of_American_Civilization
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-library:
+  title: Dartmouth College Library (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_College_Library
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-rauner:
+  title: Rauner Special Collections Library (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Rauner_Special_Collections_Library
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-hall:
+  title: Dartmouth Hall (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Hall
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-geisel:
+  title: Geisel School of Medicine (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Geisel_School_of_Medicine
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-tuck:
+  title: Tuck School of Business (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Tuck_School_of_Business
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-thayer:
+  title: Thayer School of Engineering (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Thayer_School_of_Engineering
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-the-dartmouth:
+  title: The Dartmouth (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/The_Dartmouth
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-review:
+  title: The Dartmouth Review (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/The_Dartmouth_Review
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-jack-o-lantern:
+  title: Dartmouth Jack-O-Lantern (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Jack-O-Lantern
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-aires:
+  title: Dartmouth Aires (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Aires
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-wdcr:
+  title: WDCR (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/WDCR
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-film-society:
+  title: Dartmouth Film Society (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Film_Society
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-woodward:
+  title: Dartmouth College v. Woodward (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_College_v._Woodward
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-wheelock:
+  title: Eleazar Wheelock (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Eleazar_Wheelock
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-occom:
+  title: Samson Occom (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Samson_Occom
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-animal-house:
+  title: National Lampoon's Animal House (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/National_Lampoon%27s_Animal_House
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-seuss-bibliography:
+  title: Dr. Seuss bibliography (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dr._Seuss_bibliography
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-frost-works:
+  title: Robert Frost (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Robert_Frost
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-ivy-table:
+  title: Ivy League (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ivy_League
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-ivy-rivalries:
+  title: Ivy League (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ivy_League
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dhmc:
+  title: Dartmouth–Hitchcock Medical Center (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth%E2%80%93Hitchcock_Medical_Center
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-coach:
+  title: Dartmouth Coach (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Coach
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-lebanon:
+  title: Lebanon, New Hampshire (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Lebanon%2C_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-norwich:
+  title: Norwich, Vermont (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Norwich%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-wrj:
+  title: White River Junction, Vermont (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/White_River_Junction%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-woodstock:
+  title: Woodstock, Vermont (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Woodstock%2C_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-connecticut-river:
+  title: Connecticut River (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Connecticut_River
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-at:
+  title: Appalachian Trail (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Appalachian_Trail
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-white-mountains:
+  title: White Mountains (New Hampshire) (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/White_Mountains_%28New_Hampshire%29
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-nh-4000-footers:
+  title: Four-thousand footers (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Four-thousand_footers
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-nh-mountains:
+  title: List of mountains in New Hampshire (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_mountains_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-nh-lakes-list:
+  title: List of lakes in New Hampshire (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_lakes_in_New_Hampshire
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-vt-lakes-list:
+  title: List of lakes of Vermont (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_lakes_of_Vermont
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-ben-jerrys-flavors:
+  title: List of Ben & Jerry's flavors (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_Ben_%26_Jerry%27s_flavors
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-nh-symbols-list:
+  title: List of New Hampshire state symbols (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_New_Hampshire_state_symbols
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-vt-symbols-list:
+  title: List of Vermont state symbols (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/List_of_Vermont_state_symbols
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-king-arthur:
+  title: King Arthur Baking Company (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/King_Arthur_Baking_Company
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-in-culture:
+  title: Dartmouth College in popular culture (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_College_in_popular_culture
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-songs:
+  title: Alma Mater (Dartmouth College) (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Alma_Mater_%28Dartmouth_College%29
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-keggy:
+  title: Keggy the Keg (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Keggy_the_Keg
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-arctic:
+  title: Vilhjalmur Stefansson (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Vilhjalmur_Stefansson
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-ai:
+  title: Dartmouth workshop (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_workshop
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dartmouth-basic:
+  title: BASIC (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/BASIC
+  accessed: '2026-12-15'
+  reliability: tertiary
+wiki-dtss:
+  title: Dartmouth Time Sharing System (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Dartmouth_Time_Sharing_System
+  accessed: '2026-12-15'
+  reliability: tertiary
+page-osm-uv-amenities:
+  title: 'OpenStreetMap: Upper Valley food and drink'
+  publisher: OpenStreetMap contributors
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bnode(43.55%2C-72.45%2C43.85%2C-72.10)%5Bamenity~%22restaurant%7Ccafe%7Cbar%7Cpub%7Cfast_food%7Cice_cream%22%5D%5Bname%5D%3Bout%3B
+  accessed: '2026-12-15'
+  reliability: secondary
+page-osm-uv-shops:
+  title: 'OpenStreetMap: shops near Hanover'
+  publisher: OpenStreetMap contributors
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bnode(43.62%2C-72.36%2C43.75%2C-72.22)%5Bshop%5D%5Bname%5D%3Bout%3B
+  accessed: '2026-12-15'
+  reliability: secondary
+page-osm-campus-buildings:
+  title: 'OpenStreetMap: named buildings near campus'
+  publisher: OpenStreetMap contributors
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.695%2C-72.300%2C43.715%2C-72.275)%5Bbuilding%5D%5Bname%5D%3Bout%3B
+  accessed: '2026-12-15'
+  reliability: secondary
+page-osm-uv-trails:
+  title: 'OpenStreetMap: Upper Valley trails'
+  publisher: OpenStreetMap contributors
+  url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.60%2C-72.40%2C43.85%2C-72.10)%5Bhighway~%22path%7Cfootway%7Ctrack%22%5D%5Bname%5D%3Bout%3B
+  accessed: '2026-12-15'
+  reliability: secondary

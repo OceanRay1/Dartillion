@@ -1,0 +1,13 @@
+id: UV-0110
+text: "Name a place to get ice cream or dessert in the Upper Valley"
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "page-osm-uv-amenities", "keep": "ice cream|creamery|gelato|bakery|donut|dessert|sweet|cupcake|chocolate|fudge|scoop"}
+answers: []

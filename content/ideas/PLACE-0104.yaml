@@ -1,0 +1,15 @@
+id: PLACE-0104
+text: "Name a Dartmouth school, center or institute"
+family: place
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wd-dartmouth-subsidiaries"}
+  - {"use": "page-centers"}
+  - {"use": "page-academics"}
+answers: []

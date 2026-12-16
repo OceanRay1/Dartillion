@@ -1,0 +1,17 @@
+id: WORD-0130
+text: "Name a word you can spell with the letters in LONEPINE"
+scope: "Four or more letters. Use each letter only as often as it appears. No names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+letters: "lonepine"
+minLength: 4
+fuzzy: false
+notAnswers: ["lonepine"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary"}
+answers: []

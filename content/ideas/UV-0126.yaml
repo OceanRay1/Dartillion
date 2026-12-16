@@ -1,0 +1,13 @@
+id: UV-0126
+text: "Name a town in Windsor County, Vermont"
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-windsor-towns"}
+answers: []

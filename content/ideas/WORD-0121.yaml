@@ -1,0 +1,16 @@
+id: WORD-0121
+text: "Name a word that starts with ICE"
+scope: "Any dictionary word starting with “ice”. Not “ice” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 5
+fuzzy: false
+notAnswers: ["ice"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "startsWith": "ice"}
+answers: []

@@ -1,0 +1,13 @@
+id: PLACE-0105
+text: "Name something named after a Dartmouth person"
+family: place
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "wd-dartmouth-named-after"}
+answers: []

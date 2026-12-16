@@ -1,0 +1,13 @@
+id: PEOP-0107
+text: "Name a Dartmouth alum who is an artist, cartoonist or photographer"
+family: people
+shape: recall
+slots: [4, 5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-artists"}
+answers: []

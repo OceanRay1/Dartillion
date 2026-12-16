@@ -1,0 +1,20 @@
+# Expected Dartmouth varsity sports (my list)
+ice hockey
+basketball
+football
+lacrosse
+soccer
+rowing
+skiing
+baseball
+squash
+tennis
+golf
+swimming and diving
+field hockey
+volleyball
+sailing
+rugby
+water polo
+wrestling
+fencing

@@ -1,0 +1,17 @@
+id: WORD-0134
+text: "Name a word you can spell with the letters in TUCKMALL"
+scope: "Four or more letters. Use each letter only as often as it appears. No names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+letters: "tuckmall"
+minLength: 4
+fuzzy: false
+notAnswers: ["tuckmall"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary"}
+answers: []

@@ -1,0 +1,17 @@
+id: WORD-0128
+text: "Name a word you can spell with the letters in CARNIVAL"
+scope: "Four or more letters. Use each letter only as often as it appears. No names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+letters: "carnival"
+minLength: 4
+fuzzy: false
+notAnswers: ["carnival"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary"}
+answers: []

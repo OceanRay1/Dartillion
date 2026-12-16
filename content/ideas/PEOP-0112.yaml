@@ -1,0 +1,13 @@
+id: PEOP-0112
+text: "Name a Dartmouth alum who became a judge or lawyer"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-lawyers-judges"}
+answers: []

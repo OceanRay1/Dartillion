@@ -1,0 +1,15 @@
+id: LIFE-0105
+text: "Name something you can do through the Hop"
+family: life
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-hop"}
+  - {"use": "page-hop"}
+answers: []

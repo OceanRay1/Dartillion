@@ -1,0 +1,14 @@
+id: HIST-0104
+text: "Name someone who attended the 1956 Dartmouth AI workshop"
+family: history
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-dartmouth-ai"}
+answers: []

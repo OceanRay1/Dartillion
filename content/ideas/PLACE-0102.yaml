@@ -1,0 +1,14 @@
+id: PLACE-0102
+text: "Name any named building within a few blocks of the Green"
+family: place
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "page-osm-campus-buildings"}
+  - {"use": "cat-buildings"}
+answers: []

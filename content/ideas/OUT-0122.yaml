@@ -1,0 +1,15 @@
+id: OUT-0122
+text: "Name a place on the Appalachian Trail in New Hampshire"
+family: out
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-at"}
+  - {"use": "cat-white-mountains"}
+answers: []

@@ -1,0 +1,16 @@
+id: WORD-0106
+text: "Name a word that contains LAKE"
+scope: "Any dictionary word containing “lake”. Not “lake” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 6
+fuzzy: false
+notAnswers: ["lake"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "lake"}
+answers: []

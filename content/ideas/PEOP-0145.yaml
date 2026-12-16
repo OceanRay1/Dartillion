@@ -1,0 +1,15 @@
+id: PEOP-0145
+text: "Name a poem by Robert Frost"
+family: people
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+notes: "Frost attended Dartmouth briefly in 1892."
+seed: []
+harvest:
+  - {"use": "cat-frost-poems"}
+  - {"use": "wiki-frost-works"}
+answers: []

@@ -1,0 +1,13 @@
+id: PEOP-0138
+text: "Name a Thayer School of Engineering alum"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-thayer-alumni"}
+answers: []

@@ -1,0 +1,16 @@
+id: WORD-0105
+text: "Name a word that contains HALL"
+scope: "Any dictionary word containing “hall”. Not “hall” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 6
+fuzzy: false
+notAnswers: ["hall"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "hall"}
+answers: []

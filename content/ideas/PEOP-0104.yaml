@@ -1,0 +1,13 @@
+id: PEOP-0104
+text: "Name a Dartmouth alum who directed or wrote for film or TV"
+family: people
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-film"}
+answers: []

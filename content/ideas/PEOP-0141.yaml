@@ -1,0 +1,14 @@
+id: PEOP-0141
+text: "Name any famous Dartmouth alum"
+family: people
+shape: recall
+slots: [1, 2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wiki-alumni-bullets"}
+  - {"use": "cat-alumni"}
+answers: []

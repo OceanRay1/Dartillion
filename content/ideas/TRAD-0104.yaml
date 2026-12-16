@@ -1,0 +1,14 @@
+id: TRAD-0104
+text: "Name a Winter Carnival event or tradition"
+family: trad
+shape: recall
+slots: [2]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-carnival"}
+answers: []

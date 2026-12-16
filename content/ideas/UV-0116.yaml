@@ -1,0 +1,13 @@
+id: UV-0116
+text: "Name a grocery or food store in the Upper Valley"
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "page-osm-uv-shops", "keep": "co-op|coop|market|grocer|food|farm|shaw|hannaford|price|star|bakery|butcher|cheese"}
+answers: []

@@ -1,0 +1,16 @@
+id: WORD-0104
+text: "Name a word that contains CAMP"
+scope: "Any dictionary word containing “camp”. Not “camp” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 6
+fuzzy: false
+notAnswers: ["camp"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "contains": "camp"}
+answers: []

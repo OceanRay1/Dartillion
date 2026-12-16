@@ -1,0 +1,16 @@
+id: WORD-0120
+text: "Name a word that starts with GREEN"
+scope: "Any dictionary word starting with “green”. Not “green” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 7
+fuzzy: false
+notAnswers: ["green"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "startsWith": "green"}
+answers: []

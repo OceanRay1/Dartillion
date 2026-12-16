@@ -1,0 +1,14 @@
+id: OUT-0113
+text: "Name a pond, lake or reservoir near Hanover"
+family: out
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-uv-lakes"}
+  - {"use": "wd-uv-waters-40km", "keep": "Pond|Lake|Reservoir|Overflow|Bog"}
+answers: []

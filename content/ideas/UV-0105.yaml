@@ -1,0 +1,13 @@
+id: UV-0105
+text: "Name a company based in Vermont"
+family: hanover
+shape: recall
+slots: [3]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-vt-companies"}
+answers: []

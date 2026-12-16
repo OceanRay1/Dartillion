@@ -1,0 +1,14 @@
+id: PLACE-0103
+text: "Name a building in Hanover with its own Wikipedia article"
+family: place
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-hanover-buildings"}
+  - {"use": "cat-buildings"}
+answers: []

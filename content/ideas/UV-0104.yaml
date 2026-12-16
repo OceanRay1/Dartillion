@@ -1,0 +1,14 @@
+id: UV-0104
+text: "Name a Vermont state symbol"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"use": "cat-vt-symbols"}
+  - {"use": "wiki-vt-symbols-list"}
+answers: []

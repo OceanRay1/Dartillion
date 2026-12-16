@@ -1,0 +1,16 @@
+id: WORD-0122
+text: "Name a word that ends in VILLE"
+scope: "Any dictionary word ending in “ville”. Not “ville” itself, and no names."
+family: word
+shape: wordplay
+slots: [5]
+status: draft
+lonePine: auto
+minLength: 7
+fuzzy: false
+notAnswers: ["ville"]
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+seed: []
+harvest:
+  - {"source": "hunspell-en-us", "kind": "dictionary", "endsWith": "ville"}
+answers: []

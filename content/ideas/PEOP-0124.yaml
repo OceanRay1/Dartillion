@@ -1,0 +1,15 @@
+id: PEOP-0124
+text: "Name a Dartmouth hockey player"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-hockey"}
+  - {"use": "cat-mhockey-players"}
+  - {"use": "cat-whockey-players"}
+answers: []

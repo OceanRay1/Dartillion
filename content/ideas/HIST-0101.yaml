@@ -1,0 +1,15 @@
+id: HIST-0101
+text: "Name something in Rauner’s special collections"
+family: history
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": false, "acronyms": true}
+# NEEDS A SEED LIST: these sources only confirm answers, they can't add them. Add: seed: ["most common", ...]
+seed: []
+harvest:
+  - {"use": "wiki-rauner"}
+  - {"use": "page-rauner"}
+answers: []

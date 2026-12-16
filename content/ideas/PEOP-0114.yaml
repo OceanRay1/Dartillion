@@ -1,0 +1,13 @@
+id: PEOP-0114
+text: "Name a Dartmouth alum who served as a military officer"
+family: people
+shape: recall
+slots: [5]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [], "stripPrefixes": [], "person": true, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "wd-alumni-military"}
+answers: []

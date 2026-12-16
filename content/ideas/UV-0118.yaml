@@ -1,0 +1,14 @@
+id: UV-0118
+text: "Name a covered bridge in New Hampshire or Vermont"
+family: hanover
+shape: recall
+slots: [4]
+status: draft
+lonePine: auto
+notAnswers: []
+aliasRules: {"stripSuffixes": [" Hall", " House", " Center", " Building"], "stripPrefixes": ["Mount ", "Mt. ", "The "], "person": false, "acronyms": false}
+seed: []
+harvest:
+  - {"use": "cat-nh-covered-bridges"}
+  - {"use": "cat-vt-covered-bridges"}
+answers: []
