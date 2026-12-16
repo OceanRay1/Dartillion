@@ -1478,12 +1478,12 @@ async function shareResult(record, streak = 0) {
 
 // web/src/copy.ts
 var FEEDBACK = {
-  miss: "Not on our list yet. Keep going.",
+  miss: "Nope.",
   ambiguous: "That\u2019s close to more than one answer. Be more specific.",
-  invalid: "Type an answer first.",
-  too_long: "That\u2019s too long for an answer.",
+  invalid: "Type an answer.",
+  too_long: "Too long.",
   network: "Connection trouble. Try again.",
-  limit: "That\u2019s a lot of guesses. This prompt is out of tries."
+  limit: "Maybe its time to stop guessing. Prompt out of tries."
 };
 var fmtFeet = (ft2) => `${ft2.toLocaleString("en-US")} ft`;
 function fmtCountdown(ms) {
@@ -2425,8 +2425,7 @@ function renderHistogram(el, d, youFt) {
       ...[0, 1e3, 2e3, 3e3, 4e3].map((ft2) => h("span", { style: `--at: ${(ft2 / max * 100).toFixed(2)}%` }, ft2 ? tick(ft2) : "0")),
       h("span", { class: "hist__axis-end" }, `${max.toLocaleString("en-US")} ft`)
     ),
-    h("p", { class: "hist__caption" }, `Higher than ${d.percentile}% of today\u2019s climbers`),
-    h("p", { class: "hist__note" }, d.players ? `Estimate shifted by ${d.players.toLocaleString("en-US")} real climb${d.players === 1 ? "" : "s"} today.` : "Estimated from how common today\u2019s answers are, until real climbs come in.")
+    h("p", { class: "hist__caption" }, `Higher than ${d.percentile}% of today\u2019s climbers`)
   );
 }
 function answerBankBody(bank, mine) {
@@ -2498,7 +2497,7 @@ function trailheadScreen(props) {
       h(
         "p",
         { class: "trailhead__pitch" },
-        `${props.promptCount} Dartmouth prompts. ${props.answerSeconds} seconds each. Any right answer climbs; rarer answers climb higher.`
+        `${props.promptCount} Prompts \xB7 ${props.answerSeconds} Seconds each \xB7 Rarer is better`
       ),
       props.firstVisit ? ladder : null,
       start,
@@ -2506,7 +2505,8 @@ function trailheadScreen(props) {
       h(
         "p",
         { class: "trailhead__meta" },
-        `Climb #${props.climbNumber}. New climb every midnight Eastern.`,
+        //climb number
+        `Climb #${props.climbNumber}. New climb every midnight - Dartmouth time`,
         props.relaxed ? " Relaxed timer is on." : ""
       ),
       h("p", { class: "trailhead__links" }, howto),

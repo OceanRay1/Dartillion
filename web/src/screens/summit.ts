@@ -239,7 +239,6 @@ function renderHistogram(el: HTMLElement, d: Distribution, youFt: number): void 
       ...[0, 1000, 2000, 3000, 4000].map((ft) => h('span', { style: `--at: ${((ft / max) * 100).toFixed(2)}%` }, ft ? tick(ft) : '0')),
       h('span', { class: 'hist__axis-end' }, `${max.toLocaleString('en-US')} ft`)),
     h('p', { class: 'hist__caption' }, `Higher than ${d.percentile}% of today’s climbers`),
-    h('p', { class: 'hist__note' }, d.players ? `Estimate shifted by ${d.players.toLocaleString('en-US')} real climb${d.players === 1 ? '' : 's'} today.` : 'Estimated from how common today’s answers are, until real climbs come in.'),
   );
   void youFt;
 }

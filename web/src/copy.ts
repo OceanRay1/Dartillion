@@ -2,12 +2,12 @@
 import type { Feedback } from './climb';
 
 export const FEEDBACK: Record<Exclude<Feedback, null>, string> = {
-  miss: 'Not on our list yet. Keep going.',
+  miss: 'Nope.',
   ambiguous: 'That’s close to more than one answer. Be more specific.',
-  invalid: 'Type an answer first.',
-  too_long: 'That’s too long for an answer.',
+  invalid: 'Type an answer.',
+  too_long: 'Too long.',
   network: 'Connection trouble. Try again.',
-  limit: 'That’s a lot of guesses. This prompt is out of tries.',
+  limit: 'Maybe its time to stop guessing. Prompt out of tries.',
 };
 
 export const fmtFeet = (ft: number) => `${ft.toLocaleString('en-US')} ft`;
