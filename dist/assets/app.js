@@ -198,7 +198,7 @@ var TIERS = Object.freeze({
     label: "Tour Guide",
     points: 15,
     glyph: "\u2582",
-    blurb: "The \u201Cfun fact\u201D every tour group hears. Feels clever; everyone says it.",
+    blurb: "The \u201Cfun fact\u201D every tour group hears.",
     stamp: "Every tour group hears that one."
   },
   trippee: {
@@ -206,7 +206,7 @@ var TIERS = Object.freeze({
     label: "Trippee",
     points: 30,
     glyph: "\u2583",
-    blurb: "A first-year a few weeks in. Past the obvious, still common.",
+    blurb: "'30 a few weeks in. Hasn't stepped in a frat.",
     stamp: "Now you\u2019re on the trail."
   },
   uga: {
@@ -214,7 +214,7 @@ var TIERS = Object.freeze({
     label: "UGA",
     points: 60,
     glyph: "\u2585",
-    blurb: "Your floor\u2019s Undergraduate Advisor. Knows where everything is.",
+    blurb: "Your floor\u2019s UGA. Now we're talking.",
     stamp: "UGA-level. Respect."
   },
   croo: {
@@ -1609,10 +1609,10 @@ function howToBody(answerSeconds, promptCount) {
     h(
       "ol",
       { class: "howto__rules" },
-      h("li", {}, `${promptCount} prompts a day, the same for everyone. Each one names a category, like \u201CName a piece of Dartmouth slang.\u201D`),
-      h("li", {}, `You have ${answerSeconds} seconds to type one answer. Wrong guesses are free; keep trying until the clock runs out.`),
+      h("li", {}, `${promptCount} Dartmouth game-wide prompts a day. Each one names a category, like \u201CName a piece of Dartmouth slang.\u201D`),
+      h("li", {}, `You have ${answerSeconds} seconds to answer. Don't be slow.`),
       h("li", {}, "Any valid answer climbs. Rarer answers climb higher."),
-      h("li", {}, "Your first accepted answer locks in. One climb per day, new every midnight Eastern.")
+      h("li", {}, "One climb per day, new every midnight - Dartmouth time.")
     ),
     h("h3", {}, "Who would say that?"),
     h(
