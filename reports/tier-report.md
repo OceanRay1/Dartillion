@@ -5,51 +5,51 @@ Tiers are estimates from the signal rubric in `src/rarity/rubric.ts` until real 
 
 ## ATH-0001: Name a varsity or club sport at Dartmouth
 
-Status **draft**, 37 answers. Prospie 0, Tour Guide 0, Trippee 8, UGA 22, Croo 6, Lone Pine 1.
+Status **draft**, 37 answers. Prospie 8, Tour Guide 0, Trippee 11, UGA 10, Croo 7, Lone Pine 1.
 
 Scope: Any sport Dartmouth fields a varsity or club team in, men’s, women’s or coed.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 2 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| baseball | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| basketball | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| football | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ice hockey | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lacrosse | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rowing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| soccer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| boxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cross country | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cycling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| equestrian | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fencing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| field hockey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| figure skating | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| golf | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| nordic skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| quidditch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rugby | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sailing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| softball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| squash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| swimming and diving | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tennis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| track and field | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ultimate frisbee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| volleyball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| water polo | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wrestling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| alpine skiing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| badminton | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| heavyweight rowing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lightweight rowing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| polo | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| triathlon | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| table tennis | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Baseball | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Basketball | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Football | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Ice hockey | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Lacrosse | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Rowing | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Skiing | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Soccer | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Cross country | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Equestrian | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Field hockey | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Golf | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Sailing | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Softball | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Squash | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Swimming and diving | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Tennis | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Track and field | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Volleyball | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Boxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cycling | UGA | 1 | media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Fencing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Figure skating | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Nordic skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Quidditch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rugby | UGA | 1 | media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Water polo | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wrestling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Alpine skiing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Badminton | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Heavyweight rowing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lightweight rowing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Polo | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Table tennis | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Triathlon | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ultimate frisbee | Lone Pine | 1 | media_staple | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## ATH-0002: Name a PE class or intramural sport at Dartmouth
 
@@ -61,54 +61,54 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| ice skating | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pilates | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rock climbing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| spin | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| swimming | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| weight training | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| yoga | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ice skating | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pilates | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rock climbing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spin | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Swimming | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Weight training | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Yoga | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Zumba | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| badminton | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ballroom dance | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| barre | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| basketball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| boxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| broomball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| curling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| dance | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fencing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| flag football | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| golf | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Badminton | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ballroom dance | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Barre | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Basketball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Boxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Broomball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Curling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Dance | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fencing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Flag football | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Golf | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | HIIT | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| kayaking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| kickboxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| martial arts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Kayaking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Kickboxing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Martial arts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Nordic skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rowing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| running | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowboarding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| soccer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| softball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| squash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| table tennis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tai chi | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tennis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ultimate | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| volleyball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| canoeing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| climbing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cycling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| first aid | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hiking | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lifeguarding | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| self-defense | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rowing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Running | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowboarding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Soccer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Softball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Squash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Table tennis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tai chi | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tennis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ultimate | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Volleyball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Canoeing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Climbing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cycling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First aid | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hiking | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lifeguarding | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Self-defense | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | CPR | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## ATH-0003: Name a Dartmouth athletics venue
 
-Status **draft**, 19 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 12, Croo 2, Lone Pine 1.
+Status **draft**, 19 answers. Prospie 4, Tour Guide 0, Trippee 0, UGA 12, Croo 2, Lone Pine 1.
 
 Scope: Stadiums, arenas, fields, boathouses and ski areas Dartmouth teams use.
 
@@ -116,10 +116,10 @@ Lint: 0 error(s), 4 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| Burnham Field | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Leede Arena | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Memorial Field | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Thompson Arena | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Burnham Field | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Leede Arena | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Memorial Field | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Thompson Arena | Prospie | 6 | signature, campus_famous | needs_check | wiki-big-green, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Alumni Gym | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Berry Sports Center | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Boss Tennis Center | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -202,18 +202,18 @@ Lint: 0 error(s), 4 warning(s).
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
 | Carnival ball | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| freshman beanies | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Freshman beanies | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Queen of the Snows | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| compulsory chapel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Compulsory chapel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Indian mascot | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hums | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| keg jump | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Keg jump | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Outdoor Evening | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Psi U keg jump | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the ’shmenu | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The ’shmenu | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Tubestock | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| freshman rules | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| luge run | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Freshman rules | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Luge run | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## HIST-0002: Name a person a Dartmouth building, school or hall is named after
 
@@ -327,32 +327,32 @@ Lint: 0 error(s), 4 warning(s).
 
 ## HIST-0005: Name a Dartmouth invention, discovery or first
 
-Status **draft**, 14 answers. Prospie 0, Tour Guide 0, Trippee 3, UGA 9, Croo 1, Lone Pine 1.
+Status **draft**, 14 answers. Prospie 1, Tour Guide 0, Trippee 3, UGA 8, Croo 1, Lone Pine 1.
 
 Scope: Things invented, coined, discovered or done first at Dartmouth or by its people.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| artificial intelligence | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Artificial intelligence | Prospie | 6 | signature, campus_famous | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | BASIC | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| time-sharing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| the Dartmouth workshop | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Time-sharing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | DTSS | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| first college outing club | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First college outing club | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | first Native American graduate | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Kemeny-Kurtz BASIC | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the D-Plan | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Dartmouth College case | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Dartmouth workshop | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| the Dartmouth College case | UGA | 1 | media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | the first X-ray in America | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the term “AI” | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the first Black college graduate | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| first graduate school of business | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First graduate school of business | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## LIFE-0001: Name a piece of Dartmouth slang
 
-Status **sourced**, 68 answers. Prospie 5, Tour Guide 1, Trippee 26, UGA 25, Croo 10, Lone Pine 1.
+Status **sourced**, 68 answers. Prospie 5, Tour Guide 1, Trippee 25, UGA 26, Croo 10, Lone Pine 1.
 
 Scope: Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.
 
@@ -368,7 +368,7 @@ Lint: 0 error(s), 4 warning(s).
 | flitz | Tour Guide | 3 | campus_famous, glossary, fun_fact | verified | d-2017-dictionary, adm-ballard-terminology, folklore-slang-2016 | A flirty blitz. The term every guide and tour leads with when showing off Dartmouth slang. |
 | 'shmen | Trippee | 3 | campus_famous, glossary | verified | d-1999-slang, d-2000-dictionary, d-1993-glossary | First-years. Exact-only to keep it apart from 'shmenu and 'shmob. |
 | Big Weekend | Trippee | 3 | campus_famous, glossary | verified | d-2016-vocab | Homecoming, Winter Carnival or Green Key. |
-| boot | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Boot | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | BVAC | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Croo | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips, folklore-fa21-slang | Trips support crews. Also the name of a Dartillion tier. |
 | dark side | Trippee | 3 | campus_famous, glossary | verified | d-2017-dictionary, d-2015-blitz, d-2022-tab | The dim half of FoCo, the more talked-about half. |
@@ -376,29 +376,29 @@ Lint: 0 error(s), 4 warning(s).
 | facetimey | Trippee | 3 | campus_famous, glossary | verified | d-2016-vocab, d-2017-dictionary, d-2015-blitz | Describes someone who likes to be seen, or a place where you will be. |
 | FFB | Trippee | 3 | campus_famous, glossary | verified | d-2018-lingo, d-2015-blitz | First Floor Berry, the facetimey study floor. |
 | flair | Trippee | 4 | orientation, glossary | verified | adm-halsey-hcroo, dn-2021-trips | The costumes H-Croo and Trips crews wear. |
-| FoCo cookie | Trippee | 3 | campus_famous, media_staple | verified | adm-ballard-terminology, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | H-Croo | Trippee | 4 | orientation, glossary | verified | adm-halsey-hcroo, adm-halsey-trips | The Hanover crew that greets every arriving first-year. |
 | KAF | Trippee | 3 | campus_famous, glossary | verified | d-2018-lingo | The King Arthur Flour café, listed among facetimey spots in 2018. Check whether it still operates; if not, add dated. |
 | off-term | Trippee | 3 | campus_famous, glossary | verified | d-2019-lingo, adm-dplan-glossary | A term not on campus under the D-Plan. |
 | prospie | Trippee | 3 | campus_famous, glossary | verified | d-2016-vocab | A prospective student. Also the name of the lowest Dartillion tier. |
 | sophomore summer | Trippee | 5 | admissions, campus_famous | verified | dn-summer, d-2024-sophomore-summer | The summer term most of a class spends on campus together. |
 | sunrike | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips, adm-johnson-trips | Sunrise plus hike, the predawn Trips climb. |
-| sunsike | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sunsike | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | The D | Trippee | 3 | campus_famous, glossary | verified | d-1993-glossary | Nickname for The Dartmouth, the student newspaper. |
 | the Lodj | Trippee | 4 | orientation, glossary | verified | fyt-faq, adm-halsey-trips | Trips name for the Moosilauke Ravine Lodge. |
 | the Sklodj | Trippee | 4 | orientation, glossary | verified | fyt-faq, adm-halsey-trips, adm-johnson-trips | Trips name for the Dartmouth Skiway lodge, where half of trips end. |
 | TL | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips | Trip leader. |
-| tool | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tooling | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tool | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tooling | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | trippee | Trippee | 4 | orientation, glossary | verified | adm-halsey-trips, fyt-faq | A first-year on Trips. Also the name of a Dartillion tier. |
-| winterim | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Winterim | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | A-side / B-side | UGA, not featured | 1 | glossary | verified | d-2017-dictionary, d-2018-lingo | Defined in two student guides; confirm the exact meaning before featuring it in a reveal. |
 | Blobby | UGA | 1 | glossary | verified | adm-ballard-blobby, d-2021-freshman-issue | Baker plus lobby, the first floor of Baker. |
 | crooling | UGA | 1 | glossary | verified | adm-halsey-trips | One member of a Croo; a step deeper than knowing "Croo". |
 | Dartmouth Seven | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Eccy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| FoCo cookie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | fritz | UGA | 1 | glossary | verified | adm-ballard-terminology, d-2021-freshman-issue | A friendly blitz. Documented, but far less used than flitz. |
-| frying | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Frying | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | FSP | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Gold Coast | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hums | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -408,9 +408,9 @@ Lint: 0 error(s), 4 warning(s).
 | LSA | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Mass Row | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | NRO | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rage | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rage | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Robo | UGA | 1 | glossary | verified | d-2016-vocab | Robinson Hall, next to Collis. |
-| self-call | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Self-call | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Thayer layer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Choates | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the River | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -431,73 +431,101 @@ Lint: 0 error(s), 4 warning(s).
 
 ## LIFE-0002: Name a major or minor offered at Dartmouth
 
-Status **draft**, 59 answers. Prospie 0, Tour Guide 0, Trippee 12, UGA 36, Croo 10, Lone Pine 1.
+Status **sourced**, 87 answers. Prospie 26, Tour Guide 0, Trippee 7, UGA 20, Croo 33, Lone Pine 1.
 
 Scope: Any undergraduate major or minor in the Arts and Sciences, including programs like Quantitative Social Science.
 
-Lint: 0 error(s), 3 warning(s).
+Lint: 0 error(s), 1 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| African and African American Studies | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Anthropology | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Art History | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Asian Societies, Cultures, and Languages | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Chemistry | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Computer Science | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Economics | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Engineering Sciences | Prospie | 6 | signature, campus_famous | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| English | Prospie | 6 | signature, campus_famous | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Environmental Studies | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Film and Media Studies | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Geography | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Government | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| History | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Linguistics | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Mathematics | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Music | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Native American and Indigenous Studies | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Neuroscience | Prospie | 6 | signature, campus_famous | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Philosophy | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Physics | Prospie | 6 | signature, campus_famous | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Psychology | Prospie | 6 | signature, campus_famous | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Religion | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Sociology | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Studio Art | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Theater | Prospie | 6 | signature, campus_famous | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
 | Biology | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Chemistry | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Computer Science | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Economics | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Engineering Sciences | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| English | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Government | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| History | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mathematics | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Neuroscience | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Physics | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Psychology | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| African and African American Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Anthropology | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Art History | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Asian Societies, Cultures, and Languages | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Astronomy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Classics | Trippee | 3 | campus_famous, media_staple | verified | academic-departments, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Earth Sciences | Trippee | 3 | campus_famous, media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Education | Trippee | 3 | campus_famous, media_staple | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| German Studies | Trippee | 3 | campus_famous, media_staple | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Latin American, Latino, and Caribbean Studies | Trippee | 3 | campus_famous, media_staple | verified | adm-majors, academic-departments, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Women’s, Gender, and Sexuality Studies | Trippee | 3 | campus_famous, media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Astronomy | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Biological Chemistry | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Biological Sciences | UGA | 1 | media_staple | verified | adm-majors, academic-departments | Listed by 2 harvested sources. |
 | Biomedical Engineering | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Classics | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Cognitive Science | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Comparative Literature | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Digital Arts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Earth Sciences | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Education | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Environmental Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Film and Media Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| French | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Geography | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| German Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Global Health | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Human-Centered Design | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Italian | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Jewish Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Latin American, Latino, and Caribbean Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Linguistics | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Middle Eastern Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Music | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Native American and Indigenous Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Philosophy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cognitive Science | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Comparative Literature | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Digital Arts | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| East European, Eurasian, and Russian Studies | UGA | 1 | media_staple | verified | adm-majors, academic-departments | Listed by 2 harvested sources. |
+| French | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Global Health | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Human-Centered Design | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| International Studies | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Italian | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Jewish Studies | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Mathematical Data Science | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Portuguese | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Public Policy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Quantitative Social Science | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Religion | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Quantitative Social Science | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Russian | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Sociology | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Spanish | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Studio Art | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Theater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Women’s, Gender, and Sexuality Studies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spanish | UGA | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Ancient History | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Applied Mathematics for Biological and Social Sciences | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Applied Mathematics for Physical and Engineering Sciences | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
 | Arabic | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Architecture | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Biological Chemistry | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Biomedical Engineering Sciences | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Biophysical Chemistry | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Chinese | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Classical Archaeology | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Classical Languages and Literatures | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Classical Studies | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Complex Systems | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
 | Creative Writing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Engineering Physics | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Environmental Earth Sciences | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Environmental Science | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| French Studies | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
 | Hebrew | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| International Studies | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Italian Studies | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
 | Japanese | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mathematical Data Science | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Markets, Management, and the Economy | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Materials Science | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Mathematical Biology | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Mathematical Finance | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Mathematical Logic | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Mathematical Physics | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
 | Medieval and Renaissance Studies | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Portuguese | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Chinese | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Romance Languages | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Romance Studies | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Social Inequalities | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Statistics | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Sustainability | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Urban Studies | Croo | -1 | niche | verified | adm-majors | Listed by 1 harvested source. |
+| Middle Eastern Studies | Lone Pine | 1 | media_staple | verified | adm-majors, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## LIFE-0003: Name a Dartmouth acronym or abbreviation
 
@@ -596,31 +624,31 @@ Lint: 0 error(s), 3 warning(s).
 | Croo | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | DDS worker | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | TA | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tour guide | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| trip leader | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tour guide | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Trip leader | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | UGA | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| admissions ambassador | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| barista | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| equipment room attendant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| gym attendant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Admissions ambassador | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Barista | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Equipment room attendant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Gym attendant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hood docent | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hop usher | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | IT help desk | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| library assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lifeguard | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mail room worker | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| office assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| peer advisor | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Library assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lifeguard | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mail room worker | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Office assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Peer advisor | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Rauner worker | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| research assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| senior interviewer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Research assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior interviewer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Skiway lift operator | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tutor | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| writing assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tutor | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Writing assistant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | First-Year Fellow | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| grader | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lab assistant | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| peer mentor | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Grader | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lab assistant | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Peer mentor | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Presidential Scholar | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | radio DJ | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
@@ -634,52 +662,52 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| bagel | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| burrito bowl | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chicken tenders | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bagel | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Burrito bowl | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chicken tenders | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Collis stir fry | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | FoCo cookies | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| omelet | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pasta | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pizza | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| salad bar | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| smoothie | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| acai bowl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| breakfast sandwich | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cereal | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chai | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cheeseburger | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chicken parm | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chicken tikka masala | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| coffee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Omelet | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pasta | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pizza | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Salad bar | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Smoothie | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Acai bowl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Breakfast sandwich | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cereal | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chai | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cheeseburger | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chicken parm | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chicken tikka masala | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Coffee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Collis pasta | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| falafel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| french fries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| grilled cheese | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hash browns | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hummus | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mac and cheese | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| milkshake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pancakes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pho | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| quesadilla | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ramen | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| soft serve | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| soup | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sushi | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sweet potato fries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tofu | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| veggie burger | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| waffles | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| brownie | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| muffin | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| oatmeal | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sandwich | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| scone | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Falafel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| French fries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Grilled cheese | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hash browns | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hummus | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mac and cheese | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Milkshake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pancakes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pho | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Quesadilla | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ramen | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Soft serve | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Soup | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sushi | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sweet potato fries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tofu | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Veggie burger | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Waffles | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Brownie | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Muffin | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Oatmeal | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sandwich | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Scone | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Sunday brunch | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wrap | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| yogurt parfait | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| theme dinner | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wrap | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Yogurt parfait | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Theme dinner | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## LIFE-0007: Name a place Dartmouth students go for an off-campus study term
 
@@ -756,34 +784,34 @@ Lint: 0 error(s), 4 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| distributive requirements | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| first-year seminar | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| language requirement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Distributive requirements | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First-year seminar | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Language requirement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | PE requirement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| swim test | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| writing requirement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Swim test | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Writing requirement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | 35 courses | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | ART | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| culminating experience | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Culminating experience | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | INT | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | LIT | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | NW | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | QDS | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| residency requirement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Residency requirement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | SCI | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | SOC | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sophomore summer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sophomore summer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | TAS | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | TLA | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | TMV | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| world culture requirement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| World culture requirement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Writing 2-3 | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Writing 5 | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | CI | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| culture and identity | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Culture and identity | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | non-Western culture | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Western culture | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wellness requirement | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wellness requirement | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## LIFE-0009: Name a student club or organization at Dartmouth
 
@@ -1018,74 +1046,641 @@ Lint: 0 error(s), 2 warning(s).
 | Mount Blue | Croo | -3 | niche, hard_to_spot | needs_check | wiki-moosilauke |  |
 | Mount Jim | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Ravine Camp | Croo | -3 | archival | needs_check | wiki-ravine-lodge |  |
-| the summit | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The summit | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Summit Camp | Lone Pine | -3 | archival | verified | dam-greenest-mountain |  |
 
 ## OUT-0002: Name a lake, pond, river or brook within 30 minutes of campus
 
-Status **draft**, 19 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 12, Croo 2, Lone Pine 1.
+Status **draft**, 267 answers. Prospie 6, Tour Guide 0, Trippee 4, UGA 12, Croo 244, Lone Pine 1.
 
 Scope: Any named body of water you could drive to from Hanover in about half an hour.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 31 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| Connecticut River | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mascoma Lake | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Occom Pond | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Connecticut River | Prospie | 6 | signature, campus_famous | needs_check | wiki-upper-valley, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Mascoma Lake | Prospie | 6 | signature, campus_famous | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Mascoma River | Prospie | 6 | signature, campus_famous | needs_check | wikidata-uv-waters, wiki-upper-valley, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Mink Brook | Prospie | 6 | signature, campus_famous | needs_check | wikidata-uv-waters, wiki-upper-valley, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Occom Pond | Prospie | 6 | signature, campus_famous | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Ottauquechee River | Prospie | 6 | signature, campus_famous | needs_check | wikidata-uv-waters, wiki-upper-valley, dartillion-starter | On the starter list. Listed by 2 harvested sources. |
+| Lake Fairlee | Trippee | 3 | campus_famous, media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Post Pond | Trippee | 3 | campus_famous, media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Storrs Pond | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Crystal Lake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Goose Pond | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Grafton Pond | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Kolelemook Lake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Lake Fairlee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Lake Morey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| White River | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-upper-valley, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Blow-me-down Brook | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, wiki-upper-valley | Listed by 2 harvested sources. |
+| Crystal Lake | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Goose Pond | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Grafton Pond | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Kolelemook Lake | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Lake Morey | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Lake Sunapee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mascoma River | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mink Brook | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Ottauquechee River | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Post Pond | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| White River | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Ompompanoosuc River | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ompompanoosuc River | UGA | 1 | media_staple | needs_check | wiki-upper-valley, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Sugar River | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, wiki-upper-valley | Listed by 2 harvested sources. |
+| Trout Brook | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, wiki-upper-valley | Listed by 2 harvested sources. |
+| Waits River | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, wiki-upper-valley | Listed by 2 harvested sources. |
+| Whetstone Brook | UGA | 1 | media_staple | needs_check | wikidata-uv-waters, wiki-upper-valley | Listed by 2 harvested sources. |
+| Abbott Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Adams Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Alder Meadow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Alger Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Archertown Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Ash Swamp Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Atwell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Atwood Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Avery Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Ayers Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Babcock Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bailey Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Baptist Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Barker Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Barkmill Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Barnard Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bartlett Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bashan Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Basin Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bean Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bear North Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Beaver Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Beaver Meadow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bicknell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Big Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Blaisdell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Blodgett Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Blodgett Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Blood Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bloods Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bloody Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bog Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Boston Lot Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Boutwell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Brackett Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Brackett Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bragg Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Brimstone Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Broad Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Broughton Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Brown Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Bryant Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Burr Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Butternut Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cady Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Camp Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Canaan Street Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Center Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Chapin Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Charles Brown Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Chase Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Chase Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Clark Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Clay Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cleveland Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Clifford Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cloudland Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cockermouth River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cold Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cole Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Connecticut River Reservoir | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cookville Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Copperas Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cram Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Crescent Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Crystal Lake Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Cutts Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Dalton Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Darby Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Davis Hill Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Densmore Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Derby Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Dickerman Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Dimick Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Dodge Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Dothan Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| East Branch Beaver Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Eastman Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Eastman Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Elmers Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Falls Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Farnham Branch | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Fay Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| First Branch White River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Fletcher Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Fulling Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Fullon Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| George Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Gilead Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Girl Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Glen Falls Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Governors Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Grass Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Grove Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Gulf Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Gulf Stream | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Gully Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Gunn Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Haines Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Halfway Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Halls Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Happy Valley Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Harlow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hetty Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hewes Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hibbard Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| High Pole Branch | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hinkson Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hoyt Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Hubbard Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Indian Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Indian River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Jackson Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Jail Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Jenkins Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Jericho Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Johnson Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Kedron Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Kidder Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Kilburn Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Kilton Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Kimball Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Knapp Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Knapp Brook Pond Number 2 | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Knox River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lake Armington | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lake Katherine | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Ledge Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lilliesville Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Line Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Little Stocker Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Little Stony Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Little Sunapee Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Littlefield Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Locust Creek | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Long Pond Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lord Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lovejoy Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lower Baker Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Lulls Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Madden Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Maple Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mason Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| McArthur Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Meadow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Middle Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Middle Brook Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mill Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mill Pond Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Miller Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mirror Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mitchell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mud Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Mudgetts Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| New Boston Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Norford Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| North Branch Black River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| North Branch Ottauquechee River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| North Branch Sugar River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| North Bridgewater Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Old City Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Orange Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Osgood Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Peak Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Penny Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Perkins Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Perkins Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Pinney Hollow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
 | Pleasant Lake | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Reservoir Pond | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Podunk Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Pomfret Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Pond Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Pout Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Pressey Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Quabbinnight Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Quation Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Quechee Gorge | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Quimby Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Reading Hill Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Reading Pond Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Red Leaf Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Reservoir Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Richmond Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Roaring Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Rocky Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Rocky Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Rockybound Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Rowell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Russell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| School Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Second Branch White River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Sewall Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Shaw Hill Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Shepherd Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Silver Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Smith Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Smith Mountain Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Snows Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| South Branch Baker River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| South Branch Jacobs Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| South Branch Sugar River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| South Branch Waits River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Spectacle Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Spring Farm Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stevens Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stocker Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stocker Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stockwell Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stoddard Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stone Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stony Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Straw Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Stroing Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Sumners Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Tabor Branch | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Taggart Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Taylor Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Templeton Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Tewksbury Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Thayer Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| The Overflow | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| The Pogue | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Third Branch White River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Three Thousand Acre Pond | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Tigertown Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Tracer Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Tweed River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Twentymile Stream | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Vondell Reservoir | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Walker Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Washburn Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Waukeena Lake | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Weed Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| West Branch Beaver Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| West Branch Ompompanoosuc River | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Whipple Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| White Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Whitewater Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Whitman Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Willow Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Windfall Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Wine Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Wise Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Zebedee Brook | Croo | -1 | niche | needs_check | wikidata-uv-waters | Listed by 1 harvested source. |
+| Reservoir Pond | Lone Pine | 1 | media_staple | needs_check | wikidata-uv-waters, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## OUT-0003: Name a museum or gallery within an hour of Hanover
 
-Status **draft**, 25 answers. Prospie 0, Tour Guide 0, Trippee 5, UGA 15, Croo 4, Lone Pine 1.
+Status **draft**, 344 answers. Prospie 3, Tour Guide 0, Trippee 7, UGA 14, Croo 319, Lone Pine 1.
 
 Scope: Art, history and science museums, galleries and nature centers in New Hampshire or Vermont within about an hour’s drive.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 2 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| Billings Farm & Museum | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Hood Museum of Art | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Montshire Museum of Science | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Billings Farm & Museum | Prospie | 6 | signature, campus_famous | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Hood Museum of Art | Prospie | 6 | signature, campus_famous | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Montshire Museum of Science | Prospie | 6 | signature, campus_famous | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Aidron Duckworth Art Museum | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| American Precision Museum | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Enfield Shaker Museum | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Marsh-Billings-Rockefeller National Historical Park | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Saint-Gaudens National Historical Park | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | VINS Nature Center | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Aidron Duckworth Art Museum | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| American Precision Museum | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| AVA Gallery | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Enfield Shaker Museum | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Woodstock History Center | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| AVA Gallery | UGA | 1 | media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Currier Museum of Art | UGA | 1 | media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Fells Historic Estate | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Fort at No. 4 | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Hildene | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hildene | UGA | 1 | media_staple | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Jaffe-Friede Gallery | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Library Arts Center | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Marsh-Billings-Rockefeller National Historical Park | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Main Street Museum | UGA | 1 | media_staple | needs_check | wiki-museums-nh, wiki-museums-vt | Listed by 2 harvested sources. |
+| Mount Kearsarge Indian Museum | UGA | 1 | media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Rauner Special Collections Library | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| SEE Science Center | UGA | 1 | media_staple | needs_check | wiki-museums-nh, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Strauss Gallery | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Upper Valley Art League | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Vermont Institute of Natural Science | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Woodstock History Center | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Currier Museum of Art | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mount Kearsarge Indian Museum | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| SEE Science Center | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Shelburne Museum | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Fleming Museum | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Abbot-Spaulding House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Abenaki Indian Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Academy Hall Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Academy Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Adam's Grist Mill Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Albany Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Alstead Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Always Ready Engine House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| America's Credit Union Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| American Independence Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| American Museum of Fly Fishing | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Amos J. Blake House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Amoskeag Fishways Learning and Visitors Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Andover Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Andres Institute of Art | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Ashland Railroad Station Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Aviation Museum of New Hampshire | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Barnard Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Barre Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Barrett House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| BCA Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Belknap Mill | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Ben's Mill | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Bennington Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Benson Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Bethel Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Bethlehem Heritage Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Bill Wilson House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Birds of Vermont Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Black River Academy Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Boscawen Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Bradford Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Braintree Hill Meeting House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Brattleboro History Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Brattleboro Museum and Art Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Bread and Puppet Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Brick Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Campton Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Canaan Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Canterbury Shaker Village | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Carey House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Castle in the Clouds | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Cavendish Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Chaffee Art Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Chapel Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Chatham Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Chester Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Chichester Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Children's Museum of New Hampshire | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Children's Museum of the Northeast Kingdom | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Chimney Point State Historic Site | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Claremont Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Clark House Museum Complex | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Clark's Trading Post | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Colebrook Area Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Contoocook Railroad Depot | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Corinth Academy Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Corinth Agricultural and Trades Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Danbury North Road Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Daniel Webster Birthplace State Historic Site | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Derry Museum of History | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| District #5 School | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Dorchester Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Dorset Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Dover History Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Dublin Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Durham Historic Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Eastman Lord House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Eaton Hall Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| ECHO, Leahy Center for Lake Champlain | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Elisha Marston House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Enosburgh Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Epping Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Estey Organ Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Ethan Allen Homestead Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Eureka Schoolhouse | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Exeter Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Fairbanks Museum and Planetarium | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Fairfax Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Farrar-Mansur House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| First Congregational Church Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Fitts Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Fleming Museum | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fleming Museum of Art | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Florence H. Speare Memorial Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Fort at Number 4 | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Francestown Improvement and Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Franconia Heritage Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Franklin Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Franklin Pierce Homestead | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Fremont Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Funspot Family Fun Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Garipay House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| General Wait House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Gilman Garrison House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Gilmanton Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Glidden Toy Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Goffstown Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Goodrich Memorial Library | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Goodwillie House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Gorham Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Gov. Jonas Galusha Homestead | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Governor John Langdon House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Grafton Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Grant Hall Museum of Ossipee History | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Great Bay Discovery Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Green Mountain Perkins Academy | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Greenfield Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Guilford Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Halifax Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Hall Art Foundation | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Hampstead Historic Library Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hancock Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Harold S. Gilman Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hartland Historic Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Hartmann Model Railroad & Toy Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hartness-Porter Museum of Amateur Telescope Making | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Haverhill Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Helen Day Art Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Henniker Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Henry Sheldon Museum of Vermont History | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Henry Wilson Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Higley House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Historical Society of Cheshire County Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Historical Society of Wilmington Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Holderness Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hopkins Center for the Arts | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hopkinton Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Horatio Colony House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hubbardton Battlefield | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Hudson Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Hughes Barn Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Hyde Log Cabin | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Isle La Motte Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Jackson House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| James House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Jefferson Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| John Paul Jones House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| John Strong Mansion Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| John Wingate Weeks Estate | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Justin Smith Morrill Homestead | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Kendall Shop Museum and Carriage House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Kimball House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Kimball Jenkins Estate | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Laconia Historical and Museum Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lake Champlain Maritime Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Lake Winnipesaukee Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lane Tavern | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lawrence L. Lee Scouting Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lee Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Libby Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lincoln Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Lisbon Area Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Little Nature Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Little Red Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Littleton Area Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Lockhaven Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Londonderry Arts & Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Loon Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Madison Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Madsonian Museum of Industrial Design | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Main Street House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Margret and H.A. Rey Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Marion Blodgett Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Mariposa Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Marlboro Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Marshall House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Marvin Newton House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Mary Baker Eddy Historic House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| McAuliffe-Shepard Discovery Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Melville Academy Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Merrimack Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Middlebury College Museum of Art | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Middletown Springs Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Miller Art Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Millyard Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Moffatt-Ladd House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Moffett House Museum & Genealogy Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Monadnock Center for History and Culture | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Mont Vernon Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Morrison House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Moultonborough Town House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Mount Holly Community Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Mount Independence State Historic Site | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Mount Washington Observatory Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Museum of the Creative Process | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Museum of the White Mountains | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Museum of White Mountain Art | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Muster Field Farm Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| MWV Children's Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Nature Museum at Grafton | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| New England Maple Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| New England Racing Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New England Ski Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire Boat Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire Farm Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire Snowmobile Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire State House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New Hampshire Telephone Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| New London Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Newport Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Norman Rockwell Exhibit | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| North Hero Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Northern Forest Heritage Park | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Northfield Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Northwood Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Norwich Historic Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Nottingham Square Schoolhouse Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Noyes House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Old Constitution House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Old Country Store and Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Old Mill Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Old River Road School | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Old Stone House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Old Town Hall | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Old Webster Meeting House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Park-McCullough Historic House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Patuccoway Grange Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Peabody Farm Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Peacham Historical Association Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Pierce Manse | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Pittsburg Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Plaistow Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Plymouth Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Portsmouth Athenæum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Pottle Meeting House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Poultney Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| President Calvin Coolidge State Historical Site | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Quimby Transportation Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Randolph Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Raymond Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Reading Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Readsboro Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Remick Country Doctor Museum & Farm | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Reverend Dan Foster House | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Richard Diehl Civilian Conservation Corps Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Richford Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Rindge Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Robert Frost Farm | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Robert Frost Stone House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Rochester Museum of Fine Arts | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Rokeby Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Rumney Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Rundlet-May House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Rupert Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Rutland Historical Society | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Rye Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Saint-Gaudens National Historic Site | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Salem Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Salisbury Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Sandown Historical Society & Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Saxtons River Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Seacoast Science Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Sharon Arts Center | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Shelburne Farms | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Sheridan House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Shores Memorial Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Shrewsbury Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Southern Vermont Arts Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Southern Vermont Natural History Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Springfield Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| St. Albans Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| St. Johnsbury Athenaeum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| St. Johnsbury History & Heritage Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Stone Building Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Stone School Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Stowe Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Strawbery Banke | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Sugar Hill Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Sullivan Museum and History Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Summersworth Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Swanton Railroad Depot Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| The Fells | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| The Frost Place | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| The Museum of Everyday Life | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Thompson-Ames Historical Society Museums | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Tip-Top House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Tobias Lear House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Town House Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Troy Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Tuck Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Tuftonboro Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| University of New Hampshire Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| University of Vermont Natural History Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Upper Pemigewasset Historical Society and Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| USS Albacore | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Vermont History Center | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont History Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont Marble Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont National Guard Library and Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont Scale Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont Ski and Snowboard Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vermont Toy Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Vernon Historians | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Warner House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Warren Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Washington Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Waterbury Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Webster Cottage Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wentworth-Coolidge Mansion | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wentworth-Gardner House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Westminster Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Westmoreland Historical Society | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wheeler House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Whipple House Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Whitingham Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Wigwam Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wilder-Holton House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Williamstown Historical Society Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Wilson Castle | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Windham County Historical Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Windham Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Winhall Museum | Croo | -1 | niche | needs_check | wiki-museums-vt | Listed by 1 harvested source. |
+| Woodman Institute Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Works Barn Museum & Allard House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wright Museum | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Wyman Tavern | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Zimmerman House | Croo | -1 | niche | needs_check | wiki-museums-nh | Listed by 1 harvested source. |
+| Shelburne Museum | Lone Pine | 1 | media_staple | needs_check | wiki-museums-vt, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## OUT-0004: Name an animal you might spot around Hanover
 
@@ -1097,59 +1692,59 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| beaver | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| black bear | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chipmunk | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| deer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| moose | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| porcupine | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| raccoon | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| red fox | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skunk | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| squirrel | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| bald eagle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| barred owl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| bat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| blue jay | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| bobcat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| brook trout | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Beaver | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Black bear | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chipmunk | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Deer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Moose | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Porcupine | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Raccoon | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Red fox | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skunk | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Squirrel | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bald eagle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Barred owl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Blue jay | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bobcat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Brook trout | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Canada goose | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cardinal | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chickadee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| coyote | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| crow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fisher | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| garter snake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| great blue heron | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| groundhog | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| loon | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mink | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| opossum | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| otter | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| painted turtle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rabbit | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| red-tailed hawk | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| robin | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| salamander | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snapping turtle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowshoe hare | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| spring peeper | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wild turkey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wood frog | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| woodpecker | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| black fly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| firefly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hummingbird | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mallard | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| monarch butterfly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mosquito | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mourning dove | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| osprey | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| turkey vulture | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cardinal | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chickadee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Coyote | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Crow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fisher | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Garter snake | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Great blue heron | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Groundhog | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Loon | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mink | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Opossum | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Otter | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Painted turtle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rabbit | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Red-tailed hawk | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Robin | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Salamander | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snapping turtle | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowshoe hare | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spring peeper | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wild turkey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wood frog | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Woodpecker | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Black fly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Firefly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hummingbird | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mallard | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Monarch butterfly | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mosquito | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mourning dove | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Osprey | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Turkey vulture | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## OUT-0005: Name a ski area within two hours of Hanover
 
-Status **draft**, 39 answers. Prospie 0, Tour Guide 0, Trippee 8, UGA 24, Croo 6, Lone Pine 1.
+Status **draft**, 38 answers. Prospie 0, Tour Guide 0, Trippee 8, UGA 23, Croo 6, Lone Pine 1.
 
 Scope: Downhill or Nordic ski areas in New Hampshire, Vermont or Massachusetts within about a two-hour drive.
 
@@ -1183,7 +1778,6 @@ Lint: 0 error(s), 3 warning(s).
 | Oak Hill | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Pico | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Ragged Mountain | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Saskadena Six | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Storrs Hill | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Stratton | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Sugarbush | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -1255,11 +1849,11 @@ Lint: 0 error(s), 4 warning(s).
 
 ## OUT-0007: Name a hiking trail or mountain within an hour of campus
 
-Status **draft**, 33 answers. Prospie 0, Tour Guide 0, Trippee 7, UGA 20, Croo 5, Lone Pine 1.
+Status **draft**, 32 answers. Prospie 0, Tour Guide 0, Trippee 7, UGA 20, Croo 4, Lone Pine 1.
 
 Scope: Named peaks, hills and trails within about an hour’s drive of Hanover.
 
-Lint: 0 error(s), 5 warning(s).
+Lint: 0 error(s), 4 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
@@ -1293,7 +1887,6 @@ Lint: 0 error(s), 5 warning(s).
 | Cross Rivendell Trail | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Mount Lafayette | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Mount Monadnock | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Mount Moosilauke | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Wright’s Mountain | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Franconia Ridge | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
@@ -1307,55 +1900,55 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| elm | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| oak | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| paper birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| red maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| red oak | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sugar maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| white birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| white pine | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Elm | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Oak | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Paper birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Red maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Red oak | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sugar maple | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| White birch | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| White pine | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | American elm | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| apple | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| aspen | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| balsam fir | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| basswood | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| beech | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| black cherry | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| butternut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cedar | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cherry | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| chestnut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fir | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| gray birch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hemlock | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hickory | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| honey locust | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ironwood | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| larch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| linden | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pitch pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| poplar | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| red pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| spruce | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sycamore | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tamarack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| walnut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| white ash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| willow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| yellow birch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| crabapple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| dogwood | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ginkgo | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hophornbeam | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| magnolia | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Apple | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Aspen | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Balsam fir | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Basswood | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Beech | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Black cherry | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Butternut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cedar | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cherry | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Chestnut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fir | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Gray birch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hemlock | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hickory | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Honey locust | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ironwood | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Larch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Linden | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pitch pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Poplar | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Red pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spruce | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sycamore | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tamarack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Walnut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| White ash | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Willow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Yellow birch | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Crabapple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Dogwood | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ginkgo | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hophornbeam | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Magnolia | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Norway maple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| silver maple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| striped maple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lilac | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Silver maple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Striped maple | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lilac | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## OUT-0009: Name a winter activity you can do near Hanover
 
@@ -1367,36 +1960,36 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| cross-country skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ice skating | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sledding | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowboarding | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowshoeing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| backcountry skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| broomball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| building a snowman | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| curling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fat biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ice climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ice fishing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cross-country skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ice skating | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skiing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sledding | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowboarding | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowshoeing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Backcountry skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Broomball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Building a snowman | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Curling | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fat biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ice climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ice fishing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Polar Bear Swim | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pond hockey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skate skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skijoring | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| skinning | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snow sculpture | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowball fight | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sugaring | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tubing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| winter camping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| winter hiking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| dog sledding | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| igloo building | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pond hockey | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skate skiing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skijoring | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Skinning | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snow sculpture | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowball fight | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sugaring | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tubing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Winter camping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Winter hiking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Dog sledding | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Igloo building | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Nordic skiing | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snow angels | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowmobiling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| downhill skiing | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snow angels | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowmobiling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Downhill skiing | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## OUT-0010: Name a DOC club, cabin or trip
 
@@ -2838,20 +3431,20 @@ Lint: 0 error(s), 3 warning(s).
 
 ## PLACE-0012: Name a pond, field or open space on campus
 
-Status **draft**, 17 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 10, Croo 2, Lone Pine 1.
+Status **draft**, 17 answers. Prospie 1, Tour Guide 0, Trippee 4, UGA 9, Croo 2, Lone Pine 1.
 
 Scope: Lawns, greens, ponds, parks and outdoor spaces on or next to campus.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| the Green | Prospie | 6 | signature, campus_famous | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | College Park | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Memorial Field | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Occom Pond | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the BEMA | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Green | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Chase Field | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Memorial Field | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Mink Brook | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Observatory Hill | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Pine Park | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -2920,25 +3513,25 @@ Lint: 0 error(s), 4 warning(s).
 
 ## PLACE-0014: Name something you’d see on a Dartmouth campus tour
 
-Status **draft**, 27 answers. Prospie 0, Tour Guide 0, Trippee 6, UGA 16, Croo 4, Lone Pine 1.
+Status **draft**, 27 answers. Prospie 1, Tour Guide 0, Trippee 5, UGA 16, Croo 4, Lone Pine 1.
 
 Scope: Buildings, spaces and sights a tour guide points out.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| the Green | Prospie | 6 | signature, campus_famous | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Baker Library | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Baker Tower | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Hall | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Rauner Library | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Green | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Orozco murals | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Collis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | ECSC | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | FoCo | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Kemeny Hall | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Memorial Field | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Memorial Field | UGA | 1 | media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Occom Pond | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Robo | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Rollins Chapel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -2999,24 +3592,23 @@ Lint: 0 error(s), 3 warning(s).
 
 ## TRAD-0002: Name a Big Weekend or other annual campus event
 
-Status **draft**, 23 answers. Prospie 0, Tour Guide 0, Trippee 5, UGA 14, Croo 3, Lone Pine 1.
+Status **draft**, 23 answers. Prospie 2, Tour Guide 0, Trippee 3, UGA 13, Croo 4, Lone Pine 1.
 
 Scope: Anything held every year by the College, the classes or student groups. Ordinary parties don’t count.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 2 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| First-Year Trips | Prospie | 6 | signature, campus_famous | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Winter Carnival | Prospie | 6 | signature, campus_famous | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Commencement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| First-Year Trips | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Green Key | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Homecoming | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Winter Carnival | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Bonfire | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bonfire | UGA | 1 | media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Class Day | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Convocation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Idol | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Dartmouth Powwow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dimensions | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Family Weekend | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hums | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -3026,10 +3618,11 @@ Lint: 0 error(s), 4 warning(s).
 | Senior Week | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Sophomore Summer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Spring Pow-Wow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Alumni Reunions | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Diwali | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Holi | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Lunar New Year | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Alumni Reunions | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Dartmouth Powwow | Lone Pine | -1 | niche | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## TRAD-0003: Name something on a First-Year Trips packing list
 
@@ -3041,43 +3634,43 @@ Lint: 0 error(s), 4 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| bug spray | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| headlamp | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hiking boots | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rain jacket | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sleeping bag | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sunscreen | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| water bottle | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| backpack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| bandana | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| bowl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| camp shoes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| flashlight | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fleece | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| gloves | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| long underwear | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| medication | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mug | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pocket knife | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| raincoat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| shorts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sleeping pad | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sneakers | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sunglasses | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| toothbrush | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| towel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wool socks | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| nalgene | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| spoon | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| stuff sack | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| trash bag | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| whistle | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| swimsuit | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bug spray | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Headlamp | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hiking boots | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rain jacket | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sleeping bag | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sunscreen | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Water bottle | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Backpack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bandana | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Bowl | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Camp shoes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Flashlight | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fleece | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Gloves | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Long underwear | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Medication | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mug | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pocket knife | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Raincoat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Shorts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sleeping pad | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sneakers | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sunglasses | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Toothbrush | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Towel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wool socks | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Nalgene | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spoon | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Stuff sack | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Trash bag | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Whistle | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Swimsuit | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0004: Name something students do on the Green
 
-Status **draft**, 26 answers. Prospie 0, Tour Guide 0, Trippee 6, UGA 15, Croo 4, Lone Pine 1.
+Status **draft**, 26 answers. Prospie 0, Tour Guide 0, Trippee 8, UGA 13, Croo 4, Lone Pine 1.
 
 Scope: Activities, events and traditions that happen on the Dartmouth Green.
 
@@ -3086,59 +3679,59 @@ Lint: 0 error(s), 4 warning(s).
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
 | Commencement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| frisbee | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Frisbee | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Homecoming bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| picnics | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snow sculpture | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sunbathing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Picnics | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snow sculpture | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sunbathing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Winter Carnival | Trippee | 3 | campus_famous, media_staple | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Class Day | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| concerts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Concerts | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Convocation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Green Key | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hacky sack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| napping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| reading | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sledding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowball fights | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| spikeball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| studying | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the bonfire | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| touch football | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Winter Carnival | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| yoga | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cornhole | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| kickball | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| slacklining | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| soccer | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hammocking | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hacky sack | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Napping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Reading | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sledding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowball fights | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Spikeball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Studying | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Touch football | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Yoga | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cornhole | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Kickball | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Slacklining | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Soccer | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hammocking | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0005: Name a Homecoming tradition
 
-Status **draft**, 13 answers. Prospie 0, Tour Guide 0, Trippee 3, UGA 8, Croo 1, Lone Pine 1.
+Status **draft**, 13 answers. Prospie 1, Tour Guide 0, Trippee 2, UGA 8, Croo 1, Lone Pine 1.
 
 Scope: Anything that is, or was, part of Dartmouth Homecoming weekend.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| running around the bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the football game | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| alumni reunions | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| class numerals | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The bonfire | Prospie | 6 | signature, campus_famous | needs_check | wiki-dartmouth-college, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Running around the bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The football game | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Alumni reunions | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Class numerals | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Night | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| tailgating | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the first-year run | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| touching the fire | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Tailgating | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The first-year run | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Touching the fire | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Wah-Hoo-Wah | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Worst Class Ever | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| marching band | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Marching band | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Alma Mater | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0006: Name a Dartmouth symbol or mascot, official or not
 
-Status **draft**, 18 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 11, Croo 2, Lone Pine 1.
+Status **draft**, 17 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 11, Croo 1, Lone Pine 1.
 
 Scope: Anything that stands for Dartmouth: emblems, colors, mascots, nicknames and icons. Retired mascots don’t count.
 
@@ -3149,21 +3742,20 @@ Lint: 0 error(s), 4 warning(s).
 | Big Green | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Keggy the Keg | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Lone Pine | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the moose | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The moose | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Alma Mater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Baker Tower | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth green | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Hall | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Old Pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| pine tree | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Pine tree | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the College seal | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the D | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the shield | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The shield | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Vox clamantis in deserto | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Wah-Hoo-Wah | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Men of Dartmouth | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Green | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| green and white | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Green and white | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0007: Name a type of First-Year Trip
 
@@ -3175,25 +3767,25 @@ Lint: 0 error(s), 4 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| cabin camping | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| canoeing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hiking | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| kayaking | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| backpacking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fishing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| flatwater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| horseback riding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mountain biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| nature photography | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| organic farming | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rock climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| service | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| whitewater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| paddling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| road biking | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| birding | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cabin camping | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Canoeing | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hiking | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Kayaking | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Backpacking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fishing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Flatwater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Horseback riding | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mountain biking | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Nature photography | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Organic farming | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rock climbing | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Service | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Whitewater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Paddling | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Road biking | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Birding | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0008: Name a Commencement or senior-year tradition
 
@@ -3208,52 +3800,52 @@ Lint: 0 error(s), 4 warning(s).
 | Class Day | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Commencement | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Senior Symposium | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the senior cane | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The senior cane | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Baccalaureate | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Class Day speech | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Phi Beta Kappa | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Senior Fellows | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| senior thesis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior thesis | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Senior Week | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| smashing clay pipes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Smashing clay pipes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Lone Pine stump | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Old Pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Wheelock Succession | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| valedictory address | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| honorary degrees | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Valedictory address | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Honorary degrees | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Commencement address | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the class gift | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The class gift | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0009: Name something that happens on First-Year Trips
 
-Status **draft**, 20 answers. Prospie 0, Tour Guide 0, Trippee 4, UGA 12, Croo 3, Lone Pine 1.
+Status **draft**, 20 answers. Prospie 2, Tour Guide 0, Trippee 3, UGA 11, Croo 3, Lone Pine 1.
 
 Scope: Moments, traditions and rituals of DOC First-Year Trips, from the bus ride to the Lodj.
 
-Lint: 0 error(s), 4 warning(s).
+Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
+| Sunrike | Prospie | 6 | signature, campus_famous | verified | adm-halsey-trips, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| the Lodj | Prospie | 6 | signature, campus_famous | verified | adm-halsey-trips, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | dancing the Salty Dog Rag | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sunrike | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Flair | Trippee | 3 | campus_famous, media_staple | verified | adm-halsey-trips, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | the Croo show | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Lodj | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cooking over a stove | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| flair | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cooking over a stove | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | H-Croo welcome | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | meeting your TL | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| swimming | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Swimming | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | telling the Doc Benton story | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the bus ride | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The bus ride | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Ravine Lodge | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Skiway | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Sklodj | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the trippee drop-off | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| trip songs | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| getting your flair | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| the Sklodj | UGA | 1 | media_staple | verified | adm-halsey-trips, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| The trippee drop-off | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Trip songs | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Getting your flair | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Alma Mater | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Moosilauke hike | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| square dancing | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Square dancing | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## TRAD-0010: Name a Green Key tradition or event
 
@@ -3267,7 +3859,7 @@ Lint: 0 error(s), 4 warning(s).
 |---|---|--:|---|---|---|---|
 | Block Party | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Green Key concert | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| darties | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Darties | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Green Key Ball | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Green Key weekend | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Programming Board concert | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
@@ -3276,72 +3868,72 @@ Lint: 0 error(s), 4 warning(s).
 
 ## TRAD-0011: Name a tradition tied to your class year
 
-Status **draft**, 15 answers. Prospie 0, Tour Guide 0, Trippee 3, UGA 9, Croo 2, Lone Pine 1.
+Status **draft**, 15 answers. Prospie 1, Tour Guide 0, Trippee 2, UGA 9, Croo 2, Lone Pine 1.
 
 Scope: Traditions that follow a class through Dartmouth: things only first-years, sophomores, juniors or seniors do.
-
-Lint: 0 error(s), 4 warning(s).
-
-| Answer | Tier | Score | Signals | Verification | Sources | Note |
-|---|---|--:|---|---|---|---|
-| Class Day | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| First-Year Trips | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Sophomore Summer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| class gift | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| class numerals | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Commencement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Convocation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Matriculation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| senior cane | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Senior Symposium | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Senior Week | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the Worst Class Ever chant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| freshman beanies | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Sophomore Summer Tubestock | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| class reunions | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-
-## TRAD-0012: Name a Dartmouth tradition from any season
-
-Status **draft**, 33 answers. Prospie 0, Tour Guide 0, Trippee 7, UGA 20, Croo 5, Lone Pine 1.
-
-Scope: Any recurring Dartmouth tradition, past or present, from the Bonfire to the Polar Bear Swim.
 
 Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| First-Year Trips | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First-Year Trips | Prospie | 6 | signature, campus_famous | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Class Day | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sophomore Summer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Class gift | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Class numerals | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Commencement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Convocation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Matriculation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior cane | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior Symposium | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior Week | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| the Worst Class Ever chant | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Freshman beanies | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sophomore Summer Tubestock | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Class reunions | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+
+## TRAD-0012: Name a Dartmouth tradition from any season
+
+Status **draft**, 33 answers. Prospie 2, Tour Guide 0, Trippee 5, UGA 20, Croo 5, Lone Pine 1.
+
+Scope: Any recurring Dartmouth tradition, past or present, from the Bonfire to the Polar Bear Swim.
+
+Lint: 0 error(s), 2 warning(s).
+
+| Answer | Tier | Score | Signals | Verification | Sources | Note |
+|---|---|--:|---|---|---|---|
+| First-Year Trips | Prospie | 6 | signature, campus_famous | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Winter Carnival | Prospie | 6 | signature, campus_famous | verified | history-traditions, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Green Key | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Homecoming bonfire | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Polar Bear Swim | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snow sculpture | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snow sculpture | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Sophomore Summer | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Winter Carnival | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Class Day pipes | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Commencement | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Convocation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Croo show | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Night | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dartmouth Seven | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| freshman beanies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Freshman beanies | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Head of the Connecticut | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hums | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Matriculation | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Powwow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Queen of the Snows | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| senior cane | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sunrike | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Senior cane | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sunrike | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Alma Mater | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Fifty | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| the human dogsled race | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| The human dogsled race | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Lone Pine | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Tubestock | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Woccom | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Dimensions | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| running around the bonfire | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Running around the bonfire | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Moosilauke hike | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | the Wah-Hoo-Wah | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| touching the bonfire | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Touching the bonfire | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Family Weekend | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## UV-0001: Name a town or village in the Upper Valley
@@ -3401,47 +3993,576 @@ Lint: 0 error(s), 2 warning(s).
 
 ## UV-0002: Name a street or road in Hanover
 
-Status **draft**, 33 answers. Prospie 0, Tour Guide 0, Trippee 7, UGA 20, Croo 5, Lone Pine 1.
+Status **sourced**, 562 answers. Prospie 6, Tour Guide 0, Trippee 11, UGA 14, Croo 530, Lone Pine 1.
 
 Scope: Any named road inside the town of Hanover, NH, including its villages.
 
-Lint: 0 error(s), 3 warning(s).
+Lint: 0 error(s), 21 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| College Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| East Wheelock Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Lebanon Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Main Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| North Main Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| West Wheelock Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| College Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| East Wheelock Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Lebanon Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Main Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| North Main Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| West Wheelock Street | Prospie | 6 | signature, campus_famous | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Allen Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Crosby Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Lyme Road | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Maple Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| North Park Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Occom Ridge | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Rope Ferry Road | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| School Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| South Main Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| South Park Street | Trippee | 3 | campus_famous, media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 | Wheelock Street | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Allen Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Crosby Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Dresden Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Etna Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Greensboro Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Hanover Center Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Lyme Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Maple Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| North Park Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Occom Ridge | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Reservoir Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Rope Ferry Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Ruddsboro Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Sanborn Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| School Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| South Main Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| South Park Street | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Tuck Mall | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Valley Road | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Webster Avenue | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Buck Road | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Choate Road | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Hemlock Road | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Buck Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Choate Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Currier Place | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Dresden Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Etna Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Greensboro Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Hanover Center Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Hemlock Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Rayton Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Reservoir Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Ruddsboro Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Sanborn Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Valley Road | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| Webster Avenue | UGA | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
+| 15GHR Access Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| 1772 Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| A Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Academy Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Aggie Kurtz Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Albert's Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Alden Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Algonquin Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Allegra's Field Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Allen Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Alta Boulevard | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Aluminum Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Amasa Bond | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Appalachian Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Appian Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ascutney View | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ascutney View Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Aspen Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Aurora Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Austin Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| B Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Baboon Bypass | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bacchus Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Balch Hill Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Balch Hill Tank Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Barbara Lee Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Barnes Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Barrett Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Barrymore Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bassy Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Baum Blue Loop Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Baum Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Baum Yellow Loop Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Beacon Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bear Cub Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bent Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Berrill Farm Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Birchbrook Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Birchview Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blood Hill East Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blood Hill Road West | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blood Hill Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blue Heron Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blue Sky Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blueberry Hill Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Blueberry Meadow Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Boathouse Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bowen Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bradley Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bradley Hill Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Brass Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Brewster Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bridgman Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Brockway Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Brook Hollow | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Brook Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bruce Lee | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Buell Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Bullock Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Burnham Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Burnt Mountain | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Burton Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Buskey Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Butternut Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Butternut Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Buzzell Bridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| C Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cabin Access Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cambridge Place | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Camp Brook Common | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Camp Brook Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Campbell Flats Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Canyon | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Carriage Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Carter Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cavendish Court | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cedar Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cedarwood Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cemetery Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Centerra Parkway | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ceres Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Chambers Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Chambers Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Champman Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Chandler Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Chase Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Childs Farm Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Chipmunk Hill Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Church Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Claflin Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Clement Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cobblestone Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Coburn Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| College Hill | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Conant Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Copper Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Corey Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Coyote Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Crestwood Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Crossing Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Crowley Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cummings Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Curtiss Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Cuttings Corner | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| D Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dad's Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dairy Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dana Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dartmouth College Highway | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dartmouth Field Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| David's Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dayton Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Deer Run Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dewey Field Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Diana Court | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dingus | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Do It Clean | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dogford Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dorrance Place | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dot Strong Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dove Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Downing Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Drake Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Driveway | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Droid | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Drumlin Knoll | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dunster Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Dunster Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Eagle Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Eagle Ridge Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Eagle Ridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| East Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| East Wilder Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Eastline | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Eastside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Elm Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Emily Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Engineering Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Esker Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Etna Highlands Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Explosions in the Sky | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fahey Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fairview Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Falcon Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Faraway Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Farrell Farm Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fayerweather Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ferf Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fern Bather | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fern Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fern Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ferson Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Field Connector Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Field Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Finest Flow | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Finest Flow Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fire Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Firehouse Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fletcher Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Flow | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Foot Path to boathouse | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Foothill Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Forest Edge Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Forrest Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Four Wheel Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fox Field Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Frankenstein's Folly | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Freeman Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| French Farm Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fry Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Fullington Farm River Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Game Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Garripay Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gates Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| General's Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Georgia's Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gibson Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gile Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gilson Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Girl Brook Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gnomaste | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goat | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Godfrey Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gooddell Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goodell Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goodfellow Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goodrich Four Corners Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goose Pond Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Goss Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gould Place | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Gould Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Granger Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Granite Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Grant Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Grasse Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Grasse Road Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Great Hollow Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Great Hollow Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Greensboro Highlands Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Haddock Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hanover Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hanover Track | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hansy's Loop Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hardy Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Harris Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Haskins Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hauger Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hawk Pine Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hayes Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hayfield Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Heather Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hemlock | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hemlock Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Heneage Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hewes Brook Boat Launch | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hews Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Highland Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hilltop Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hilton Field Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hitchcock Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hitchcock Loop Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hogback Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Holiday Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hollenbeck Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Holly's Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Honeysuckle Hill | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hoopes' Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hovey Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hudson Parkway Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hunter East Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hunter Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Hunter West Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Huntley Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ice Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Indian Ridge | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Indian Ridge Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ivy Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ivy Pointe Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Jenkins Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Joe's Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Jones Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Juniper Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Juniper Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Juniper Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Kendall Station Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Kerwin Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| King Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Kingsford Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Knapp Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ladd Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ladeau Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lafayette Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lahaye Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lakeside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lakeview Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Laramie Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lash Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Laurel Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lava Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ledge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ledyard Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ledyard Link Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lewin Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lindy Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Longwood Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Longwood Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lords Hill Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lot 9 | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Loveland Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Low Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lower Cream Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lower Slade Brook Waterfall Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Lucent Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Macdonald Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Macdonald Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mainline | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Maple Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Maple Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Maple Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Martin Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mason Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Massachusetts Row | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Maynard Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| McKenna Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Meadow Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Medical Center Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Meetinghouse Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Melview Ridge | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Memorial Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Middle Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mild Steel Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Milk Run | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mink Brook Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mink Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mitchell Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Monkey Wrench | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Montview Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Moody Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Moose Mountain Lodge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Moose Mountain Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Morgan Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Morgan Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Morrison | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Morrison Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Morton Farm | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mount Support Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mourlyn Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mulherrin Farm Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Mystic Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Nat Thompson Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| New Boston Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ninja | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ninja Magic | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Norford Lake Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| North Balch Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| North Cabin Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| North Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| North Ravine Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Northside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Northwest Passage | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| O'Leary Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oak | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oak Hill Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oak Ridge | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oakridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Observatory Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Bridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old County Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Dana Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Highway 38 Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Lyme Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Nugget Alley | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Spencer Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Stone Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Old Strong Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oli's Eagle Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Olivia's Outback | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Orchard Hill Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Oryan Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Otherside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Outer Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Paige Hill Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Paine Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Parade Ground Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
 | Park Street | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Rayton Road | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| Currier Place | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Park Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Partridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pasture Road Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pathfinder | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pattrell Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pavillion Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pelton Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Penn Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Penny Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Peregrine's Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pete's Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Peter's Logging Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Peterson Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Piane Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pine Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pine Point Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pinewood Village Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pingree Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pinneo Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pipers Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Plant Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pleasant Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pleasant Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pond Loop Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pond Loop Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Pond View Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Poor Farm Trail East | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Poor Farm Trail West | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Porcupine Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Powers Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Powers Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Preston Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Prospect Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Purling Brooks Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Purling Brooks Neighborhood Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quail Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quail Hollow | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quail John Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quarry Direct | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quarry Red | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quarry up | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Quinn Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rabbit Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Railt it | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ralston Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rand Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ray School Nature Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Read Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rennie Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Richardson Place | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Richardson Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rip Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ripley Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| River Access | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| River Edge Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| River Ridge Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| River Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| River Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rivercrest Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rix | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rix Ledges | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rix switchbacks | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rob's Rolldown | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Robert Frost Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rock of Life Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Rope Ferry Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Route 132 | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sachem Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sachem Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Saddle Run | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Saddle Run Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sand Hill Tank Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sargent Place | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sargent Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sausville | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sausville Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| School House Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Scott Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Shadow Brook Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Shiloh Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Shoestrap Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Signal Hill Summit Field Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Silent Brook Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Silent Brook Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Ski Loop Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Slade Brook Link Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Smith Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| South Balch Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| South Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| South Perimeter Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| South Ravine Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| South Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Southside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Spencer Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Spiny | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Spiny to Otherside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Spur Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stainless Steel Connector | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Starboard Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Starlake Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| State Route 10 | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stevens Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stickney Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stone Hill Loop | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stone Wall Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stonehurst Common | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Storrs Pond Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Storrs Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Stowell Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sugarmaple Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Summer Court | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Summer Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Sunset Point | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Talus Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Teagan Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Thayer Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| The Goat Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| The High Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Thompson Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Thompson Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Thornberry Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Three Mile Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Timberwood Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Toad Alley | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Tom Linell Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Town Farm Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Town Highway 54 | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Trailhead Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Tranquility | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Trescott Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Trescott Spur | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Trout Brook Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Trout Lily Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Tuck Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Twin Brooks Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Tyler Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| U.S. Route 5 | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| U.S. Route 5 North | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Union Village Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Upper Loveland Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Upper Loveland Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Upper Pasture Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Valerio's Path | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Valley Road Extension | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Vaughan Farms Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Velvet Rocks Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Verona Avenue | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Vox Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wardrobe Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Washburn Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Water Tower | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Water Tower Access Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Waterman Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Weatherby Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Weatherby Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Webster Terrace | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wentworth Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| West Street | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Westline | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Westside | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Westside Traverse | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Westview Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wetland Viewing Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wheelock Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| White Light | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wight Cemetery Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wildwood Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Willey Hill Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Willow Spring Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Willow Spring Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wilmot Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Witch Way | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Witchcraft | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wolf Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wolfeboro Historic Trail | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wolfeboro Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Woodcock Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Woodmore Drive | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Woodrow Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Woods End Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wren Lane | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wyeth Farm Circle | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Wyeth Road | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Zahm Courtyard | Croo | -1 | niche | verified | osm-hanover-streets | Listed by 1 harvested source. |
+| Tuck Mall | Lone Pine | 1 | media_staple | verified | osm-hanover-streets, dartillion-starter | On the starter list. Listed by 1 harvested source. |
 
 ## UV-0003: Name a New England city or town worth a road trip
 
@@ -3513,42 +4634,42 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| black ice | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| freezing rain | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| frost heave | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| mud season | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| nor’easter | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sleet | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snow day | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wind chill | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| black fly season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| blizzard | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cold snap | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| first snow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| flurries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| frostbite | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| graupel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| hoarfrost | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| ice storm | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Black ice | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Freezing rain | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Frost heave | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Mud season | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Nor’easter | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sleet | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snow day | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wind chill | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Black fly season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Blizzard | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cold snap | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| First snow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Flurries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Frostbite | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Graupel | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Hoarfrost | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Ice storm | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Indian summer | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | January thaw | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| leaf peeping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| peak foliage | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| polar vortex | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| rime ice | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| slush | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| squall | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| stick season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sugaring season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| thaw | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| whiteout | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| frozen pond | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| heat wave | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| icicles | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lake effect | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| snowbank | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| wintry mix | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| thunderstorm | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Leaf peeping | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Peak foliage | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Polar vortex | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Rime ice | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Slush | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Squall | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Stick season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sugaring season | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Thaw | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Whiteout | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Frozen pond | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Heat wave | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Icicles | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lake effect | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Snowbank | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Wintry mix | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Thunderstorm | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 
 ## UV-0005: Name a famous New Hampshire or Vermont landmark
 
@@ -3609,38 +4730,38 @@ Lint: 0 error(s), 3 warning(s).
 
 | Answer | Tier | Score | Signals | Verification | Sources | Note |
 |---|---|--:|---|---|---|---|
-| apple cider | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Apple cider | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Ben & Jerry’s | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Cabot cheese | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cheddar cheese | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| cider donuts | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cheddar cheese | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Cider donuts | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | King Arthur flour | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| maple syrup | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| apple pie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| baked beans | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| blueberries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Maple syrup | Trippee | 3 | campus_famous, media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Apple pie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Baked beans | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Blueberries | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Boston cream pie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| clam chowder | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Clam chowder | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Cold Hollow cider | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fiddleheads | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fiddleheads | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Green Mountain Coffee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Harpoon | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Heady Topper | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| lobster roll | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Lobster roll | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Long Trail Ale | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Magic Hat | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| maple candy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| maple creemee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Maple candy | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Maple creemee | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Moxie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | New England boiled dinner | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Polly’s Pancake Parlor | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Smuttynose | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| sugar on snow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| whoopie pie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| apple crisp | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Sugar on snow | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Whoopie pie | UGA | 1 | media_staple | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Apple crisp | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Cabot Creamery | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Fluffernutter | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
-| fried clams | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
+| Fried clams | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Hood milk | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Necco wafers | Croo | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |
 | Grafton Village cheese | Lone Pine | -1 | niche | needs_check | dartillion-starter | On the starter list. Listed by 0 harvested sources. |

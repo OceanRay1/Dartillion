@@ -1,0 +1,59 @@
+/* Typo-fix bubble above the answer box ("colis" → "Collis Center").
+   Append to the main stylesheet. Swap the fallback colours for your tokens. */
+
+.answer__suggest {
+  --suggest-bg: var(--night-2, #0f1a33);
+  --suggest-ink: var(--ink, #efe8d4);
+  --suggest-dim: var(--ink-dim, #8d98b0);
+  --suggest-fix: var(--tier-croo, #7fd1a0);
+  --notch: 6px;
+  align-self: center;
+  max-width: min(100%, 30rem);
+  margin: 0 auto 10px;
+  padding: 10px 18px 9px;
+  background: var(--suggest-bg);
+  color: var(--suggest-ink);
+  text-align: center;
+  /* Stepped pixel corners, like the screenshot. */
+  clip-path: polygon(
+    0 var(--notch), var(--notch) var(--notch), var(--notch) 0,
+    calc(100% - var(--notch)) 0, calc(100% - var(--notch)) var(--notch), 100% var(--notch),
+    100% calc(100% - var(--notch)), calc(100% - var(--notch)) calc(100% - var(--notch)), calc(100% - var(--notch)) 100%,
+    var(--notch) 100%, var(--notch) calc(100% - var(--notch)), 0 calc(100% - var(--notch))
+  );
+  animation: answer-suggest-in 140ms steps(3, end);
+}
+.answer__suggest[hidden] { display: none; }
+
+.answer__suggest-line {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 2px 10px;
+  font-size: 1.05em;
+  overflow-wrap: anywhere;
+}
+.answer__suggest-from { color: var(--suggest-ink); }
+.answer__suggest-arrow { color: var(--suggest-dim); }
+.answer__suggest-to { color: var(--suggest-fix); font-weight: 700; }
+.answer__suggest-hint {
+  margin: 4px 0 0;
+  font-size: 0.78em;
+  letter-spacing: 0.04em;
+  color: var(--suggest-dim);
+}
+
+/* The box itself shows the fix; tint its border so the link is obvious. */
+.prompt-card[data-suggesting="true"] .answer__input {
+  border-color: var(--tier-croo, #7fd1a0);
+}
+
+@keyframes answer-suggest-in {
+  from { transform: translateY(4px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .answer__suggest { animation: none; }
+}

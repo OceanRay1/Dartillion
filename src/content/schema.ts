@@ -73,7 +73,7 @@ export const HarvestSchema = z
     /** Only read between these two phrases. */
     between: z.tuple([z.string(), z.string()]).optional(),
     /** What counts as a name on the page. */
-    pick: z.enum(['links', 'bullets', 'headings', 'bold', 'lines', 'cells']).default('bullets'),
+    pick: z.enum(['links', 'bullets', 'headings', 'bold', 'lines', 'cells', 'table']).default('bullets'),
     /** Regex with a named group (?<name>...) instead of `pick`. */
     pattern: z.string().optional(),
     category: z.string().optional(),
@@ -90,6 +90,13 @@ export const HarvestSchema = z
     maxWords: z.number().int().min(1).default(6),
     /** Keep only the part before one of these (e.g. "Name – description"). */
     splitOn: z.array(z.string()).default([' – ', ' — ', ' - ', ': ']),
+    /**
+     * Every name this source yields is an answer on its own (a clean list).
+     * Default: true for sparql, category, dictionary and Wikipedia tables or
+     * bullet lists; false for links, bold text and web pages, whose names need
+     * a seed match or a second, independent website to count.
+     */
+    trust: z.boolean().optional(),
   })
   .strict();
 
@@ -117,6 +124,8 @@ export const PromptSchema = z
     status: z.enum(STATUSES),
     rarityBasis: z.enum(['estimated', 'blended', 'empirical']).default('estimated'),
     lonePine: slug,
+    /** Hand-written fact for an automatically chosen Lone Pine (shown in the reveal). */
+    lonePineFact: z.string().min(10).max(220).optional(),
     reviewers: z.array(z.string()).default([]),
     /** Typo tolerance for the whole prompt. Wordplay prompts turn it off. */
     fuzzy: z.boolean().default(true),

@@ -83,6 +83,17 @@ export function pickWikitext(raw: string, spec: Pick<Harvest, 'sections' | 'pick
         .map((l) => wikiPlain(l.replace(/^\|/, '').split(/\|\||(?<!\[\[[^\]]*)\|(?![^[]*\]\])/)[0] ?? ''));
     case 'lines':
       return text.split('\n').map(wikiPlain);
+    case 'table':
+      // Every cell of every table row (cells reads only the first column).
+      return text
+        .split(/\n\|-/)
+        .flatMap((row) => row.split('\n').filter((l) => /^[|!](?![}+-])/.test(l)))
+        .flatMap((l) => l.replace(/^[|!]/, '').split(/\|\||!!/))
+        .map((cell) => {
+          // Drop cell attributes: 'colspan="2" style="…" | Sailing' → 'Sailing'.
+          const parts = cell.split(/(?<!\[\[[^\]]*)\|(?![^[]*\]\])/);
+          return wikiPlain(parts.length > 1 && /=/.test(parts[0]!) ? parts.slice(1).join('|') : cell);
+        });
     case 'bullets':
     default:
       // A bullet's name is its first link if it has one, otherwise its text.
@@ -162,6 +173,8 @@ export function pickPage(text: string, spec: Pick<Harvest, 'pick' | 'pattern' | 
       return lines.filter((l) => /^\|/.test(l) && !/^\|[\s:|-]+\|?$/.test(l)).map((l) => mdPlain(l.replace(/^\|/, '').split('|')[0] ?? ''));
     case 'lines':
       return lines.map(mdPlain);
+    case 'table':
+      return lines.filter((l) => /^\|/.test(l) && !/^\|[\s:|-]+\|?$/.test(l)).flatMap((l) => l.replace(/^\||\|$/g, '').split('|').map(mdPlain));
     case 'bullets':
     default:
       return lines.filter((l) => /^\s*(?:[-*+•]|\d+[.)])\s+/.test(l)).map((l) => mdPlain(l.replace(/^\s*(?:[-*+•]|\d+[.)])\s+/, '')));

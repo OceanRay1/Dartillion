@@ -45,6 +45,8 @@ export interface StartResponse {
 export interface AnswerRequest {
   token: string;
   input: string;
+  /** Ask before scoring a typo fix: the server answers `suggest` instead. */
+  confirm?: boolean;
 }
 
 export type AnswerResponse =
@@ -52,7 +54,9 @@ export type AnswerResponse =
   | { kind: 'miss' }
   | { kind: 'ambiguous' }
   | { kind: 'invalid'; reason: 'empty' | 'too_long' }
-  | { kind: 'late' };
+  | { kind: 'late' }
+  /** The input would be read as `canonical`; nothing is scored until the player submits it. */
+  | { kind: 'suggest'; canonical: string };
 
 export interface RevealRequest {
   dateKey: string;

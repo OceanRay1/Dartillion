@@ -8,7 +8,7 @@ status: sourced            # every answer sourced; needs a human review to becom
 rarityBasis: estimated
 lonePine: shmenu
 reviewers: []
-notAnswers: [narp, collis, novack, baker, hanover, college, freshman, darty]
+notAnswers: [narp, novack, hanover, college, freshman, darty]
 typoTests:
   blitzz: blitz
   food court: foco
@@ -344,15 +344,15 @@ answers:
     note: The amphitheater in College Park; listed as campus slang in the folklore archive.
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
   - { id: woccom, canonical: "Woccom", aliases: ["Woccoms"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: sunsike, canonical: "sunsike", aliases: ["sunsikes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: winterim, canonical: "winterim", aliases: ["winterims"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunsike, canonical: "Sunsike", aliases: ["Sunsikes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winterim, canonical: "Winterim", aliases: ["Winterims"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bvac, canonical: "BVAC", aliases: ["BVACs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: boot, canonical: "boot", aliases: ["boots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tool, canonical: "tool", aliases: ["tools"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tooling, canonical: "tooling", aliases: ["toolings"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: self-call, canonical: "self-call", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rage, canonical: "rage", aliases: ["rages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: foco-cookie, canonical: "FoCo cookie", aliases: ["Foco Cookies", "FoCo cookies"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: boot, canonical: "Boot", aliases: ["Boots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tool, canonical: "Tool", aliases: ["Tools"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tooling, canonical: "Tooling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: self-call, canonical: "Self-call", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rage, canonical: "Rage", aliases: ["Rages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foco-cookie, canonical: "FoCo cookie", aliases: ["FoCo cookies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-river, canonical: "the River", aliases: ["the Rivers", "Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fsp, canonical: "FSP", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -361,7 +361,7 @@ answers:
   - { id: topside, canonical: "Topside", aliases: ["Topsides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: eccy, canonical: "Eccy", aliases: ["Eccies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: thayer-layer, canonical: "Thayer layer", aliases: ["Thayer layers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: frying, canonical: "frying", aliases: ["fryings"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frying, canonical: "Frying", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-choates, canonical: "the Choates", aliases: ["the Choate", "Choate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }

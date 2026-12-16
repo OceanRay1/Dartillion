@@ -47,5 +47,5 @@ answers:
   - { id: gorge-brook, canonical: "Gorge Brook", aliases: ["Gorge Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: baker-river, canonical: "Baker River", aliases: ["Baker Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mount-jim, canonical: "Mount Jim", aliases: ["Mt Jim"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-summit, canonical: "the summit", aliases: ["the summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-summit, canonical: "The summit", aliases: ["The summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: moosilauke-summit, canonical: "Moosilauke summit", aliases: ["Moosilauke summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

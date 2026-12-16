@@ -1,7 +1,7 @@
 import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { DESKTOP, MOBILE, RUN, answer, horizontalOverflow, open, playClimb, setup, waitForAnswering, type Env } from './harness';
+import { DESKTOP, MOBILE, RUN, answer, horizontalOverflow, open, playClimb, setup, waitForAnswering, waitForReveal, type Env } from './harness';
 
 let env: Env;
 before(async () => (env = await setup()));
@@ -34,19 +34,28 @@ test('mobile: full climb, misses, stamps, summit, reveal', async () => {
 
   for (const step of RUN.slice(1)) {
     await waitForAnswering(page);
-    await answer(page, step.input);
+    const fix = await answer(page, step.input);
+    // A typo is shown as a fix in the box and scores only on a second Enter.
+    if (step.input === 'dr suess') assert.equal(fix, 'Dr. Seuss');
     await page.waitForSelector('.screen--stamp');
     assert.equal((await page.locator('.stamp__tier').innerText()).toLowerCase(), step.tier.toLowerCase());
-    if (step.input === 'dr suess') assert.match(await page.locator('.stamp__answer').innerText(), /Read as Dr\. Seuss/);
+    if (step.input === 'dr suess') assert.match(await page.locator('.stamp__answer').innerText(), /Dr\. Seuss/);
     await page.locator('.screen--stamp .btn').click();
   }
 
   await page.waitForSelector('.screen--summit');
   assert.equal(await page.locator('.summit__elev').innerText(), '2,113 ft');
   assert.equal(await page.locator('.summit__rank').innerText(), 'Above Treeline');
-  await page.waitForSelector('.reveal');
-  assert.equal(await page.locator('.reveal').count(), 5);
-  assert.match(await page.locator('.reveal').nth(4).innerText(), /You found the Lone Pine/i);
+  await waitForReveal(page);
+  assert.equal(await page.locator('.rv__round').count(), 5);
+  assert.match(await page.locator('.rv__round').nth(4).innerText(), /Lone Pine/i);
+  // Tap a prompt: every answer for it, with tier filters and search.
+  await page.locator('.rv__row').nth(1).click();
+  await page.waitForSelector('.rv__panel .rv__chip');
+  assert.ok((await page.locator('.rv__answer').count()) > 3);
+  await page.fill('.rv__search', 'zzzz-not-an-answer');
+  assert.match(await page.locator('.rv__foot').innerText(), /No answers match/);
+  assert.ok(!/skip ad|@|https?:/i.test(await page.locator('.rv').innerText()), 'no page junk in the reveal');
   assert.equal(await horizontalOverflow(page), 0, 'no sideways scroll on the summit');
   assert.deepEqual(errors, []);
   await context.close();
@@ -102,19 +111,19 @@ test('refresh mid-prompt resumes with that prompt timed out; the climb still fin
   await page.waitForSelector('.screen--summit');
   // 10 (blitz) + 0 + 10 + 85 + 100 = 205 points → 1,969 ft.
   assert.equal(await page.locator('.summit__elev').innerText(), '1,969 ft');
-  await page.waitForSelector('.reveal');
+  await waitForReveal(page);
   await context.close();
 });
 
 test('a finished day stays finished: reload shows the summit; stats count it', async () => {
   const { context, page } = await open(env, MOBILE);
   await playClimb(page);
-  await page.waitForSelector('.reveal');
+  await waitForReveal(page);
   await page.reload();
   await page.waitForSelector('.screen--summit');
   assert.equal(await page.locator('.summit__elev').innerText(), '2,113 ft');
-  await page.waitForSelector('.reveal');
-  assert.equal(await page.locator('.reveal').count(), 5, 'the stored reveal renders without replaying');
+  await waitForReveal(page);
+  assert.equal(await page.locator('.rv__round').count(), 5, 'the stored reveal renders without replaying');
 
   await page.getByRole('button', { name: 'Your stats' }).first().click();
   const dialog = page.locator('dialog[open]');
@@ -265,8 +274,8 @@ test('answers the bank lacks are judged on the spot and keep their score', async
       }
       await p2.locator('.screen--stamp .btn').click();
     }
-    await p2.waitForSelector('.reveal');
-    assert.match(await p2.locator('.reveal').nth(3).innerText(), /Hartford Village/);
+    await waitForReveal(p2);
+    assert.match(await p2.locator('.rv__round').nth(3).innerText(), /Hartford Village/);
     await c2.close();
   }
 });

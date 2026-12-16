@@ -17,8 +17,8 @@ harvest:
   - { source: "hunspell-en-us", kind: "dictionary", startsWith: "snow" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: snowboarding, canonical: "snowboarding", aliases: ["snowboardings"], sources: [hunspell-en-us], verification: verified, signals: [niche, hard_to_spot], note: "Listed by 1 harvested source.", fact: { text: "snowboarding is listed in Hunspell en_US dictionary (SCOWL word lists).", sources: [hunspell-en-us] } }
-  - { id: snowball, canonical: "snowball", aliases: ["snowballs"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: snowboarding, canonical: "snowboarding", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [niche, hard_to_spot], note: "Listed by 1 harvested source.", fact: { text: "snowboarding is listed in Hunspell en_US dictionary (SCOWL word lists).", sources: [hunspell-en-us] } }
+  - { id: snowball, canonical: "snowball", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowbank, canonical: "snowbank", aliases: ["snowbanks"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowbelt, canonical: "snowbelt", aliases: ["snowbelts"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowberry, canonical: "snowberry", aliases: ["snowberries"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
@@ -42,7 +42,7 @@ answers:
   - { id: snowplow, canonical: "snowplow", aliases: ["snowplows"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowshed, canonical: "snowshed", aliases: ["snowsheds"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowshoe, canonical: "snowshoe", aliases: ["snowshoes"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
-  - { id: snowshoeing, canonical: "snowshoeing", aliases: ["snowshoeings"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: snowshoeing, canonical: "snowshoeing", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowslide, canonical: "snowslide", aliases: ["snowslides"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowstorm, canonical: "snowstorm", aliases: ["snowstorms"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: snowsuit, canonical: "snowsuit", aliases: ["snowsuits"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }

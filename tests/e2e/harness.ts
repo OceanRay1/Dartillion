@@ -71,9 +71,32 @@ export async function waitForAnswering(page: Page): Promise<void> {
   await page.waitForFunction(() => document.querySelector('.prompt-card')?.getAttribute('data-phase') === 'answering', null, { timeout: 10_000 });
 }
 
-export async function answer(page: Page, input: string): Promise<void> {
+/** The fix shown in the box ("dr suess → Dr. Seuss"), or null. */
+export async function suggestionShown(page: Page): Promise<string | null> {
+  return page.evaluate(() => {
+    const ghost = document.querySelector<HTMLElement>('.answer__ghost');
+    if (!ghost || ghost.style.display === 'none') return null;
+    return document.querySelector('.answer__fix')?.textContent?.replace(/^\s*→\s*/, '').trim() ?? null;
+  });
+}
+
+/**
+ * Type an answer and press Enter. If the box offers a typo fix, press Enter
+ * again to confirm it (what a player does). Returns the fix, if one was shown.
+ */
+export async function answer(page: Page, input: string, opts: { confirm?: boolean } = {}): Promise<string | null> {
   await page.fill('#answer', input);
   await page.keyboard.press('Enter');
+  // Wait for the answer to land: a stamp, a typo fix to confirm, or feedback.
+  await page.waitForFunction(() => {
+    const ghost = document.querySelector<HTMLElement>('.answer__ghost');
+    return !!document.querySelector('.screen--stamp') ||
+      (!!ghost && ghost.style.display !== 'none') ||
+      !!document.querySelector('.answer__feedback')?.textContent?.trim();
+  }, null, { timeout: 10_000 }).catch(() => undefined);
+  const fix = await suggestionShown(page);
+  if (fix && opts.confirm !== false) await page.keyboard.press('Enter');
+  return fix;
 }
 
 /** From the trailhead through all five prompts to the summit. */
@@ -92,4 +115,13 @@ export async function playClimb(page: Page, run = RUN): Promise<void> {
 
 export async function horizontalOverflow(page: Page): Promise<number> {
   return page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+}
+
+/** The reveal list has loaded: open the first prompt, see its answers, close it. */
+export async function waitForReveal(page: Page): Promise<void> {
+  await page.waitForSelector('.rv__round');
+  const first = page.locator('.rv__row').first();
+  await first.click();
+  await page.waitForSelector('.rv__panel .rv__chip', { timeout: 15_000 });
+  await first.click();
 }

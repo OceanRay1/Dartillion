@@ -1,0 +1,46 @@
+# Changes: answer pipeline, nightly run, histogram
+
+## Answer gathering (scripts/harvest/)
+- Evidence rule. A harvested name counts only if it is a seed answer, comes
+  from a trusted list source, or two different websites list it. Trusted list
+  sources are sparql, category, dictionary, Wikipedia `cells`/`bullets`/`table`,
+  or any source marked `trust: true`. Two pages of the same site don't count
+  as two websites.
+- Names that don't qualify go to `reports/review/<ID>.md`. Add a real one with
+  `npm run content:add -- <ID> "Name"`.
+- The Lone Pine is always a seed answer (preferring one a source confirms), or
+  your hand-written pick. Give it a real fact with `lonePineFact: "…"` above
+  the marker line.
+- Junk filter: emails, URLs, media controls ("Skip Ad"), headlines,
+  year-prefixed items, site furniture.
+- Canonical names display in sentence case ("Ice hockey"). No more "tenni" plurals.
+- A live page that shrinks below 25% of its cached size keeps the cache, with a warning.
+- New `pick: table` reads every cell of a table.
+- Retuned sources: ATH-0001 (Wikipedia varsity table and sport headings),
+  LIFE-0002 (the A–Z majors list only), UV-0002 (OSM streets trusted).
+- Populate prints why a prompt is draft ("draft because: …") and how many
+  names were left out.
+
+## Matching
+- "w lebanon" no longer matches Lebanon (a sorted-word typo check bypassed the
+  first-letter rule).
+- Leading-words matches use canonical names only ("collis" isn't Colly P via
+  its alias "collis pasta").
+- protocol.ts: `confirm` on AnswerRequest, `suggest` on AnswerResponse.
+
+## Nightly workflow (.github/workflows/daily.yml)
+- Installs `hunspell-en-us`, which the word puzzles need and GitHub's runner lacks.
+- `git pull --rebase --autostash`, so rebuilt `generated/` files can't block the push.
+- The run summary lists each prompt's left-out names.
+- Added .gitignore (node_modules, dist, test output).
+
+## Summit histogram
+- The estimate is a right-skewed (gamma) curve, peaking left of centre with
+  a long tail toward the summit. Tier odds are counted per tier, not per
+  answer, so huge banks no longer push the curve to the middle.
+- Drawn as a smooth area in pine green with a pale sage line, the area below
+  your score lit, and a gold "You" marker that matches the elevation ladder.
+
+## Tests
+161 unit tests (new: evidence rule, trust defaults, junk filter, curve shape)
+and 12 browser tests (now confirm typo fixes and use the new reveal list).

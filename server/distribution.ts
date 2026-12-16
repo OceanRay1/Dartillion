@@ -1,6 +1,6 @@
 /**
  * Today's score distribution for the summit histogram. Each day starts from
- * an estimated bell curve, worked out from how common that day's answers
+ * an estimated, right-skewed curve, worked out from how common that day's answers
  * are, and every finished climb (once per device) shifts it toward reality.
  */
 import { tierPoints, type TierId } from '../src/engine/tiers';
@@ -12,8 +12,12 @@ export const BINS = MAX / BIN;
 /** The estimate counts as this many imaginary players, so a few real climbs nudge it rather than replace it. */
 export const PRIOR_PLAYERS = 120;
 
-/** How often a typical player lands on each tier, relative to the others. */
-const TIER_WEIGHT: Record<TierId, number> = { prospie: 8, tour_guide: 3, trippee: 4, uga: 1.5, croo: 0.6, lone_pine: 0.1 };
+/**
+ * How often a typical player lands on each tier, relative to the others.
+ * Counted once per tier that has answers, not once per answer: a bank with
+ * 500 Croo answers doesn't make an average player 500 times likelier to find one.
+ */
+const TIER_WEIGHT: Record<TierId, number> = { prospie: 6, tour_guide: 3, trippee: 5, uga: 3, croo: 1.2, lone_pine: 0.15 };
 /** Share of prompts a typical player answers in time. */
 const ANSWER_RATE = 0.85;
 
@@ -21,12 +25,13 @@ export function priorFor(prompts: BankPrompt[]): { mean: number; sd: number } {
   let mean = 0;
   let variance = 0;
   for (const p of prompts) {
+    const tiers = new Set(Object.values(p.answers).map((a) => a.tier));
     let w = 0;
     let m = 0;
     let m2 = 0;
-    for (const a of Object.values(p.answers)) {
-      const wt = TIER_WEIGHT[a.tier];
-      const pts = tierPoints(a.tier);
+    for (const t of tiers) {
+      const wt = TIER_WEIGHT[t];
+      const pts = tierPoints(t);
       w += wt;
       m += wt * pts;
       m2 += wt * pts * pts;
@@ -40,13 +45,24 @@ export function priorFor(prompts: BankPrompt[]): { mean: number; sd: number } {
   return { mean, sd: Math.max(25, Math.sqrt(variance)) };
 }
 
+/**
+ * The estimate as a right-skewed curve (a gamma distribution with the same
+ * mean and spread): most climbers bunch up low, a long tail reaches toward
+ * the summit, the way real score distributions look.
+ */
 export function priorBins(mean: number, sd: number, players = PRIOR_PLAYERS): number[] {
+  const mu = Math.max(BIN, Math.min(MAX - BIN, mean));
+  const spread = sd * 1.25; // players differ more than the per-prompt maths alone suggests
+  const k = Math.max(1.5, (mu * mu) / (spread * spread)); // shape; ≥ 1.5 keeps the curve at 0 at the origin
+  const theta = mu / k; // scale
   const pdf = Array.from({ length: BINS }, (_, i) => {
     const x = i * BIN + BIN / 2;
-    return Math.exp(-((x - mean) ** 2) / (2 * sd * sd));
+    return Math.exp((k - 1) * Math.log(x) - x / theta);
   });
-  const sum = pdf.reduce((a, b) => a + b, 0) || 1;
-  return pdf.map((v) => (v / sum) * players);
+  const peak = Math.max(...pdf);
+  const norm = pdf.map((v) => v / (peak || 1));
+  const sum = norm.reduce((a, b) => a + b, 0) || 1;
+  return norm.map((v) => (v / sum) * players);
 }
 
 export function binOf(points: number): number {

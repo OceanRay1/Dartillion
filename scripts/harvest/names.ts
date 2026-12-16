@@ -17,6 +17,28 @@ const JUNK = new Set(
   ].map((s) => s.toLowerCase()),
 );
 
+/**
+ * Strings that are never an answer to any prompt: site furniture, media
+ * controls, headlines, contact details and markup left over from a page.
+ */
+const JUNK_PATTERNS: RegExp[] = [
+  /@|https?:|www\.|\.(com|edu|org|net)\b/i, // emails, handles, URLs
+  /^#|\bimage\b|\bphoto\b|\bvideo\b|\blogo\b|\bicon\b|\bbanner\b/i, // markup and media
+  /\?$|!$/, // questions and exclamations ("Dietary Concerns?")
+  /^(19|20)\d\d\b/, // starts with a year: seasons, events, headlines
+  /\b(19|20)\d\d[-–/](\d\d|(19|20)\d\d)\b/, // academic years
+  /^(skip|play|pause|mute|unmute|subscribe|download|watch|listen|follow|join|donate|register|sign up|buy|shop|order)\b/i,
+  /\b(newsletter|cookies?|cookie policy|javascript|browser|password|log ?out|webmaster|site ?map)\b/i,
+  /^(click|tap|scroll|swipe)\b|\bclick here\b|\bread (the|our|more)\b|\blearn (about|how)\b/i,
+  /\b(news|stories|story|blog|feed|announcements?|press release|updates?|testimonials?|in the news)\b/i,
+  /\b(hours|schedule|calendar|policies|policy|faqs?|employment|careers?|jobs|contact|directory|resources|feedback)\b/i,
+  /^(my|our|your|how|why|what|meet|welcome|introducing)\s/i, // headline openers (not "A Cappella")
+];
+
+export function looksLikeJunk(s: string): boolean {
+  return JUNK_PATTERNS.some((re) => re.test(s));
+}
+
 export interface Candidate {
   name: string;
   /** Extra spellings that came with the name, like "(DOC)". */
@@ -46,6 +68,7 @@ export function cleanName(raw: string, spec: Pick<Harvest, 'splitOn' | 'maxWords
   if (s.split(' ').length > spec.maxWords) return null;
   const lower = s.toLowerCase();
   if (JUNK.has(lower) || /^(list of|lists of|category:|portal:|template:)/i.test(s)) return null;
+  if (looksLikeJunk(s)) return null;
   if (spec.exclude.some((e) => e.toLowerCase() === lower)) return null;
   if (spec.keep && !new RegExp(spec.keep, 'i').test(s)) return null;
   if (spec.drop && new RegExp(spec.drop, 'i').test(s)) return null;
@@ -64,7 +87,8 @@ function singularPlural(name: string): string[] {
   const head = words.slice(0, -1).join(' ');
   const join = (w: string) => (head ? `${head} ${w}` : w);
   if (/ies$/i.test(last)) return [join(last.replace(/ies$/i, 'y')), join(last.replace(/s$/i, ''))];
-  if (/ss$/i.test(last)) return [];
+  if (/(ss|is|us|ics)$/i.test(last)) return []; // tennis, lacrosse, campus, athletics: no "tenni"
+  if (/(ing|tion|ball|ey|by)$/i.test(last)) return []; // swimming, basketball, hockey, rugby: no plural
   if (/s$/i.test(last)) return [join(last.replace(/s$/i, ''))];
   if (/y$/i.test(last) && !/[aeiou]y$/i.test(last)) return [join(last.replace(/y$/i, 'ies'))];
   return [join(`${last}s`)];

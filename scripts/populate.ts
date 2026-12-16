@@ -40,8 +40,9 @@ for (const id of wanted) {
     fetchImpl: fetch,
     dictPath: value('dict') ?? '/usr/share/hunspell/en_US.dic',
   });
-  const srcs = r.sources.map((s) => (s.ok ? `${s.source} ${s.names}${s.from === 'cache' ? ' (cached)' : ''}` : `${s.source} FAILED: ${s.error}`)).join('; ');
-  console.log(`${id}: ${r.curated} hand-written + ${r.harvested} harvested → ${r.status}, Lone Pine ${r.lonePine}${srcs ? `\n    ${srcs}` : ''}${r.errors.length ? `\n    still needs: ${r.errors.join(' | ')}` : ''}`);
+  const srcs = r.sources.map((s) => (s.ok ? `${s.source} ${s.names}${s.from === 'cache' ? ' (cached)' : ''}${s.warning ? ` WARNING: ${s.warning}` : ''}` : `${s.source} FAILED: ${s.error}`)).join('; ');
+  const left = r.review.length ? `\n    ${r.review.length} left out for review (reports/review/${id}.md)` : '';
+  console.log(`${id}: ${r.curated} hand-written + ${r.harvested} harvested → ${r.status}, Lone Pine ${r.lonePine}${srcs ? `\n    ${srcs}` : ''}${left}${r.blockers.length ? `\n    draft because: ${[...new Set(r.blockers.map((b) => b.split(':')[0]))].map((c) => `${c} ×${r.blockers.filter((b) => b.startsWith(c + ':')).length}`).join(', ')}` : ''}${r.errors.length ? `\n    still needs: ${r.errors.join(' | ')}` : ''}`);
 }
 console.log('\nNext: npm run content:lint, then play it with npm run dev.');
 process.exit(failed ? 1 : 0);

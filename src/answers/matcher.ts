@@ -20,9 +20,58 @@ export interface MatchIndex {
   sorted: Record<string, string[]>;
   /** [compact key, answer id], only for answers that allow typo tolerance. */
   fuzzyKeys: Array<[string, string]>;
+  /**
+   * "What they meant" keys: each name with filler and type words removed
+   * ("Novack Café" → "novack", "Golf Club" → "golf"), words sorted. Optional
+   * so banks generated before this change still load; absent means off.
+   */
+  core?: Record<string, string[]>;
+  /** Names with only filler words dropped and plurals folded ("the hop" = "hop", "pines" = "pine"). */
+  loose?: Record<string, string[]>;
+  /** [compact core key, answer id] for typos in the core ("novak" → Novack Café). */
+  coreFuzzyKeys?: Array<[string, string]>;
+  /** [core words in order, answer id], for leading-words matches ("murphys" → Murphy's on the Green). */
+  coreWords?: Array<[string, string]>;
+  /** Extra type words for this prompt, on top of TYPE_WORDS. */
+  typeWords?: string[];
 }
 
-export type MatchStage = 'exact' | 'compact' | 'sorted' | 'fuzzy' | 'sounds';
+export type MatchStage = 'exact' | 'compact' | 'sorted' | 'loose' | 'core' | 'fuzzy' | 'core_fuzzy' | 'prefix' | 'sounds';
+
+/** Stages that changed what the player typed enough to ask them to confirm. */
+export const CORRECTING_STAGES: ReadonlySet<MatchStage> = new Set<MatchStage>(['fuzzy', 'core_fuzzy', 'core', 'prefix', 'sounds']);
+
+/** Words that join a name but never tell two answers apart. */
+const FILLER = new Set(['the', 'a', 'an', 'of', 'at', 'on', 'in', 'and', 'for']);
+
+/**
+ * Words that say what *kind* of thing an answer is, so players add or drop
+ * them freely: "golf club" means Golf, "novack" means Novack Café. Keep this
+ * list to words that are never the distinctive part of a name.
+ */
+export const TYPE_WORDS: readonly string[] = [
+  // places to eat
+  'cafe', 'restaurant', 'bakery', 'bar', 'grill', 'pub', 'tavern', 'diner', 'kitchen', 'eatery', 'deli', 'bistro', 'market', 'store', 'shop',
+  // groups
+  'club', 'team', 'society', 'association', 'organization', 'group',
+  // buildings
+  'hall', 'center', 'centre', 'building', 'library', 'dining',
+  // the obvious
+  'dartmouth', 'college', 'hanover',
+];
+
+/** Singular-ish form so "murphy" meets "murphys" and "clubs" meets "club". */
+function stem(word: string): string {
+  return word.length > 3 && word.endsWith('s') && !word.endsWith('ss') ? word.slice(0, -1) : word;
+}
+
+function looseKeyOf(key: string): string {
+  return key.split(' ').map(stem).filter((w) => w && !FILLER.has(w)).sort().join(' ');
+}
+
+function coreWordsOf(key: string, typeWords: ReadonlySet<string>): string[] {
+  return key.split(' ').map(stem).filter((w) => w && !FILLER.has(w) && !typeWords.has(w));
+}
 
 export type MatchResult =
   | { kind: 'match'; answerId: string; stage: MatchStage; distance: number }
@@ -42,9 +91,20 @@ function addKey(map: Record<string, string[]>, key: string, id: string): void {
   if (!list.includes(id)) list.push(id);
 }
 
+export interface IndexOptions {
+  /** Typo tolerance (default on). Off also turns off `partial`. */
+  fuzzy?: boolean;
+  /** Match on the distinctive words, ignoring type words (default on). */
+  partial?: boolean;
+  /** Accept the leading words of a longer name (default on; consider off for people). */
+  prefix?: boolean;
+  /** Extra type words for this prompt. */
+  typeWords?: readonly string[];
+}
+
 export function buildIndex(
   answers: readonly MatchableAnswer[],
-  options: { fuzzy?: boolean } = {},
+  options: IndexOptions = {},
 ): { index: MatchIndex; collisions: IndexCollision[] } {
   const index: MatchIndex = {
     fuzzy: options.fuzzy ?? true,
@@ -54,9 +114,20 @@ export function buildIndex(
     fuzzyKeys: [],
   };
   const seenFuzzy = new Set<string>();
+  const partial = index.fuzzy && (options.partial ?? true);
+  const prefix = partial && (options.prefix ?? true);
+  const typeWords = new Set([...TYPE_WORDS, ...(options.typeWords ?? [])].map(normalizeKey));
+  if (partial) {
+    index.core = Object.create(null);
+    index.loose = Object.create(null);
+    index.coreFuzzyKeys = [];
+    if (prefix) index.coreWords = [];
+    if (options.typeWords?.length) index.typeWords = options.typeWords.map(normalizeKey);
+  }
+  const seenCore = new Set<string>();
 
   for (const answer of answers) {
-    for (const name of answer.names) {
+    for (const [nameIndex, name] of answer.names.entries()) {
       const key = normalizeKey(name);
       if (!key) continue;
       const compact = compactKey(key);
@@ -68,6 +139,30 @@ export function buildIndex(
         if (!seenFuzzy.has(tag)) {
           seenFuzzy.add(tag);
           index.fuzzyKeys.push([compact, answer.id]);
+        }
+      }
+      if (partial && !answer.exactOnly) {
+        addKey(index.loose!, looseKeyOf(key), answer.id);
+        const words = coreWordsOf(key, typeWords);
+        const sorted = [...words].sort().join(' ');
+        const flat = compactKey(sorted);
+        if (flat.length >= 3) {
+          addKey(index.core!, sorted, answer.id);
+          const tag = `c${flat}\u0000${answer.id}`;
+          // Typo keys keep word order, so the first-letter rule still means something.
+          const inOrder = compactKey(words.join(' '));
+          if (fuzzyLimit(inOrder.length) > 0 && !seenCore.has(tag)) {
+            seenCore.add(tag);
+            index.coreFuzzyKeys!.push([inOrder, answer.id]);
+          }
+        }
+        const seq = words.join(' ');
+        const tag = `w${seq}\u0000${answer.id}`;
+        // Leading words only of the canonical name: "collis" shouldn't reach
+        // Colly P through its alias "collis pasta".
+        if (index.coreWords && nameIndex === 0 && words.length >= 2 && !seenCore.has(tag)) {
+          seenCore.add(tag);
+          index.coreWords.push([seq, answer.id]);
         }
       }
     }
@@ -104,29 +199,72 @@ export function matchInput(index: MatchIndex, input: string): MatchResult {
   }
 
   if (!index.fuzzy) return { kind: 'miss' };
-  const limit = fuzzyLimit(compact.length);
-  if (limit === 0) return { kind: 'miss' };
 
+  // Only filler words or plurals differ: same answer, nothing to confirm.
+  if (index.loose) {
+    const ids = lookup(index.loose, looseKeyOf(key));
+    if (ids && ids.length === 1) return { kind: 'match', answerId: ids[0]!, stage: 'loose', distance: 0 };
+    if (ids && ids.length > 1) return { kind: 'ambiguous', candidates: [...ids].sort() };
+  }
+
+  // The same words with type words dropped: "golf club" → Golf, "novack" → Novack Café.
+  const typeWords = index.core ? new Set([...TYPE_WORDS.map(normalizeKey), ...(index.typeWords ?? [])]) : null;
+  const words = typeWords ? coreWordsOf(key, typeWords) : [];
+  const coreFlat = compactKey([...words].sort().join(' '));
+  if (index.core && coreFlat.length >= 3) {
+    const ids = lookup(index.core, [...words].sort().join(' '));
+    if (ids && ids.length === 1) return { kind: 'match', answerId: ids[0]!, stage: 'core', distance: 0 };
+    if (ids && ids.length > 1) return { kind: 'ambiguous', candidates: [...ids].sort() };
+  }
+
+  const whole = nearest(index.fuzzyKeys, compact);
+  if (whole) return whole.ids.length === 1
+    ? { kind: 'match', answerId: whole.ids[0]!, stage: 'fuzzy', distance: whole.distance }
+    : { kind: 'ambiguous', candidates: whole.ids };
+
+  // Typos in the distinctive words, in the order typed. The input's own first
+  // letter must survive ("w lebanon" is not Lebanon).
+  const coreInOrder = compactKey(words.join(' '));
+  if (index.coreFuzzyKeys && coreInOrder.length >= 3 && coreInOrder[0] === compact[0]) {
+    const near = nearest(index.coreFuzzyKeys, coreInOrder);
+    if (near) return near.ids.length === 1
+      ? { kind: 'match', answerId: near.ids[0]!, stage: 'core_fuzzy', distance: near.distance }
+      : { kind: 'ambiguous', candidates: near.ids };
+  }
+
+  // The leading words of a longer name: "murphys" → Murphy's on the Green,
+  // "tuk tuk" → Tuk Tuk Thai. One word must be 4+ letters to count.
+  if (index.coreWords && words.length > 0 && (words.length >= 2 || words[0]!.length >= 4)) {
+    const hits = new Set<string>();
+    for (const [seq, id] of index.coreWords) {
+      const theirs = seq.split(' ');
+      if (theirs.length > words.length && words.every((w, i) => w === theirs[i])) hits.add(id);
+    }
+    if (hits.size === 1) return { kind: 'match', answerId: [...hits][0]!, stage: 'prefix', distance: 0 };
+    if (hits.size > 1) return { kind: 'ambiguous', candidates: [...hits].sort() };
+  }
+  return soundsLike(index, key);
+}
+
+/** Closest keys within typo distance; a different first letter never counts ("w lebanon" isn't "lebanon"). */
+function nearest(keys: ReadonlyArray<[string, string]>, probe: string): { ids: string[]; distance: number } | null {
+  const limit = fuzzyLimit(probe.length);
+  if (limit === 0) return null;
   let best = limit + 1;
-  let candidates = new Set<string>();
-  for (const [candidateKey, id] of index.fuzzyKeys) {
-    if (Math.abs(candidateKey.length - compact.length) > limit) continue;
-    // A different first letter usually means a different word ("w lebanon" isn't "lebanon").
-    if (candidateKey[0] !== compact[0]) continue;
-    const d = osaDistance(compact, candidateKey, limit);
+  let ids = new Set<string>();
+  for (const [candidateKey, id] of keys) {
+    if (Math.abs(candidateKey.length - probe.length) > limit) continue;
+    if (candidateKey[0] !== probe[0]) continue;
+    const d = osaDistance(probe, candidateKey, limit);
     if (d > limit) continue;
     if (d < best) {
       best = d;
-      candidates = new Set([id]);
+      ids = new Set([id]);
     } else if (d === best) {
-      candidates.add(id);
+      ids.add(id);
     }
   }
-  if (candidates.size === 1) {
-    return { kind: 'match', answerId: [...candidates][0]!, stage: 'fuzzy', distance: best };
-  }
-  if (candidates.size > 1) return { kind: 'ambiguous', candidates: [...candidates].sort() };
-  return soundsLike(index, key);
+  return ids.size ? { ids: [...ids].sort(), distance: best } : null;
 }
 
 /**

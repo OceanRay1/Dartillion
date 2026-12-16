@@ -46,14 +46,18 @@ const answers = [
 ];
 const { index } = buildIndex(answers);
 
-test('matching stages: exact, compact, sorted, fuzzy', () => {
+test('matching stages: exact, compact, sorted, core, fuzzy', () => {
   assert.deepEqual(matchInput(index, 'BAKER'), { kind: 'match', answerId: 'baker', stage: 'exact', distance: 0 });
   assert.equal((matchInput(index, 'dplan') as { stage: string }).stage, 'compact');
   assert.equal((matchInput(index, 'library baker') as { stage: string }).stage, 'sorted');
-  const fuzzy = matchInput(index, 'Hopkins Centre');
-  assert.equal(fuzzy.kind, 'match');
-  assert.equal((fuzzy as { stage: string; answerId: string }).answerId, 'hop');
-  assert.equal((fuzzy as { stage: string }).stage, 'fuzzy');
+  // "Centre" and "Center" are both type words, so this is a core match (the player confirms it).
+  const core = matchInput(index, 'Hopkins Centre');
+  assert.equal(core.kind, 'match');
+  assert.equal((core as { stage: string; answerId: string }).answerId, 'hop');
+  assert.equal((core as { stage: string }).stage, 'core');
+  const fuzzy = matchInput(index, 'Hopkns Center');
+  assert.equal((fuzzy as { answerId: string }).answerId, 'hop');
+  assert.ok(['fuzzy', 'core_fuzzy'].includes((fuzzy as { stage: string }).stage));
 });
 
 test('leading "the" is optional on both sides', () => {

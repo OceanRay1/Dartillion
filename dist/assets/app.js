@@ -313,6 +313,11 @@ var Climb = class {
     __publicField(this, "lastCorrected", false);
     /** True when the AI judge (not the curated bank) accepted the last answer. */
     __publicField(this, "lastJudged", false);
+    /**
+     * A typo fix the server wants the player to confirm (Krillion-style): the
+     * box now shows `canonical`; submitting it again scores, editing clears it.
+     */
+    __publicField(this, "suggestion", null);
     /** True when a refresh turned the on-screen prompt into a timeout. */
     __publicField(this, "resumedTimeout", false);
     __publicField(this, "record", null);
@@ -418,10 +423,11 @@ var Climb = class {
     const seq = ++this.seq;
     this.pending = { seq, index: s.index, at };
     this.feedback = null;
+    this.suggestion = null;
     this.deps.emit({ type: "change" });
     let res;
     try {
-      res = await this.deps.api.answer({ token, input: text });
+      res = await this.deps.api.answer({ token, input: text, confirm: true });
     } catch (e) {
       if (this.pending?.seq === seq) {
         this.pending = null;
@@ -435,6 +441,11 @@ var Climb = class {
     if (cur.phase !== "answering" || cur.index !== s.index) return "sent";
     if (res.kind === "late") {
       this.dispatch({ type: "TICK", now: cur.deadline });
+      return "sent";
+    }
+    if (res.kind === "suggest") {
+      this.suggestion = { index: s.index, typed: text, canonical: res.canonical };
+      this.deps.emit({ type: "change" });
       return "sent";
     }
     const verdict = res.kind === "accepted" ? { kind: "accepted", answerId: res.answerId, canonical: res.canonical, tier: res.tier, points: res.points } : { kind: res.kind };
@@ -451,6 +462,12 @@ var Climb = class {
       this.deps.emit({ type: "change" });
     }
     return "sent";
+  }
+  /** The player edited the box, so the pending typo fix no longer applies. */
+  clearSuggestion() {
+    if (!this.suggestion) return;
+    this.suggestion = null;
+    this.deps.emit({ type: "change" });
   }
   /** Drive the clock. Safe to call as often as you like. */
   tick() {
@@ -502,6 +519,7 @@ var Climb = class {
     const next = this.game.reduce(prev, event);
     if (next === prev) return;
     this.state = next;
+    if (next.phase !== "answering" || prev.phase !== "answering") this.suggestion = null;
     if (next.phase === "answering" && prev.phase !== "answering") {
       this.feedback = null;
       this.lastCorrected = false;
@@ -1762,19 +1780,47 @@ function promptScreen(climb, onSubmitted) {
     placeholder: "Type an answer"
   });
   const go = h("button", { class: "btn answer__go", type: "submit" }, "Go");
+  const ghostTyped = h("span", { style: "color: transparent" });
+  const ghostFix = h("span", { class: "answer__fix", style: "color: var(--answer-fix, #2f7a4a); font-weight: 700" });
+  const ghost = h("span", { class: "answer__ghost", "aria-hidden": "true", style: "display: none" }, ghostTyped, ghostFix);
   const feedback = h("p", { class: "answer__feedback", id: "answer-feedback", "aria-live": "polite" });
   const form = h(
     "form",
     { class: "answer", novalidate: true, autocomplete: "off" },
     h("label", { class: "sr-only", for: "answer" }, "Your answer"),
     input,
+    ghost,
     go
   );
+  input.addEventListener("input", () => climb.clearSuggestion());
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     if (climb.phase !== "answering" || climb.submitting) return;
-    onSubmitted(input.value);
+    const sug = climb.suggestion;
+    onSubmitted(sug && sug.index === index ? sug.canonical : input.value);
   });
+  const placeGhost = () => {
+    if (getComputedStyle(form).position === "static") form.style.position = "relative";
+    const cs = getComputedStyle(input);
+    const left = parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth);
+    const right = parseFloat(cs.paddingRight) + parseFloat(cs.borderRightWidth);
+    Object.assign(ghost.style, {
+      position: "absolute",
+      left: `${input.offsetLeft + left}px`,
+      top: `${input.offsetTop}px`,
+      width: `${Math.max(0, input.offsetWidth - left - right)}px`,
+      height: `${input.offsetHeight}px`,
+      display: "flex",
+      alignItems: "center",
+      whiteSpace: "pre",
+      overflow: "hidden",
+      pointerEvents: "none",
+      fontFamily: cs.fontFamily,
+      fontSize: cs.fontSize,
+      fontWeight: cs.fontWeight,
+      letterSpacing: cs.letterSpacing
+    });
+  };
   const card = h(
     "div",
     { class: "frame prompt-card" },
@@ -1788,6 +1834,7 @@ function promptScreen(climb, onSubmitted) {
   const el = h("section", { class: "screen screen--prompt", "aria-labelledby": "prompt-text" }, card);
   let lastWhole = -1;
   let lastFeedback = null;
+  let lastSuggestion = null;
   let announced5 = false;
   const refresh = () => {
     const answering = climb.phase === "answering";
@@ -1795,6 +1842,19 @@ function promptScreen(climb, onSubmitted) {
     go.disabled = !answering || climb.submitting;
     go.replaceChildren(climb.submitting ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : "Go");
     go.setAttribute("aria-label", climb.submitting ? "Checking" : "Submit answer");
+    const sug = climb.suggestion && climb.suggestion.index === index ? climb.suggestion : null;
+    if (sug !== lastSuggestion) {
+      lastSuggestion = sug;
+      if (sug) {
+        ghostTyped.textContent = input.value;
+        ghostFix.textContent = `  \u2192  ${sug.canonical}`;
+        placeGhost();
+        const live = document.getElementById("live");
+        if (live) live.textContent = `${sug.typed} will be read as ${sug.canonical}. Press Enter again to confirm, or edit it.`;
+      } else {
+        ghost.style.display = "none";
+      }
+    }
     const fb = climb.feedback;
     if (fb !== lastFeedback) {
       lastFeedback = fb;
@@ -1972,9 +2032,203 @@ function stampScreen(climb, opts) {
   return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy };
 }
 
+// web/src/screens/reveal-list.ts
+var PAGE = 100;
+var RAREST_FIRST = [...TIER_IDS].sort((a, b) => TIERS[b].points - TIERS[a].points);
+var fold = (s) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+function revealList(initial, onRetry) {
+  let state = initial;
+  let openIndex = -1;
+  let filter = null;
+  let query = "";
+  let shown = PAGE;
+  const el = h("ol", { class: "frame rv" });
+  const render = () => {
+    const active = document.activeElement;
+    const keepSearch = active instanceof HTMLInputElement && active.classList.contains("rv__search");
+    el.replaceChildren(...state.rounds.map(roundEl));
+    if (keepSearch) {
+      const box = el.querySelector(".rv__search");
+      box?.focus();
+      box?.setSelectionRange(box.value.length, box.value.length);
+    }
+  };
+  const setOpen = (i, scroll) => {
+    openIndex = i;
+    filter = null;
+    query = "";
+    shown = PAGE;
+    render();
+    if (scroll && i >= 0) el.querySelector(`#rv-row-${i}`)?.scrollIntoView({ block: "start", behavior: "smooth" });
+  };
+  function roundEl(r2, i) {
+    const isOpen = openIndex === i;
+    const tier = r2.yours?.tier ?? "timeout";
+    const chip = h(
+      "span",
+      { class: "tier-chip", "data-tier": tier, style: `--chip: var(--tier-${tier})${tier === "timeout" ? "; color: var(--snow)" : ""}` },
+      r2.yours ? TIERS[r2.yours.tier].label : "Out of time"
+    );
+    const head = h(
+      "button",
+      {
+        class: "rv__row",
+        id: `rv-row-${i}`,
+        type: "button",
+        "aria-expanded": String(isOpen),
+        "aria-controls": `rv-panel-${i}`
+      },
+      h("span", { class: "rv__num" }, String(i + 1)),
+      h(
+        "span",
+        { class: "rv__main" },
+        h("span", { class: "rv__prompt" }, r2.promptText),
+        h(
+          "span",
+          { class: "rv__line" },
+          r2.yours ? h("span", { class: "rv__yours" }, r2.yours.canonical) : h("span", { class: "rv__yours rv__yours--none" }, "No answer"),
+          chip
+        )
+      ),
+      h("span", { class: "rv__pts" }, r2.yours ? `+${r2.yours.points}` : "0"),
+      h("span", { class: "rv__chev", "aria-hidden": "true" })
+    );
+    head.addEventListener("click", () => setOpen(isOpen ? -1 : i, false));
+    return h("li", { class: "rv__round", "data-open": String(isOpen) }, head, isOpen ? panelEl(r2, i) : null);
+  }
+  function panelEl(r2, i) {
+    const panel = h("div", { class: "rv__panel", id: `rv-panel-${i}`, role: "region", "aria-labelledby": `rv-row-${i}` });
+    const bank = r2.bank;
+    if (!bank) {
+      if (state.loading) {
+        panel.append(h("p", { class: "rv__status" }, h("span", { class: "loader", "aria-hidden": "true" }, h("i"), h("i"), h("i")), " Unrolling the trail map\u2026"));
+      } else {
+        const retry = h("button", { class: "btn btn--parchment", type: "button" }, "Try again");
+        retry.addEventListener("click", onRetry);
+        panel.append(h("p", { class: "rv__status" }, state.error ?? "The answers didn\u2019t load."), retry);
+      }
+      return panel;
+    }
+    const counts = new Map(bank.tiers.map((t) => [t.tier, t.count]));
+    const chipBtn = (id, text, count) => {
+      const b = h(
+        "button",
+        { class: "rv__chip", type: "button", "aria-pressed": String(filter === id), style: id ? `--chip: var(--tier-${id})` : null },
+        text,
+        h("span", { class: "rv__chip-n" }, count.toLocaleString("en-US"))
+      );
+      b.addEventListener("click", () => {
+        filter = id;
+        shown = PAGE;
+        render();
+      });
+      return b;
+    };
+    const chips2 = h(
+      "div",
+      { class: "rv__chips", role: "group", "aria-label": "Filter by tier" },
+      chipBtn(null, "All", bank.total),
+      ...RAREST_FIRST.filter((t) => (counts.get(t) ?? 0) > 0).map((t) => chipBtn(t, TIERS[t].label, counts.get(t)))
+    );
+    const search = h("input", {
+      class: "rv__search",
+      type: "search",
+      placeholder: "Search all answers\u2026",
+      "aria-label": "Search all answers",
+      autocomplete: "off",
+      spellcheck: "false"
+    });
+    search.value = query;
+    search.addEventListener("input", () => {
+      query = search.value;
+      shown = PAGE;
+      render();
+    });
+    const order = new Map(RAREST_FIRST.map((t, n) => [t, n]));
+    const all = [...bank.tiers].sort((a, b) => (order.get(a.tier) ?? 99) - (order.get(b.tier) ?? 99)).flatMap((t) => t.answers.map((name) => ({ name, tier: t.tier })));
+    const hidden = bank.tiers.reduce((n, t) => n + t.count - t.answers.length, 0);
+    const q = fold(query);
+    const matches = all.filter((a) => (!filter || a.tier === filter) && (!q || fold(a.name).includes(q)));
+    const mine = r2.yours ? fold(r2.yours.canonical) : null;
+    const lp = r2.lonePine;
+    const lpSource = lp?.sources[0];
+    const list = h(
+      "ul",
+      { class: "rv__answers" },
+      ...matches.slice(0, shown).map((a) => {
+        const isMine = mine !== null && fold(a.name) === mine;
+        const isPine = lp !== null && a.name === lp.canonical;
+        return h(
+          "li",
+          { class: "rv__answer", "data-mine": String(isMine), style: `--chip: var(--tier-${a.tier})` },
+          h("span", { class: "rv__mark", "aria-hidden": "true" }),
+          h(
+            "span",
+            { class: "rv__answer-main" },
+            h(
+              "span",
+              { class: "rv__answer-name" },
+              a.name,
+              isPine && lp?.detail ? h("span", { class: "rv__detail" }, ` ${lp.detail}`) : null,
+              isMine ? h("span", { class: "rv__you" }, "You") : null
+            ),
+            isPine && lp?.fact ? h("span", { class: "rv__fact" }, lp.fact) : null,
+            isPine && lpSource ? h("span", { class: "rv__source" }, "Source: ", h("a", { href: lpSource.url, target: "_blank", rel: "noopener noreferrer" }, lpSource.title)) : null
+          ),
+          h("span", { class: "rv__answer-pts" }, `+${TIERS[a.tier].points}`, h("span", { class: "sr-only" }, `, ${TIERS[a.tier].label}`))
+        );
+      })
+    );
+    list.addEventListener("scroll", () => {
+      if (!list.isConnected) return;
+      if (shown < matches.length && list.scrollTop + list.clientHeight > list.scrollHeight - 80) {
+        const top = list.scrollTop;
+        shown += PAGE;
+        render();
+        const again = el.querySelector(".rv__answers");
+        if (again) again.scrollTop = top;
+      }
+    });
+    const foot = h(
+      "p",
+      { class: "rv__foot" },
+      h("span", {}, matches.length === 0 ? `No answers match \u201C${query.trim()}\u201D` : `${Math.min(shown, matches.length).toLocaleString("en-US")} of ${matches.length.toLocaleString("en-US")} answers`),
+      h("span", {}, shown < matches.length ? "Scroll for more" : !filter && !q && hidden > 0 ? `${hidden.toLocaleString("en-US")} more kept secret` : "")
+    );
+    panel.append(chips2, search, list, foot);
+    return panel;
+  }
+  render();
+  return {
+    el,
+    update(next) {
+      state = next;
+      render();
+    },
+    open(i) {
+      setOpen(i, true);
+    }
+  };
+}
+
 // web/src/screens/summit.ts
 function summitScreen(props) {
   const { record } = props;
+  const revealState = () => {
+    const st = props.revealState();
+    const banks = props.extras()?.banks;
+    return {
+      loading: st.loading,
+      error: st.error ?? (st.reveals && !banks ? "The answer list isn\u2019t available for this climb." : null),
+      rounds: record.results.map((r2, i) => ({
+        promptText: record.prompts[i]?.text ?? "",
+        yours: r2.outcome.kind === "accepted" ? { canonical: r2.outcome.canonical, tier: r2.outcome.tier, points: r2.outcome.points } : null,
+        bank: banks?.[i] ?? null,
+        lonePine: st.reveals?.[i]?.lonePine ?? null
+      }))
+    };
+  };
+  const reveals = revealList(revealState(), props.onRetryReveal);
   const rank = CLIMB_RANKS.find((r2) => r2.id === record.rankId) ?? CLIMB_RANKS[0];
   const log = h(
     "ol",
@@ -1992,7 +2246,7 @@ function summitScreen(props) {
         h("span", { class: "climblog__name" }, answer),
         h("span", { class: "climblog__tier" }, label)
       );
-      pin.addEventListener("click", () => props.onAnswers(i));
+      pin.addEventListener("click", () => reveals.open(i));
       return h("li", { class: "climblog__col" }, pin);
     })
   );
@@ -2006,7 +2260,6 @@ function summitScreen(props) {
   const countdown = h("span", { class: "summit__countdown" }, "--:--:--");
   const newDay = btn("Start today\u2019s climb", "btn--wide", props.onNewDay);
   newDay.hidden = true;
-  const revealList = h("div", { class: "reveals" });
   const shareButtons = h(
     "div",
     { class: "summit__share" },
@@ -2054,10 +2307,11 @@ function summitScreen(props) {
     { class: "screen screen--summit", "aria-labelledby": "summit-title" },
     card,
     h("h2", { class: "reveals__title" }, "The reveal"),
-    revealList,
+    h("p", { class: "reveals__hint" }, "Tap a prompt for every answer"),
+    reveals.el,
     h("p", { class: "summit__footer" }, btn("Your stats", "btn--quiet", props.onStats))
   );
-  let rendered = false;
+  let lastReveal = "";
   let histDone = false;
   const refresh = () => {
     const x = props.extras();
@@ -2067,14 +2321,10 @@ function summitScreen(props) {
       rankLine.textContent = `Top ${Math.max(1, 100 - x.distribution.percentile)}% today`;
     }
     const st = props.revealState();
-    if (st.reveals && !rendered) {
-      rendered = true;
-      revealList.replaceChildren(...st.reveals.map((rv, i) => revealRow(rv, record.prompts[i]?.text ?? "", i, () => props.onAnswers(i))));
-    } else if (!st.reveals) {
-      const retry = btn("Try again", "btn--parchment", props.onRetryReveal);
-      revealList.replaceChildren(
-        st.loading ? h("p", { class: "reveals__status" }, h("span", { class: "loader", "aria-hidden": "true" }, h("i"), h("i"), h("i")), " Unrolling the trail map\u2026") : h("div", { class: "reveals__status" }, h("p", {}, st.error ?? "The reveal didn\u2019t load."), retry)
-      );
+    const key = `${st.loading}|${st.error}|${!!st.reveals}|${!!x?.banks}`;
+    if (key !== lastReveal) {
+      lastReveal = key;
+      reveals.update(revealState());
     }
   };
   refresh();
@@ -2104,51 +2354,77 @@ function chips(record, streak) {
     landmark.kind === "start" ? null : h("li", { class: "summit__chip-wide" }, "Reached: ", h("strong", {}, landmark.label))
   );
 }
-function revealRow(rv, text, i, onAnswers) {
-  const yours = rv.yours ? h("span", { class: "tier-chip", "data-tier": rv.yours.tier, style: `--chip: var(--tier-${rv.yours.tier})` }, TIERS[rv.yours.tier].label) : h("span", { class: "tier-chip", "data-tier": "timeout", style: "--chip: var(--tier-timeout); color: var(--snow)" }, "Out of time");
-  const source = rv.lonePine.sources[0];
-  const all = h("button", { class: "btn btn--quiet reveal__all", type: "button" }, "See every answer");
-  all.addEventListener("click", onAnswers);
-  return h(
-    "article",
-    { class: "frame reveal" },
-    all,
-    h("p", { class: "reveal__num" }, String(i + 1)),
-    h("h3", { class: "reveal__prompt" }, text),
-    h("p", { class: "reveal__yours" }, "You: ", h("strong", {}, rv.yours ? rv.yours.canonical : "no answer"), " ", yours),
-    h(
-      "div",
-      { class: "reveal__pine", "data-found": String(rv.lonePine.foundIt) },
-      h("p", { class: "reveal__pine-label" }, rv.lonePine.foundIt ? "You found the Lone Pine" : "The Lone Pine"),
-      h("p", { class: "reveal__pine-answer" }, rv.lonePine.canonical, rv.lonePine.detail ? h("span", { class: "reveal__detail" }, ` ${rv.lonePine.detail}`) : null),
-      rv.lonePine.fact ? h("p", { class: "reveal__fact" }, rv.lonePine.fact) : null,
-      source ? h("p", { class: "reveal__source" }, "Source: ", h("a", { href: source.url, target: "_blank", rel: "noopener noreferrer" }, source.title)) : null
-    ),
-    rv.rarer.length ? h(
-      "div",
-      { class: "reveal__rarer" },
-      h("p", { class: "reveal__rarer-label" }, "Rarer ones you might have known"),
-      h("ul", {}, ...rv.rarer.map((r2) => h("li", {}, r2.canonical, " ", h("span", { class: "tier-chip", "data-tier": r2.tier, style: `--chip: var(--tier-${r2.tier})` }, TIERS[r2.tier].label))))
-    ) : null
-  );
-}
 function renderHistogram(el, d, youFt) {
-  const peak = Math.max(...d.bins, 1);
-  const youBin = Math.min(d.bins.length - 1, Math.floor(d.points / d.binSize));
-  const bars = h(
-    "div",
-    { class: "hist__bars", role: "img", "aria-label": `Higher than ${d.percentile}% of today\u2019s climbers.` },
-    ...d.bins.map((v, i) => h(
-      "span",
-      { class: `hist__bar${i === youBin ? " hist__bar--you" : ""}`, style: `--h: ${Math.max(2, v / peak * 100)}%; --i: ${i}` },
-      i === youBin ? h("span", { class: "hist__you" }, "You") : null
-    ))
+  const W2 = 600;
+  const H2 = 150;
+  const kernel = [1, 2, 3, 2, 1];
+  const smooth = d.bins.map((_, i) => {
+    let sum = 0;
+    let wsum = 0;
+    kernel.forEach((k, j) => {
+      const v = d.bins[i + j - 2];
+      if (v !== void 0) {
+        sum += v * k;
+        wsum += k;
+      }
+    });
+    return wsum ? sum / wsum : 0;
+  });
+  const peak = Math.max(...smooth, 1e-9);
+  const n = smooth.length;
+  const pts = [[0, H2], ...smooth.map((v, i) => [(i + 0.5) / n * W2, H2 - v / peak * H2 * 0.9]), [W2, H2]];
+  let path = `M ${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] ?? pts[i];
+    const p1 = pts[i];
+    const p2 = pts[i + 1];
+    const p3 = pts[i + 2] ?? p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, Math.min(H2, p1[1] + (p2[1] - p0[1]) / 6)];
+    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, Math.min(H2, p2[1] - (p3[1] - p1[1]) / 6)];
+    path += ` C ${c1[0].toFixed(1)} ${c1[1].toFixed(1)}, ${c2[0].toFixed(1)} ${c2[1].toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+  }
+  const youX = Math.max(0, Math.min(1, d.points / d.max));
+  const fx = youX * n - 0.5;
+  const lo = Math.max(0, Math.min(n - 1, Math.floor(fx)));
+  const hi = Math.min(n - 1, lo + 1);
+  const t = Math.max(0, Math.min(1, fx - lo));
+  const youY = (smooth[lo] * (1 - t) + smooth[hi] * t) / peak * 0.9;
+  const NS = "http://www.w3.org/2000/svg";
+  const svg2 = document.createElementNS(NS, "svg");
+  svg2.setAttribute("class", "hist__svg");
+  svg2.setAttribute("viewBox", `0 0 ${W2} ${H2}`);
+  svg2.setAttribute("preserveAspectRatio", "none");
+  svg2.setAttribute("aria-hidden", "true");
+  svg2.innerHTML = `
+    <defs>
+      <linearGradient id="hist-fill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="var(--hist-fill)" stop-opacity="0.55"/>
+        <stop offset="1" stop-color="var(--hist-fill)" stop-opacity="0.04"/>
+      </linearGradient>
+      <clipPath id="hist-below"><rect x="0" y="0" width="${(youX * W2).toFixed(1)}" height="${H2}"/></clipPath>
+    </defs>
+    <path class="hist__area" d="${path} Z" fill="url(#hist-fill)"/>
+    <path class="hist__area hist__area--below" d="${path} Z" clip-path="url(#hist-below)"/>
+    <path class="hist__line" d="${path}" fill="none" vector-effect="non-scaling-stroke"/>
+    <line class="hist__base" x1="0" y1="${H2 - 0.5}" x2="${W2}" y2="${H2 - 0.5}" vector-effect="non-scaling-stroke"/>`;
+  const marker = h(
+    "span",
+    { class: "hist__marker", style: `--x: ${(youX * 100).toFixed(2)}%; --y: ${(youY * 100).toFixed(2)}%` },
+    h("span", { class: "hist__you" }, "You")
   );
+  const plot = h("div", { class: "hist__plot", role: "img", "aria-label": `Higher than ${d.percentile}% of today\u2019s climbers.` });
+  plot.append(svg2, marker);
   const max = elevationFt(d.max, d.max);
+  const tick = (ft2) => `${(ft2 / 1e3).toLocaleString("en-US")}k ft`;
   el.hidden = false;
   el.replaceChildren(
-    bars,
-    h("div", { class: "hist__axis", "aria-hidden": "true" }, h("span", {}, "0"), h("span", {}, `${Math.round(max / 2).toLocaleString("en-US")} ft`), h("span", {}, `${max.toLocaleString("en-US")} ft`)),
+    plot,
+    h(
+      "div",
+      { class: "hist__axis", "aria-hidden": "true" },
+      ...[0, 1e3, 2e3, 3e3, 4e3].map((ft2) => h("span", { style: `--at: ${(ft2 / max * 100).toFixed(2)}%` }, ft2 ? tick(ft2) : "0")),
+      h("span", { class: "hist__axis-end" }, `${max.toLocaleString("en-US")} ft`)
+    ),
     h("p", { class: "hist__caption" }, `Higher than ${d.percentile}% of today\u2019s climbers`),
     h("p", { class: "hist__note" }, d.players ? `Estimate shifted by ${d.players.toLocaleString("en-US")} real climb${d.players === 1 ? "" : "s"} today.` : "Estimated from how common today\u2019s answers are, until real climbs come in.")
   );

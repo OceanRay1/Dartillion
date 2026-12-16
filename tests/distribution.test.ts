@@ -49,3 +49,14 @@ test('the reveal carries the distribution and every listable answer by tier', as
   assert.ok(!listed.includes('ship'), 'answers kept out of reveals are counted but not listed');
   assert.equal(life.tiers.reduce((a, t) => a + t.count, 0), life.total);
 });
+
+test('the estimate is skewed: peak left of the middle, long tail toward the summit', () => {
+  const b = priorBins(140, 55);
+  const peak = b.indexOf(Math.max(...b));
+  assert.ok(peak < b.length / 2, `peak bin ${peak} is in the lower half`);
+  const left = b.slice(0, peak).reduce((x, y) => x + y, 0);
+  const right = b.slice(peak + 1).reduce((x, y) => x + y, 0);
+  assert.ok(right > left, 'more climbers above the peak than below it (a right tail)');
+  assert.ok(b[0]! < Math.max(...b) * 0.2, 'few people score almost nothing');
+  assert.ok(Math.abs(b.reduce((x, y) => x + y, 0) - 120) < 1e-6, 'still worth 120 imaginary players');
+});

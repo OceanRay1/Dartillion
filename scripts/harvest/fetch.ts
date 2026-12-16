@@ -108,7 +108,12 @@ export function dictionaryWords(spec: Harvest, o: Pick<FetchOptions, 'dictPath' 
 export interface Fetched {
   text: string;
   from: 'live' | 'cache';
+  /** Set when a live copy looked broken and the cached one was used instead. */
+  warning?: string;
 }
+
+/** A live copy this much smaller than the cached one is probably an error page, cookie wall or redesign. */
+export const SHRINK_LIMIT = 0.25;
 
 export async function fetchSource(spec: Harvest, o: FetchOptions): Promise<Fetched> {
   const file = join(o.cacheDir, cacheKey(spec));
@@ -116,6 +121,12 @@ export async function fetchSource(spec: Harvest, o: FetchOptions): Promise<Fetch
   if (!o.offline || spec.kind === 'dictionary') {
     try {
       const text = await live(spec, o);
+      if (spec.kind !== 'dictionary' && existsSync(file)) {
+        const cached = readFileSync(file, 'utf8');
+        if (cached.length > 500 && text.length < cached.length * SHRINK_LIMIT) {
+          return { text: cached, from: 'cache', warning: `live copy was ${text.length} chars vs ${cached.length} cached; kept the cache` };
+        }
+      }
       mkdirSync(o.cacheDir, { recursive: true });
       writeFileSync(file, text);
       return { text, from: 'live' };

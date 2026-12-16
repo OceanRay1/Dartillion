@@ -44,17 +44,52 @@ export function promptScreen(climb: Climb, onSubmitted: (input: string) => void)
     placeholder: 'Type an answer',
   });
   const go = h('button', { class: 'btn answer__go', type: 'submit' }, 'Go');
+
+  // Typo fix shown inside the box: "novat cafe → Novack Café". Enter again
+  // confirms; any edit cancels. The typed half is invisible and only there to
+  // push the arrow past the text the input is already showing.
+  const ghostTyped = h('span', { style: 'color: transparent' });
+  const ghostFix = h('span', { class: 'answer__fix', style: 'color: var(--answer-fix, #2f7a4a); font-weight: 700' });
+  const ghost = h('span', { class: 'answer__ghost', 'aria-hidden': 'true', style: 'display: none' }, ghostTyped, ghostFix);
   const feedback = h('p', { class: 'answer__feedback', id: 'answer-feedback', 'aria-live': 'polite' });
   const form = h('form', { class: 'answer', novalidate: true, autocomplete: 'off' },
     h('label', { class: 'sr-only', for: 'answer' }, 'Your answer'),
     input,
+    ghost,
     go,
   );
+  // Any edit drops the suggestion.
+  input.addEventListener('input', () => climb.clearSuggestion());
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     if (climb.phase !== 'answering' || climb.submitting) return;
-    onSubmitted(input.value);
+    const sug = climb.suggestion;
+    onSubmitted(sug && sug.index === index ? sug.canonical : input.value);
   });
+
+  /** Lays the ghost text over the input, matching its font and padding. */
+  const placeGhost = () => {
+    if (getComputedStyle(form).position === 'static') form.style.position = 'relative';
+    const cs = getComputedStyle(input);
+    const left = parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth);
+    const right = parseFloat(cs.paddingRight) + parseFloat(cs.borderRightWidth);
+    Object.assign(ghost.style, {
+      position: 'absolute',
+      left: `${input.offsetLeft + left}px`,
+      top: `${input.offsetTop}px`,
+      width: `${Math.max(0, input.offsetWidth - left - right)}px`,
+      height: `${input.offsetHeight}px`,
+      display: 'flex',
+      alignItems: 'center',
+      whiteSpace: 'pre',
+      overflow: 'hidden',
+      pointerEvents: 'none',
+      fontFamily: cs.fontFamily,
+      fontSize: cs.fontSize,
+      fontWeight: cs.fontWeight,
+      letterSpacing: cs.letterSpacing,
+    });
+  };
 
   const card = h('div', { class: 'frame prompt-card' },
     h('div', { class: 'prompt-card__top' }, pips, h('span', { class: 'prompt-card__count' }, `${index + 1} of ${total}`), clock),
@@ -68,6 +103,7 @@ export function promptScreen(climb: Climb, onSubmitted: (input: string) => void)
 
   let lastWhole = -1;
   let lastFeedback: string | null = null;
+  let lastSuggestion: Climb['suggestion'] = null;
   let announced5 = false;
 
   const refresh = () => {
@@ -76,6 +112,19 @@ export function promptScreen(climb: Climb, onSubmitted: (input: string) => void)
     go.disabled = !answering || climb.submitting;
     go.replaceChildren(climb.submitting ? h('span', { class: 'loader loader--inline', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')) : 'Go');
     go.setAttribute('aria-label', climb.submitting ? 'Checking' : 'Submit answer');
+    const sug = climb.suggestion && climb.suggestion.index === index ? climb.suggestion : null;
+    if (sug !== lastSuggestion) {
+      lastSuggestion = sug;
+      if (sug) {
+        ghostTyped.textContent = input.value;
+        ghostFix.textContent = `  →  ${sug.canonical}`;
+        placeGhost();
+        const live = document.getElementById('live');
+        if (live) live.textContent = `${sug.typed} will be read as ${sug.canonical}. Press Enter again to confirm, or edit it.`;
+      } else {
+        ghost.style.display = 'none';
+      }
+    }
     const fb = climb.feedback;
     if (fb !== lastFeedback) {
       lastFeedback = fb;

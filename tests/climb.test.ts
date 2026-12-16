@@ -104,7 +104,17 @@ test('a full climb, every prompt answered, ends at the summit with a reveal', as
     await h.advance(3_000);
     await climb.submit(input);
     await h.flush();
-    assert.equal(climb.phase, 'stamp');
+    if (input === 'dr suess') {
+      // A typo fix is shown first and scores only once confirmed (Enter again).
+      assert.equal(climb.phase, 'answering');
+      assert.equal(climb.suggestion?.canonical, 'Dr. Seuss');
+      await climb.submit(climb.suggestion!.canonical);
+      await h.flush();
+    } else if (climb.suggestion) {
+      await climb.submit(climb.suggestion.canonical);
+      await h.flush();
+    }
+    assert.equal(climb.phase, 'stamp', `prompt ${i} (${input})`);
     await climb.next();
     await h.flush();
   }

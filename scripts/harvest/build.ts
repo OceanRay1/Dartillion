@@ -6,8 +6,16 @@
  *
  * Rarity is deterministic and evidence-based:
  *   seed position (most common first) + how many independent sources list it.
+ *
+ * What gets in (no AI, so the rule has to be about evidence):
+ *   - every seed (hand-written) answer;
+ *   - a harvested name from a trusted list source (Wikidata query, category,
+ *     dictionary, Wikipedia table or bullet list, or `trust: true`);
+ *   - a harvested name that two different websites agree on.
+ * Anything else, such as one link on one page, is written to
+ * reports/review/<ID>.md for a person to add with `npm run content:add`.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { parse } from 'yaml';
@@ -34,6 +42,13 @@ export interface SourceReport {
   from?: 'live' | 'cache';
   names: number;
   error?: string;
+  warning?: string;
+}
+
+/** A harvested name that wasn't backed up well enough to count. */
+export interface ReviewItem {
+  name: string;
+  sources: string[];
 }
 
 export interface PopulateReport {
@@ -44,6 +59,10 @@ export interface PopulateReport {
   status: string;
   lonePine: string;
   errors: string[];
+  /** Names left out for lack of evidence. */
+  review: ReviewItem[];
+  /** Why the prompt is draft rather than sourced. */
+  blockers: string[];
 }
 
 interface Group {
@@ -52,6 +71,35 @@ interface Group {
   extraAliases: Set<string>;
   sources: Set<string>;
   seedRank: number | null;
+}
+
+/** A source whose every name is an answer: a curated list, not a web page's links. */
+export function isTrusted(spec: Harvest): boolean {
+  if (spec.trust !== undefined) return spec.trust;
+  if (spec.kind === 'sparql' || spec.kind === 'category' || spec.kind === 'dictionary') return true;
+  if (spec.kind === 'wikipedia') return spec.pick === 'cells' || spec.pick === 'bullets';
+  return false;
+}
+
+/** Which website a source reads, so two pages of one site don't count as agreement. */
+export function siteOf(spec: Harvest): string {
+  if (spec.kind === 'wikipedia' || spec.kind === 'category') return 'wikipedia';
+  if (spec.kind === 'sparql') return 'wikidata';
+  if (spec.kind === 'dictionary') return 'dictionary';
+  try {
+    const host = new URL(spec.url ?? '').hostname.replace(/^www\./, '');
+    // dining.dartmouth.edu and admissions.dartmouth.edu are both Dartmouth, but
+    // different offices maintain them, so they count as different sites.
+    return host;
+  } catch {
+    return spec.source;
+  }
+}
+
+/** "ice hockey" → "Ice hockey"; anything with a capital already is left alone. */
+export function displayCase(name: string): string {
+  if (/[A-Z]/.test(name) || !/^[a-z]/.test(name)) return name;
+  return name[0]!.toUpperCase() + name.slice(1);
 }
 
 /** Names from one fetched source. */
@@ -94,6 +142,8 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
 
   const groups = new Map<string, Group>();
   const sortedIndex = new Map<string, string>();
+  /** A seed's nicknames point at its group, so "Ultimate" on a page backs up "ultimate frisbee | ultimate". */
+  const nickIndex = new Map<string, string>();
   const keyOf = (n: string) => compactKey(normalizeKey(n));
   // Grouping ignores a plural last word, so "Foco Cookies" and "FoCo cookie" are one answer.
   const stem = (n: string) => {
@@ -109,7 +159,10 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     const k = keyOf(name);
     if (!k || taken.has(k) || blocked.has(k) || taken.has(groupOf(name))) return;
     const g = groupOf(name);
-    const existing = groups.get(g) ?? (sortedIndex.has(sortedOf(name)) ? groups.get(sortedIndex.get(sortedOf(name))!) : undefined);
+    const existing =
+      groups.get(g) ??
+      (sortedIndex.has(sortedOf(name)) ? groups.get(sortedIndex.get(sortedOf(name))!) : undefined) ??
+      (nickIndex.has(k) ? groups.get(nickIndex.get(k)!) : undefined);
     if (existing) {
       existing.sources.add(source);
       existing.variants.add(name);
@@ -122,6 +175,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     }
     groups.set(g, { canonical: name, variants: new Set([name]), extraAliases: new Set(aliases), sources: new Set([source]), seedRank });
     sortedIndex.set(sortedOf(name), g);
+    if (seedRank !== null) for (const nick of aliases) if (keyOf(nick) && !nickIndex.has(keyOf(nick))) nickIndex.set(keyOf(nick), g);
   };
 
   // A seed can carry its nicknames: "Economics | econ | ec".
@@ -131,6 +185,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   });
 
   const reports: SourceReport[] = [];
+  const specOf = new Map(draft.harvest.map((h) => [h.source, h]));
   for (const spec of draft.harvest) {
     try {
       const got = await fetchSource(spec, { ...o, ...(draft.letters ? { letters: draft.letters } : {}), ...(draft.minLength ? { minLength: draft.minLength } : {}) });
@@ -141,16 +196,28 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
         n += 1;
         addName(c.name, c.aliases, spec.source, null);
       }
-      reports.push({ source: spec.source, kind: spec.kind, ok: true, from: got.from, names: n });
+      reports.push({ source: spec.source, kind: spec.kind, ok: true, from: got.from, names: n, ...(got.warning ? { warning: got.warning } : {}) });
     } catch (e) {
       reports.push({ source: spec.source, kind: spec.kind, ok: false, names: 0, error: (e as Error).message.slice(0, 160) });
     }
   }
 
+  // Evidence gate: a seed, a trusted list, or two different websites.
+  const review: ReviewItem[] = [];
+  const admitted = [...groups.values()].filter((g) => {
+    if (g.seedRank !== null) return true;
+    const specs = [...g.sources].map((s) => specOf.get(s)).filter((x): x is Harvest => !!x);
+    if (specs.some(isTrusted)) return true;
+    if (new Set(specs.map(siteOf)).size >= 2) return true;
+    review.push({ name: g.canonical, sources: [...g.sources].sort() });
+    return false;
+  });
+  for (const g of admitted) if (!isWord) g.canonical = displayCase(g.canonical);
+
   // Score, spell, and settle alias collisions across the whole prompt.
   const strong = (id: string) => ['primary', 'student_press', 'secondary', 'internal'].includes(content.sources[id]?.reliability ?? '');
   const seedTotal = draft.seed.length;
-  const built = [...groups.values()].map((g) => {
+  const built = admitted.map((g) => {
     const harvestSources = [...g.sources].filter((s) => s !== STARTER).length;
     const score = (g.seedRank === null ? 0 : seedScore(g.seedRank, seedTotal)) + Math.min(2, Math.max(0, harvestSources - 1)) + (g.seedRank !== null && harvestSources > 0 ? 1 : 0);
     const aliases = new Set([...g.variants, ...g.extraAliases, ...expandAliases(g.canonical, draft.aliasRules, [...g.extraAliases])]);
@@ -194,23 +261,36 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     });
   }
 
-  // Lone Pine: keep a hand-picked one; otherwise the deepest well-sourced answer.
+  // Lone Pine: keep a hand-written one, or the one already named in the YAML
+  // if it's a seed answer (so it doesn't change every night). Otherwise
+  // pick the deepest answer we're sure of: a seed answer (rarest first) that a
+  // harvest also confirms, then any seed answer, then (prompts without seeds)
+  // a trusted-list answer. A name from one web page is never in `answers`, so
+  // it can never be picked.
   let lonePine = draft.answers.some((a) => a.id === draft.lonePine) ? draft.lonePine : '';
   if (!lonePine) {
     const deep = (a: Answer) => ['uga', 'croo'].includes(estimateTier(a.signals).tier);
+    const seeded = (a: Answer) => a.sources.includes(STARTER);
+    const confirmed = (a: Answer) => a.sources.some((s) => s !== STARTER);
     const longestWord = isWord ? [...answers].filter((a) => a.verification === 'verified').sort((x, y) => y.canonical.length - x.canonical.length || x.canonical.localeCompare(y.canonical))[0] : undefined;
+    const rarestFirst = [...answers].reverse();
     const pick =
+      // The one already named in the YAML, if it's a seed answer or you wrote a fact for it.
+      answers.find((a) => a.id === draft.lonePine && (a.sources.includes(STARTER) || !!draft.lonePineFact)) ??
       longestWord ??
-      answers.find((a) => a.verification === 'verified' && deep(a) && a.sources.some(strong)) ??
-      answers.find((a) => a.verification === 'verified' && a.sources.some(strong)) ??
-      [...answers].reverse().find(deep) ??
-      answers[answers.length - 1];
+      rarestFirst.find((a) => seeded(a) && confirmed(a) && a.sources.some(strong)) ??
+      rarestFirst.find((a) => seeded(a) && confirmed(a)) ??
+      rarestFirst.find(seeded) ??
+      rarestFirst.find((a) => a.verification === 'verified' && deep(a)) ??
+      rarestFirst[0];
     if (pick) {
-      const src = pick.sources.find(strong) ?? pick.sources[0]!;
+      const src = pick.sources.find(strong) ?? pick.sources.find((s) => s !== STARTER) ?? pick.sources[0]!;
       const title = content.sources[src]?.title ?? src;
       if (isWord && !deep(pick)) pick.signals = ['niche', 'hard_to_spot'];
       if (!deep(pick)) pick.signals = ['niche'];
-      pick.fact = { text: `${pick.canonical} is listed in ${title.replace(/\.$/, '')}.`, sources: [src] };
+      pick.fact = draft.lonePineFact
+        ? { text: draft.lonePineFact, sources: [src] }
+        : { text: `${pick.canonical} is listed in ${title.replace(/\.$/, '')}.`, sources: [src] };
       lonePine = pick.id;
       // Lone Pine goes first so readers see it.
       answers.splice(answers.indexOf(pick), 1);
@@ -226,12 +306,24 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   };
   let status: Prompt['status'] = draft.status === 'verified' ? 'verified' : 'sourced';
   let errors = errorsFor(prompt(status));
+  let blockers: string[] = [];
   if (errors.length && status === 'sourced') {
+    blockers = errors.map((e) => `${e.code}: ${e.message}`);
     status = 'draft';
     errors = errorsFor(prompt(status));
   }
 
   if (!o.dry) {
+    // Names that didn't make it, for a person to look over.
+    const reviewDir = join(o.contentDir, '..', 'reports', 'review');
+    const reviewFile = join(reviewDir, `${draft.id}.md`);
+    if (review.length) {
+      mkdirSync(reviewDir, { recursive: true });
+      const rows = review.sort((a, b) => a.name.localeCompare(b.name)).map((r) => `- ${r.name}  (${r.sources.join(', ')})`);
+      writeFileSync(reviewFile, `# ${draft.id}: harvested names left out\n\n${draft.text}\n\nEach was found on only one website and isn't on the seed list, so it isn't accepted yet.\nIf one is a real answer: npm run content:add -- ${draft.id} "Name"\n\n${rows.join('\n')}\n`);
+    } else if (existsSync(reviewFile)) {
+      rmSync(reviewFile);
+    }
     const newHead = head
       .replace(/^lonePine:.*$/m, `lonePine: ${lonePine}`)
       .replace(/^status:\s*\S+/m, `status: ${status}`)
@@ -250,5 +342,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     status,
     lonePine,
     errors: errors.map((e) => `${e.code}: ${e.message}`),
+    blockers,
+    review,
   };
 }

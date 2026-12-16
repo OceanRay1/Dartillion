@@ -64,6 +64,11 @@ export class Climb {
   lastCorrected = false;
   /** True when the AI judge (not the curated bank) accepted the last answer. */
   lastJudged = false;
+  /**
+   * A typo fix the server wants the player to confirm (Krillion-style): the
+   * box now shows `canonical`; submitting it again scores, editing clears it.
+   */
+  suggestion: { index: number; typed: string; canonical: string } | null = null;
   /** True when a refresh turned the on-screen prompt into a timeout. */
   resumedTimeout = false;
   record: ClimbRecord | null = null;
@@ -189,11 +194,12 @@ export class Climb {
     const seq = ++this.seq;
     this.pending = { seq, index: s.index, at };
     this.feedback = null;
+    this.suggestion = null;
     this.deps.emit({ type: 'change' });
 
     let res: AnswerResponse;
     try {
-      res = await this.deps.api.answer({ token, input: text });
+      res = await this.deps.api.answer({ token, input: text, confirm: true });
     } catch (e) {
       if (this.pending?.seq === seq) {
         this.pending = null;
@@ -208,6 +214,12 @@ export class Climb {
 
     if (res.kind === 'late') {
       this.dispatch({ type: 'TICK', now: cur.deadline });
+      return 'sent';
+    }
+    if (res.kind === 'suggest') {
+      // Not scored yet: the player confirms by submitting the canonical name.
+      this.suggestion = { index: s.index, typed: text, canonical: res.canonical };
+      this.deps.emit({ type: 'change' });
       return 'sent';
     }
     const verdict: Verdict =
@@ -227,6 +239,13 @@ export class Climb {
       this.deps.emit({ type: 'change' });
     }
     return 'sent';
+  }
+
+  /** The player edited the box, so the pending typo fix no longer applies. */
+  clearSuggestion(): void {
+    if (!this.suggestion) return;
+    this.suggestion = null;
+    this.deps.emit({ type: 'change' });
   }
 
   /** Drive the clock. Safe to call as often as you like. */
@@ -283,6 +302,7 @@ export class Climb {
     const next = this.game.reduce(prev, event);
     if (next === prev) return;
     this.state = next;
+    if (next.phase !== 'answering' || prev.phase !== 'answering') this.suggestion = null;
     if (next.phase === 'answering' && prev.phase !== 'answering') {
       this.feedback = null;
       this.lastCorrected = false;

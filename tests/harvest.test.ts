@@ -1,12 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { htmlToText, pickPage, pickWikitext, wikiSections } from '../scripts/harvest/extract';
-import { cleanName, expandAliases } from '../scripts/harvest/names';
-import { MARKER, populatePrompt, seedScore, signalsFor } from '../scripts/harvest/build';
+import { cleanName, expandAliases, looksLikeJunk } from '../scripts/harvest/names';
+import { MARKER, displayCase, isTrusted, populatePrompt, seedScore, signalsFor } from '../scripts/harvest/build';
 import { cacheKey } from '../scripts/harvest/fetch';
 import { compileContent } from '../src/content/compile';
 import { lintContent } from '../src/content/lint';
@@ -105,7 +105,7 @@ aliasRules: { stripSuffixes: [" Hall"] }
 seed: ["Alpha Hall", "Beta Hall", "Gamma Hall"]
 harvest:
   - { source: t-wiki, kind: wikipedia, page: "Test", pick: bullets }
-  - { source: t-page, kind: page, url: "https://home.dartmouth.edu/test", pick: bullets }
+  - { source: t-page, kind: page, url: "https://home.dartmouth.edu/test", pick: bullets, trust: true }
 answers:
   - { id: alpha-curated, canonical: Alpha Hall, sources: [t-page], signals: [signature], note: hand-written }
 `);
@@ -146,4 +146,58 @@ answers:
   const flaky = await populatePrompt(file, { ...opts, fetchImpl: (async () => new Response('down', { status: 503 })) as unknown as typeof fetch });
   assert.ok(flaky.sources.every((s) => s.ok && s.from === 'cache'));
   assert.match(cacheKey(HarvestSchema.parse({ source: 't-wiki', kind: 'wikipedia', page: 'Test' })), /^t-wiki-[0-9a-z]+\.txt$/);
+});
+
+test('evidence gate: one link on one website is never an answer; seeds, lists and two sites are', async () => {
+  const dir = tempContent();
+  const file = join(dir, 'prompts', 'PLACE-9002.yaml');
+  writeFileSync(join(dir, 'sources.yaml'), readFileSync(join(dir, 'sources.yaml'), 'utf8') + `
+g-wiki:\n  title: Test wiki page\n  publisher: Wikipedia\n  url: https://en.wikipedia.org/wiki/Test\n  accessed: 2026-12-15\n  reliability: tertiary
+g-home:\n  title: Official home page\n  publisher: Dartmouth\n  url: https://home.dartmouth.edu/x\n  accessed: 2026-12-15\n  reliability: primary
+g-home2:\n  title: Another page on the same site\n  publisher: Dartmouth\n  url: https://home.dartmouth.edu/y\n  accessed: 2026-12-15\n  reliability: primary\n`);
+  writeFileSync(file, `id: PLACE-9002
+text: Name a test sport
+family: place
+shape: recall
+slots: [1]
+status: draft
+lonePine: auto
+seed: ["Soccer", "Rowing", "Squash"]
+harvest:
+  - { source: g-wiki, kind: wikipedia, page: "Test", pick: links }
+  - { source: g-home, kind: page, url: "https://home.dartmouth.edu/x", pick: links }
+  - { source: g-home2, kind: page, url: "https://home.dartmouth.edu/y", pick: links }
+answers: []
+`);
+  const fake = (async (url: string) => {
+    if (url.includes('wikipedia.org')) return new Response(JSON.stringify({ parse: { wikitext: '[[Rowing]] [[Harvard University]] [[Polo]] [[Sailing]]' } }));
+    // Same site twice: its menu ("Tickets", "Skip Ad") appears on both pages.
+    return new Response('<a>Skip Ad</a><a>Tickets</a><a>Squash</a><a>Polo</a><a>Tickets</a>', { headers: { 'content-type': 'text/html' } });
+  }) as unknown as typeof fetch;
+  const r = await populatePrompt(file, { contentDir: dir, cacheDir: join(dir, 'harvest-cache'), offline: false, fetchImpl: fake, dictPath: '/nope' });
+  const prompt = PromptSchema.parse(parse(readFileSync(file, 'utf8')));
+  const names = prompt.answers.map((a) => a.canonical).sort();
+  assert.deepEqual(names, ['Polo', 'Rowing', 'Soccer', 'Squash'], 'seeds, plus Polo (Wikipedia and Dartmouth agree)');
+  assert.deepEqual(r.review.map((x) => x.name).sort(), ['Harvard University', 'Sailing', 'Tickets'], 'one site only, even if two of its pages repeat it');
+  assert.ok(!names.includes('Skip Ad'));
+  assert.ok(prompt.answers.find((a) => a.id === prompt.lonePine)!.sources.includes('dartillion-starter'), 'the Lone Pine is a seed answer');
+  assert.ok(existsSync(join(dir, '..', 'reports', 'review', 'PLACE-9002.md')));
+});
+
+test('trust defaults: lists are trusted, links and web pages are not', () => {
+  const t = (o: Record<string, unknown>) => isTrusted(HarvestSchema.parse({ source: 'x', ...o }));
+  assert.equal(t({ kind: 'sparql', query: 'q' }), true);
+  assert.equal(t({ kind: 'category', category: 'C' }), true);
+  assert.equal(t({ kind: 'wikipedia', page: 'P', pick: 'cells' }), true);
+  assert.equal(t({ kind: 'wikipedia', page: 'P', pick: 'links' }), false);
+  assert.equal(t({ kind: 'page', url: 'https://a.edu', pick: 'bullets' }), false);
+  assert.equal(t({ kind: 'page', url: 'https://a.edu', pick: 'links', trust: true }), true);
+  assert.equal(looksLikeJunk('Skip Ad'), true);
+  assert.equal(looksLikeJunk('2026 Jewish High Holiday Season'), true);
+  assert.equal(looksLikeJunk('Dietary Concerns?'), true);
+  assert.equal(looksLikeJunk('anthropology.department@dartmouth.edu'), true);
+  assert.equal(looksLikeJunk('Ice hockey'), false);
+  assert.equal(looksLikeJunk('A Cappella'), false);
+  assert.equal(displayCase('ice hockey'), 'Ice hockey');
+  assert.equal(displayCase('FoCo'), 'FoCo');
 });

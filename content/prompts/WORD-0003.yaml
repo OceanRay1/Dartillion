@@ -35,7 +35,7 @@ answers:
   - { id: greenhouse, canonical: "greenhouse", aliases: ["greenhouses"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: greenish, canonical: "greenish", aliases: ["greenishs"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: greenlet, canonical: "greenlet", aliases: ["greenlets"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
-  - { id: greenling, canonical: "greenling", aliases: ["greenlings"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
+  - { id: greenling, canonical: "greenling", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: greenmail, canonical: "greenmail", aliases: ["greenmails"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: greenness, canonical: "greenness", aliases: [], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }
   - { id: greenockite, canonical: "greenockite", aliases: ["greenockites"], sources: [hunspell-en-us], verification: verified, signals: [dictionary], note: "Listed by 1 harvested source." }

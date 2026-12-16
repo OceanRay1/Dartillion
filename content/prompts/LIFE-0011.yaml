@@ -53,7 +53,7 @@ answers:
   - { id: phoenix, canonical: "Phoenix", aliases: ["Phoenixs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cobra, canonical: "Cobra", aliases: ["Cobras"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fire-skoal, canonical: "Fire & Skoal", aliases: ["Fire & Skoals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: abaris, canonical: "Abaris", aliases: ["Abari"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: abaris, canonical: "Abaris", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: griffin, canonical: "Griffin", aliases: ["Griffins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: panarchy, canonical: "Panarchy", aliases: ["Panarchies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: amarna, canonical: "Amarna", aliases: ["Amarnas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

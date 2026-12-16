@@ -170,6 +170,14 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
   let res: AnswerResponse;
   switch (result.kind) {
     case 'accepted':
+      // Krillion-style: show a typo fix and let the player confirm it by
+      // submitting again. Nothing is scored or logged until they do. Only
+      // clients that send `confirm: true` get this, so older tabs and tests
+      // keep the old one-step behaviour.
+      if (body.confirm === true && needsConfirm(prompt, input as string, result.answerId)) {
+        res = { kind: 'suggest', canonical: result.canonical };
+        break;
+      }
       await bestEffort(ctx.log.recordAnswer(claims.d, claims.p, result.answerId, claims.v));
       res = { kind: 'accepted', answerId: result.answerId, canonical: result.canonical, tier: result.tier, points: result.points, corrected: result.corrected };
       break;
@@ -192,6 +200,27 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
       break;
   }
   return ok(res, { 'Cache-Control': 'no-store' });
+}
+
+/**
+ * True when the input only reached its answer by typo tolerance or the
+ * sound-alike rule, so the player should see what it will become. Case,
+ * punctuation, spacing, word order and listed nicknames never ask.
+ */
+function needsConfirm(
+  prompt: NonNullable<ServerContext['bank']['prompts'][string]>,
+  input: string,
+  answerId: string,
+): boolean {
+  const m = matchInput(prompt.index, input);
+  if (m.kind !== 'match' || m.answerId !== answerId) return false;
+  if (m.stage !== 'fuzzy' && m.stage !== 'sounds') return false;
+  // Resubmitting the canonical name must land on the same answer, or the
+  // player could never confirm it; in that rare case just accept as before.
+  const canonical = prompt.answers[answerId]?.canonical;
+  if (!canonical) return false;
+  const back = matchInput(prompt.index, canonical);
+  return back.kind === 'match' && back.answerId === answerId;
 }
 
 /**
