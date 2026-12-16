@@ -20,19 +20,20 @@ import { join } from 'node:path';
 import { z } from 'zod';
 import { parse } from 'yaml';
 import { compactKey, normalizeKey } from '../../src/answers/normalize';
-import { lintContent } from '../../src/content/lint';
+import { lintContent, STARTER_SOURCE } from '../../src/content/lint';
 import { loadContent } from '../../src/content/load';
-import { AnswerSchema, PromptSchema, resolveHarvest, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
+import { ALIAS_KINDS, AnswerSchema, PromptSchema, resolveHarvest, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
 import type { SignalId } from '../../src/rarity/rubric';
 import { estimateTier } from '../../src/rarity/rubric';
 import { slugify } from '../../server/ai/slug';
 import { fnv1a } from '../../src/schedule/select';
 import { pickPage, pickWikitext } from './extract';
-import { fetchSource, type FetchOptions } from './fetch';
-import { cleanName, expandAliases } from './names';
+import { ensureCitations } from './citations';
+import { fetchAliases, fetchSource, type FetchOptions } from './fetch';
+import { cleanName, cleanRedirects, expandAliases } from './names';
 
 export const MARKER = '  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---';
-export const STARTER = 'dartillion-starter';
+export const STARTER = STARTER_SOURCE;
 
 const Draft = PromptSchema.omit({ answers: true }).extend({ answers: z.array(AnswerSchema).default([]) });
 
@@ -44,6 +45,8 @@ export interface SourceReport {
   names: number;
   error?: string;
   warning?: string;
+  /** Other names collected (redirects, alternative labels) that were kept. */
+  aliases?: number;
 }
 
 /** A harvested name that wasn't backed up well enough to count. */
@@ -66,6 +69,10 @@ export interface PopulateReport {
   blockers: string[];
   /** Every accepted answer's canonical name, Lone Pine first. */
   accepted: string[];
+  /** Sources.yaml entries added because the prompt used a source with no citation. */
+  citationsAdded: string[];
+  /** Other names kept across all sources (redirects and alternative labels). */
+  aliasesAdded: number;
 }
 
 interface Group {
@@ -76,6 +83,8 @@ interface Group {
   seedRank: number | null;
   /** How well known the thing is (Wikipedia language editions), when a source says. */
   fame?: number;
+  /** Other names from redirects and alternative labels, already checked for collisions. */
+  redirects?: Set<string>;
 }
 
 /**
@@ -153,7 +162,10 @@ export function signalsFor(score: number, isWord: boolean): SignalId[] {
 
 const q = (s: string) => JSON.stringify(s);
 
-export async function populatePrompt(file: string, o: FetchOptions & { contentDir: string; dry?: boolean; log?: (s: string) => void }): Promise<PopulateReport> {
+export async function populatePrompt(
+  file: string,
+  o: FetchOptions & { contentDir: string; dry?: boolean; log?: (s: string) => void; /** Collect aliases for every wikipedia, category and sparql rule that doesn't say otherwise. */ aliases?: boolean },
+): Promise<PopulateReport> {
   const text = readFileSync(file, 'utf8');
   const head = text.includes(MARKER) ? text.slice(0, text.indexOf(MARKER)).replace(/\s+$/, '\n') : text.replace(/\s+$/, '\n');
   const raw = (parse(head) ?? {}) as Record<string, unknown>;
@@ -215,7 +227,12 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
   });
 
   const reports: SourceReport[] = [];
-  const harvest = draft.harvest.map((h) => resolveHarvest(h, content.library ?? {}));
+  // Any source without a citation gets one in sources.yaml (in memory only on a dry run).
+  const citationsAdded = ensureCitations(content, draft.harvest, { contentDir: o.contentDir, ...(o.dry ? { dry: true } : {}) });
+  const harvest = draft.harvest.map((h) => {
+    const spec = resolveHarvest(h, content.library ?? {});
+    return o.aliases && spec.aliases === undefined && ALIAS_KINDS.has(spec.kind) ? { ...spec, aliases: true } : spec;
+  });
   const specOf = new Map(harvest.map((h) => [h.source, h]));
   for (const spec of harvest) {
     try {
@@ -246,6 +263,47 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     review.push({ name: g.canonical, sources: [...g.sources].sort() });
     return false;
   });
+  // Other names for the accepted answers: Wikipedia redirects and Wikidata alternative labels.
+  // A name is dropped when it is also another answer's name, when two answers both claim it,
+  // or when it's on the blocklist, so an alias can never make a guess ambiguous.
+  let aliasesAdded = 0;
+  const claims = new Map<string, Set<Group>>();
+  const wanted = new Map<Group, Set<string>>();
+  const perSource = new Map<string, Array<[Group, string]>>();
+  for (const spec of harvest.filter((s) => s.aliases)) {
+    const members = admitted.filter((g) => g.sources.has(spec.source));
+    const fetched = await fetchAliases(spec, members.flatMap((g) => [...g.variants]), o);
+    const byKey = new Map(Object.entries(fetched.map).map(([title, names]) => [keyOf(title), names]));
+    const pairs: Array<[Group, string]> = [];
+    perSource.set(spec.source, pairs);
+    for (const g of members) {
+      const raw = [...g.variants].flatMap((v) => byKey.get(keyOf(v)) ?? []);
+      for (const alias of cleanRedirects(g.canonical, raw)) {
+        const k = keyOf(alias);
+        if (!k || blocked.has(k) || taken.has(k)) continue;
+        (claims.get(k) ?? claims.set(k, new Set()).get(k)!).add(g);
+        (wanted.get(g) ?? wanted.set(g, new Set()).get(g)!).add(alias);
+        pairs.push([g, alias]);
+      }
+    }
+    const report = reports.find((r) => r.source === spec.source);
+    if (report && fetched.warning && !report.warning) report.warning = fetched.warning;
+  }
+  const nameOwner = new Map<string, Group>();
+  for (const g of admitted) for (const n of [g.canonical, ...g.variants, ...g.extraAliases]) nameOwner.set(keyOf(n), g);
+  for (const [g, aliases] of wanted) {
+    g.redirects = new Set([...aliases].filter((a) => {
+      const k = keyOf(a);
+      const owner = nameOwner.get(k);
+      return (!owner || owner === g) && claims.get(k)!.size === 1;
+    }));
+    aliasesAdded += g.redirects.size;
+  }
+  for (const [source, pairs] of perSource) {
+    const report = reports.find((r) => r.source === source);
+    if (report) report.aliases = pairs.filter(([g, a]) => g.redirects?.has(a)).length;
+  }
+
   for (const g of admitted) if (!isWord) g.canonical = displayCase(g.canonical);
   for (const [key, g] of groups) if (fameOf.has(key)) g.fame = fameOf.get(key);
   const fames = admitted.filter((g) => g.seedRank === null && g.fame !== undefined).map((g) => g.fame!);
@@ -259,7 +317,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     const score = base + Math.min(2, Math.max(0, harvestSources - 1)) + (g.seedRank !== null && harvestSources > 0 ? 1 : 0);
     const aliases = new Set([...g.variants, ...g.extraAliases, ...expandAliases(g.canonical, draft.aliasRules, [...g.extraAliases])]);
     aliases.delete(g.canonical);
-    return { g, score, aliases, verified: [...g.sources].some(strong) };
+    return { g, score, aliases, redirects: [...(g.redirects ?? [])], verified: [...g.sources].some(strong) };
   });
   const canonKeys = new Set([...built.map((b) => keyOf(b.g.canonical)), ...taken.keys()]);
   // A short form two answers share goes to the more common one ("Collis" → Collis Café, not Collis Market).
@@ -281,6 +339,12 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
       const k = keyOf(a);
       return k && k !== keyOf(b.g.canonical) && winner.get(k) === b && !canonKeys.has(k) && !blocked.has(k);
     });
+    // Redirects ride after the others (at most 6), and never take a spelling another answer already uses.
+    const others = new Set(aliases.slice(0, 10).map(keyOf));
+    const redirects = b.redirects.filter((a) => {
+      const k = keyOf(a);
+      return k && k !== keyOf(b.g.canonical) && !others.has(k) && (!winner.has(k) || winner.get(k) === b) && !canonKeys.has(k) && !blocked.has(k);
+    }).slice(0, 6);
     let id = slugify(b.g.canonical) || 'answer';
     for (let n = 2; usedIds.has(id); n++) id = `${slugify(b.g.canonical)}-${n}`;
     usedIds.add(id);
@@ -290,7 +354,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     answers.push({
       id,
       canonical: b.g.canonical,
-      aliases: aliases.slice(0, 10),
+      aliases: [...aliases.slice(0, 10), ...redirects],
       sources,
       signals: signalsFor(b.score, isWord),
       verification: b.verified ? 'verified' : 'needs_check',
@@ -383,5 +447,7 @@ export async function populatePrompt(file: string, o: FetchOptions & { contentDi
     blockers,
     review,
     accepted: answers.map((a) => a.canonical),
+    citationsAdded,
+    aliasesAdded,
   };
 }

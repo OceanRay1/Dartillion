@@ -46,6 +46,7 @@ for (const id of wanted) {
     dictPath: '/usr/share/hunspell/en_US.dic',
   });
   const failed = r.sources.filter((s) => !s.ok).map((s) => s.source);
+  if (r.citationsAdded.length) console.log(`${id}: ${flag('dry') ? 'would add' : 'added'} ${r.citationsAdded.length} citation${r.citationsAdded.length === 1 ? '' : 's'} to sources.yaml: ${r.citationsAdded.join(', ')}`);
   const sources = r.sources.map((s) => (s.ok ? `${s.source} ${s.names}` : `${s.source} FAILED`)).join(', ');
   if (r.errors.length === 0) {
     if (!flag('dry')) renameSync(file, join(promptsDir, `${id}.yaml`));

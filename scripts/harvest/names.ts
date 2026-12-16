@@ -2,6 +2,7 @@
  * Cleaning candidate names and generating the spellings players type.
  * Generic across topics; per-prompt tweaks come from `aliasRules`.
  */
+import { normalizeKey } from '../../src/answers/normalize';
 import type { AliasRules, Harvest } from '../../src/content/schema';
 import { personAliases } from '../scrape-dartmouth';
 
@@ -34,6 +35,37 @@ const JUNK_PATTERNS: RegExp[] = [
   /\b(hours|schedule|calendar|policies|policy|faqs?|employment|careers?|jobs|contact|directory|resources|feedback)\b/i,
   /^(my|our|your|how|why|what|meet|welcome|introducing)\s/i, // headline openers (not "A Cappella")
 ];
+
+/**
+ * Other names for an answer, from Wikipedia redirects or Wikidata alternative
+ * labels, with the noisy ones removed:
+ *   - over 50 characters, or over 8 words
+ *   - a trailing "(…)" is stripped ("Aires (group)" → "Aires"); other
+ *     parentheses, or anything else odd (":", "/", "#", brackets), drop it
+ *   - lists, years, site furniture (the junk filter)
+ *   - one or two letters, unless it's an acronym like "DOC"
+ *   - the same name as the answer once case and punctuation are ignored
+ * Collisions with other answers are settled by the caller, which can see them.
+ */
+export function cleanRedirects(canonical: string, redirects: readonly string[]): string[] {
+  const own = normalizeKey(canonical);
+  const seen = new Set<string>([own]);
+  const out: string[] = [];
+  for (const raw of redirects) {
+    let s = raw.replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+    const stripped = /^(.*?)\s*\([^()]*\)\s*$/.exec(s);
+    if (stripped) s = stripped[1]!.trim();
+    if (!s || s.length > 50 || s.split(' ').length > 8) continue;
+    if (/[()[\]{}<>:/#|]/.test(s) || /^list of\b|disambiguation/i.test(s)) continue;
+    if (/^\d+$/.test(s) || looksLikeJunk(s)) continue;
+    if (s.length < 3 && !/^[A-Z]{2}$/.test(s)) continue;
+    const key = normalizeKey(s);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push(s);
+  }
+  return out;
+}
 
 export function looksLikeJunk(s: string): boolean {
   return JUNK_PATTERNS.some((re) => re.test(s));

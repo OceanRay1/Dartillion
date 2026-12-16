@@ -70,3 +70,16 @@ and 12 browser tests (now confirm typo fixes and use the new reveal list).
 - Docs: docs/ADDING-PROMPTS.md (how, plus an LLM template) and docs/source-library.md.
 - None of the new sources could be fetched here (no internet). Run
   `npm run content:library -- --check` once to see which work.
+
+# Batch 1: auto-citations, aliases, seed check
+
+- Auto-citations: any harvest source missing from sources.yaml gets an entry
+  (from the library entry's own `citation:`, else worked out from the rule),
+  on `content:new --use`, `content:populate` and `content:promote` (not on `--dry`).
+- `content:new --use a,b` writes the harvest lines from the shared library.
+- Aliases: Wikipedia redirects (rdlimit=50, namespace 0, disambiguation pages
+  skipped) and Wikidata altLabels, cached as `<key>.aliases.json` in harvest-cache/.
+  On by default for library sources, off for inline rules (`aliases: true` to
+  turn on; `populate --aliases` to try). Cleaned and collision-checked before use.
+- Lint: `seed-unbacked` warning, once per prompt, for seed answers no other source backs up.
+- Existing prompts are unchanged: a full repopulate gives identical YAML.

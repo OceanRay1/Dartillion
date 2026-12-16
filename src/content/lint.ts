@@ -21,6 +21,9 @@ export interface LintOptions {
 
 const STRONG = new Set(['primary', 'student_press', 'secondary', 'internal']);
 
+/** The source id of seed (starter-list) answers; the populate script writes it, lint reads it. */
+export const STARTER_SOURCE = 'dartillion-starter';
+
 export function lintContent(content: ContentBundle, options: LintOptions = {}): Issue[] {
   const config = options.config ?? GAME_CONFIG;
   const issues: Issue[] = [];
@@ -123,6 +126,18 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
       const factStrong = lone.fact.sources.some((s) => STRONG.has(content.sources[s]?.reliability ?? ''));
       if (!factStrong) at('error', 'lone-pine-fact-source', 'Lone Pine fact needs a non-tertiary source.', lone.id);
     }
+  }
+
+  // Seed answers nothing else backs up: no harvested source lists them (or a nickname of them),
+  // so a typo or an invented name would sit in the bank looking just like a real answer.
+  // One warning per prompt, naming the first few; confirm them and cite a source, or remove them.
+  const seeded = prompt.answers.filter((a) => a.sources.includes(STARTER_SOURCE));
+  const unbacked = seeded.filter((a) => a.sources.every((s) => s === STARTER_SOURCE) && a.verification !== 'verified');
+  if (unbacked.length) {
+    const names = unbacked.slice(0, 6).map((a) => a.canonical).join(', ');
+    const more = unbacked.length > 6 ? ` and ${unbacked.length - 6} more` : '';
+    const why = prompt.harvest.length ? '' : ' This prompt has no harvest sources.';
+    at('warn', 'seed-unbacked', `${unbacked.length} of ${seeded.length} seed answers aren't backed by any other source: ${names}${more}.${why}`);
   }
 
   // Pool size and distribution.

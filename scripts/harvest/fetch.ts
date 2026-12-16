@@ -39,7 +39,126 @@ async function get(url: string, f: typeof fetch, accept = 'application/json'): P
   throw new Error(`kept failing: ${url}`);
 }
 
-async function live(spec: Harvest, o: FetchOptions): Promise<string> {
+/** Other names found for each title or label: { "Dartmouth Aires": ["The Aires", …] }. */
+export type AliasMap = Record<string, string[]>;
+
+/** Cached next to the source's text, as <key>.aliases.json. */
+export function aliasFile(spec: Harvest, o: Pick<FetchOptions, 'cacheDir'>): string {
+  return join(o.cacheDir, cacheKey(spec).replace(/\.txt$/, '.aliases.json'));
+}
+
+function readAliasFile(spec: Harvest, o: Pick<FetchOptions, 'cacheDir'>): AliasMap | null {
+  const file = aliasFile(spec, o);
+  if (!existsSync(file)) return null;
+  try {
+    return JSON.parse(readFileSync(file, 'utf8')) as AliasMap;
+  } catch {
+    return null;
+  }
+}
+
+function writeAliasFile(spec: Harvest, o: Pick<FetchOptions, 'cacheDir'>, map: AliasMap): void {
+  mkdirSync(o.cacheDir, { recursive: true });
+  writeFileSync(aliasFile(spec, o), JSON.stringify(map, null, 1));
+}
+
+/** The most titles one source looks up; the rest keep the names they already have. */
+export const ALIAS_LOOKUP_CAP = 2000;
+const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Wikipedia redirects for article titles: every page that points at the
+ * article, in the main namespace only. Disambiguation pages are skipped,
+ * because their redirects belong to many things. A title is never resolved
+ * through its own redirect: "Smith" must not borrow another article's names.
+ */
+export async function wikipediaRedirects(titles: readonly string[], f: typeof fetch): Promise<AliasMap> {
+  const found = new Map<string, Set<string>>();
+  const unique = [...new Set(titles.filter((t) => t && !/[|#]/.test(t)))].slice(0, ALIAS_LOOKUP_CAP);
+  for (let i = 0; i < unique.length; i += 50) {
+    const batch = unique.slice(i, i + 50);
+    const base = `https://en.wikipedia.org/w/api.php?action=query&prop=redirects|pageprops&ppprop=disambiguation&rdlimit=50&rdnamespace=0&format=json&formatversion=2&origin=*&titles=${encodeURIComponent(batch.join('|'))}`;
+    let cont: Record<string, string> = {};
+    const normalized = new Map<string, string>();
+    const redirects = new Map<string, Set<string>>();
+    const skip = new Set<string>();
+    for (let round = 0; round < 20; round++) {
+      const url = base + Object.entries(cont).map(([k, v]) => `&${k}=${encodeURIComponent(v)}`).join('');
+      const json = (await (await get(url, f)).json()) as {
+        query?: {
+          normalized?: Array<{ from: string; to: string }>;
+          pages?: Array<{ title: string; redirects?: Array<{ title: string }>; pageprops?: { disambiguation?: unknown } }>;
+        };
+        continue?: Record<string, string>;
+      };
+      for (const n of json.query?.normalized ?? []) normalized.set(n.from, n.to);
+      for (const p of json.query?.pages ?? []) {
+        if (p.pageprops && 'disambiguation' in p.pageprops) skip.add(p.title);
+        const set = redirects.get(p.title) ?? new Set<string>();
+        for (const r of p.redirects ?? []) set.add(r.title);
+        redirects.set(p.title, set);
+      }
+      if (!json.continue) break;
+      cont = json.continue;
+      await pause(100);
+    }
+    for (const t of batch) {
+      const final = normalized.get(t) ?? t;
+      if (skip.has(final)) continue;
+      const set = redirects.get(final);
+      if (set?.size) found.set(t, set);
+    }
+    await pause(100);
+  }
+  return Object.fromEntries([...found].map(([k, v]) => [k, [...v].sort()]));
+}
+
+/** Wikidata alternative labels (English "also known as") for items, keyed by their label. */
+export async function wikidataAltLabels(items: ReadonlyMap<string, string>, f: typeof fetch): Promise<AliasMap> {
+  const out = new Map<string, Set<string>>();
+  const ids = [...items.keys()];
+  for (let i = 0; i < ids.length; i += 100) {
+    const values = ids.slice(i, i + 100).map((q) => `wd:${q}`).join(' ');
+    const query = `SELECT ?item ?alt WHERE { VALUES ?item { ${values} } ?item skos:altLabel ?alt . FILTER(LANG(?alt) = "en") }`;
+    const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`;
+    const json = (await (await get(url, f, 'application/sparql-results+json')).json()) as { results: { bindings: Array<Record<string, { value: string }>> } };
+    for (const b of json.results.bindings) {
+      const label = items.get(/Q\d+$/.exec(b.item?.value ?? '')?.[0] ?? '');
+      if (!label || !b.alt?.value) continue;
+      const set = out.get(label) ?? new Set<string>();
+      set.add(b.alt.value);
+      out.set(label, set);
+    }
+    await pause(100);
+  }
+  return Object.fromEntries([...out].map(([k, v]) => [k, [...v].sort()]));
+}
+
+export interface AliasResult {
+  map: AliasMap;
+  from: 'live' | 'cache' | 'none';
+  warning?: string;
+}
+
+/**
+ * Other names for the given answers' titles. Wikidata labels come with the
+ * main query (see fetchSource); Wikipedia redirects are looked up here. Both
+ * are cached in harvest-cache/, so --offline and nightly reruns reuse them.
+ */
+export async function fetchAliases(spec: Harvest, titles: readonly string[], o: FetchOptions): Promise<AliasResult> {
+  if (!spec.aliases || !['wikipedia', 'category', 'sparql'].includes(spec.kind)) return { map: {}, from: 'none' };
+  const cached = readAliasFile(spec, o);
+  if (spec.kind === 'sparql' || o.offline) return { map: cached ?? {}, from: cached ? 'cache' : 'none' };
+  try {
+    const map = await wikipediaRedirects(titles, o.fetchImpl);
+    writeAliasFile(spec, o, map);
+    return { map, from: 'live' };
+  } catch (e) {
+    return { map: cached ?? {}, from: cached ? 'cache' : 'none', warning: `redirect lookup failed (${(e as Error).message.slice(0, 80)})${cached ? '; used the cached copy' : ''}` };
+  }
+}
+
+async function live(spec: Harvest, o: FetchOptions, keepAliases?: (m: AliasMap) => void): Promise<string> {
   switch (spec.kind) {
     case 'wikipedia': {
       const url = `https://en.wikipedia.org/w/api.php?action=parse&page=${encodeURIComponent(spec.page ?? '')}&prop=wikitext&redirects=1&format=json&formatversion=2&origin=*`;
@@ -73,13 +192,24 @@ async function live(spec: Harvest, o: FetchOptions): Promise<string> {
       const json = (await (await get(url, o.fetchImpl, 'application/sparql-results+json')).json()) as { results: { bindings: Array<Record<string, { value: string }>> } };
       // An optional ?fame column (e.g. wikibase:sitelinks) rides along after a tab
       // and becomes the rarity signal for prompts without a seed list.
-      return json.results.bindings
+      const items = new Map<string, string>();
+      const lines = json.results.bindings
         .map((b) => {
           const label = (b.label ?? b.itemLabel ?? Object.entries(b).find(([k]) => /label$/i.test(k))?.[1])?.value ?? '';
+          const qid = /Q\d+$/.exec(b.item?.value ?? '')?.[0];
+          if (label && qid && !/^Q\d+$/.test(label)) items.set(qid, label);
           return label && b.fame?.value ? `${label}\t${b.fame.value}` : label;
         })
-        .filter((v) => v && !/^Q\d+$/.test(v))
-        .join('\n');
+        .filter((v) => v && !/^Q\d+$/.test(v));
+      if (spec.aliases && keepAliases && items.size) {
+        // Alternative labels are a bonus: if they fail, the names still count.
+        try {
+          keepAliases(await wikidataAltLabels(items, o.fetchImpl));
+        } catch {
+          /* no aliases this run */
+        }
+      }
+      return lines.join('\n');
     }
     case 'page': {
       const res = await get(spec.url ?? '', o.fetchImpl, 'text/html,application/xhtml+xml');
@@ -125,7 +255,8 @@ export async function fetchSource(spec: Harvest, o: FetchOptions): Promise<Fetch
   // The dictionary is a local file, so it needs no network even offline.
   if (!o.offline || spec.kind === 'dictionary') {
     try {
-      const text = await live(spec, o);
+      let altLabels: AliasMap | undefined;
+      const text = await live(spec, o, (m) => (altLabels = m));
       if (spec.kind !== 'dictionary' && existsSync(file)) {
         const cached = readFileSync(file, 'utf8');
         if (cached.length > 500 && text.length < cached.length * SHRINK_LIMIT) {
@@ -134,6 +265,7 @@ export async function fetchSource(spec: Harvest, o: FetchOptions): Promise<Fetch
       }
       mkdirSync(o.cacheDir, { recursive: true });
       writeFileSync(file, text);
+      if (altLabels) writeAliasFile(spec, o, altLabels);
       return { text, from: 'live' };
     } catch (e) {
       if (!existsSync(file)) throw e;

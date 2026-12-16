@@ -97,6 +97,13 @@ export const HarvestSchema = z
      * a seed match or a second, independent website to count.
      */
     trust: z.boolean().optional(),
+    /**
+     * Also collect other names for each answer: Wikipedia redirects (the pages
+     * that point at an article) and Wikidata alternative labels. Applies to
+     * wikipedia, category and sparql sources. On by default for library
+     * sources, off for rules written inline in a prompt; set it either way.
+     */
+    aliases: z.boolean().optional(),
   })
   .strict();
 
@@ -114,10 +121,19 @@ export const LibraryEntrySchema = HarvestSchema.partial({ source: true })
     about: z.string().min(8),
     /** Words to find it by: "dining", "buildings", "alumni". */
     topics: z.array(z.string()).min(1),
+    /**
+     * How to cite this source. Copied into sources.yaml the first time a
+     * prompt uses it, if it isn't there yet. Without it, a citation is worked
+     * out from the rule (Wikipedia page, category, Wikidata, or the page URL).
+     */
+    citation: SourceSchema.omit({ accessed: true }).optional(),
   })
   .strict();
 export type LibraryEntry = z.infer<typeof LibraryEntrySchema>;
 export const LibraryFileSchema = z.record(slug, LibraryEntrySchema);
+
+/** Source kinds that have other names to collect. */
+export const ALIAS_KINDS: ReadonlySet<string> = new Set(['wikipedia', 'category', 'sparql']);
 
 const OVERRIDE_DEFAULTS = new Set(['pick', 'depth', 'exclude', 'maxWords', 'splitOn']);
 
@@ -126,11 +142,14 @@ export function resolveHarvest(h: Harvest | HarvestRef, library: Record<string, 
   if (!('use' in h) || !h.use) return h as Harvest;
   const entry = library[h.use];
   if (!entry) throw new Error(`harvest uses "${h.use}", which isn't in content/harvest-library.yaml`);
-  const { about: _a, topics: _t, ...rule } = entry;
+  const { about: _a, topics: _t, citation: _c, ...rule } = entry;
   const { use, ...overrides } = h;
   // Only fields written in the prompt override; schema defaults on the ref don't.
   const written = Object.fromEntries(Object.entries(overrides).filter(([k, v]) => v !== undefined && !(OVERRIDE_DEFAULTS.has(k) && v === undefined)));
-  return HarvestSchema.parse({ source: use, ...rule, ...written });
+  const kind = (written.kind ?? rule.kind) as Harvest['kind'] | undefined;
+  // Library sources collect aliases by default (unless the entry or prompt says otherwise).
+  const aliasDefault = rule.aliases === undefined && written.aliases === undefined && kind !== undefined && ALIAS_KINDS.has(kind);
+  return HarvestSchema.parse({ source: use, ...(aliasDefault ? { aliases: true } : {}), ...rule, ...written });
 }
 
 export const AliasRulesSchema = z
