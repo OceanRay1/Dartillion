@@ -186,54 +186,55 @@ var GAME_CONFIG = Object.freeze({
 var TIER_IDS = ["prospie", "tour_guide", "trippee", "uga", "croo", "lone_pine"];
 var TIERS = Object.freeze({
   prospie: {
-    id: "prospie",
-    label: "Prospie",
+    id: 'prospie',
+    label: 'Prospie',
     points: 10,
-    glyph: "\u2581",
-    blurb: "Straight off the brochure. The first answer anyone gives.",
-    stamp: "Solid footing."
+    glyph: '\u2581',
+    blurb: 'You pronounce it dart-MOUTH.',
+    stamp: 'Solid footing.'
   },
   tour_guide: {
-    id: "tour_guide",
-    label: "Tour Guide",
+    id: 'tour_guide',
+    label: 'Tour Guide',
     points: 15,
-    glyph: "\u2582",
-    blurb: "The \u201Cfun fact\u201D every tour group hears. Feels clever; everyone says it.",
-    stamp: "Every tour group hears that one."
+    glyph: '\u2582',
+    blurb: 'A fun fact from your Dimensions tour.',
+    stamp: 'Every tour group hears that one.'
   },
   trippee: {
-    id: "trippee",
-    label: "Trippee",
+    id: 'trippee',
+    label: 'Trippee',
     points: 30,
-    glyph: "\u2583",
-    blurb: "A first-year a few weeks in. Past the obvious, still common.",
-    stamp: "Now you\u2019re on the trail."
+    glyph: '\u2583',
+    blurb: '\'30 a few weeks in. No frats yet.',
+    stamp: 'Now you\u2019re on the trail.'
   },
   uga: {
-    id: "uga",
-    label: "UGA",
+    id: 'uga',
+    label: 'UGA',
     points: 60,
-    glyph: "\u2585",
-    blurb: "Your floor\u2019s Undergraduate Advisor. Knows where everything is.",
-    stamp: "UGA-level. Respect."
+    glyph: '\u2585',
+    blurb: 'Your floor\u2019s UGA. Now we\u2019re talking.',
+    stamp: 'UGA-level. Respect.'
   },
   croo: {
-    id: "croo",
-    label: "Croo",
+    id: 'croo',
+    label: 'Croo',
     points: 85,
-    glyph: "\u2587",
-    blurb: "The upperclass insiders who run Trips. True deep cuts.",
-    stamp: "Croo-level. Almost nobody knows that."
+    glyph: '\u2587',
+    blurb: 'The insiders who run Trips. True pulls.',
+    stamp: 'Croo-level. Almost nobody knows that.'
   },
   lone_pine: {
-    id: "lone_pine",
-    label: "Lone Pine",
+    id: 'lone_pine',
+    label: 'Lone Pine',
     points: 100,
-    glyph: "\u2588",
-    blurb: "The one answer per prompt we hoped someone would find.",
-    stamp: "The Lone Pine. Nobody else is up here."
+    glyph: '\u2588',
+    blurb: 'You could step in the bonfire unfazed.',
+    stamp: 'The Lone Pine. Nobody else is up here.'
   }
 });
+
 var TIMEOUT_GLYPH = "\xB7";
 var TIMEOUT_MESSAGE = "The trail\u2019s still there tomorrow.";
 var MAX_TIER_POINTS = TIERS.lone_pine.points;
@@ -1609,10 +1610,10 @@ function howToBody(answerSeconds, promptCount) {
     h(
       "ol",
       { class: "howto__rules" },
-      h("li", {}, `${promptCount} prompts a day, the same for everyone. Each one names a category, like \u201CName a piece of Dartmouth slang.\u201D`),
-      h("li", {}, `You have ${answerSeconds} seconds to type one answer. Wrong guesses are free; keep trying until the clock runs out.`),
+      h("li", {}, `${promptCount} Dartmouth prompts a day. Each one names a category.`),
+      h("li", {}, `You have ${answerSeconds} seconds to answer. Don't be slow.`),
       h("li", {}, "Any valid answer climbs. Rarer answers climb higher."),
-      h("li", {}, "Your first accepted answer locks in. One climb per day, new every midnight Eastern.")
+      h("li", {}, "One climb per day, new every midnight - Dartmouth time.")
     ),
     h("h3", {}, "Who would say that?"),
     h(
@@ -1627,7 +1628,7 @@ function howToBody(answerSeconds, promptCount) {
       ))
     ),
     h("h3", {}, "The climb"),
-    h("p", {}, "Points become elevation on Mount Moosilauke. A perfect day lands on the 4,802-foot summit."),
+    h("p", {}, "All the way till Mount Moosilauke's 4,802-foot summit."),
     h("p", { class: "howto__ranks" }, CLIMB_RANKS.map((r2) => r2.label).join(", then "), "."),
     h("h3", {}, "Fine print"),
     h("p", {}, "Rarity is estimated from documented signals about how well known each answer is, until enough people have played to measure it. Spelling, capitals and punctuation don\u2019t matter, and small typos are forgiven on longer answers.")
