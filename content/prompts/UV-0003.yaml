@@ -1,6 +1,7 @@
 id: UV-0003
 text: "Name a New England city or town worth a road trip"
 scope: "Any city or town in New England over about 15,000 people. Hanover itself doesn’t count."
+hint: "New England places over 15,000 people."
 family: hanover
 shape: recall
 slots: [3]

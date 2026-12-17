@@ -1,6 +1,7 @@
 id: PLACE-0006
 text: "Name a building at Dartmouth where you’d go to class"
 scope: "Academic buildings with classrooms, labs or lecture halls, past or present."
+hint: "Academic buildings, past or present."
 family: place
 shape: recall
 slots: [4]

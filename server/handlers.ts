@@ -112,7 +112,7 @@ export function today(ctx: ServerContext, query: URLSearchParams): ApiResult {
     prompts: c.promptIds.map((id) => {
       const text = ctx.catalog.prompts[id];
       if (!text) return fail(500, 'missing_prompt', 'Today’s climb is misconfigured.');
-      return { id, text: text.text, ...(text.scope ? { scope: text.scope } : {}) };
+      return { id, text: text.text, ...(text.scope ? { scope: text.scope } : {}), ...(text.hint ? { hint: text.hint } : {}) };
     }),
   };
   return ok(body, { 'Cache-Control': 'no-store' });
@@ -201,6 +201,9 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
       res = { kind: 'invalid', reason: result.reason };
       break;
   }
+  // An answer-specific reveal line, when the content has one.
+  const roast = res.kind === 'accepted' ? prompt.roasts?.[res.answerId] : undefined;
+  if (res.kind === 'accepted' && roast) res = { ...res, roast };
   return ok(res, { 'Cache-Control': 'no-store' });
 }
 

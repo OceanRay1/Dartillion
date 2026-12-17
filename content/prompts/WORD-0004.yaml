@@ -1,6 +1,7 @@
 id: WORD-0004
 text: "Name a word that starts with SNOW"
 scope: "Any dictionary word beginning with “snow.” Not “snow” itself."
+hint: "Starts with snow. Not snow itself."
 family: word
 shape: wordplay
 slots: [5]

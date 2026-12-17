@@ -290,24 +290,33 @@ test('answers the bank lacks are judged on the spot and keep their score', async
   }
 });
 
-test('the sign marquee stays on screen on short laptops and during prompts', async () => {
+test('the prompt sign and its timer stay on screen on short laptops and phones', async () => {
   for (const viewport of [{ width: 1366, height: 640 }, { width: 1280, height: 720 }, { width: 390, height: 844 }]) {
     const ctx = await env.browser.newContext({ viewport });
     await ctx.route(/fonts\./, (r) => r.abort());
     const page = await ctx.newPage();
     await page.goto(`${env.base}/?date=2027-01-08`);
     await page.waitForSelector('.screen--trailhead');
-    const inView = () => page.evaluate(() => {
-      const m = document.getElementById('marquee')!;
-      const b = m.getBoundingClientRect();
-      return b.bottom <= innerHeight + 1 && b.top >= 0 && getComputedStyle(m).visibility === 'visible' && b.height > 20;
-    });
-    assert.equal(await inView(), true, `trailhead ${viewport.width}x${viewport.height}`);
+    const start = await page.getByRole('button', { name: 'Start today’s climb' }).boundingBox();
+    assert.ok(start && start.y >= 0 && start.y + start.height <= viewport.height, `start button visible at ${viewport.width}x${viewport.height}`);
     await page.getByRole('button', { name: 'Start today’s climb' }).click();
     await waitForAnswering(page);
-    assert.equal(await inView(), true, `prompt ${viewport.width}x${viewport.height}`);
-    const moving = await page.evaluate(() => getComputedStyle(document.querySelector('.marquee__track')!).animationName);
-    assert.equal(moving, 'marquee');
+    // The sign has dropped in: the whole card, the input and the timer bar are inside the viewport.
+    await page.waitForFunction(() => {
+      const r = document.querySelector('.prompt-card')!.getBoundingClientRect();
+      return r.top >= 0 && r.bottom <= innerHeight;
+    }, null, { timeout: 5_000 });
+    const box = await page.evaluate(() => {
+      const t = document.querySelector('.timer-row')!.getBoundingClientRect();
+      return {
+        input: document.getElementById('answer')!.getBoundingClientRect().bottom <= innerHeight,
+        timer: t.bottom <= innerHeight && t.width > 200,
+        clock: document.querySelector('.clock')!.getBoundingClientRect().width > 30,
+      };
+    });
+    assert.deepEqual(box, { input: true, timer: true, clock: true }, `prompt ${viewport.width}x${viewport.height}`);
+    assert.equal(await page.locator('#marquee').count(), 0, 'the old marquee is gone');
+    assert.equal(await horizontalOverflow(page), 0);
     await ctx.close();
   }
 });

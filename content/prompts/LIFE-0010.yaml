@@ -1,6 +1,7 @@
 id: LIFE-0010
 text: "Name a campus newspaper, magazine, radio station or other student media"
 scope: "Publications, broadcasters and media groups by or for Dartmouth students, past or present."
+hint: "Student publications and broadcasters, past or present."
 family: life
 shape: recall
 slots: [1]

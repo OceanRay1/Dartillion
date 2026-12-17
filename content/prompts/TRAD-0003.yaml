@@ -1,6 +1,7 @@
 id: TRAD-0003
 text: "Name something on a First-Year Trips packing list"
 scope: "Gear, clothes or supplies a trippee is told to bring."
+hint: "Gear, clothes or supplies trippees bring."
 family: trad
 shape: recall
 slots: [3]

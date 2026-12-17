@@ -1,6 +1,7 @@
 id: PLACE-0007
 text: "Name a building on or facing the Green"
 scope: "Any building whose front faces the Dartmouth Green, past or present."
+hint: "Buildings facing the Green, past or present."
 family: place
 shape: recall
 slots: [4]

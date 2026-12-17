@@ -1,6 +1,7 @@
 id: PEOP-0001
 text: Name a notable person who attended Dartmouth
 scope: Graduated or not. Faculty and presidents count only if they were also students.
+hint: "Attended Dartmouth, graduated or not."
 family: people
 shape: recall
 slots: [3, 4]

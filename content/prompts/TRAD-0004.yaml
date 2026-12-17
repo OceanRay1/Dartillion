@@ -1,6 +1,7 @@
 id: TRAD-0004
 text: "Name something students do on the Green"
 scope: "Activities, events and traditions that happen on the Dartmouth Green."
+hint: "Things that happen on the Green."
 family: trad
 shape: recall
 slots: [1]

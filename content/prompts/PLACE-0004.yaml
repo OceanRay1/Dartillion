@@ -1,6 +1,7 @@
 id: PLACE-0004
 text: "Name a research center or institute at Dartmouth"
 scope: "Centers, institutes and labs, from the Rockefeller Center to the Dickey Center."
+hint: "Centers, institutes and labs."
 family: place
 shape: recall
 slots: [4]

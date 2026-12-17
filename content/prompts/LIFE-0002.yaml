@@ -1,6 +1,7 @@
 id: LIFE-0002
 text: "Name a major or minor offered at Dartmouth"
 scope: "Any undergraduate major or minor in the Arts and Sciences, including programs like Quantitative Social Science."
+hint: "Undergraduate majors or minors in Arts and Sciences."
 family: life
 shape: recall
 slots: [1]

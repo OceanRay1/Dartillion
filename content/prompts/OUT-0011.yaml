@@ -1,6 +1,7 @@
 id: OUT-0011
 text: "Name a state park or state forest in New Hampshire or Vermont"
 scope: "Any state park, forest or recreation area in either state."
+hint: "State parks, forests or recreation areas."
 family: out
 shape: recall
 slots: [4]

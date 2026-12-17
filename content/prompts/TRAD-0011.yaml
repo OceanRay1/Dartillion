@@ -1,6 +1,7 @@
 id: TRAD-0011
 text: "Name a tradition tied to your class year"
 scope: "Traditions that follow a class through Dartmouth: things only first-years, sophomores, juniors or seniors do."
+hint: "Things only one class year does."
 family: trad
 shape: recall
 slots: [3]

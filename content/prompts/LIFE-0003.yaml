@@ -1,6 +1,7 @@
 id: LIFE-0003
 text: "Name a Dartmouth acronym or abbreviation"
 scope: "Initialisms and abbreviations students use for Dartmouth places, offices, programs and groups."
+hint: "Initialisms for campus places, offices and groups."
 family: life
 shape: recall
 slots: [1]

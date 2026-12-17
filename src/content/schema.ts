@@ -185,6 +185,14 @@ export const PromptSchema = z
     id: z.string().regex(/^[A-Z]+-\d{4}$/, 'like LIFE-0001'),
     text: z.string().min(8),
     scope: z.string().optional(),
+    /** One short line shown under the prompt, eight words at most. The full scope stays one tap away. */
+    hint: z.string().min(3).max(64).optional(),
+    /**
+     * Reveal lines for specific answers, keyed by answer id. They live above the
+     * harvest marker, so repopulating never loses them. Roast the player, never
+     * the answer's community: cultural events get the plain tier line.
+     */
+    roasts: z.record(slug, z.string().min(4).max(90)).default({}),
     family: z.enum(FAMILIES),
     shape: z.enum(SHAPES),
     slots: z.array(z.number().int().min(1).max(5)).min(1),

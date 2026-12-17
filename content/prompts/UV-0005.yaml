@@ -1,6 +1,7 @@
 id: UV-0005
 text: "Name a famous New Hampshire or Vermont landmark"
 scope: "Natural or human-made places either state is known for."
+hint: "Places New Hampshire or Vermont are known for."
 family: hanover
 shape: recall
 slots: [3]

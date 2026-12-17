@@ -1,6 +1,7 @@
 id: PLACE-0009
 text: "Name a statue, sculpture or piece of public art on campus"
 scope: "Outdoor sculptures, murals and public art at Dartmouth, past or present."
+hint: "Sculptures, murals and public art."
 family: place
 shape: recall
 slots: [3]

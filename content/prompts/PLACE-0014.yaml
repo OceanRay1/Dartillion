@@ -1,6 +1,7 @@
 id: PLACE-0014
 text: "Name something you’d see on a Dartmouth campus tour"
 scope: "Buildings, spaces and sights a tour guide points out."
+hint: "Sights a tour guide points out."
 family: place
 shape: recall
 slots: [1]

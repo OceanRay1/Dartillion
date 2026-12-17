@@ -199,3 +199,24 @@ test('guess limiter: excessive guesses per prompt are refused', async () => {
   advance(2_500);
   assert.equal((await call(ctx, 'POST', '/api/answer', { token: other, input: 'snow sculpture' })).status, 200);
 });
+
+test('today sends each prompt’s short hint; answers carry the content’s own reveal line', async () => {
+  const JAN6 = Date.parse('2027-01-06T20:00:00Z');
+  const { ctx } = makeCtx({ now: () => JAN6 });
+  const today = (await call(ctx, 'GET', '/api/today')).body as TodayResponse;
+  const place = today.prompts.find((p) => p.id === 'PLACE-0001');
+  assert.ok(place, 'PLACE-0001 is on the 2027-01-06 climb');
+  assert.equal(place.hint, 'Dining halls, cafés and restaurants in Hanover.');
+  assert.ok(!JSON.stringify(today).includes('roast'), 'roasts never ship in /today');
+
+  const index = today.prompts.findIndex((p) => p.id === 'PLACE-0001');
+  const token = signToken({ d: '2027-01-06', i: index, p: 'PLACE-0001', v: DEVICE, s: JAN6 - 3_000, r: false }, ctx.secret);
+  const foco = (await call(ctx, 'POST', '/api/answer', { token, input: 'foco' })).body as AnswerResponse;
+  assert.equal(foco.kind, 'accepted');
+  if (foco.kind === 'accepted') assert.equal(foco.roast, 'You named the place you already ate at three times today.');
+
+  // An answer with no line of its own gets none from the server; the client picks a tier line.
+  const pavilion = (await call(ctx, 'POST', '/api/answer', { token, input: 'the pavilion' })).body as AnswerResponse;
+  assert.equal(pavilion.kind, 'accepted');
+  if (pavilion.kind === 'accepted') assert.equal(pavilion.roast, undefined);
+});

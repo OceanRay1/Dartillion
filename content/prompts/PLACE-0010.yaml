@@ -1,6 +1,7 @@
 id: PLACE-0010
 text: "Name a room, stage, gallery or space in the Hop or the Hood"
 scope: "Named theaters, galleries, studios and spaces in the Hopkins Center or the Hood Museum."
+hint: "Named spaces in the Hop or the Hood."
 family: place
 shape: recall
 slots: [2]

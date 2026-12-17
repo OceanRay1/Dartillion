@@ -1,6 +1,22 @@
 id: TRAD-0002
 text: "Name a Big Weekend or other annual campus event"
 scope: "Anything held every year by the College, the classes or student groups. Ordinary parties don’t count."
+hint: "Yearly traditions only. Not ordinary parties."
+# Reveal lines for specific answers (answer id: line). Roast the player, never a community.
+roasts:
+  homecoming: "You ran around a bonfire and called it cardio."
+  winter-carnival: "You’ve seen one poster and said the name."
+  commencement: "Technically correct. The best kind of prospie."
+  green-key: "You have a Green Key story you’ll never tell your parents."
+  first-year-trips: "You still know your Trip leader’s middle name."
+  sophomore-summer: "Peaked the summer of sophomore year. Many do."
+  polar-bear-swim: "You jumped into Occom Pond and still bring it up."
+  family-weekend: "Your mom took a photo of you at FoCo."
+  hums: "You’ve heard a fraternity sing off-key on purpose."
+  dimensions: "You remember being a prospie a little too clearly."
+  dartmouth-idol: "You have a favorite Idol finalist and notes for the judges."
+  investiture: "You know what Investiture is. Nobody else does."
+  convocation: "You remember where you sat at Convocation. Nobody else does."
 family: trad
 shape: recall
 slots: [2]

@@ -1,6 +1,7 @@
 id: PLACE-0002
 text: "Name a residence hall at Dartmouth"
 scope: "Any undergraduate dorm, past or present. Fraternity and sorority houses don’t count."
+hint: "Undergrad dorms, past or present. No Greek houses."
 family: place
 shape: recall
 slots: [2]

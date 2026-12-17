@@ -114,6 +114,14 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
     }
   }
 
+  // The short hint under the prompt, and answer-specific reveal lines.
+  if (!prompt.hint) at('warn', 'hint-missing', 'No hint: the prompt screen will show the full scope instead. Add a hint of eight words or fewer.');
+  else if (prompt.hint.trim().split(/\s+/).length > 8) at('warn', 'hint-long', `Hint is ${prompt.hint.trim().split(/\s+/).length} words; keep it to eight or fewer.`);
+  const roastTargets = new Set(prompt.answers.map((a) => a.id));
+  for (const id of Object.keys(prompt.roasts ?? {})) {
+    if (!roastTargets.has(id)) at('error', 'roast-unknown', `Roast for "${id}", which is not an answer.`);
+  }
+
   // Lone Pine.
   const lone = prompt.answers.find((a) => a.id === prompt.lonePine);
   if (!lone) {

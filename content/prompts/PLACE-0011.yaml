@@ -1,6 +1,7 @@
 id: PLACE-0011
 text: "Name a building at Dartmouth with “Hall” in its name"
 scope: "Any campus building named something Hall, past or present."
+hint: "Any building named something Hall."
 family: place
 shape: recall
 slots: [5]

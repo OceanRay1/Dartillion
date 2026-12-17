@@ -1,6 +1,7 @@
 id: OUT-0009
 text: "Name a winter activity you can do near Hanover"
 scope: "Outdoor things to do in the snow and cold around the Upper Valley."
+hint: "Outdoor things to do in snow."
 family: out
 shape: recall
 slots: [3]

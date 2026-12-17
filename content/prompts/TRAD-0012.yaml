@@ -1,6 +1,7 @@
 id: TRAD-0012
 text: "Name a Dartmouth tradition from any season"
 scope: "Any recurring Dartmouth tradition, past or present, from the Bonfire to the Polar Bear Swim."
+hint: "Any recurring tradition, past or present."
 family: trad
 shape: recall
 slots: [4]

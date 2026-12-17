@@ -1,6 +1,7 @@
 id: HIST-0004
 text: "Name a former name of a Dartmouth building, place or program"
 scope: "What a campus place or program used to be called. Its current name doesn’t count."
+hint: "Old names only, not current ones."
 family: history
 shape: recall
 slots: [5]

@@ -1,6 +1,7 @@
 id: PLACE-0013
 text: "Name something called “Dartmouth ___”"
 scope: "Anything whose name starts with Dartmouth: places, groups, publications, events. Type the whole name or just what follows Dartmouth."
+hint: "Anything whose name starts with Dartmouth."
 family: place
 shape: recall
 slots: [2]

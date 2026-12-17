@@ -1,6 +1,7 @@
 id: OUT-0008
 text: "Name a kind of tree you’d see around campus"
 scope: "Trees growing in Hanover and the Upper Valley. Common names are fine."
+hint: "Trees growing around the Upper Valley."
 family: out
 shape: recall
 slots: [5]

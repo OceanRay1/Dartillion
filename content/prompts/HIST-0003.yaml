@@ -1,6 +1,7 @@
 id: HIST-0003
 text: "Name a covered bridge in New Hampshire or Vermont"
 scope: "Any covered bridge in either state, standing today. Use its usual name."
+hint: "Standing covered bridges in New Hampshire or Vermont."
 family: history
 shape: recall
 slots: [5]

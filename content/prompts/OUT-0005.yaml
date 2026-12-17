@@ -1,6 +1,7 @@
 id: OUT-0005
 text: "Name a ski area within two hours of Hanover"
 scope: "Downhill or Nordic ski areas in New Hampshire, Vermont or Massachusetts within about a two-hour drive."
+hint: "Downhill or Nordic, within two hours."
 family: out
 shape: recall
 slots: [2]

@@ -1,6 +1,7 @@
 id: OUT-0002
 text: "Name a lake, pond, river or brook within 30 minutes of campus"
 scope: "Any named body of water you could drive to from Hanover in about half an hour."
+hint: "Named water about 30 minutes away."
 family: out
 shape: recall
 slots: [4]

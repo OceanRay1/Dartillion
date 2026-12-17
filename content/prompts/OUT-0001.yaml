@@ -1,6 +1,7 @@
 id: OUT-0001
 text: Name a peak, trail or building on Mount Moosilauke
 scope: Anything on Dartmouth's mountain, past or present.
+hint: "Peaks, trails or buildings, past or present."
 family: out
 shape: recall
 slots: [3, 4, 5]

@@ -1,6 +1,7 @@
 id: PEOP-0002
 text: "Name a cultural celebration or heritage event on campus"
 scope: "Holidays, heritage months and cultural festivals that Dartmouth students mark with events."
+hint: "Holidays, heritage months and cultural festivals."
 family: people
 shape: recall
 slots: [5]

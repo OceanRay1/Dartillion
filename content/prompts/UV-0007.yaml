@@ -1,6 +1,7 @@
 id: UV-0007
 text: "Name a shop or business in downtown Hanover (not a restaurant)"
 scope: "Stores, banks, theaters, hotels and services on or near Main Street. Restaurants and cafés are a different prompt."
+hint: "Stores and services. Not restaurants."
 family: hanover
 shape: recall
 slots: [4]

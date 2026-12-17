@@ -1,6 +1,7 @@
 id: TRAD-0001
 text: Name a Winter Carnival event or tradition
 scope: Past or present both count. Parties and general winter activities don't.
+hint: "Past or present. Not parties."
 family: trad
 shape: recall
 slots: [2, 3]

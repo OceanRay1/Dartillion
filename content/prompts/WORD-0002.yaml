@@ -1,6 +1,7 @@
 id: WORD-0002
 text: Name a word you can spell with the letters in DARTMOUTH
 scope: Four or more letters. Use each letter only as often as it appears (there are two T’s). No names.
+hint: "Four or more letters. Two T’s. No names."
 family: word
 shape: wordplay
 slots:

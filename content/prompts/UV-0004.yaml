@@ -1,6 +1,7 @@
 id: UV-0004
 text: "Name a weather or seasonal word every Hanover student learns"
 scope: "Words for New England weather, seasons and what they do to campus. Not just any weather word: think “mud season.”"
+hint: "New England weather words, like mud season."
 family: hanover
 shape: recall
 slots: [5]

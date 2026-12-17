@@ -1,6 +1,7 @@
 id: LIFE-0014
 text: "Name a Dartmouth student newspaper or magazine"
 scope: "Past or present both count."
+hint: "Past or present both count."
 family: life
 shape: recall
 slots: [2, 3]

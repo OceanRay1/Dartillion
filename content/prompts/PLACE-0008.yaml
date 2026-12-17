@@ -1,6 +1,7 @@
 id: PLACE-0008
 text: "Name a dorm cluster, house community or quad"
 scope: "Groupings of residence halls and the six house communities."
+hint: "Residence clusters and the six house communities."
 family: place
 shape: recall
 slots: [2]

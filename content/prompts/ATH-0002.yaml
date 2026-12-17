@@ -1,6 +1,7 @@
 id: ATH-0002
 text: "Name a PE class or intramural sport at Dartmouth"
 scope: "Classes that count toward the physical education requirement, or intramural sports."
+hint: "PE classes or intramural sports."
 family: athletics
 shape: recall
 slots: [3]

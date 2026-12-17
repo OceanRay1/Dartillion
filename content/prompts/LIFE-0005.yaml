@@ -1,6 +1,7 @@
 id: LIFE-0005
 text: "Name a job a student can have on campus"
 scope: "Paid or volunteer roles undergraduates hold at Dartmouth."
+hint: "Paid or volunteer student roles."
 family: life
 shape: recall
 slots: [1]

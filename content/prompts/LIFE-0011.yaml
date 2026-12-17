@@ -1,6 +1,7 @@
 id: LIFE-0011
 text: "Name a Greek house or undergraduate society at Dartmouth"
 scope: "Fraternities, sororities, gender-inclusive houses and senior societies, past or present."
+hint: "Greek houses or senior societies, past or present."
 family: life
 shape: recall
 slots: [1]

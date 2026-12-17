@@ -1,6 +1,7 @@
 id: OUT-0004
 text: "Name an animal you might spot around Hanover"
 scope: "Wild animals native to or common in the Upper Valley: mammals, birds, fish, reptiles, amphibians and insects all count."
+hint: "Upper Valley wildlife, big or small."
 family: out
 shape: recall
 slots: [3]

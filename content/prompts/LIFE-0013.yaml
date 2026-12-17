@@ -1,6 +1,7 @@
 id: LIFE-0013
 text: "Name a Dartmouth a cappella group"
 scope: "Past or present both count."
+hint: "Past or present both count."
 family: life
 shape: recall
 slots: [2, 3]

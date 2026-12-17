@@ -1,6 +1,7 @@
 id: PLACE-0012
 text: "Name a pond, field or open space on campus"
 scope: "Lawns, greens, ponds, parks and outdoor spaces on or next to campus."
+hint: "Lawns, ponds, parks and open spaces."
 family: place
 shape: recall
 slots: [5]

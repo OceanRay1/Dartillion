@@ -1,6 +1,7 @@
 id: OUT-0007
 text: "Name a hiking trail or mountain within an hour of campus"
 scope: "Named peaks, hills and trails within about an hour’s drive of Hanover."
+hint: "Peaks, hills or trails within an hour."
 family: out
 shape: recall
 slots: [3]

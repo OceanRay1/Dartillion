@@ -1,6 +1,7 @@
 id: LIFE-0009
 text: "Name a student club or organization at Dartmouth"
 scope: "Any recognized undergraduate club, group or student organization."
+hint: "Any recognized undergraduate group."
 family: life
 shape: recall
 slots: [1]

@@ -1,6 +1,7 @@
 id: ATH-0004
 text: "Name a team the Big Green plays against"
 scope: "Any college Dartmouth varsity teams compete against, in the Ivy League or out of it."
+hint: "Any college Dartmouth teams compete against."
 family: athletics
 shape: recall
 slots: [2]

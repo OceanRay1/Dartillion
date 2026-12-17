@@ -1,6 +1,7 @@
 id: HIST-0005
 text: "Name a Dartmouth invention, discovery or first"
 scope: "Things invented, coined, discovered or done first at Dartmouth or by its people."
+hint: "Invented, coined or done first here."
 family: history
 shape: recall
 slots: [4]

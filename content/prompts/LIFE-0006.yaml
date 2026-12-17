@@ -1,6 +1,7 @@
 id: LIFE-0006
 text: "Name something served at a Dartmouth dining location"
 scope: "Foods and drinks you can get at FoCo, Collis, Novack, the Courtyard Café or other DDS spots."
+hint: "Food or drinks from any DDS spot."
 family: life
 shape: recall
 slots: [1]

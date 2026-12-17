@@ -1,6 +1,7 @@
 id: ATH-0001
 text: "Name a varsity or club sport at Dartmouth"
 scope: "Any sport Dartmouth fields a varsity or club team in, men’s, women’s or coed."
+hint: "Varsity or club teams, any gender."
 family: athletics
 shape: recall
 slots: [3]

@@ -100,6 +100,59 @@ export class Sound {
     });
   }
 
+  /** A short filtered noise burst: wood knocks, footsteps, stamps. */
+  private knock(t: number, dur: number, freq: number, vol: number, type: BiquadFilterType = 'bandpass'): void {
+    const ctx = this.ctx!;
+    const len = Math.max(1, Math.floor(ctx.sampleRate * dur));
+    const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+    const data = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    const filter = ctx.createBiquadFilter();
+    filter.type = type;
+    filter.frequency.value = freq;
+    filter.Q.value = 1.2;
+    const gain = ctx.createGain();
+    gain.gain.value = vol;
+    src.connect(filter).connect(gain).connect(this.master!);
+    src.start(t);
+  }
+
+  /** Typing into the sign: a soft wood tap. */
+  key(): void {
+    this.play((t) => this.knock(t, 0.035, 1800 + Math.random() * 600, 0.3));
+  }
+
+  /** The prompt sign landing on its ropes. */
+  thud(): void {
+    this.play((t) => {
+      this.knock(t, 0.08, 220, 0.7, 'lowpass');
+      this.tone(80, t, 0.1, 'sine', 0.35, 50);
+    });
+  }
+
+  /** Crossing into a new zone of the mountain. */
+  zone(): void {
+    this.play((t) => {
+      this.tone(660, t, 0.25, 'triangle', 0.25);
+      this.tone(990, t + 0.09, 0.35, 'triangle', 0.2);
+    });
+  }
+
+  /** Passing a tier threshold on the way up; higher tiers ring higher. */
+  guide(index: number): void {
+    this.play((t) => this.tone(300 + index * 90, t, 0.05, 'triangle', 0.07));
+  }
+
+  /** The ink stamp landing on the register tag. */
+  stamp(): void {
+    this.play((t) => {
+      this.knock(t, 0.09, 260, 0.8, 'lowpass');
+      this.tone(90, t, 0.12, 'sine', 0.4, 50);
+    });
+  }
+
   tick(secondsLeft: number): void {
     this.play((t) => this.tone(secondsLeft <= 2 ? 1320 : 990, t, 0.04, 'square', 0.06));
   }

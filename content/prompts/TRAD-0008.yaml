@@ -1,6 +1,7 @@
 id: TRAD-0008
 text: "Name a Commencement or senior-year tradition"
 scope: "Things seniors do in their last term, at Class Day or at Commencement."
+hint: "Last term, Class Day or Commencement."
 family: trad
 shape: recall
 slots: [2]

@@ -1,6 +1,7 @@
 id: WORD-0003
 text: "Name a word that contains GREEN"
 scope: "Any dictionary word with “green” somewhere inside it. Not “green” itself, and no names."
+hint: "Contains green. Not green itself. No names."
 family: word
 shape: wordplay
 slots: [5]

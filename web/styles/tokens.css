@@ -10,8 +10,20 @@
   --green: #2e6b4a;
   --green-bright: #3f8a5f;
   --snow: #f4eedd;
-  --parchment: #e6dab8;
+  --parchment: #efe4c6;
   --parchment-deep: #d7c89f;
+  /* Trail-sign wood, char and lantern light */
+  --wood: #5f3d22;
+  --wood-2: #5a3a20;
+  --wood-3: #62402a;
+  --wood-dark: #34221a;
+  --char: #2a1a0e;
+  --char-deep: #120a05;
+  --lantern: #f2c14e;
+  --lantern-deep: #b8862b;
+  --ink: #2a1a0e;
+  --kicker: #cfae7a;
+  --scope-ink: #e2cfa3;
   --gold: #d9a93e;
   --gold-deep: #a97c1f;
   --slate: #24272a;
@@ -57,6 +69,9 @@
 
   /* Motion */
   --ease-step: steps(4, end);
+  --ease-out: cubic-bezier(.2, 1.25, .35, 1);
+  --ease-inout: cubic-bezier(.65, 0, .25, 1);
+  --edge: clamp(14px, 2.6vw, 40px);
   --dur-fast: 120ms;
   --dur: 220ms;
   --dur-slow: 480ms;

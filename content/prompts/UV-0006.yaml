@@ -1,6 +1,7 @@
 id: UV-0006
 text: "Name a food or drink New England is known for"
 scope: "Dishes, products and brands associated with any of the six New England states."
+hint: "Foods, products and brands from New England."
 family: hanover
 shape: recall
 slots: [4]

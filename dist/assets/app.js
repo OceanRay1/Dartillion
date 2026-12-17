@@ -186,57 +186,57 @@ var GAME_CONFIG = Object.freeze({
 var TIER_IDS = ["prospie", "tour_guide", "trippee", "uga", "croo", "lone_pine"];
 var TIERS = Object.freeze({
   prospie: {
-    id: 'prospie',
-    label: 'Prospie',
-    points: 10,
-    glyph: '\u2581',
-    blurb: 'You pronounce it dart-MOUTH.',
-    stamp: 'Solid footing.'
+  id: "prospie",
+  label: "Prospie",
+  points: 10,
+  glyph: "\u2581",
+  blurb: "You pronounce it dart-MOUTH.",
+  stamp: "Solid footing.",
   },
   tour_guide: {
-    id: 'tour_guide',
-    label: 'Tour Guide',
+    id: "tour_guide",
+    label: "Tour Guide",
     points: 15,
-    glyph: '\u2582',
-    blurb: 'A fun fact from your Dimensions tour.',
-    stamp: 'Every tour group hears that one.'
+    glyph: "\u2582",
+    blurb: "A fun fact from your Dimensions tour.",
+    stamp: "Every tour group hears that one.",
   },
   trippee: {
-    id: 'trippee',
-    label: 'Trippee',
+    id: "trippee",
+    label: "Trippee",
     points: 30,
-    glyph: '\u2583',
-    blurb: '\'30 a few weeks in. No frats yet.',
-    stamp: 'Now you\u2019re on the trail.'
+    glyph: "\u2583",
+    blurb: "\'30\ A few weeks in. No frats yet.",
+    stamp: "Now you\u2019re on the trail.",
   },
   uga: {
-    id: 'uga',
-    label: 'UGA',
+    id: "uga",
+    label: "UGA",
     points: 60,
-    glyph: '\u2585',
-    blurb: 'Your floor\u2019s UGA. Now we\u2019re talking.',
-    stamp: 'UGA-level. Respect.'
+    glyph: "\u2585",
+    blurb: "Your floor\u2019s UGA. Now we\u2019re talking.",
+    stamp: "UGA-level. Respect.",
   },
   croo: {
-    id: 'croo',
-    label: 'Croo',
+    id: "croo",
+    label: "Croo",
     points: 85,
-    glyph: '\u2587',
-    blurb: 'The insiders who run Trips. True pulls.',
-    stamp: 'Croo-level. Almost nobody knows that.'
+    glyph: "\u2587",
+    blurb: "The insiders who run Trips. True pulls.",
+    stamp: "Croo-level. Almost nobody knows that.",
   },
   lone_pine: {
-    id: 'lone_pine',
-    label: 'Lone Pine',
+    id: "lone_pine",
+    label: "Lone Pine",
     points: 100,
-    glyph: '\u2588',
-    blurb: 'You could step in the bonfire unfazed.',
-    stamp: 'The Lone Pine. Nobody else is up here.'
-  }
-});
+    glyph: "\u2588",
+    blurb: "You could step in the bonfire unfazed.",
+    stamp: "The Lone Pine. Nobody else is up here.",
+  },
 
+
+});
 var TIMEOUT_GLYPH = "\xB7";
-var TIMEOUT_MESSAGE = "The trail\u2019s still there tomorrow.";
 var MAX_TIER_POINTS = TIERS.lone_pine.points;
 var CLIMB_RANKS = Object.freeze([
   { id: "lodj", label: "Lodj Lounger", minFraction: 0 },
@@ -314,6 +314,8 @@ var Climb = class {
     __publicField(this, "lastCorrected", false);
     /** True when the AI judge (not the curated bank) accepted the last answer. */
     __publicField(this, "lastJudged", false);
+    /** The content's own reveal line for the last accepted answer, if it has one. */
+    __publicField(this, "lastRoast", null);
     /**
      * A typo fix the server wants the player to confirm (Krillion-style): the
      * box now shows `canonical`; submitting it again scores, editing clears it.
@@ -453,6 +455,7 @@ var Climb = class {
     if (res.kind === "accepted") {
       this.lastCorrected = res.corrected;
       this.lastJudged = res.judged === true;
+      this.lastRoast = res.roast ?? null;
     }
     this.dispatch({ type: "SUBMIT", now: at, verdict });
     const after = this.state;
@@ -607,27 +610,60 @@ function sameIds(a, b) {
   return a.length === b.length && a.every((x, i) => x === b[i]);
 }
 
-// web/src/scene/sprites.ts
-var PALETTE = {
-  b: "#7a5634",
-  // body
-  d: "#4a321d",
-  // shadow / legs
-  a: "#e6dab8",
-  // antlers
-  h: "#2e6b4a",
-  // knit hat
-  p: "#d9a93e",
-  // hat pom
-  e: "#0e2419",
-  // eye
-  n: "#c08b5c",
-  // snout
-  l: "#f2c14e",
-  // lantern
-  f: "#c8553d"
-  // flair scarf
+// web/src/scene/palette.ts
+var ZONE_TONES = [
+  { s: "#0b1b14", m: "#10251b", l: "#152f20" },
+  { s: "#09170f", m: "#0d2016", l: "#122a1c" },
+  { s: "#1b2c25", m: "#25392e", l: "#334a39" },
+  { s: "#26333c", m: "#36454e", l: "#566066" },
+  { s: "#6f8190", m: "#98a7b0", l: "#d2cdc0" }
+];
+var RIM_WEST = "#d79a5a";
+var RIM_EAST = "#47606f";
+var SKY_NIGHT = [["#030a07", 0], ["#06140d", 0.5], ["#0b2117", 1]];
+var SKY_DAWN = [["#1a1840", 0], ["#4a2a5a", 0.34], ["#b5554a", 0.66], ["#f2a65a", 0.84], ["#ffd58a", 1]];
+var FAR_RIDGES = [
+  { fill: "#22343a", rim: "#3c5258" },
+  { fill: "#1a2a30", rim: "#30454a" },
+  { fill: "#132228", rim: "#24383c" }
+];
+var CLOUD = ["#9fa9a6", "#c3cac5"];
+var SUN = "#ffd27a";
+var STAR = "#f4eedd";
+var TRAIL = "#f0c25a";
+var TRAIL_CASE = "#140d07";
+var LANTERN = "#f2c14e";
+var PAL = {
+  // Forest tones sit close together on purpose: fewer bright specks behind the UI.
+  pine: { G: "#183522", g: "#0f2419", t: "#07130d" },
+  pineDark: { G: "#0c1e15", g: "#08150e", t: "#050d09" },
+  spire: { G: "#15321f", g: "#0b1f15", t: "#06110b" },
+  birch: { w: "#b9b3a2", k: "#1a1a14", G: "#22452e", g: "#163424" },
+  krumm: { G: "#3f6146", g: "#25392e", t: "#1b2c25" },
+  flagTree: { G: "#2f5338", g: "#1c3426", t: "#2a1d12" },
+  rock: { L: "#9aa09a", m: "#6c726c", s: "#424843" },
+  granite: { L: "#7d878a", m: "#566066", s: "#36454e" },
+  snow: { W: "#ebe5d8", w: "#b6c0c5" },
+  sign: { p: "#7a5634", P: "#5a3f26", y: LANTERN },
+  lodj: { r: "#3a2a1c", R: "#52392a", w: "#5c4128", y: LANTERN, c: "#2a1d12" },
+  bus: { w: "#dcdcd2", y: LANTERN, l: "#fff6c0", g: "#1f6b45", k: "#0b0b0b" },
+  lonePine: { G: "#ffe07a", g: "#c99630", t: "#7a5a1c" }
 };
+var MOOSE_PAL = {
+  b: "#7a5634",
+  d: "#4a321d",
+  a: "#e6dab8",
+  h: "#2e6b4a",
+  p: "#d9a93e",
+  e: "#0e2419",
+  n: "#c08b5c",
+  l: LANTERN,
+  f: "#c8553d"
+};
+var MOOSE_TOPLIGHT = { b: "#a8794a", h: "#4f9a6c", a: "#fff4d8", n: "#e0ad7c" };
+var OUTLINE = "#0a0705";
+
+// web/src/scene/sprites.ts
 var MOOSE_TOP = [
   "..a.a...a.a.....",
   "..aaa...aaa.....",
@@ -642,49 +678,113 @@ var MOOSE_TOP = [
   "bbbbbbbbbb......",
   "bbbbbbbbbd......"
 ];
-var LEGS_A = [".d..d...d..d....", ".d..d...d..d....", ".d..d...d..d...."];
-var LEGS_B = ["..d..d...d.d....", ".d...d..d...d...", ".d....d.d...d..."];
-var SIT = ["dbbbbbbbbbd.....", "dd.......dd.....", "................"];
-var MOOSE_FRAMES = {
-  stand: [...MOOSE_TOP, ...LEGS_A],
-  step: [...MOOSE_TOP, ...LEGS_B],
-  sit: ["................", ...MOOSE_TOP.slice(0, 11), ...SIT].slice(0, 15)
+var MOOSE = {
+  stand: [...MOOSE_TOP, ".d..d...d..d....", ".d..d...d..d....", ".d..d...d..d...."],
+  step: [...MOOSE_TOP, "..d..d...d.d....", ".d...d..d...d...", ".d....d.d...d..."],
+  sit: ["................", ...MOOSE_TOP.slice(0, 11), "dbbbbbbbbbd.....", "dd.......dd.....", "................"]
 };
-var PINE = [
-  "..g..",
-  ".ggg.",
-  "..g..",
-  ".ggg.",
-  "ggggg",
-  "..t.."
-];
-var LODJ = [
-  "....rr....",
-  "..rrrrrr..",
-  ".rrrrrrrr.",
-  "rrrrrrrrrr",
-  ".wwwwwwww.",
-  ".wwyywwyw.",
-  ".wwyywwww.",
-  ".wwwwwwww."
-];
-var LODJ_PALETTE = { r: "#3a2a1c", w: "#5c4128", y: "#f2c14e" };
-function drawSprite(ctx, sprite, x, y, palette, flip = false) {
-  const w = sprite[0].length;
-  for (let row = 0; row < sprite.length; row++) {
-    const line = sprite[row];
-    for (let col = 0; col < w; col++) {
-      const ch = line[col];
+var SPR = {
+  pine: ["..G..", ".GGg.", ".GGg.", "GGGgg", ".GGg.", "GGggg", "..t.."],
+  spire: ["..G..", "..Gg.", ".GGg.", ".GGg.", ".GGgg", "GGGgg", ".GGg.", "GGGgg", "..t.."],
+  round: [".GGg.", "GGGgg", "GGggg", ".Ggg.", "..t.."],
+  krumm: ["..Gg.", ".GGgg", "GGgg."],
+  krumm2: [".Gg..", "GGgg.", ".GGgg"],
+  // Flag trees: the prevailing wind strips the west side, so branches stream east.
+  flag: ["..G....", "..Gg...", "..G....", "..GGgg.", "..Gg...", "..GGggg", "..Gg...", "..t...."],
+  flagSmall: [".G...", ".GGg.", ".G...", ".GGgg", ".t..."],
+  rock: [".LLm.", "LLmms", "Lmmss"],
+  boulder: ["..LLm..", ".LLmmm.", "LLmmmss"],
+  shelf: ["LLLLLLLLm..", "mmmmmmmmsss"],
+  cairn: ["..L..", ".Lm..", ".LLm.", "LLmms"],
+  lodj: ["......c.....", "....RRcrr...", "..RRRRrrrr..", ".RRRRRrrrrr.", "RRRRRRrrrrrr", ".wwwwwwwwww.", ".wyywwyywyw.", ".wyywwyywww.", ".wwwwwwwwww."],
+  bus: [".wwwwwwwwwwwwww.", "wyywyywyywyywyww", "wwwwwwwwwwwwwwwl", "gggggggggggggggg", "wwwwwwwwwwwwwwww", "..kk.......kk..."]
+};
+var DIGITS = {
+  "0": ["###", "#.#", "#.#", "#.#", "###"],
+  "2": ["###", "..#", "###", "#..", "###"],
+  "4": ["#.#", "#.#", "###", "..#", "..#"],
+  "8": ["###", "#.#", "###", "#.#", "###"]
+};
+function drawSprite(ctx, s, x, y, pal, flip = false) {
+  const w = s[0].length;
+  for (let r2 = 0; r2 < s.length; r2++) {
+    const row = s[r2];
+    for (let c = 0; c < w; c++) {
+      const ch = row[c];
       if (ch === ".") continue;
-      const color = palette[ch];
-      if (!color) continue;
-      ctx.fillStyle = color;
-      ctx.fillRect(x + (flip ? w - 1 - col : col), y + row, 1, 1);
+      const col = pal[ch];
+      if (!col) continue;
+      ctx.fillStyle = col;
+      ctx.fillRect(x + (flip ? w - 1 - c : c), y + r2, 1, 1);
+    }
+  }
+}
+function drawHero(ctx, s, x, y, pal, flip = false, toplight = MOOSE_TOPLIGHT) {
+  const w = s[0].length;
+  const on = (r2, c) => r2 >= 0 && r2 < s.length && c >= 0 && c < w && s[r2][c] !== ".";
+  ctx.fillStyle = OUTLINE;
+  for (let r2 = -1; r2 <= s.length; r2++) {
+    for (let c = -1; c <= w; c++) {
+      if (on(r2, c)) continue;
+      if (on(r2 - 1, c) || on(r2 + 1, c) || on(r2, c - 1) || on(r2, c + 1)) ctx.fillRect(x + (flip ? w - 1 - c : c), y + r2, 1, 1);
+    }
+  }
+  for (let r2 = 0; r2 < s.length; r2++) {
+    for (let c = 0; c < w; c++) {
+      const ch = s[r2][c];
+      if (ch === ".") continue;
+      const col = !on(r2 - 1, c) && toplight[ch] || pal[ch];
+      if (!col) continue;
+      ctx.fillStyle = col;
+      ctx.fillRect(x + (flip ? w - 1 - c : c), y + r2, 1, 1);
     }
   }
 }
 
-// web/src/scene/terrain.ts
+// web/src/landmarks.ts
+var RANK_LABELS = {
+  sunriker: "Sunrikers catch their breath",
+  treeline: "Above treeline",
+  ridge: "Out on the ridge",
+  summit_push: "The summit push"
+};
+var FLAVOR = [
+  [0.1, "Trippees stop for gorp"],
+  [0.28, "Prospies turn back"],
+  [0.43, "Tour guides stop walking backwards"],
+  [0.57, "Only UGAs know this trail"],
+  [0.82, "Croo-only from here"]
+];
+var ft = (fraction) => Math.round(fraction * GAME_CONFIG.summitFt);
+var LANDMARKS = [
+  { ft: 0, label: "Trailhead at the Lodj", kind: "start" },
+  ...CLIMB_RANKS.filter((r2) => r2.minFraction > 0 && r2.minFraction < 1).map((r2) => ({
+    ft: ft(r2.minFraction),
+    label: RANK_LABELS[r2.id] ?? r2.label,
+    kind: "rank"
+  })),
+  ...FLAVOR.map(([f, label]) => ({ ft: ft(f), label, kind: "flavor" })),
+  { ft: GAME_CONFIG.summitFt, label: "Moosilauke summit, 4,802 ft", kind: "summit" }
+].sort((a, b) => a.ft - b.ft);
+var rankAt = (id) => CLIMB_RANKS.find((r2) => r2.id === id)?.minFraction ?? 0;
+var ZONES = [
+  { id: "lodj", name: "Lodj woods", fraction: 0, line: "Trailhead at the Lodj" },
+  { id: "spruce", name: "Spruce-fir", fraction: rankAt("sunriker"), line: RANK_LABELS.sunriker },
+  { id: "krummholz", name: "Krummholz", fraction: rankAt("treeline"), line: RANK_LABELS.treeline },
+  { id: "ridge", name: "The ridge", fraction: rankAt("ridge"), line: RANK_LABELS.ridge },
+  { id: "summit", name: "Summit cone", fraction: 0.82, line: "Croo-only from here" }
+];
+function passed(from, to) {
+  return LANDMARKS.filter((l) => l.ft > from && l.ft <= to);
+}
+function nextAbove(at) {
+  return LANDMARKS.find((l) => l.ft > at) ?? null;
+}
+function highestReached(at) {
+  return [...LANDMARKS].reverse().find((l) => l.ft <= at) ?? LANDMARKS[0];
+}
+
+// web/src/scene/world.ts
 function rng(seed) {
   let s = seed >>> 0 || 1;
   return () => {
@@ -694,366 +794,481 @@ function rng(seed) {
     return (s >>> 0) % 1e4 / 1e4;
   };
 }
-function layoutFor(w, h2) {
-  const portrait = h2 > w * 1.1;
-  const cx = Math.round(w * 0.5);
-  const summitY = Math.round(h2 * (portrait ? 0.5 : 0.5));
-  const baseY = h2 - 2;
-  const rise = baseY - summitY;
-  const halfBase = Math.max(rise * 1.15, Math.min(w * 0.62, rise * 2.2));
-  const r2 = rng(4802);
-  const top = new Int16Array(w);
-  for (let x = 0; x < w; x++) {
-    const d = Math.abs(x - cx) / halfBase;
-    const shoulder = x < cx ? Math.max(0, 0.08 - Math.abs(d - 0.42) * 0.5) * rise : 0;
-    let y = summitY + Math.pow(d, 0.92) * rise - shoulder;
-    y += Math.floor(r2() * 2);
-    top[x] = Math.round(Math.min(baseY, y) / 2) * 2;
-  }
-  top[cx] = summitY;
-  const halfWidthAt = (y) => {
-    const frac = (y - summitY) / rise;
-    return Math.max(2, frac * halfBase * 0.5);
-  };
-  const turns = Math.max(4, Math.min(7, Math.round(rise / 18)));
-  const trail = [];
-  const startY = baseY - 6;
-  for (let k = 0; k < turns; k++) {
-    const y = Math.round(startY - k * (startY - summitY - 6) / turns);
-    const side = k % 2 === 0 ? -1 : 1;
-    trail.push([Math.round(cx + side * halfWidthAt(y) * 0.75), y]);
-  }
-  trail.push([cx, summitY + 1]);
-  const lengths = [0];
-  for (let i = 1; i < trail.length; i++) {
-    const [x0, y0] = trail[i - 1];
-    const [x1, y1] = trail[i];
-    lengths.push(lengths[i - 1] + Math.hypot(x1 - x0, y1 - y0));
-  }
-  return {
-    w,
-    h: h2,
-    cx,
-    summitY,
-    baseY,
-    halfBase,
-    top,
-    trail,
-    lengths,
-    total: lengths[lengths.length - 1],
-    snowLine: summitY + rise * 0.22,
-    treeLine: summitY + rise * 0.48
-  };
-}
-function trailPoint(l, t) {
-  const target = Math.min(1, Math.max(0, t)) * l.total;
-  for (let i = 1; i < l.trail.length; i++) {
-    if (l.lengths[i] >= target || i === l.trail.length - 1) {
-      const [x0, y0] = l.trail[i - 1];
-      const [x1, y1] = l.trail[i];
-      const seg = l.lengths[i] - l.lengths[i - 1] || 1;
-      const f = Math.min(1, (target - l.lengths[i - 1]) / seg);
-      return { x: Math.round(x0 + (x1 - x0) * f), y: Math.round(y0 + (y1 - y0) * f), dir: x1 >= x0 ? 1 : -1 };
-    }
-  }
-  return { x: l.cx, y: l.summitY, dir: 1 };
-}
-var SKY = ["#040d08", "#06120b", "#08170f", "#0b1e14", "#0e2419"];
-var BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-function dither(x, y, mix) {
-  return mix * 16 > BAYER[(y & 3) * 4 + (x & 3)] + 0.5;
-}
-function hexToRgb(h2) {
+var hex = (h2) => {
   const n = parseInt(h2.slice(1), 16);
   return [n >> 16 & 255, n >> 8 & 255, n & 255];
+};
+var mix = (a, b, t) => [0, 1, 2].map((i) => Math.round(a[i] + (b[i] - a[i]) * t));
+var ZONE_STARTS = ZONES.map((z) => z.fraction);
+function zoneIndex(e) {
+  let z = 0;
+  for (let i = 0; i < ZONE_STARTS.length; i++) if (e >= ZONE_STARTS[i]) z = i;
+  return z;
 }
-function paintBackdrop(ctx, l) {
-  const { w, h: h2 } = l;
-  const skyH = Math.max(1, l.summitY + (l.baseY - l.summitY) * 0.5);
-  for (let y = 0; y < h2; y++) {
-    const f = Math.min(1, y / skyH) * (SKY.length - 1);
-    const i = Math.min(SKY.length - 2, Math.floor(f));
-    const mix = f - i;
-    for (let x = 0; x < w; x++) {
-      ctx.fillStyle = dither(x, y, mix) ? SKY[i + 1] : SKY[i];
-      ctx.fillRect(x, y, 1, 1);
-    }
+var contour = (x) => 0.011 * Math.sin(x * 0.07) + 6e-3 * Math.sin(x * 0.19 + 1.3);
+function crags(WH, peakY, seed, amp) {
+  const r2 = rng(seed);
+  const out = new Float32Array(WH);
+  let y = peakY;
+  let v = 0;
+  while (y < WH) {
+    const step = 3 + Math.floor(r2() * 6);
+    const next = (r2() - 0.35) * amp;
+    for (let k = 0; k < step && y + k < WH; k++) out[y + k] = v + (next - v) * k / step;
+    v = next;
+    y += step;
   }
-  const mx = Math.round(w * 0.2);
-  const my = Math.round(h2 * 0.13);
-  for (let y = -16; y <= 16; y++) {
-    for (let x = -16; x <= 16; x++) {
-      const d = Math.sqrt(x * x + y * y);
-      if (d > 5.2 && d < 16 && dither(mx + x, my + y, 0.42 * (1 - (d - 5) / 11))) {
-        ctx.fillStyle = d < 9 ? "rgba(230, 218, 184, 0.22)" : "rgba(230, 218, 184, 0.12)";
-        ctx.fillRect(mx + x, my + y, 1, 1);
-      }
-    }
+  for (let yy = peakY; yy < WH; yy++) {
+    const u = (yy - peakY) / (WH - peakY);
+    out[yy] *= Math.max(0, 1 - u / 0.55);
   }
-  ctx.fillStyle = "#efe5c6";
-  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26) ctx.fillRect(mx + x, my + y, 1, 1);
-  ctx.fillStyle = "#d6c79f";
-  for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26 && x + y > 3) ctx.fillRect(mx + x, my + y, 1, 1);
-  ctx.fillStyle = "#c4b48a";
-  ctx.fillRect(mx - 2, my - 1, 2, 2);
-  ctx.fillRect(mx + 2, my + 2, 1, 1);
-  ctx.fillRect(mx - 1, my + 3, 1, 1);
-  const r2 = rng(1769);
-  const ridge = (base, amp, fill, rim, freq, snow) => {
-    const phase = r2() * 6;
-    for (let x = 0; x < w; x++) {
-      const y = Math.round(base + Math.sin(x * freq + phase) * amp + Math.sin(x * freq * 2.7 + phase) * amp * 0.45);
-      ctx.fillStyle = fill;
-      ctx.fillRect(x, y, 1, h2 - y);
-      ctx.fillStyle = rim;
-      ctx.fillRect(x, y, 1, 1);
-      if (y < base - amp * snow) {
-        ctx.fillStyle = "rgba(207, 214, 204, 0.55)";
-        ctx.fillRect(x, y, 1, Math.max(1, Math.round(base - amp * snow - y)));
-      }
-    }
+  return out;
+}
+function makeGeometry(W2, H2, opts) {
+  const narrow = opts.narrow;
+  const WH = opts.still ? H2 : Math.round(H2 * 3.35);
+  const peakY = Math.round(opts.still ? H2 * 0.5 : H2 * 0.34);
+  const trailTop = peakY + 3;
+  const trailBase = opts.still ? Math.round(H2 * 0.92) : WH - Math.round(H2 * 0.34);
+  const roadY = opts.still ? H2 - 4 : WH - Math.round(H2 * 0.12);
+  const spread = narrow ? 0.8 : 0.62;
+  const cxAt = (y) => W2 * 0.5 + Math.sin(y * 0.011) * W2 * 0.02;
+  const westJag = crags(WH, peakY, 1769, 4);
+  const eastJag = crags(WH, peakY, 4802, 9);
+  const half = (y, west) => {
+    if (y < peakY) return -1;
+    const u = (y - peakY) / (WH - peakY);
+    let hw = 3 + Math.pow(u, 0.62) * W2 * spread * (1 + 0.05 * Math.sin(u * 22));
+    if (west) hw += W2 * 0.045 * Math.exp(-Math.pow((u - 0.24) / 0.06, 2)) + westJag[y];
+    else hw += eastJag[y] - W2 * 0.03 * Math.exp(-Math.pow((u - 0.12) / 0.025, 2));
+    return Math.max(0, hw);
   };
-  const span = l.baseY - l.summitY;
-  ridge(l.summitY + span * 0.22, 7, "#132a2a", "#24423f", 0.035, 0.7);
-  ridge(l.summitY + span * 0.4, 6, "#123026", "#24493a", 0.05, 2);
-  ridge(l.summitY + span * 0.62, 5, "#0f281c", "#1d4430", 0.07, 2);
-  const face = hexToRgb("#1b3f2c");
-  const lit = "#1f4730";
-  const sr = rng(4802);
-  for (let x = 0; x < w; x++) {
-    const y = l.top[x];
-    const westness = Math.max(0, Math.min(1, (l.cx - x) / (l.w * 0.35)));
-    for (let yy = y; yy < h2; yy++) {
-      const depth = (yy - y) / Math.max(1, h2 - y);
-      const on = dither(x, yy, westness * (1 - depth) * 0.7);
-      ctx.fillStyle = on ? lit : `rgb(${face[0]}, ${face[1]}, ${face[2]})`;
-      ctx.fillRect(x, yy, 1, 1);
-    }
-    if (sr() < 0.08) {
-      ctx.fillStyle = "#14301f";
-      ctx.fillRect(x, y + 3 + Math.floor(sr() * Math.max(1, l.treeLine - y)), 1, 1);
-    }
-    ctx.fillStyle = x < l.cx ? "#3a6b4c" : "#24513a";
-    ctx.fillRect(x, y, 1, 1);
-    if (y < l.snowLine) {
-      const jag = x * 7 % 5 - 2 + x * 13 % 3;
-      const depthSnow = Math.max(1, Math.round(l.snowLine + jag - y));
-      for (let k = 0; k < depthSnow; k++) {
-        const shade = x < l.cx ? dither(x, y + k, k / depthSnow * 0.6) ? "#e4e3d6" : "#f4eedd" : dither(x, y + k, 0.3 + k / depthSnow / 3) ? "#bcc6bd" : "#cfd6cc";
-        ctx.fillStyle = shade;
-        ctx.fillRect(x, y + k, 1, 1);
-      }
-      if (sr() < 0.05) {
-        ctx.fillStyle = "#ffffff";
-        ctx.fillRect(x, y + 1, 1, 1);
-      }
-    }
+  const hwW = new Float32Array(WH);
+  const hwE = new Float32Array(WH);
+  for (let y = 0; y < WH; y++) {
+    hwW[y] = half(y, true);
+    hwE[y] = half(y, false);
   }
-  const tr = rng(1911);
-  const count = Math.round(w * 1.1);
-  for (let i = 0; i < count; i++) {
-    const x = Math.floor(tr() * w);
-    const yTop = l.top[x] ?? h2;
-    const y = Math.round(Math.max(yTop + 2, l.treeLine) + tr() * (h2 - Math.max(yTop, l.treeLine)));
-    if (y < yTop + 2 || y > h2 - 4) continue;
-    const far = (y - l.treeLine) / Math.max(1, h2 - l.treeLine) < 0.3;
-    drawSprite(ctx, PINE, x - 2, y - 6, { g: far ? "#163a28" : tr() > 0.5 ? "#0f2a1c" : "#123522", t: "#0a1d13" });
-    if (x < l.cx + 10) {
-      ctx.fillStyle = far ? "#2c5c42" : "#1f4a33";
-      ctx.fillRect(x - 1, y - 4, 1, 1);
-      ctx.fillRect(x - 2, y - 2, 1, 1);
-    }
-  }
-  const mistY = Math.round(l.baseY - (l.baseY - l.treeLine) * 0.18);
-  for (let yy = mistY - 4; yy < mistY + 4; yy++) {
-    const m = 1 - Math.abs(yy - mistY) / 4;
-    for (let x = 0; x < w; x++) {
-      if (dither(x, yy, m * 0.35)) {
-        ctx.fillStyle = "rgba(180, 200, 190, 0.18)";
-        ctx.fillRect(x, yy, 1, 1);
-      }
-    }
-  }
-  paintTown(ctx, l);
-  for (let x = -2; x < w; x += 4) {
-    drawSprite(ctx, PINE, x, h2 - 6 - x * 3 % 3, { g: "#08170f", t: "#06120b" });
-  }
-  ctx.fillStyle = "#3f8a5f";
-  for (let i = 1; i < l.trail.length; i++) {
-    const [x0, y0] = l.trail[i - 1];
-    const [x1, y1] = l.trail[i];
-    const steps = Math.ceil(Math.hypot(x1 - x0, y1 - y0));
-    for (let s = 0; s < steps; s += 2) {
-      ctx.fillRect(Math.round(x0 + (x1 - x0) * s / steps), Math.round(y0 + (y1 - y0) * s / steps), 1, 1);
-    }
-  }
-  for (const t of [0.2, 0.36, 0.5, 0.64]) {
-    const p = trailPoint(l, t);
-    ctx.fillStyle = "#a97c1f";
-    ctx.fillRect(p.x + 2, p.y - 3, 1, 3);
-    ctx.fillStyle = "#d9a93e";
-    ctx.fillRect(p.x + 2, p.y - 4, 2, 1);
-  }
-  const [lx, ly] = l.trail[0];
-  drawSprite(ctx, LODJ, lx - 12, ly - 6, LODJ_PALETTE);
-  ctx.fillStyle = "#4a321d";
-  ctx.fillRect(l.cx + 2, l.summitY - 6, 1, 6);
-  ctx.fillStyle = "#d9a93e";
-  ctx.fillRect(l.cx + 3, l.summitY - 6, 4, 2);
-}
-function starField(l) {
+  const hill = (x) => WH * (opts.still ? 0.86 : 0.62) + Math.sin(x * 0.05) * 6 + Math.sin(x * 0.013) * 10;
+  const inMtn = (x, y) => {
+    if (y < 0 || y >= WH) return false;
+    const cx = cxAt(y);
+    return x < cx ? cx - x <= hwW[y] : x - cx <= hwE[y];
+  };
+  const inside = (x, y) => y > hill(x) || inMtn(x, y);
+  const elevAt = (y) => (trailBase - y) / (trailBase - trailTop);
+  const yAtElev = (e) => trailBase - e * (trailBase - trailTop);
   const r2 = rng(1895);
-  const n = Math.round(l.w * l.summitY / 90);
-  const stars = [];
-  for (let i = 0; i < n; i++) {
-    const x = Math.floor(r2() * l.w);
-    const y = Math.floor(r2() * l.summitY * 0.95);
-    if (y >= (l.top[x] ?? l.h) - 2) continue;
-    stars.push({ x, y, twinkle: r2() < 0.25 ? r2() * Math.PI * 2 : -1 });
+  const N = 11;
+  const ampMax = narrow ? W2 * 0.28 : Math.min(W2 * 0.12, H2 * 0.6);
+  const pts = [];
+  for (let k = 0; k <= N; k++) {
+    const jitter = k === 0 || k === N ? 0 : (r2() - 0.5) * 0.55;
+    const y = Math.round(trailBase - (k + jitter) / N * (trailBase - trailTop));
+    const e = elevAt(y);
+    const side = k % 2 === 0 ? 1 : -1;
+    const hwHere = Math.min(hwW[y] ?? 0, hwE[y] ?? 0);
+    const tight = e > 0.5 ? 0.55 : 1;
+    const amp = k === N ? 0 : Math.min(hwHere * 0.55, ampMax * tight * (0.65 + r2() * 0.35));
+    pts.push([Math.round(cxAt(y) + side * amp), y]);
   }
-  return stars;
-}
-function paintTown(ctx, l) {
-  const { w, h: h2 } = l;
-  const ground = h2 - 5;
-  const start = Math.max(l.trail[0][0] + 14, Math.round(w * 0.58));
-  if (w - start < 26) return;
-  const px = (x2, y, ww, hh, color) => {
-    ctx.fillStyle = color;
-    ctx.fillRect(Math.round(x2), Math.round(y), ww, hh);
+  const trailXAt = (y) => {
+    for (let i = 1; i < pts.length; i++) {
+      const [x0, y0] = pts[i - 1];
+      const [x1, y1] = pts[i];
+      if (y <= y0 && y >= y1) return x0 + (x1 - x0) * (y0 - y) / Math.max(1, y0 - y1);
+    }
+    return cxAt(y);
   };
-  let x = start;
-  const hallW = Math.min(30, w - x - 14);
-  if (hallW >= 16) {
-    px(x, ground - 9, hallW, 9, "#bdb6a1");
-    px(x, ground - 10, hallW, 1, "#8d8774");
-    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 7, 1, 2, i % 6 === 2 ? "#f2c14e" : "#4e4b40");
-    for (let i = 2; i < hallW - 2; i += 3) px(x + i, ground - 4, 1, 2, i % 9 === 5 ? "#f2c14e" : "#4e4b40");
-    const cx = x + Math.floor(hallW / 2);
-    px(cx - 2, ground - 13, 5, 3, "#d8d1bb");
-    px(cx - 1, ground - 15, 3, 2, "#d8d1bb");
-    px(cx, ground - 17, 1, 2, "#8d8774");
-    x += hallW + 3;
+  const trailAt = (t) => {
+    const y = yAtElev(Math.min(1, Math.max(0, t)));
+    for (let i = 1; i < pts.length; i++) {
+      const [x0, y0] = pts[i - 1];
+      const [x1, y1] = pts[i];
+      if (y <= y0 && y >= y1) {
+        const k = (y0 - y) / Math.max(1, y0 - y1);
+        return { x: x0 + (x1 - x0) * k, y, dir: x1 >= x0 ? 1 : -1 };
+      }
+    }
+    const last = pts[pts.length - 1];
+    return { x: last[0], y: last[1], dir: 1 };
+  };
+  const halfAt = (y, west) => y < 0 || y >= WH ? -1 : (west ? hwW : hwE)[y];
+  return { W: W2, H: H2, WH, peakY, trailTop, trailBase, roadY, narrow, pts, cxAt, halfAt, inMtn, inside, elevAt, yAtElev, trailAt, trailXAt };
+}
+function tor(ctx, x, y, w, h2, pal, r2) {
+  const apex = Math.floor(w * (0.3 + r2() * 0.4));
+  const second = r2() < 0.5 ? Math.floor(w * (0.7 + r2() * 0.25)) : -1;
+  for (let c = 0; c < w; c++) {
+    const main = 1 - Math.abs(c - apex) / (w * 0.62);
+    const sub = second >= 0 ? 0.7 - Math.abs(c - second) / (w * 0.35) : 0;
+    const colH = Math.max(1, Math.round(h2 * Math.max(main, sub, 0.12) + (r2() - 0.5) * 2.4));
+    const top = y - colH;
+    const lit = c <= apex;
+    ctx.fillStyle = lit ? pal.m : pal.s;
+    ctx.fillRect(x + c, top, 1, colH);
+    ctx.fillStyle = lit ? pal.L : pal.m;
+    ctx.fillRect(x + c, top, 1, 1);
+    if (lit && colH > 4 && r2() < 0.25) {
+      ctx.fillStyle = pal.s;
+      ctx.fillRect(x + c, top + 2 + Math.floor(r2() * (colH - 3)), 1, 1);
+    }
   }
-  if (w - x >= 9) {
-    px(x, ground - 22, 6, 22, "#3a3a33");
-    px(x + 1, ground - 26, 4, 4, "#3a3a33");
-    px(x + 2, ground - 29, 2, 3, "#3a3a33");
-    px(x + 2, ground - 31, 2, 2, "#a97c1f");
-    px(x + 2, ground - 19, 2, 2, "#f2c14e");
-    for (let yy = ground - 14; yy < ground - 2; yy += 4) px(x + 2, yy, 2, 2, "#f2c14e");
-    x += 9;
+  ctx.fillStyle = "rgba(0, 0, 0, 0.28)";
+  ctx.fillRect(x + w, y - 1, Math.max(2, Math.round(w / 3)), 1);
+}
+function snowPatch(ctx, cx, cy, rx, ry, r2, ok) {
+  const wob = Array.from({ length: 8 }, () => 0.7 + r2() * 0.5);
+  for (let y = -ry; y <= ry; y++) {
+    for (let x = -rx; x <= rx; x++) {
+      const a = Math.atan2(y / ry, x / rx);
+      const k = wob[Math.floor((a + Math.PI) / (2 * Math.PI) * 8) % 8];
+      if ((x / rx) ** 2 + (y / ry) ** 2 > k) continue;
+      if (!ok(cx + x, cy + y)) continue;
+      ctx.fillStyle = x < -rx * 0.2 ? PAL.snow.W : PAL.snow.w;
+      ctx.fillRect(cx + x, cy + y, 1, 1);
+    }
   }
-  for (let lx = start - 4; lx < w - 2; lx += 11) {
-    px(lx, ground - 6, 1, 6, "#2a2a24");
-    px(lx - 1, ground - 7, 3, 1, "#f2c14e");
-    ctx.fillStyle = "rgba(242, 193, 78, 0.12)";
-    ctx.fillRect(lx - 3, ground - 9, 7, 7);
+}
+function buildWorld(geom) {
+  const { W: W2, H: H2, WH, peakY, roadY, cxAt, inMtn, inside, elevAt, yAtElev, trailXAt, pts } = geom;
+  const c = document.createElement("canvas");
+  c.width = W2;
+  c.height = WH;
+  const g = c.getContext("2d");
+  const img = g.createImageData(W2, WH);
+  const px = img.data;
+  const zt = ZONE_TONES.map((z) => [hex(z.s), hex(z.m), hex(z.l)]);
+  const rimW = hex(RIM_WEST);
+  const rimE = hex(RIM_EAST);
+  for (let y = 0; y < WH; y++) {
+    const cx = cxAt(y);
+    const u = Math.max(0, Math.min(1, (y - peakY) / (WH - peakY)));
+    for (let x = 0; x < W2; x++) {
+      if (!inside(x, y)) continue;
+      const e = elevAt(y) + contour(x);
+      const z = zoneIndex(e);
+      const mtn = inMtn(x, y);
+      const d = mtn ? (x - cx) / Math.max(1, geom.halfAt(y, x < cx)) : (x - cx) / (W2 * 0.6) * 0.4;
+      const t = d - 0.22 * (1 - u) + 0.16 * Math.sin(y * 0.034 + x * 4e-3) + 0.09 * Math.sin(y * 0.012 + 2);
+      let tone = t < -0.36 ? 2 : t < 0.24 ? 1 : 0;
+      if (z >= 3) {
+        const k = (y + Math.round(3 * Math.sin(x * 0.05 + y * 0.01))) % 11;
+        const ledge = Math.sin(x * 0.09 + y * 0.7) + Math.sin(x * 0.035 - y * 0.3) > 1.25;
+        if (ledge && k === 0) tone = Math.min(2, tone + 1);
+        else if (ledge && k === 1) tone = Math.max(0, tone - 1);
+      }
+      let cc = zt[z][tone];
+      const edge = !inside(x, y - 1) || !inside(x - 1, y) && x < cx || !inside(x + 1, y) && x > cx;
+      if (edge && mtn) cc = x < cx ? rimW : rimE;
+      const o = (y * W2 + x) * 4;
+      px[o] = cc[0];
+      px[o + 1] = cc[1];
+      px[o + 2] = cc[2];
+      px[o + 3] = 255;
+    }
   }
-  px(start - 6, ground, w - start + 6, 5, "#0b1d14");
+  g.putImageData(img, 0, 0);
+  const terrain = document.createElement("canvas");
+  terrain.width = W2;
+  terrain.height = WH;
+  terrain.getContext("2d").putImageData(img, 0, 0);
+  const r2 = rng(4802);
+  const props = [];
+  const nearTrail = (x, y, pad2 = 5) => Math.abs(x - trailXAt(y)) < pad2;
+  const n = Math.round(W2 * WH / 11);
+  for (let i = 0; i < n; i++) {
+    const x = Math.floor(r2() * W2);
+    const y = Math.floor(r2() * WH);
+    if (y > roadY - 8) continue;
+    if (!inside(x, y) || !inside(x - 3, y - 8) || !inside(x + 3, y - 8)) continue;
+    const e = elevAt(y) + contour(x);
+    if (nearTrail(x, y) && e > -0.03 && e < 1.02) continue;
+    const z = zoneIndex(e);
+    const q = r2();
+    const put = (s, pal) => props.push([y, () => drawSprite(g, s, x - Math.floor(s[0].length / 2), y - s.length + 1, pal)]);
+    if (z === 0) {
+      if (q < 0.3) put(SPR.pine, PAL.pineDark);
+      else if (q < 0.74) put(SPR.pine, PAL.pine);
+      else if (q < 0.9) put(SPR.round, PAL.pine);
+    } else if (z === 1) {
+      if (q < 6e-3) props.push([y, () => {
+        g.fillStyle = PAL.birch.w;
+        g.fillRect(x, y - 6, 1, 6);
+        g.fillStyle = PAL.birch.k;
+        g.fillRect(x, y - 3, 1, 1);
+        drawSprite(g, [".Gg", "GGg"], x - 1, y - 8, PAL.birch);
+      }]);
+      else if (q < 0.93) put(q < 0.58 ? SPR.spire : SPR.pine, q < 0.33 ? PAL.pineDark : PAL.spire);
+    } else if (z === 2) {
+      if (q < 0.09) put(q < 0.045 ? SPR.krumm : SPR.krumm2, PAL.krumm);
+      else if (q < 0.15) put(q < 0.12 ? SPR.flag : SPR.flagSmall, PAL.flagTree);
+      else if (q < 0.18) put(SPR.boulder, PAL.rock);
+      else if (q < 0.186) {
+        const w = 7 + Math.floor(r2() * 5);
+        const h2 = 6 + Math.floor(r2() * 5);
+        props.push([y, () => tor(g, x - (w >> 1), y, w, h2, PAL.rock, rng(x * 31 + y))]);
+      }
+    } else if (z === 3) {
+      if (q < 0.022) put(SPR.shelf, PAL.granite);
+      else if (q < 0.04) put(SPR.boulder, PAL.granite);
+      else if (q < 0.05) put(SPR.flagSmall, PAL.flagTree);
+      else if (q < 0.056) {
+        const w = 9 + Math.floor(r2() * 9);
+        const h2 = 7 + Math.floor(r2() * 7);
+        props.push([y, () => tor(g, x - (w >> 1), y, w, h2, PAL.granite, rng(x * 17 + y))]);
+      } else if (q < 0.061 && e > 0.6) {
+        const rx = 6 + Math.floor(r2() * 9);
+        const ry = 2 + Math.floor(r2() * 2);
+        props.push([y, () => snowPatch(g, x, y, rx, ry, rng(x + y * 7), inMtn)]);
+      }
+    } else if (q < 0.03) {
+      put(SPR.boulder, PAL.granite);
+    } else if (q < 0.036) {
+      const w = 6 + Math.floor(r2() * 5);
+      props.push([y, () => tor(g, x - (w >> 1), y, w, 5 + Math.floor(r2() * 3), PAL.granite, rng(x * 7 + y))]);
+    }
+  }
+  props.sort((a, b) => a[0] - b[0]);
+  for (const [, draw] of props) draw();
+  const path = [];
+  for (let i = 1; i < pts.length; i++) {
+    const [x0, y0] = pts[i - 1];
+    const [x1, y1] = pts[i];
+    const steps = Math.ceil(Math.hypot(x1 - x0, y1 - y0));
+    for (let s = 0; s < steps; s++) path.push([Math.round(x0 + (x1 - x0) * s / steps), Math.round(y0 + (y1 - y0) * s / steps)]);
+  }
+  const [sx0, sy0] = pts[0];
+  for (let y = roadY - 1; y > sy0; y--) path.unshift([sx0, y]);
+  g.fillStyle = TRAIL_CASE;
+  for (const [x, y] of path) {
+    g.fillRect(x - 1, y, 3, 1);
+    g.fillRect(x, y - 1, 1, 3);
+  }
+  g.fillStyle = TRAIL;
+  path.forEach(([x, y], i) => {
+    if (i % 3 !== 2) g.fillRect(x, y, 1, 1);
+  });
+  const treeline = yAtElev(ZONE_STARTS[2]);
+  for (let i = 0; i < path.length; i += 22) {
+    const [x, y] = path[i];
+    if (y > treeline || y < peakY + 6) continue;
+    const side = i % 44 === 0 ? 3 : -7;
+    drawSprite(g, SPR.cairn, x + side, y - 3, PAL.granite);
+  }
+  for (const start of ZONE_STARTS.slice(1)) {
+    const y = Math.round(yAtElev(start));
+    const tx = trailXAt(y);
+    const x = Math.round(tx + (tx < cxAt(y) ? 3 : -8));
+    drawSprite(g, ["ppppp", "ppppp", "..p..", "..p..", "..p.."], x, y - 5, PAL.sign);
+    g.fillStyle = PAL.sign.y;
+    g.fillRect(x + 1, y - 5, 3, 1);
+  }
+  g.fillStyle = "#0b0f0d";
+  g.fillRect(0, roadY, W2, 5);
+  g.fillStyle = "#262b28";
+  g.fillRect(0, roadY, W2, 1);
+  g.fillStyle = "#c9b46a";
+  for (let x = 0; x < W2; x += 6) g.fillRect(x, roadY + 2, 3, 1);
+  g.fillStyle = "#06120b";
+  g.fillRect(0, roadY + 5, W2, WH - roadY - 5);
+  for (let x = -2; x < W2; x += 5) drawSprite(g, SPR.pine, x, WH - 7 - x * 7 % 3, { G: "#081710", g: "#050f0a", t: "#030906" });
+  const lodjX = sx0 + 8;
+  const lodjY = roadY - 9;
+  drawSprite(g, SPR.lodj, lodjX, lodjY, PAL.lodj);
+  const lanterns = [[sx0 - 3, roadY - 1], [sx0 + 3, roadY - 1]];
+  for (const [lx, ly] of lanterns) {
+    g.fillStyle = "#2a1d12";
+    g.fillRect(lx, ly - 4, 1, 4);
+    g.fillStyle = PAL.sign.y;
+    g.fillRect(lx, ly - 5, 1, 1);
+  }
+  const scx = Math.round(cxAt(peakY));
+  const scy = peakY + 2;
+  drawSprite(g, ["...L...", "..LLm..", ".LLmm..", ".LLmms.", "LLLmmss"], scx - 9, scy - 4, PAL.granite);
+  const signX = scx + 1;
+  const signY = scy - 12;
+  g.fillStyle = PAL.sign.P;
+  g.fillRect(signX + 2, signY + 7, 1, 6);
+  g.fillRect(signX + 14, signY + 7, 1, 6);
+  g.fillStyle = PAL.sign.p;
+  g.fillRect(signX, signY, 17, 7);
+  g.fillStyle = PAL.sign.P;
+  g.fillRect(signX, signY + 6, 17, 1);
+  [..."4802"].forEach((ch, i) => drawSprite(g, DIGITS[ch], signX + 1 + i * 4, signY + 1, { "#": PAL.sign.y }));
+  const crest = [];
+  for (let y = peakY; y < yAtElev(ZONE_STARTS[3]); y += 3) {
+    for (let x = 0; x < W2; x++) {
+      if (inMtn(x, y)) {
+        crest.push([x, y]);
+        break;
+      }
+    }
+  }
+  const r22 = rng(1895);
+  const stars = Array.from({ length: Math.round(W2 * H2 / 80) }, () => ({ x: Math.floor(r22() * W2), y: Math.floor(r22() * H2 * 0.8), tw: r22() < 0.3 ? r22() * 6 : -1, big: r22() < 0.04 }));
+  const wisps = Array.from({ length: 4 }, (_, i) => ({ e: 0.52 + i * 0.07, x: r22() * W2, w: 18 + r22() * 20, v: 4e-3 + r22() * 4e-3 }));
+  return { geom, world: c, terrain, night: sky(W2, H2, SKY_NIGHT, true), dawn: sky(W2, H2, SKY_DAWN, false), ridges: ridges(W2, H2), stars, wisps, smoke: [lodjX + 6, lodjY], flag: [signX + 16, signY - 6], lanterns, crest };
+}
+function sky(W2, H2, stops, night) {
+  const c = document.createElement("canvas");
+  c.width = W2;
+  c.height = H2;
+  const g = c.getContext("2d");
+  const cols = stops.map(([h2, at]) => [hex(h2), at]);
+  const STEPS = 7;
+  for (let y = 0; y < H2; y++) {
+    const f = y / H2;
+    let i = 0;
+    while (i < cols.length - 2 && f > cols[i + 1][1]) i++;
+    const a = cols[i];
+    const b = cols[i + 1];
+    const m = Math.max(0, Math.min(1, (f - a[1]) / (b[1] - a[1])));
+    const cc = mix(a[0], b[0], Math.floor(m * STEPS) / STEPS);
+    g.fillStyle = `rgb(${cc.join(",")})`;
+    g.fillRect(0, y, W2, 1);
+  }
+  if (night) {
+    const mx = Math.round(W2 * 0.18);
+    const my = Math.round(H2 * 0.2);
+    for (const [rr, a] of [[12, 0.05], [9, 0.08], [7, 0.12]]) {
+      g.fillStyle = `rgba(230, 218, 184, ${a})`;
+      for (let y = -rr; y <= rr; y++) for (let x = -rr; x <= rr; x++) if (x * x + y * y <= rr * rr) g.fillRect(mx + x, my + y, 1, 1);
+    }
+    g.fillStyle = "#efe5c6";
+    for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26) g.fillRect(mx + x, my + y, 1, 1);
+    g.fillStyle = "#d6c79f";
+    for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 26 && x + y > 3) g.fillRect(mx + x, my + y, 1, 1);
+    g.fillStyle = "#c4b48a";
+    g.fillRect(mx - 2, my - 1, 2, 2);
+    g.fillRect(mx + 2, my + 2, 1, 1);
+  }
+  return c;
+}
+function ridges(W2, H2) {
+  const h2 = Math.round(H2 * 0.55);
+  const c = document.createElement("canvas");
+  c.width = W2 + 16;
+  c.height = h2;
+  const g = c.getContext("2d");
+  const r2 = rng(1769);
+  const ridge = (base, amp, col, freq, snow) => {
+    const ph = r2() * 6;
+    for (let x = 0; x < W2 + 16; x++) {
+      const y = Math.round(base + Math.sin(x * freq + ph) * amp + Math.sin(x * freq * 2.7 + ph) * amp * 0.4);
+      g.fillStyle = col.fill;
+      g.fillRect(x, y, 1, h2 - y);
+      g.fillStyle = col.rim;
+      g.fillRect(x, y, 1, 1);
+      if (snow && y < base - amp * 0.6) {
+        g.fillStyle = "#8e9a98";
+        g.fillRect(x, y + 1, 1, 2);
+      }
+    }
+  };
+  ridge(h2 * 0.18, 9, FAR_RIDGES[0], 0.03, true);
+  ridge(h2 * 0.32, 7, FAR_RIDGES[1], 0.045, true);
+  ridge(h2 * 0.46, 6, FAR_RIDGES[2], 0.07, false);
+  for (let x = 0; x < W2 + 16; x++) {
+    const top = Math.round(h2 * 0.6 + Math.sin(x * 0.16) * 1.5 + Math.sin(x * 0.05) * 2);
+    g.fillStyle = CLOUD[0];
+    g.fillRect(x, top, 1, h2 - top);
+    const top2 = Math.round(h2 * 0.72 + Math.sin(x * 0.2 + 1) * 1.5);
+    g.fillStyle = CLOUD[1];
+    g.fillRect(x, top2, 1, h2 - top2);
+  }
+  return c;
 }
 
 // web/src/scene/scene.ts
-var SUMMIT_FT = 4802;
+var SUMMIT_FT = GAME_CONFIG.summitFt;
 var CLIMB_MS = 1700;
-var ZOOM_MS = 750;
+var CAMERA_PAN_MS = 1500;
 var easeInOut = (f) => f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
-var easeOut = (f) => 1 - Math.pow(1 - f, 3);
+var clamp01 = (n) => Math.min(1, Math.max(0, n));
 var Scene = class {
   constructor(canvas, reducedMotion) {
     this.canvas = canvas;
     this.reducedMotion = reducedMotion;
     __publicField(this, "ctx");
-    __publicField(this, "layout");
-    __publicField(this, "backdrop");
-    __publicField(this, "stars", []);
-    __publicField(this, "flakes", []);
-    __publicField(this, "particles", []);
-    __publicField(this, "pines", []);
+    __publicField(this, "w");
+    __publicField(this, "g");
     __publicField(this, "fromT", 0);
     __publicField(this, "toT", 0);
-    __publicField(this, "climbStart", 0);
+    __publicField(this, "climbStart", -1e9);
     __publicField(this, "sitUntil", 0);
     __publicField(this, "flashUntil", 0);
     __publicField(this, "fireworksUntil", 0);
     __publicField(this, "nextBurst", 0);
+    __publicField(this, "headShakeUntil", 0);
+    __publicField(this, "blinkAt", 2e3);
+    __publicField(this, "lastStep", false);
     __publicField(this, "mood", "idle");
-    __publicField(this, "zoomFrom", 1);
-    __publicField(this, "zoomTo", 1);
-    __publicField(this, "zoomStart", 0);
-    __publicField(this, "shootingAt", 0);
-    __publicField(this, "shooting", null);
+    __publicField(this, "camMode", "title");
+    __publicField(this, "camY", null);
+    __publicField(this, "camPan", null);
+    __publicField(this, "guides", null);
+    __publicField(this, "ghostFt", null);
+    __publicField(this, "pines", []);
+    __publicField(this, "particles", []);
+    __publicField(this, "flakes", []);
+    __publicField(this, "hikers", []);
+    __publicField(this, "bus", { x: -40, dir: 1, next: 2500 });
+    __publicField(this, "geese", { x: -60, y: 20, next: 4e3 });
+    __publicField(this, "jay", { t: -1, next: 9e3, from: 0, to: 0 });
+    __publicField(this, "listeners", /* @__PURE__ */ new Set());
     __publicField(this, "raf", 0);
-    __publicField(this, "dirty", true);
-    __publicField(this, "view", { zoom: 1, ox: 0, oy: 0 });
-    __publicField(this, "lastPublished", "");
+    __publicField(this, "last", performance.now());
+    __publicField(this, "resizeTimer");
     const ctx = canvas.getContext("2d", { alpha: false });
     if (!ctx) throw new Error("Canvas unavailable");
     this.ctx = ctx;
     this.resize();
-    window.addEventListener("resize", () => this.resize());
+    window.addEventListener("resize", () => {
+      clearTimeout(this.resizeTimer);
+      this.resizeTimer = setTimeout(() => this.resize(), 120);
+    });
     this.loop = this.loop.bind(this);
     this.raf = requestAnimationFrame(this.loop);
   }
-  /** CSS pixels per scene pixel: chunky on phones, still chunky on desktops. */
-  pixelSize() {
-    const vw = window.innerWidth;
-    const vh = window.innerHeight;
-    return Math.max(3, Math.min(6, Math.round(Math.min(vw, vh * 0.75) / 110)));
-  }
-  resize() {
-    const p = this.pixelSize();
-    const w = Math.ceil(window.innerWidth / p);
-    const h2 = Math.ceil(window.innerHeight / p);
-    this.canvas.width = w;
-    this.canvas.height = h2;
-    this.layout = layoutFor(w, h2);
-    this.backdrop = document.createElement("canvas");
-    this.backdrop.width = w;
-    this.backdrop.height = h2;
-    paintBackdrop(this.backdrop.getContext("2d"), this.layout);
-    this.stars = starField(this.layout);
-    const n = Math.round(w * h2 / 260);
-    this.flakes = Array.from({ length: n }, (_, i) => ({ x: i * 37 % w, y: i * 53 % h2, v: 0.08 + i * 13 % 10 / 60, drift: i % 7 / 7 }));
-    this.dirty = true;
-  }
+  // ---------- Public API ----------
   setElevation(ft2, animate) {
-    const t = Math.min(1, Math.max(0, ft2 / SUMMIT_FT));
+    const t = clamp01(ft2 / SUMMIT_FT);
     const now = performance.now();
     this.fromT = animate && !this.reducedMotion() ? this.currentT(now) : t;
     this.toT = t;
     this.climbStart = now;
-    this.dirty = true;
   }
   setMood(mood) {
-    if (mood === this.mood) return;
     this.mood = mood;
-    const target = mood === "stamp" ? this.followZoom() : 1;
-    const now = performance.now();
-    this.zoomFrom = this.reducedMotion() ? target : this.currentZoom(now);
-    this.zoomTo = target;
-    this.zoomStart = now;
-    this.dirty = true;
   }
-  followZoom() {
-    return 2;
+  /** 'title' frames the moonlit summit; 'follow' keeps the moose low in frame. Switching pans the camera. */
+  setCamera(mode, pan = true) {
+    if (mode === this.camMode) return;
+    this.camMode = mode;
+    if (pan && this.camY !== null && !this.reducedMotion()) this.camPan = { from: this.camY, start: performance.now() };
+    else this.camY = null;
   }
-  currentZoom(now) {
-    const f = Math.min(1, (now - this.zoomStart) / ZOOM_MS);
-    return this.zoomFrom + (this.zoomTo - this.zoomFrom) * easeOut(f);
+  setGuides(guides) {
+    this.guides = guides;
+  }
+  /** A friend's moose, parked where their challenge link says they finished. */
+  setGhost(ft2) {
+    this.ghostFt = ft2;
   }
   lonePine() {
     this.flashUntil = performance.now() + 700;
     this.pines.push(this.toT);
-    this.burst(this.moosePoint(this.toT), ["#d9a93e", "#f2c14e", "#f4eedd"], 26);
-    this.dirty = true;
+    const p = this.g.trailAt(this.toT);
+    this.burst({ x: p.x, y: p.y - 8 }, ["#ffcf4a", "#fff2b0", "#ffffff"], 36, 1.1);
   }
   puff() {
-    const p = this.moosePoint(this.currentT(performance.now()));
-    this.burst({ x: p.x, y: p.y - 2 }, ["#f4eedd", "#cfd6cc"], 8, 0.4);
+    const p = this.g.trailAt(this.currentT(performance.now()));
+    this.burst({ x: p.x, y: p.y - 4 }, ["#f4eedd", "#cfd6cc"], 10, 0.4);
+    this.headShakeUntil = performance.now() + 420;
   }
   sit() {
-    this.sitUntil = performance.now() + 1600;
+    this.sitUntil = performance.now() + 2200;
     this.puff();
   }
   summit(rankId) {
@@ -1061,14 +1276,44 @@ var Scene = class {
       this.fireworksUntil = performance.now() + (rankId === "summit" ? 6e3 : 3500);
       this.nextBurst = 0;
     }
-    this.dirty = true;
   }
-  moosePoint(t) {
-    return trailPoint(this.layout, t);
+  /** Called every frame with screen positions. Returns an unsubscribe function. */
+  onFrame(fn) {
+    this.listeners.add(fn);
+    return () => this.listeners.delete(fn);
+  }
+  destroy() {
+    cancelAnimationFrame(this.raf);
+  }
+  // ---------- Internals ----------
+  pixelSize() {
+    const narrow = window.innerWidth < 900;
+    return Math.max(3, Math.min(6, Math.round(window.innerHeight / (narrow ? 200 : 165))));
+  }
+  resize() {
+    const p = this.pixelSize();
+    const W2 = Math.ceil(window.innerWidth / p);
+    const H2 = Math.ceil(window.innerHeight / p);
+    this.canvas.width = W2;
+    this.canvas.height = H2;
+    this.g = makeGeometry(W2, H2, { narrow: window.innerWidth < 900 });
+    this.w = buildWorld(this.g);
+    this.camY = null;
+    this.camPan = null;
+    this.hikers = Array.from({ length: 5 }, (_, i) => ({ t: 0.08 + i * 0.19, v: 35e-7 + Math.random() * 2e-6 }));
+    this.flakes = Array.from({ length: Math.round(W2 * H2 / 220) }, (_, i) => ({ x: i * 37 % W2, y: i * 53 % H2, v: 0.06 + i * 13 % 10 / 70, d: i % 7 / 7 }));
   }
   currentT(now) {
-    const f = Math.min(1, (now - this.climbStart) / CLIMB_MS);
+    const f = clamp01((now - this.climbStart) / CLIMB_MS);
     return this.fromT + (this.toT - this.fromT) * easeInOut(f);
+  }
+  titleY() {
+    return -Math.round(this.g.H * (this.g.narrow ? 0.22 : 0.34));
+  }
+  followY(t) {
+    const { H: H2, WH } = this.g;
+    const p = this.g.trailAt(t);
+    return Math.max(-H2 * 0.5, Math.min(WH - H2, p.y - H2 * (this.g.narrow ? 0.8 : 0.79)));
   }
   burst(at, colors, n, speed = 0.9) {
     if (this.reducedMotion()) return;
@@ -1080,188 +1325,346 @@ var Scene = class {
   }
   loop(now) {
     this.raf = requestAnimationFrame(this.loop);
-    const reduced = this.reducedMotion();
-    const animating = now - this.zoomStart < ZOOM_MS || now - this.climbStart < CLIMB_MS || now < this.flashUntil || now < this.sitUntil || now < this.fireworksUntil || this.particles.length > 0;
-    if (reduced && !this.dirty && !animating) return;
-    this.dirty = false;
-    this.draw(now, reduced);
+    const dt = Math.min(64, now - this.last);
+    this.last = now;
+    this.draw(now, dt);
   }
-  draw(now, reduced) {
-    const { ctx, layout: l } = this;
-    ctx.imageSmoothingEnabled = false;
+  draw(now, dt) {
+    const { ctx, w, g } = this;
+    const { W: W2, H: H2, WH } = g;
+    const rm = this.reducedMotion();
     const t = this.currentT(now);
-    const p = this.moosePoint(t);
-    const zoom = this.currentZoom(now);
-    if (zoom > 1) {
-      const vw = l.w / zoom;
-      const vh = l.h / zoom;
-      const anchorY = l.h > l.w ? 0.72 : 0.62;
-      const sx = Math.min(Math.max(p.x - vw / 2, 0), l.w - vw);
-      const sy = Math.min(Math.max(p.y - vh * anchorY, 0), l.h - vh);
-      this.view = { zoom, ox: Math.round(-sx * zoom), oy: Math.round(-sy * zoom) };
-    } else {
-      this.view = { zoom: 1, ox: 0, oy: 0 };
-    }
-    ctx.setTransform(this.view.zoom, 0, 0, this.view.zoom, this.view.ox, this.view.oy);
-    ctx.drawImage(this.backdrop, 0, 0);
-    if (!reduced) this.drawClouds(now);
-    if (!reduced) this.drawAurora(now);
-    for (const s of this.stars) {
-      const on = s.twinkle < 0 || reduced || Math.sin(now / 600 + s.twinkle) > -0.4;
-      if (!on) continue;
-      ctx.fillStyle = s.twinkle < 0 ? "#9fb0a2" : "#f4eedd";
-      ctx.fillRect(s.x, s.y, 1, 1);
-    }
-    for (const t2 of this.pines) {
-      const p2 = this.moosePoint(t2);
-      drawSprite(ctx, PINE, p2.x - 7, p2.y - 6, { g: "#d9a93e", t: "#a97c1f" });
-    }
     const climbing = now - this.climbStart < CLIMB_MS && this.toT !== this.fromT;
-    const stepFrame = Math.floor(now / 140) % 2 === 0;
-    const sitting = now < this.sitUntil;
-    const frame = sitting ? MOOSE_FRAMES.sit : climbing && stepFrame ? MOOSE_FRAMES.step : MOOSE_FRAMES.stand;
-    const bob = climbing && stepFrame ? -1 : 0;
-    const flip = p.dir < 0;
-    const mx = p.x - 8;
-    const my = p.y - frame.length + bob;
-    const lanternX = flip ? mx + 2 : mx + 13;
-    const glow = 0.12 + (reduced ? 0 : Math.sin(now / 180) * 0.03);
-    for (let r2 = 9; r2 >= 3; r2 -= 3) {
-      ctx.fillStyle = `rgba(242, 193, 78, ${glow * (1.4 - r2 / 9)})`;
-      ctx.fillRect(lanternX - r2, my + 8 - r2, r2 * 2 + 1, r2 * 2 + 1);
+    const p = g.trailAt(t);
+    const target = this.camMode === "title" ? this.titleY() : this.followY(t);
+    if (this.camPan) {
+      const f = clamp01((now - this.camPan.start) / CAMERA_PAN_MS);
+      this.camY = this.camPan.from + (target - this.camPan.from) * easeInOut(f);
+      if (f >= 1) this.camPan = null;
+    } else {
+      if (this.camY === null) this.camY = target;
+      this.camY += (target - this.camY) * (rm ? 1 : 0.08);
     }
-    drawSprite(ctx, frame, Math.round(mx), Math.round(my), PALETTE, flip);
-    this.publishMoose(p.x, my);
-    if (!reduced) {
-      const [lx, ly] = l.trail[0];
-      for (let i = 0; i < 6; i++) {
-        const age = (now / 900 + i / 6) % 1;
-        const sx = Math.round(lx - 7 + Math.sin(age * 5 + i) * 1.5 + age * 4);
-        const sy = Math.round(ly - 9 - age * 14);
-        ctx.fillStyle = `rgba(207, 214, 204, ${0.45 * (1 - age)})`;
-        ctx.fillRect(sx, sy, age > 0.5 ? 2 : 1, 1);
+    const camY = Math.round(this.camY);
+    const camP = clamp01(1 - camY / (WH - H2));
+    const dawn = clamp01((t - 0.12) / 0.85);
+    ctx.imageSmoothingEnabled = false;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.drawImage(w.night, 0, 0);
+    if (dawn > 0) {
+      ctx.globalAlpha = dawn;
+      ctx.drawImage(w.dawn, 0, 0);
+      ctx.globalAlpha = 1;
+    }
+    if (dawn < 0.9) {
+      ctx.fillStyle = STAR;
+      for (const s of w.stars) {
+        if (!rm && s.tw >= 0 && Math.sin(now / 500 + s.tw) < -0.3) continue;
+        ctx.globalAlpha = (1 - dawn) * (s.tw >= 0 ? 1 : 0.55);
+        ctx.fillRect(s.x, s.y, 1, 1);
+        if (s.big) {
+          ctx.globalAlpha *= 0.6;
+          ctx.fillRect(s.x - 1, s.y, 1, 1);
+          ctx.fillRect(s.x + 1, s.y, 1, 1);
+          ctx.fillRect(s.x, s.y - 1, 1, 1);
+          ctx.fillRect(s.x, s.y + 1, 1, 1);
+        }
       }
+      ctx.globalAlpha = 1;
     }
+    this.drawGeese(now, dt, rm);
+    const ry = Math.round(H2 * 0.1 + camP * H2 * 0.5);
+    if (dawn > 0.45) {
+      ctx.fillStyle = SUN;
+      const sx = Math.round(W2 * 0.28);
+      const sy = ry + Math.round(H2 * 0.2) - Math.round((dawn - 0.45) * 30);
+      for (let y = -8; y <= 8; y++) for (let x = -8; x <= 8; x++) if (x * x + y * y <= 66) ctx.fillRect(sx + x, sy + y, 1, 1);
+    }
+    ctx.drawImage(w.ridges, -8, ry);
+    ctx.setTransform(1, 0, 0, 1, 0, -camY);
+    ctx.drawImage(w.world, 0, 0);
+    this.drawAmbient(now, dt, rm, camY);
+    this.drawGuides(now, camY);
+    for (const pt of this.pines) {
+      const q = g.trailAt(pt);
+      drawHero(ctx, SPR.pine, Math.round(q.x) + 5, Math.round(q.y) - 7, PAL.lonePine, false, {});
+    }
+    if (this.ghostFt !== null && this.camMode === "follow") {
+      const q = g.trailAt(this.ghostFt / SUMMIT_FT);
+      ctx.globalAlpha = 0.42;
+      drawSprite(ctx, MOOSE.stand, Math.round(q.x) - 8, Math.round(q.y) - 15, MOOSE_PAL, q.dir < 0);
+      ctx.globalAlpha = 1;
+    }
+    const step = climbing && Math.floor(now / 130) % 2 === 0;
+    if (step !== this.lastStep) {
+      this.lastStep = step;
+      if (step) this.particles.push({ x: p.x - p.dir * 5, y: p.y, vx: -p.dir * 0.15, vy: -0.12, life: 0, max: 22, color: "#c9c2a8" });
+    }
+    const frame = now < this.sitUntil ? MOOSE.sit : step ? MOOSE.step : MOOSE.stand;
+    let mx = Math.round(p.x) - 8;
+    const my = Math.round(p.y) - frame.length + (step ? -1 : 0);
+    if (now < this.headShakeUntil && !rm) mx += Math.round(Math.sin(now / 30) * 1.2);
+    if (now > this.blinkAt + 140) this.blinkAt = now + 2400 + Math.random() * 2600;
+    const pal = now > this.blinkAt ? { ...MOOSE_PAL, e: MOOSE_PAL.b } : MOOSE_PAL;
+    const sway = rm ? 0 : Math.round(Math.sin(now / 400));
+    const lx = p.dir < 0 ? mx + 2 : mx + 13;
+    const glow = 0.14 + (rm ? 0 : Math.sin(now / 180) * 0.03);
+    for (let r2 = 12; r2 >= 3; r2 -= 3) {
+      ctx.fillStyle = `rgba(242, 193, 78, ${glow * (1.4 - r2 / 12)})`;
+      ctx.fillRect(lx - r2 + sway, my + 8 - r2, r2 * 2 + 1, r2 * 2 + 1);
+    }
+    ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
+    ctx.fillRect(mx + 1, Math.round(p.y) + 1, 12, 1);
+    ctx.fillRect(mx + 3, Math.round(p.y) + 2, 8, 1);
+    drawHero(ctx, frame, mx, my, pal, p.dir < 0);
+    this.drawJay(now, dt, rm, p);
     this.particles = this.particles.filter((q) => q.life < q.max);
     for (const q of this.particles) {
       q.life += 1;
       q.x += q.vx;
       q.y += q.vy;
       q.vy += 0.02;
+      ctx.globalAlpha = 1 - q.life / q.max;
       ctx.fillStyle = q.color;
       ctx.fillRect(Math.round(q.x), Math.round(q.y), 1, 1);
     }
-    if (now < this.fireworksUntil && now > this.nextBurst && !reduced) {
+    ctx.globalAlpha = 1;
+    if (now < this.fireworksUntil && now > this.nextBurst && !rm) {
       this.nextBurst = now + 380 + Math.random() * 300;
       const colors = [["#d9a93e", "#f2c14e"], ["#6fa77f", "#f4eedd"], ["#7b6bb0", "#e6dab8"], ["#c8553d", "#f2c14e"]][Math.floor(Math.random() * 4)];
-      this.burst({ x: l.cx + (Math.random() - 0.5) * l.w * 0.5, y: l.summitY * (0.25 + Math.random() * 0.5) }, colors, 22, 0.8);
+      this.burst({ x: W2 * 0.5 + (Math.random() - 0.5) * W2 * 0.6, y: camY + H2 * (0.12 + Math.random() * 0.3) }, colors, 22, 0.8);
     }
-    if (!reduced) {
-      ctx.fillStyle = "rgba(244, 238, 221, 0.75)";
-      for (const f of this.flakes) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (!rm) {
+      const wind = 0.05 + camP * 0.35;
+      ctx.fillStyle = "rgba(244, 238, 221, 0.7)";
+      const visible = Math.round(this.flakes.length * (0.3 + camP * 0.7));
+      for (let i = 0; i < visible; i++) {
+        const f = this.flakes[i];
         f.y += f.v;
-        f.x += Math.sin(now / 1200 + f.drift * 6) * 0.08;
-        if (f.y > l.h) {
+        f.x += wind + Math.sin(now / 1200 + f.d * 6) * 0.06;
+        if (f.y > H2) {
           f.y = -1;
-          f.x = (f.x + 17) % l.w;
+          f.x = Math.random() * W2;
         }
+        if (f.x > W2) f.x = 0;
         ctx.fillRect(Math.round(f.x), Math.round(f.y), 1, 1);
       }
     }
-    if (!reduced) this.drawShootingStar(now);
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    if (now < this.flashUntil) {
-      const a = (this.flashUntil - now) / 700;
-      ctx.fillStyle = `rgba(217, 169, 62, ${0.35 * a})`;
-      ctx.fillRect(0, 0, l.w, l.h);
-    }
     if (this.mood === "focus") {
-      ctx.fillStyle = "rgba(4, 12, 8, 0.25)";
-      ctx.fillRect(0, 0, l.w, l.h);
+      const shade = ctx.createLinearGradient(0, 0, 0, H2 * 0.6);
+      shade.addColorStop(0, "rgba(3, 9, 6, 0.42)");
+      shade.addColorStop(1, "rgba(3, 9, 6, 0)");
+      ctx.fillStyle = shade;
+      ctx.fillRect(0, 0, W2, H2 * 0.6);
+    }
+    if (now < this.flashUntil) {
+      ctx.fillStyle = `rgba(217, 169, 62, ${0.35 * ((this.flashUntil - now) / 700)})`;
+      ctx.fillRect(0, 0, W2, H2);
+    }
+    this.publish(t, mx, my, p, camY);
+  }
+  drawGeese(now, dt, rm) {
+    const gz = this.geese;
+    if (rm || now < gz.next) return;
+    const { ctx } = this;
+    gz.x += dt * 0.012;
+    if (gz.x > this.g.W + 40) {
+      gz.x = -50;
+      gz.y = 8 + Math.random() * this.g.H * 0.22;
+      gz.next = now + 16e3 + Math.random() * 12e3;
+    }
+    ctx.fillStyle = "#0a120e";
+    const flap = Math.floor(now / 220) % 2;
+    for (let i = 0; i < 7; i++) {
+      const k = i === 0 ? 0 : Math.ceil(i / 2);
+      const sgn = i % 2 ? 1 : -1;
+      const bx = Math.round(gz.x - k * 4);
+      const by = Math.round(gz.y + (i ? sgn * k * 2 : 0));
+      ctx.fillRect(bx, by, 1, 1);
+      ctx.fillRect(bx - 1, by + (flap ? -1 : 1), 1, 1);
+      ctx.fillRect(bx + 1, by + (flap ? -1 : 1), 1, 1);
     }
   }
-  /** Where the moose is on screen, as CSS variables, for the tier sweep line. */
-  publishMoose(x, y) {
-    const scale = this.canvas.clientWidth / Math.max(1, this.canvas.width);
-    const sx = Math.round((x * this.view.zoom + this.view.ox) * scale);
-    const sy = Math.round((y * this.view.zoom + this.view.oy) * scale);
-    const key = `${sx},${sy}`;
-    if (key === this.lastPublished) return;
-    this.lastPublished = key;
-    const root = document.documentElement.style;
-    root.setProperty("--moose-x", `${sx}px`);
-    root.setProperty("--moose-y", `${sy}px`);
-  }
-  /** Three slow pixel clouds drifting across the upper sky. */
-  drawClouds(now) {
-    const { ctx, layout: l } = this;
-    for (let i = 0; i < 3; i++) {
-      const speed = 4e-3 + i * 15e-4;
-      const width = 14 + i * 6;
-      const x = Math.round((now * speed + i * l.w * 0.4) % (l.w + width * 2) - width);
-      const y = Math.round(l.h * (0.08 + i * 0.09));
-      ctx.fillStyle = i === 0 ? "rgba(46, 72, 74, 0.55)" : "rgba(36, 60, 62, 0.5)";
-      ctx.fillRect(x, y, width, 2);
-      ctx.fillRect(x + 3, y - 1, width - 7, 1);
-      ctx.fillRect(x + 5, y - 2, Math.max(2, width - 12), 1);
-      ctx.fillStyle = "rgba(120, 150, 140, 0.25)";
-      ctx.fillRect(x + 4, y - 2, Math.max(2, width - 12), 1);
-    }
-  }
-  /** Slow green and violet ribbons across the sky. */
-  drawAurora(now) {
-    const { ctx, layout: l } = this;
-    const bands = [
-      ["rgba(95, 181, 133, 0.16)", 0.2, 0],
-      ["rgba(123, 107, 176, 0.13)", 0.29, 2.1],
-      ["rgba(95, 181, 133, 0.10)", 0.36, 4.2]
-    ];
-    for (const [color, base, phase] of bands) {
-      ctx.fillStyle = color;
-      for (let x = 0; x < l.w; x += 2) {
-        const y = Math.round(l.h * base + Math.sin(x * 0.045 + now / 4e3 + phase) * 5 + Math.sin(x * 0.11 + now / 2600) * 2);
-        const hgt = 4 + Math.round((Math.sin(x * 0.07 + now / 3e3 + phase) + 1) * 3);
-        if (y + hgt < (l.top[x] ?? l.h)) ctx.fillRect(x, y, 2, hgt);
+  /** Mist, smoke, wind off the crest, lanterns, the bus, hikers, ravens and the summit flag. */
+  drawAmbient(now, dt, rm, camY) {
+    const { ctx, w, g } = this;
+    if (!rm) {
+      for (const wp of w.wisps) {
+        wp.x += wp.v * dt;
+        if (wp.x > g.W + wp.w) wp.x = -wp.w;
+        const y = Math.round(g.yAtElev(wp.e));
+        const x = Math.round(wp.x);
+        ctx.fillStyle = "rgba(214, 222, 224, 0.22)";
+        ctx.fillRect(x, y, Math.round(wp.w), 2);
+        ctx.fillRect(x + 3, y - 1, Math.round(wp.w) - 8, 1);
+        ctx.fillStyle = "rgba(214, 222, 224, 0.12)";
+        ctx.fillRect(x - 4, y + 2, Math.round(wp.w) + 6, 1);
+      }
+      const [sx, sy] = w.smoke;
+      for (let i = 0; i < 8; i++) {
+        const age = (now / 1e3 + i / 8) % 1;
+        ctx.fillStyle = `rgba(207, 214, 204, ${0.45 * (1 - age)})`;
+        ctx.fillRect(Math.round(sx + Math.sin(age * 5 + i) * 1.5 + age * 6), Math.round(sy - 1 - age * 18), age > 0.5 ? 2 : 1, 1);
+      }
+      for (let i = 0; i < w.crest.length; i += 2) {
+        const [cx, cy] = w.crest[i];
+        if (cy - camY < -4 || cy - camY > g.H + 4) continue;
+        const age = (now / 1400 + i * 0.37) % 1;
+        ctx.fillStyle = `rgba(244, 240, 228, ${0.5 * (1 - age)})`;
+        ctx.fillRect(Math.round(cx - age * 10), Math.round(cy - 1 - age * 3), age < 0.4 ? 2 : 1, 1);
       }
     }
+    for (const [lx, ly] of w.lanterns) {
+      const a = 0.16 + (rm ? 0 : Math.sin(now / 260 + lx) * 0.04);
+      ctx.fillStyle = `rgba(242, 193, 78, ${a})`;
+      ctx.fillRect(lx - 2, ly - 7, 5, 5);
+      ctx.fillStyle = `rgba(242, 193, 78, ${a * 0.5})`;
+      ctx.fillRect(lx - 4, ly - 9, 9, 9);
+    }
+    const b = this.bus;
+    if (!rm && now > b.next) {
+      b.x += dt * 0.025 * b.dir;
+      const bx = Math.round(b.x);
+      const by = g.roadY - 5;
+      ctx.fillStyle = "rgba(255, 246, 192, 0.16)";
+      ctx.fillRect(b.dir > 0 ? bx + 16 : bx - 14, by + 1, 14, 4);
+      drawSprite(ctx, SPR.bus, bx, by, PAL.bus, b.dir < 0);
+      if (b.dir > 0 && b.x > g.W + 30 || b.dir < 0 && b.x < -40) {
+        b.dir *= -1;
+        b.next = now + 9e3 + Math.random() * 9e3;
+      }
+    }
+    const here = this.currentT(now);
+    for (const hk of this.hikers) {
+      if (!rm) hk.t += hk.v * dt;
+      if (hk.t > 1) hk.t = 0.02;
+      if (Math.abs(hk.t - here) < 0.015) continue;
+      const q = g.trailAt(hk.t);
+      const hx = Math.round(q.x);
+      const hy = Math.round(q.y);
+      ctx.fillStyle = "#120c08";
+      ctx.fillRect(hx, hy - 3, 1, 3);
+      ctx.fillStyle = "#fff2b0";
+      ctx.fillRect(hx + (q.dir > 0 ? 1 : -1), hy - 3, 1, 1);
+      ctx.fillStyle = "rgba(255, 242, 176, 0.18)";
+      ctx.fillRect(hx + (q.dir > 0 ? 1 : -4), hy - 4, 4, 3);
+    }
+    const [fx, fy] = w.flag;
+    if (!rm) {
+      for (let i = 0; i < 2; i++) {
+        const a = now / 1800 + i * Math.PI;
+        const rx = Math.round(fx - 8 + Math.cos(a) * 16);
+        const rY = Math.round(fy - 8 + Math.sin(a) * 5);
+        const up = Math.floor(now / 180 + i) % 2;
+        ctx.fillStyle = "#050505";
+        ctx.fillRect(rx, rY, 1, 1);
+        ctx.fillRect(rx - 1, rY + (up ? -1 : 0), 1, 1);
+        ctx.fillRect(rx + 1, rY + (up ? -1 : 0), 1, 1);
+      }
+    }
+    ctx.fillStyle = PAL.sign.P;
+    ctx.fillRect(fx - 1, fy, 1, 6);
+    for (let x = 0; x < 6; x++) {
+      const wv = rm ? 0 : Math.round(Math.sin(now / 120 - x * 0.9));
+      ctx.fillStyle = x < 1 ? "#d9a93e" : LANTERN;
+      ctx.fillRect(fx + x, fy + wv, 1, 3);
+    }
   }
-  drawShootingStar(now) {
-    const { ctx, layout: l } = this;
-    if (!this.shooting && now > this.shootingAt) {
-      this.shooting = { x: Math.random() * l.w * 0.7, y: Math.random() * l.summitY * 0.4, t: now };
-      this.shootingAt = now + 7e3 + Math.random() * 9e3;
-    }
-    const s = this.shooting;
-    if (!s) return;
-    const age = (now - s.t) / 700;
-    if (age >= 1) {
-      this.shooting = null;
-      return;
-    }
-    for (let i = 0; i < 6; i++) {
-      ctx.fillStyle = `rgba(244, 238, 221, ${(1 - age) * (1 - i / 6)})`;
-      ctx.fillRect(Math.round(s.x + age * 40 - i * 2), Math.round(s.y + age * 14 - i * 0.7), 1, 1);
+  /** Tier thresholds: a faint dotted guide with short edge ticks; the one you landed on is brighter. */
+  drawGuides(now, camY) {
+    if (!this.guides) return;
+    const { ctx, g } = this;
+    const climbing = now - this.climbStart < CLIMB_MS;
+    const shown = this.currentT(now);
+    for (const gd of this.guides) {
+      const e = clamp01(gd.ft / SUMMIT_FT);
+      const y = Math.round(g.yAtElev(e));
+      if (y - camY < -2 || y - camY > g.H + 2) continue;
+      const lit = gd.hit && !climbing;
+      ctx.fillStyle = gd.color;
+      ctx.globalAlpha = lit ? 0.5 : shown >= e ? 0.24 : 0.14;
+      for (let x = 0; x < g.W; x += 3) ctx.fillRect(x, y, 1, 1);
+      ctx.globalAlpha = lit ? 1 : 0.7;
+      const tick = lit ? 8 : 4;
+      ctx.fillRect(0, y, tick, 1);
+      ctx.fillRect(g.W - tick, y, tick, 1);
+      ctx.globalAlpha = 1;
     }
   }
-  destroy() {
-    cancelAnimationFrame(this.raf);
+  /** A gray jay drops in beside the moose now and then, the way they do on White Mountain summits. */
+  drawJay(now, dt, rm, p) {
+    const j = this.jay;
+    if (!rm && this.mood === "focus" && j.t < 0 && now > j.next) {
+      j.t = 0;
+      j.from = -10;
+      j.to = p.x + (p.dir > 0 ? -12 : 12);
+    }
+    if (j.t < 0) return;
+    j.t += dt / 2200;
+    const f = Math.min(1, j.t);
+    const jx = Math.round(j.from + (j.to - j.from) * Math.min(1, f * 1.6));
+    const land = f >= 0.62 && f < 0.9;
+    const jy = Math.round(p.y - (land ? 3 : 3 + (1 - Math.min(1, f * 1.6)) * 24 + Math.max(0, (f - 0.9) * 120)));
+    const flap = !land && Math.floor(now / 90) % 2;
+    const { ctx } = this;
+    ctx.fillStyle = "#8a9096";
+    ctx.fillRect(jx, jy, 3, 2);
+    ctx.fillStyle = "#e8eaea";
+    ctx.fillRect(jx + 2, jy, 1, 1);
+    ctx.fillStyle = "#2a2e30";
+    ctx.fillRect(jx + 3, jy, 1, 1);
+    ctx.fillStyle = "#6a7076";
+    ctx.fillRect(jx - 1, jy + (flap ? -1 : 1), 2, 1);
+    if (j.t > 1.1) {
+      j.t = -1;
+      j.next = now + 12e3 + Math.random() * 1e4;
+    }
+  }
+  publish(t, mx, my, p, camY) {
+    const css = this.canvas.clientWidth / Math.max(1, this.canvas.width);
+    const { g } = this;
+    const root = document.documentElement.style;
+    root.setProperty("--moose-x", `${Math.round((mx + 8) * css)}px`);
+    root.setProperty("--moose-y", `${Math.round((my - camY) * css)}px`);
+    if (!this.listeners.size) return;
+    const view = {
+      mooseX: p.x * css,
+      mooseTop: (my - camY) * css,
+      mooseFeet: (Math.round(p.y) - camY) * css,
+      ft: Math.round(t * SUMMIT_FT),
+      zone: zoneIndex(t),
+      zoneYs: ZONE_STARTS.map((z) => (g.yAtElev(z) - camY) * css),
+      yForFt: (ft2) => (g.yAtElev(clamp01(ft2 / SUMMIT_FT)) - camY) * css,
+      phaseTitle: this.camMode === "title"
+    };
+    for (const fn of this.listeners) fn(view);
   }
 };
 function paintStill(ctx, w, h2, elevationFt2, lonePines) {
-  const l = layoutFor(w, h2);
-  paintBackdrop(ctx, l);
-  for (const s of starField(l)) {
-    ctx.fillStyle = s.twinkle < 0 ? "#9fb0a2" : "#f4eedd";
-    ctx.fillRect(s.x, s.y, 1, 1);
+  const geom = makeGeometry(w, h2, { narrow: true, still: true });
+  const world = buildWorld(geom);
+  const t = clamp01(elevationFt2 / SUMMIT_FT);
+  const dawn = clamp01((t - 0.12) / 0.85);
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(world.night, 0, 0);
+  if (dawn > 0) {
+    ctx.globalAlpha = dawn;
+    ctx.drawImage(world.dawn, 0, 0);
+    ctx.globalAlpha = 1;
   }
-  const t = Math.min(1, elevationFt2 / SUMMIT_FT);
+  ctx.fillStyle = STAR;
+  ctx.globalAlpha = 1 - dawn;
+  for (const s of world.stars) ctx.fillRect(s.x, s.y, 1, 1);
+  ctx.globalAlpha = 1;
+  ctx.drawImage(world.ridges, -8, Math.round(h2 * 0.52));
+  ctx.drawImage(world.world, 0, 0);
   for (let i = 0; i < lonePines; i++) {
-    const p2 = trailPoint(l, Math.max(0, t - 0.04 * (i + 1)));
-    drawSprite(ctx, PINE, p2.x - 7, p2.y - 6, { g: "#d9a93e", t: "#a97c1f" });
+    const q = geom.trailAt(Math.max(0, t - 0.04 * (i + 1)));
+    drawHero(ctx, SPR.pine, Math.round(q.x) + 5, Math.round(q.y) - 7, PAL.lonePine, false, {});
   }
-  const p = trailPoint(l, t);
-  drawSprite(ctx, MOOSE_FRAMES.stand, p.x - 8, p.y - MOOSE_FRAMES.stand.length, PALETTE, p.dir < 0);
-  return l;
+  const p = geom.trailAt(t);
+  drawHero(ctx, MOOSE.stand, Math.round(p.x) - 8, Math.round(p.y) - MOOSE.stand.length, MOOSE_PAL, p.dir < 0);
 }
 
 // web/src/share-image.ts
@@ -1361,41 +1764,6 @@ async function renderShareImage(record, url = location.host) {
   return new Promise((resolve, reject) => canvas.toBlob((b) => b ? resolve(b) : reject(new Error("toBlob failed")), "image/png"));
 }
 
-// web/src/landmarks.ts
-var RANK_LABELS = {
-  sunriker: "Sunrikers catch their breath",
-  treeline: "Above treeline",
-  ridge: "Out on the ridge",
-  summit_push: "The summit push"
-};
-var FLAVOR = [
-  [0.1, "Trippees stop for gorp"],
-  [0.28, "Prospies turn back"],
-  [0.43, "Tour guides stop walking backwards"],
-  [0.57, "Only UGAs know this trail"],
-  [0.82, "Croo-only from here"]
-];
-var ft = (fraction) => Math.round(fraction * GAME_CONFIG.summitFt);
-var LANDMARKS = [
-  { ft: 0, label: "Trailhead at the Lodj", kind: "start" },
-  ...CLIMB_RANKS.filter((r2) => r2.minFraction > 0 && r2.minFraction < 1).map((r2) => ({
-    ft: ft(r2.minFraction),
-    label: RANK_LABELS[r2.id] ?? r2.label,
-    kind: "rank"
-  })),
-  ...FLAVOR.map(([f, label]) => ({ ft: ft(f), label, kind: "flavor" })),
-  { ft: GAME_CONFIG.summitFt, label: "Moosilauke summit, 4,802 ft", kind: "summit" }
-].sort((a, b) => a.ft - b.ft);
-function passed(from, to) {
-  return LANDMARKS.filter((l) => l.ft > from && l.ft <= to);
-}
-function nextAbove(at) {
-  return LANDMARKS.find((l) => l.ft > at) ?? null;
-}
-function highestReached(at) {
-  return [...LANDMARKS].reverse().find((l) => l.ft <= at) ?? LANDMARKS[0];
-}
-
 // web/src/share-text.ts
 function challengeUrl(base, record) {
   const url = new URL(base);
@@ -1484,8 +1852,49 @@ var FEEDBACK = {
   invalid: "Type an answer.",
   too_long: "Too long.",
   network: "Connection trouble. Try again.",
-  limit: "Maybe its time to stop guessing. Prompt out of tries."
+  limit: "Maybe it\u2019s time to stop guessing. Prompt out of tries."
 };
+var TIER_LINES = {
+  prospie: ["You definitely own a Patagonia vest.", "That answer came with a lanyard.", "Peaked at orientation. Respectfully."],
+  tour_guide: ["Said while walking backwards.", "Fun fact: everyone knows that fun fact.", "You\u2019d say this to a prospie\u2019s parents."],
+  trippee: ["Still smells faintly of the Lodj.", "You\u2019ve done the Salty Dog Rag. Badly.", "A first-year who just found the second floor of Collis."],
+  uga: ["You actually survived a winter D-Plan.", "You have a strong opinion about FoCo\u2019s dark side.", "You know which Novack outlets work."],
+  croo: ["You\u2019ve sung at the Lodj and meant it.", "This answer has a DOC cabin key.", "Your boots have seen Moosilauke in March."],
+  lone_pine: ["The Lone Pine. Nobody else is up here."]
+};
+var TIMEOUT_LINES = ["You froze. Very February of you.", "The bus to the Lodj left without you.", "The moose sat down. So did you."];
+var MISS_LINES = ["Not even a Hanover rumor.", "Cornell would\u2019ve taken that.", "That\u2019s not on any map of Hanover.", "The moose winced.", "Back to the Lodj with that one.", "Bold guess. Wrong mountain."];
+var RIVAL_LINES = [
+  ["harvard", "Wrong school, wrong state, wrong vibe."],
+  ["yale", "Yale? On this mountain? Bold."],
+  ["princeton", "Princeton doesn\u2019t have a Lodj."],
+  ["cornell", "Even Cornell said no to that one."],
+  ["brown", "Brown says there are no wrong answers. We do."],
+  ["columbia", "Columbia is a subway stop, not an answer."],
+  ["penn", "Penn would\u2019ve given partial credit. We won\u2019t."]
+];
+function hash(s) {
+  let h2 = 2166136261;
+  for (let i = 0; i < s.length; i++) h2 = Math.imul(h2 ^ s.charCodeAt(i), 16777619);
+  return h2 >>> 0;
+}
+function tierLine(tier, seed) {
+  const lines = TIER_LINES[tier];
+  return lines[hash(seed) % lines.length];
+}
+function timeoutLine(seed) {
+  return TIMEOUT_LINES[hash(seed) % TIMEOUT_LINES.length];
+}
+var lastMiss = -1;
+function missLine(input) {
+  const words = input.toLowerCase().normalize("NFD").replace(/[^a-z ]/g, " ").split(/\s+/);
+  const rival = RIVAL_LINES.find(([name]) => words.includes(name));
+  if (rival) return rival[1];
+  let i = Math.floor(Math.random() * MISS_LINES.length);
+  if (i === lastMiss) i = (i + 1) % MISS_LINES.length;
+  lastMiss = i;
+  return MISS_LINES[i];
+}
 var fmtFeet = (ft2) => `${ft2.toLocaleString("en-US")} ft`;
 function fmtCountdown(ms) {
   const s = Math.max(0, Math.floor(ms / 1e3));
@@ -1610,10 +2019,10 @@ function howToBody(answerSeconds, promptCount) {
     h(
       "ol",
       { class: "howto__rules" },
-      h("li", {}, `${promptCount} Dartmouth prompts a day. Each one names a category.`),
+      h("li", {}, `${promptCount} Dartmouth prompts a day. Each names a category.`),
       h("li", {}, `You have ${answerSeconds} seconds to answer. Don't be slow.`),
       h("li", {}, "Any valid answer climbs. Rarer answers climb higher."),
-      h("li", {}, "One climb per day, new every midnight - Dartmouth time.")
+      h("li", {}, "One climb per day, resets every midnight in Hanover.")
     ),
     h("h3", {}, "Who would say that?"),
     h(
@@ -1628,10 +2037,9 @@ function howToBody(answerSeconds, promptCount) {
       ))
     ),
     h("h3", {}, "The climb"),
-    h("p", {}, "All the way till Mount Moosilauke's 4,802-foot summit."),
-    h("p", { class: "howto__ranks" }, CLIMB_RANKS.map((r2) => r2.label).join(", then "), "."),
+    h("p", {}, "Gain points to hike up to Moosilauke's 4,802-foot summit."),
     h("h3", {}, "Fine print"),
-    h("p", {}, "Rarity is estimated from documented signals about how well known each answer is, until enough people have played to measure it. Spelling, capitals and punctuation don\u2019t matter, and small typos are forgiven on longer answers.")
+    h("p", {}, "Rarity and answers are estimated. Live with it.")
   );
 }
 function statsBody(store2, todayKey) {
@@ -1651,8 +2059,8 @@ function statsBody(store2, todayKey) {
       stat(s.bestStreak, "Best streak"),
       stat(s.played, s.played === 1 ? "Climb" : "Climbs"),
       stat(s.lonePines, s.lonePines === 1 ? "Lone Pine" : "Lone Pines"),
-      stat(fmtFeet(s.bestElevation), "Highest"),
-      stat(fmtFeet(s.averageElevation), "Average")
+      stat(s.bestElevation.toLocaleString(), "Highest"),
+      stat(s.averageElevation.toLocaleString(), "Average")
     ),
     h("h3", {}, "Every answer you\u2019ve landed"),
     h(
@@ -1691,7 +2099,7 @@ function settingsBody(settings, opts) {
   return h(
     "div",
     { class: "settings" },
-    toggle("set-sound", "Sound", "Little knocks, thuds and a bell for Lone Pines.", settings.sound, false, (v) => opts.onChange({ sound: v })),
+    toggle("set-sound", "Sound", "Some knocks and thuds. Helps the gameplay!", settings.sound, false, (v) => opts.onChange({ sound: v })),
     toggle(
       "set-relaxed",
       "Relaxed timer",
@@ -1700,7 +2108,7 @@ function settingsBody(settings, opts) {
       false,
       (v) => opts.onChange({ relaxed: v })
     ),
-    toggle("set-motion", "Reduce motion", "Calms snowfall, shakes and fireworks. Follows your device setting when off.", settings.motion === "reduce", false, (v) => opts.onChange({ motion: v ? "reduce" : "system" }))
+    toggle("set-motion", "Reduce motion", "Calms snowfall, shakes, and fireworks.", settings.motion === "reduce", false, (v) => opts.onChange({ motion: v ? "reduce" : "system" }))
   );
 }
 function lonePineCollection(store2) {
@@ -1710,7 +2118,7 @@ function lonePineCollection(store2) {
       if (rv.lonePine.foundIt) found.push({ date: r2.dateKey, answer: rv.lonePine.canonical, prompt: r2.prompts[i]?.text ?? "" });
     });
   }
-  if (!found.length) return h("p", { class: "stats__pines-empty" }, "No Lone Pines yet. Each prompt hides one; the reveal shows where.");
+  if (!found.length) return h("p", { class: "stats__pines-empty" }, "No Lone Pines yet. Each prompt hides exactly one.");
   found.sort((a, b) => a.date < b.date ? 1 : -1);
   return h(
     "div",
@@ -1742,29 +2150,16 @@ function errorScreen(title, message, action) {
 }
 
 // web/src/screens/prompt.ts
-function promptScreen(climb, onSubmitted) {
+var FIRST_DROP_DELAY_MS = 450;
+function promptScreen(climb, onSubmitted, fx) {
   const index = climb.index;
   const prompt = climb.prompts[index];
   const total = climb.prompts.length;
   const seconds = Math.round(climb.answerMs / 1e3);
-  const pips = h(
-    "ol",
-    { class: "pips", "aria-label": `Prompt ${index + 1} of ${total}` },
-    ...climb.prompts.map((_, i) => {
-      const r2 = climb.results[i];
-      const tier = r2 && r2.outcome.kind === "accepted" ? r2.outcome.tier : r2 ? "timeout" : null;
-      return h("li", {
-        class: `pip${i === index ? " pip--current" : ""}`,
-        style: tier ? `--chip: var(--tier-${tier})` : null,
-        "data-done": r2 ? "true" : null
-      });
-    })
-  );
   const clock = h("span", { class: "clock", role: "timer", "aria-live": "off" }, String(seconds));
-  const blocks = Array.from({ length: seconds }, () => h("i"));
-  const trail = h("div", { class: "trail-timer", "aria-hidden": "true" }, ...blocks);
-  const ready = h("span", { class: "trail-timer__ready" }, "Get ready");
-  const timerWrap = h("div", { class: "trail-timer__wrap" }, trail, ready);
+  const fill = h("i", { class: "timer__fill" });
+  const ready = h("span", { class: "timer__ready" });
+  const timer2 = h("div", { class: "timer", "aria-hidden": "true" }, h("span", { class: "timer__lamp" }), h("span", { class: "timer__track" }, fill, ready));
   const input = h("input", {
     class: "answer__input",
     id: "answer",
@@ -1780,9 +2175,9 @@ function promptScreen(climb, onSubmitted) {
     "aria-describedby": "answer-feedback",
     placeholder: "Type an answer"
   });
-  const go = h("button", { class: "btn answer__go", type: "submit" }, "Go");
+  const go = h("button", { class: "btn answer__go", type: "submit" }, "Climb");
   const ghostTyped = h("span", { style: "color: transparent" });
-  const ghostFix = h("span", { class: "answer__fix", style: "color: var(--answer-fix, #2f7a4a); font-weight: 700" });
+  const ghostFix = h("span", { class: "answer__fix" });
   const ghost = h("span", { class: "answer__ghost", "aria-hidden": "true", style: "display: none" }, ghostTyped, ghostFix);
   const feedback = h("p", { class: "answer__feedback", id: "answer-feedback", "aria-live": "polite" });
   const form = h(
@@ -1793,13 +2188,58 @@ function promptScreen(climb, onSubmitted) {
     ghost,
     go
   );
+  const scopeText = prompt.scope ?? "";
+  const scope = h("p", { class: "prompt-card__scope", id: `scope-${index}` }, scopeText);
+  let hintEl = null;
+  if (prompt.hint && scopeText) {
+    const toggle = h(
+      "button",
+      { class: "hint", type: "button", "aria-expanded": "false", "aria-controls": `scope-${index}` },
+      h("b", { "aria-hidden": "true" }, "i"),
+      prompt.hint
+    );
+    scope.hidden = true;
+    toggle.addEventListener("click", () => {
+      const open = scope.hidden;
+      scope.hidden = !open;
+      toggle.setAttribute("aria-expanded", String(open));
+      input.focus({ preventScroll: true });
+    });
+    hintEl = toggle;
+  } else if (prompt.hint) {
+    hintEl = h("p", { class: "hint hint--static" }, prompt.hint);
+  }
+  let lastInput = "";
   input.addEventListener("input", () => climb.clearSuggestion());
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     if (climb.phase !== "answering" || climb.submitting) return;
     const sug = climb.suggestion;
+    lastInput = input.value;
     onSubmitted(sug && sug.index === index ? sug.canonical : input.value);
   });
+  const card = h(
+    "div",
+    { class: "prompt-card" },
+    h("p", { class: "sr-only" }, `Prompt ${index + 1} of ${total}`),
+    h("h1", { class: "prompt-card__text", id: "prompt-text" }, prompt.text),
+    hintEl,
+    scopeText && !hintEl ? scope : null,
+    hintEl && scopeText ? scope : null,
+    form,
+    h("div", { class: "timer-row" }, timer2, clock)
+  );
+  input.addEventListener("keydown", (e) => {
+    if (e.key.length !== 1 && e.key !== "Backspace") return;
+    card.classList.remove("knock");
+    void card.offsetWidth;
+    card.classList.add("knock");
+    fx.key();
+  });
+  const hang = h("div", { class: `sign-hang${index === 0 ? " sign-hang--first" : ""}` }, card);
+  const el = h("section", { class: "screen screen--prompt", "aria-labelledby": "prompt-text" }, hang, feedback);
+  const dropDelay = index === 0 ? FIRST_DROP_DELAY_MS : 0;
+  const thud = setTimeout(() => fx.thud(), dropDelay + 420);
   const placeGhost = () => {
     if (getComputedStyle(form).position === "static") form.style.position = "relative";
     const cs = getComputedStyle(input);
@@ -1813,6 +2253,7 @@ function promptScreen(climb, onSubmitted) {
       height: `${input.offsetHeight}px`,
       display: "flex",
       alignItems: "center",
+      justifyContent: cs.textAlign === "center" ? "center" : "flex-start",
       whiteSpace: "pre",
       overflow: "hidden",
       pointerEvents: "none",
@@ -1822,26 +2263,23 @@ function promptScreen(climb, onSubmitted) {
       letterSpacing: cs.letterSpacing
     });
   };
-  const card = h(
-    "div",
-    { class: "frame prompt-card" },
-    h("div", { class: "prompt-card__top" }, pips, h("span", { class: "prompt-card__count" }, `${index + 1} of ${total}`), clock),
-    h("h1", { class: "prompt-card__text", id: "prompt-text" }, prompt.text),
-    prompt.scope ? h("p", { class: "prompt-card__scope" }, prompt.scope) : null,
-    form,
-    timerWrap,
-    feedback
-  );
-  const el = h("section", { class: "screen screen--prompt", "aria-labelledby": "prompt-text" }, card);
   let lastWhole = -1;
   let lastFeedback = null;
   let lastSuggestion = null;
   let announced5 = false;
+  const showFeedback = (kind, text, tone) => {
+    feedback.dataset.kind = kind;
+    feedback.dataset.tone = tone;
+    feedback.replaceChildren(...kind === "miss" ? [h("b", {}, FEEDBACK.miss), " ", text] : [text]);
+    feedback.classList.remove("is-on");
+    void feedback.offsetWidth;
+    feedback.classList.add("is-on");
+  };
   const refresh = () => {
     const answering = climb.phase === "answering";
     card.dataset.phase = climb.phase;
     go.disabled = !answering || climb.submitting;
-    go.replaceChildren(climb.submitting ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : "Go");
+    go.replaceChildren(climb.submitting ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : "Climb");
     go.setAttribute("aria-label", climb.submitting ? "Checking" : "Submit answer");
     const sug = climb.suggestion && climb.suggestion.index === index ? climb.suggestion : null;
     if (sug !== lastSuggestion) {
@@ -1859,12 +2297,19 @@ function promptScreen(climb, onSubmitted) {
     const fb = climb.feedback;
     if (fb !== lastFeedback) {
       lastFeedback = fb;
-      feedback.textContent = fb ? FEEDBACK[fb] : "";
-      feedback.dataset.kind = fb ?? "";
+      if (!fb) {
+        feedback.textContent = "";
+        feedback.dataset.kind = "";
+        feedback.classList.remove("is-on");
+      } else if (fb === "miss") {
+        showFeedback("miss", missLine(lastInput), "miss");
+      } else {
+        showFeedback(fb, FEEDBACK[fb], fb === "ambiguous" || fb === "invalid" ? "info" : "miss");
+      }
       if (fb === "miss" || fb === "ambiguous") {
-        form.classList.remove("shake");
-        void form.offsetWidth;
-        form.classList.add("shake");
+        hang.classList.remove("swing");
+        void hang.offsetWidth;
+        hang.classList.add("swing");
         input.select();
       }
     }
@@ -1872,13 +2317,10 @@ function promptScreen(climb, onSubmitted) {
   const frame = (now) => {
     const left = climb.phase === "answering" ? climb.timeLeft(now) : climb.answerMs;
     const whole = Math.ceil(left / 1e3);
-    const frac = left % 1e3 / 1e3;
+    fill.style.transform = `scaleX(${Math.max(0, left / climb.answerMs)})`;
     if (whole !== lastWhole) {
       lastWhole = whole;
       clock.textContent = String(whole);
-      blocks.forEach((b, i) => {
-        b.dataset.state = i < whole - 1 ? "full" : i === whole - 1 ? "draining" : "empty";
-      });
       const low = climb.phase === "answering" && whole <= 5;
       card.dataset.low = String(low);
       if (low && !announced5) {
@@ -1888,22 +2330,20 @@ function promptScreen(climb, onSubmitted) {
         if (live) live.textContent = "5 seconds left";
       }
     }
-    const draining = blocks[whole - 1];
-    if (draining) draining.style.setProperty("--fill", String(climb.phase === "answering" ? frac || 1 : 1));
     const since = climb.submittedAt;
     const checking = since !== null && now - since > 700;
     if (checking !== (feedback.dataset.kind === "checking")) {
       if (checking) {
-        feedback.textContent = "New one? Checking it\u2026";
-        feedback.dataset.kind = "checking";
+        showFeedback("checking", "New one? Checking it\u2026", "info");
       } else if (feedback.dataset.kind === "checking") {
         feedback.textContent = "";
         feedback.dataset.kind = "";
+        feedback.classList.remove("is-on");
         lastFeedback = null;
         refresh();
       }
     }
-    ready.textContent = climb.phase === "read_in" ? `Clock starts in ${Math.ceil(climb.readInLeft(now) / 1e3)}` : "";
+    ready.textContent = climb.phase === "read_in" ? `Clock starts in ${Math.max(1, Math.ceil(climb.readInLeft(now) / 1e3))}` : "";
   };
   refresh();
   return {
@@ -1911,109 +2351,197 @@ function promptScreen(climb, onSubmitted) {
     el,
     refresh,
     frame,
-    focusTarget: () => input
+    focusTarget: () => input,
+    destroy: () => clearTimeout(thud)
   };
 }
 
+// web/src/ui/tier-icons.ts
+var ICONS = {
+  // A lanyard and ID card
+  prospie: { p: { r: "#2e6b4a", k: "#2a1a0e", w: "#fffaf0", g: "#8aa595" }, a: ["..r......r..", "...r....r...", "....r..r....", ".....rr.....", "....kkkk....", "..kkkkkkkk..", "..kwwwwwwk..", "..kwggwwwk..", "..kwggwkkk..", "..kwwwwwwk..", "..kwwkkkwk..", "..kkkkkkkk.."] },
+  // The tour guide's pennant
+  tour_guide: { p: { k: "#2a1a0e", Y: "#d9a93e", y: "#a97c1f" }, a: ["..k.........", "..kYYYY.....", "..kYYYYYY...", "..kYYYYYYYy.", "..kYYYYYYy..", "..kYYYYy....", "..kyy.......", "..k.........", "..k.........", "..k.........", ".kkk........", ".kkk........"] },
+  // A Trips thermos
+  trippee: { p: { k: "#2a1a0e", R: "#c8553d", G: "#2f7a4a", g: "#8fe0a6" }, a: ["....kkkk....", "....kRRk....", "...kkkkkk...", "...kGGGGk...", "...kgGGGk...", "...kgGGGk...", "...kGGGGk...", "...kgGGGk...", "...kGGGGk...", "...kGGGGk...", "...kkkkkk...", "............"] },
+  // A hiking boot
+  uga: { p: { k: "#2a1a0e", B: "#7a5634", b: "#a8794a", l: "#fffaf0", T: "#141414" }, a: ["..kkkk......", "..kbBk......", "..kbBk......", "..kblk......", "..kbBk......", "..kbBkkk....", "..kbBBBBk...", "..kbBBBBBk..", "..kbBBBBBBk.", ".kkkkkkkkkk.", ".kTkTkTkTkk.", "............"] },
+  // A Lodj lantern
+  croo: { p: { k: "#2a1a0e", Y: "#a97c1f", L: "#f2c14e", W: "#fff6c0" }, a: ["....kkkk....", "...k....k...", "...kkkkkk...", "..kYYYYYYk..", "..kYLLLLYk..", "..kYLWWLYk..", "..kYLWWLYk..", "..kYLLLLYk..", "..kYYYYYYk..", "...kkkkkk...", "....kkkk....", "............"] },
+  // The Lone Pine
+  lone_pine: { p: { Y: "#ffd24a", y: "#c99630", k: "#5e4428" }, a: [".....Y......", "....YYy.....", "....YYy.....", "...YYYyy....", "....YYy.....", "...YYYyy....", "..YYYYyyy...", "...YYYyy....", "..YYYYyyy...", ".YYYYYyyyy..", ".....k......", "....kkk....."] },
+  // An hourglass
+  timeout: { p: { k: "#2a1a0e", S: "#d9a93e" }, a: ["..kkkkkkkk..", "...kSSSSk...", "...kSSSSk...", "....kSSk....", ".....kk.....", ".....kk.....", "....k..k....", "...k.SS.k...", "...kSSSSk...", "..kkkkkkkk..", "............", "............"] }
+};
+function tierIcon(tier) {
+  const NS = "http://www.w3.org/2000/svg";
+  const svg2 = document.createElementNS(NS, "svg");
+  svg2.setAttribute("viewBox", "0 0 12 12");
+  svg2.setAttribute("class", "stamp__icon");
+  svg2.setAttribute("aria-hidden", "true");
+  svg2.setAttribute("shape-rendering", "crispEdges");
+  const icon = ICONS[tier];
+  icon.a.forEach((row, y) => {
+    [...row].forEach((ch, x) => {
+      if (ch === ".") return;
+      const r2 = document.createElementNS(NS, "rect");
+      r2.setAttribute("x", String(x));
+      r2.setAttribute("y", String(y));
+      r2.setAttribute("width", "1");
+      r2.setAttribute("height", "1");
+      r2.setAttribute("fill", icon.p[ch] ?? "#000");
+      svg2.append(r2);
+    });
+  });
+  return svg2;
+}
+
 // web/src/screens/stamp.ts
-var AUTO_ADVANCE_MS = 3800;
+var AUTO_ADVANCE_MS = 6500;
 var COUNT_MS = 1700;
+var TIER_GLOW = {
+  prospie: "#c9d4cc",
+  tour_guide: "#e6c88e",
+  trippee: "#8fe0a6",
+  uga: "#6fe3d6",
+  croo: "#c2a8ff",
+  lone_pine: "#ffd24a"
+};
+function tierGuides(totalBefore, promptCount, hit) {
+  const max = maxPointsFor(promptCount);
+  const out = [];
+  let summitHit = null;
+  for (const id of TIER_IDS) {
+    const ft2 = elevationFt(totalBefore + TIERS[id].points, max);
+    if (ft2 >= GAME_CONFIG.summitFt) {
+      summitHit = (summitHit ?? false) || id === hit;
+      continue;
+    }
+    out.push({ ft: ft2, label: `+${TIERS[id].points} ${TIERS[id].label}`, color: TIER_GLOW[id], hit: id === hit, tier: id });
+  }
+  if (summitHit !== null) out.push({ ft: GAME_CONFIG.summitFt, label: "Summit", color: TIER_GLOW.lone_pine, hit: summitHit, tier: "summit" });
+  return out;
+}
 function stampScreen(climb, opts) {
+  const { fx } = opts;
   const index = climb.index;
   const result = climb.results[index];
   const last = index + 1 >= climb.prompts.length;
   const prompt = climb.prompts[index];
   const accepted = result.outcome.kind === "accepted" ? result.outcome : null;
   const tier = accepted ? TIERS[accepted.tier] : null;
+  const tierId = accepted?.tier ?? "timeout";
   const n = climb.prompts.length;
-  const before = summarize(climb.results.slice(0, index), n).elevationFt;
+  const beforeSummary = summarize(climb.results.slice(0, index), n);
+  const before = beforeSummary.elevationFt;
   const after = summarize(climb.results.slice(0, index + 1), n).elevationFt;
   const gained = after - before;
   const crossed = passed(before, after);
   const upNext = nextAbove(after);
-  const next = h("button", { class: "btn btn--wide", type: "button" });
+  const reduced = prefersReducedMotion();
+  const line = accepted ? climb.lastRoast ?? tierLine(accepted.tier, `${prompt.id}:${accepted.answerId}`) : timeoutLine(prompt.id);
+  const counter = h("span", { class: "stamp__elev-value" }, before.toLocaleString("en-US"));
+  const badge = h(
+    "div",
+    { class: "stamp__badge", "data-tier": tierId, style: `--chip: var(--tier-${tierId})` },
+    h("span", { class: "stamp__tier" }, tier ? tier.label : "Out of time")
+  );
+  const landmark = crossed.length ? h("p", { class: "stamp__landmark" }, h("span", { class: "stamp__landmark-kicker" }, "Passed"), " ", crossed[crossed.length - 1].label) : upNext ? h("p", { class: "stamp__landmark stamp__landmark--next" }, h("span", { class: "stamp__landmark-kicker" }, "Next"), " ", `${upNext.label}, ${(upNext.ft - after).toLocaleString("en-US")} ft up`) : null;
   const error = h("p", { class: "stamp__error", role: "alert" });
-  const meter = h("div", { class: "stamp__meter", "aria-hidden": "true" }, h("i"));
+  const card = h(
+    "div",
+    { class: "frame stamp", "data-result": accepted ? "accepted" : "timeout", "data-landed": "false" },
+    tierIcon(tierId),
+    badge,
+    h(
+      "div",
+      { class: "stamp__deltas" },
+      h("span", { class: "stamp__points" }, accepted ? `+${accepted.points} pts` : "+0 pts"),
+      h("span", { class: "stamp__gain" }, gained > 0 ? `+${gained.toLocaleString("en-US")} ft` : "Holding"),
+      h("span", { class: "stamp__elev" }, counter, " ft")
+    ),
+    accepted ? h("p", { class: "stamp__answer" }, climb.lastCorrected ? "Read as " : "You said ", h("strong", {}, accepted.canonical)) : null,
+    h("p", { class: "stamp__line" }, line),
+    climb.lastJudged ? h("p", { class: "stamp__judged" }, "New answer: not on our list yet, so the trail judge checked it.") : null,
+    landmark,
+    climb.resumedTimeout ? h("p", { class: "stamp__note" }, "You left mid-prompt, so it counted as out of time.") : null,
+    error
+  );
+  const meter = h("span", { class: "stamp__meter", "aria-hidden": "true" });
+  const next = h("button", { class: "btn stamp__next", type: "button" });
+  const pts = h("span", { class: "climb-chip climb-chip--pts", style: `--c: ${accepted ? TIER_GLOW[accepted.tier] : "#9aa39d"}` }, accepted ? `+${accepted.points}` : "+0");
+  const said = accepted ? h("span", { class: "climb-chip climb-chip--said" }, `\u201C${accepted.canonical}\u201D`) : null;
+  const beam = h("span", { class: "stamp__beam", "aria-hidden": "true" });
+  const guideBox = h("div", { class: "guides", "aria-hidden": "true" });
+  const rows = accepted ? tierGuides(beforeSummary.total, n, accepted.tier).map((g) => {
+    const el2 = h("span", { class: "guide", style: `--c: ${g.color}` }, g.label);
+    guideBox.append(el2);
+    return { ...g, el: el2, passed: before >= g.ft };
+  }) : [];
+  fx.setGuides(rows.length ? rows.map((r2) => ({ ft: r2.ft, color: r2.color, hit: r2.hit })) : null);
+  const el = h("section", {
+    class: "screen screen--stamp",
+    "aria-label": `${tier ? tier.label : "Out of time"}. Now at ${after.toLocaleString("en-US")} feet.`
+  }, guideBox, beam, said, pts, card, next, meter);
+  next.append(h("span", { class: "stamp__next-label" }), h("kbd", { "aria-hidden": "true" }, "Enter"));
   next.addEventListener("click", () => {
     cancelAuto();
     opts.onNext();
   });
-  const badge = h(
-    "div",
-    {
-      class: `stamp__badge${accepted?.tier === "lone_pine" ? " stamp__badge--lone" : ""}`,
-      style: `--chip: var(--tier-${accepted?.tier ?? "timeout"})`,
-      "data-tier": accepted?.tier ?? "timeout"
-    },
-    h("span", { class: "stamp__tier" }, tier ? tier.label : "Out of time"),
-    h("span", { class: "stamp__points" }, accepted ? `+${accepted.points}` : "+0")
-  );
-  const counter = h("span", { class: "stamp__elev-value" }, before.toLocaleString("en-US"));
-  const climbLine = h(
-    "div",
-    { class: "stamp__climb", "aria-hidden": "true" },
-    h("span", { class: "stamp__elev" }, counter, h("span", { class: "stamp__elev-unit" }, " ft")),
-    h("span", { class: "stamp__gain" }, gained > 0 ? `+${gained.toLocaleString("en-US")} ft` : "holding")
-  );
-  const landmark = crossed.length ? h("p", { class: "stamp__landmark" }, h("span", { class: "stamp__landmark-kicker" }, "Passed"), crossed[crossed.length - 1].label) : upNext ? h("p", { class: "stamp__landmark stamp__landmark--next" }, h("span", { class: "stamp__landmark-kicker" }, "Next"), `${upNext.label}, ${(upNext.ft - after).toLocaleString("en-US")} ft up`) : null;
-  const card = h(
-    "div",
-    { class: "frame stamp", "data-result": accepted ? "accepted" : "timeout" },
-    h("p", { class: "stamp__prompt" }, `${index + 1} of ${n}. ${prompt.text}`),
-    h(
-      "div",
-      { class: "stamp__row" },
-      badge,
-      h(
-        "div",
-        { class: "stamp__said" },
-        accepted ? h("p", { class: "stamp__answer" }, climb.lastCorrected ? "Read as " : "You said ", h("strong", {}, accepted.canonical)) : null,
-        h("p", { class: "stamp__line" }, tier ? tier.stamp : TIMEOUT_MESSAGE),
-        climb.lastJudged ? h("p", { class: "stamp__judged" }, "New answer: not on our list yet, so the trail judge checked it.") : null
-      )
-    ),
-    climbLine,
-    landmark,
-    climb.resumedTimeout ? h("p", { class: "stamp__note" }, "You left mid-prompt, so it counted as out of time.") : null,
-    next,
-    meter,
-    error
-  );
-  const sweep = h(
-    "div",
-    { class: "sweep", "aria-hidden": "true", style: `--chip: var(--tier-${accepted?.tier ?? "timeout"})` },
-    h("span", { class: "sweep__line" }),
-    h("span", { class: "sweep__label sweep__label--left" }, tier ? tier.label : "Out of time"),
-    h("span", { class: "sweep__label sweep__label--right" }, `${after.toLocaleString("en-US")} ft`),
-    h("span", { class: "sweep__pop" }, accepted ? `+${accepted.points}` : "+0")
-  );
-  const el = h("section", {
-    class: "screen screen--stamp",
-    "aria-label": `${tier ? tier.label : "Out of time"}. Now at ${after.toLocaleString("en-US")} feet.`
-  }, card);
-  document.body.append(sweep);
   let autoTimer;
+  let landedAt = 0;
   const cancelAuto = () => {
     clearTimeout(autoTimer);
+    autoTimer = void 0;
     meter.hidden = true;
   };
-  if (opts.autoAdvance && !climb.resumedTimeout) {
-    meter.style.setProperty("--ms", `${AUTO_ADVANCE_MS}ms`);
-    autoTimer = setTimeout(opts.onNext, AUTO_ADVANCE_MS);
-  } else {
-    meter.hidden = true;
-  }
-  el.addEventListener("pointerdown", cancelAuto);
+  const onAnyInput = () => cancelAuto();
+  document.addEventListener("pointerdown", onAnyInput, true);
+  document.addEventListener("keydown", onAnyInput, true);
+  const land = () => {
+    if (card.dataset.landed === "true") return;
+    card.dataset.landed = "true";
+    el.dataset.landed = "true";
+    landedAt = performance.now();
+    for (const r2 of rows) r2.el.classList.toggle("guide--hit", r2.hit);
+    fx.setGuides(rows.length ? rows.map((r2) => ({ ft: r2.ft, color: r2.color, hit: r2.hit })) : null);
+    setTimeout(() => fx.stamp(), reduced ? 0 : 520);
+    if (opts.autoAdvance && !climb.resumedTimeout && !climb.error) {
+      meter.hidden = false;
+      meter.style.setProperty("--ms", `${AUTO_ADVANCE_MS}ms`);
+      autoTimer = setTimeout(opts.onNext, AUTO_ADVANCE_MS);
+    }
+  };
+  meter.hidden = true;
+  if (!accepted) land();
   const refresh = () => {
     const busy = climb.busy === "starting";
     next.disabled = busy;
-    next.replaceChildren(busy ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : climb.error ? "Try again" : last ? "Reach the summit" : "Next prompt");
+    const label = next.querySelector(".stamp__next-label");
+    label.replaceChildren(busy ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : climb.error ? "Try again" : last ? "Reach the summit" : "Next prompt");
     error.textContent = climb.error ?? "";
     if (climb.error) cancelAuto();
   };
   refresh();
+  const unsubscribe = fx.onFrame((view) => {
+    const x = Math.round(view.mooseX);
+    pts.style.transform = `translate(${x}px, ${Math.round(view.mooseTop - 10)}px) translate(-50%, -100%)`;
+    said?.style.setProperty("transform", `translate(${x}px, ${Math.round(view.mooseFeet + 8)}px) translate(-50%, 0)`);
+    next.style.transform = `translate(${x}px, ${Math.round(view.mooseFeet + 42)}px) translate(-50%, 0)`;
+    meter.style.transform = next.style.transform;
+    const cardBottom = card.getBoundingClientRect().bottom;
+    beam.style.transform = `translate(${x}px, ${Math.round(cardBottom)}px)`;
+    beam.style.height = `${Math.max(0, Math.round(view.mooseTop - 12 - cardBottom))}px`;
+    rows.forEach((r2, i) => {
+      r2.el.style.transform = `translateY(${Math.round(view.yForFt(r2.ft))}px) translateY(-50%)`;
+      if (!r2.passed && view.ft >= r2.ft) {
+        r2.passed = true;
+        r2.el.classList.add("guide--passed");
+        fx.guide(i);
+      }
+    });
+  });
   const startedAt = performance.now();
-  const reduced = prefersReducedMotion();
   let lastShown = -1;
   const frame = () => {
     const f = reduced ? 1 : Math.min(1, (performance.now() - startedAt) / COUNT_MS);
@@ -2023,12 +2551,15 @@ function stampScreen(climb, opts) {
       lastShown = value;
       counter.textContent = value.toLocaleString("en-US");
     }
-    if (f >= 1 && card.dataset.landed !== "true") card.dataset.landed = "true";
+    if (f >= 1) land();
+    if (landedAt && !meter.hidden) meter.style.setProperty("--done", String(Math.min(1, (performance.now() - landedAt) / AUTO_ADVANCE_MS)));
   };
   const destroy = () => {
     cancelAuto();
-    sweep.classList.add("sweep--out");
-    setTimeout(() => sweep.remove(), 300);
+    unsubscribe();
+    document.removeEventListener("pointerdown", onAnyInput, true);
+    document.removeEventListener("keydown", onAnyInput, true);
+    fx.setGuides(null);
   };
   return { key: `stamp:${index}`, el, refresh, frame, focusTarget: () => next, destroy };
 }
@@ -2295,7 +2826,7 @@ function summitScreen(props) {
       )
     ),
     histogram,
-    h("p", { class: "climblog__title" }, "Climb log", h("span", {}, " \xB7 higher = rarer \xB7 tap one to see every answer")),
+    h("p", { class: "climblog__title" }, "Climb log", h("span", {}, " \xB7 tap one to see every answer")),
     log,
     chips(record, props.streak),
     props.challengeLine ? h("p", { class: "summit__challenge" }, props.challengeLine) : null,
@@ -2350,9 +2881,6 @@ function chips(record, streak) {
   return h(
     "ul",
     { class: "summit__chips" },
-    h("li", {}, h("strong", {}, String(Math.max(1, streak))), Math.max(1, streak) === 1 ? " trail day" : " trail days in a row"),
-    h("li", {}, h("strong", {}, String(pines)), pines === 1 ? " Lone Pine" : " Lone Pines"),
-    landmark.kind === "start" ? null : h("li", { class: "summit__chip-wide" }, "Reached: ", h("strong", {}, landmark.label))
   );
 }
 function renderHistogram(el, d, youFt) {
@@ -2457,64 +2985,84 @@ function answerBankBody(bank, mine) {
 }
 
 // web/src/screens/trailhead.ts
+var TITLE_LEAVE_MS = 900;
 function trailheadScreen(props) {
-  const start = h("button", { class: "btn btn--wide btn--big", type: "button" });
+  const start = h("button", { class: "btn btn--cta", type: "button" });
   start.addEventListener("click", props.onStart);
-  const howto = h("button", { class: "linkish", type: "button" }, "How to play");
-  howto.addEventListener("click", props.onHowTo);
-  const error = h("p", { class: "trailhead__error", role: "alert" });
-  const refreshButton = (busy, message) => {
-    start.disabled = busy;
-    start.replaceChildren(busy ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : "Start today\u2019s climb");
-    if (busy) start.setAttribute("aria-label", "Starting");
-    else start.removeAttribute("aria-label");
-    error.textContent = message ? `${message} Tap start to try again.` : "";
+  const tab = (label, fn) => {
+    const b = h("button", { class: "btn btn--plank", type: "button" }, label);
+    b.addEventListener("click", fn);
+    return b;
   };
+  const error = h("p", { class: "trailhead__error", role: "alert" });
+  const countdown = h("b", {}, "--:--:--");
   const sync = () => {
     const st = props.status();
-    refreshButton(st.busy, st.error);
+    start.disabled = st.busy;
+    start.replaceChildren(
+      st.busy ? h("span", { class: "loader loader--inline", "aria-hidden": "true" }, h("i"), h("i"), h("i")) : "Start today\u2019s climb",
+      st.busy ? "" : h("kbd", { "aria-hidden": "true" }, "Enter")
+    );
+    if (st.busy) start.setAttribute("aria-label", "Starting");
+    else start.removeAttribute("aria-label");
+    error.textContent = st.error ? `${st.error} Press start to try again.` : "";
   };
   sync();
   const ladder = h(
     "ol",
     { class: "mini-ladder", "aria-label": "Answer tiers, from common to rare" },
-    ...TIER_IDS.map(
-      (t) => h("li", { style: `--chip: var(--tier-${t}); --h: ${Math.round(TIERS[t].points / 100 * 100)}%` }, h("span", { class: "mini-ladder__bar" }), h("span", { class: "mini-ladder__label" }, TIERS[t].label), h("span", { class: "mini-ladder__pts" }, String(TIERS[t].points)))
-    )
+    ...TIER_IDS.map((t) => h("li", { style: `--chip: var(--tier-${t})` }, h("span", { class: "mini-ladder__label" }, TIERS[t].label), h("span", { class: "mini-ladder__pts" }, `+${TIERS[t].points}`)))
   );
+  const sign = h(
+    "div",
+    { class: "title-sign wood" },
+    h("h1", { class: "wordmark", id: "trailhead-title" }, "Dartillion"),
+    h("p", { class: "title-sign__sub" }, "Moosilauke summit, 4,802 ft")
+  );
+  const days = Math.max(1, props.streak);
   const el = h(
     "section",
-    { class: "screen screen--trailhead", "aria-labelledby": "trailhead-title" },
+    { class: "screen screen--trailhead", "aria-labelledby": "trailhead-title", "data-leave-ms": String(TITLE_LEAVE_MS) },
+    sign,
     h(
       "div",
-      { class: "trailhead__hero" },
-      h("h1", { class: "wordmark", id: "trailhead-title" }, "DARTILLION"),
-      h("p", { class: "trailhead__kicker" }, "The daily climb")
-    ),
-    h(
-      "div",
-      { class: "frame frame--night trailhead__card" },
+      { class: "title-body" },
       props.challengeLine ? h("p", { class: "trailhead__challenge" }, props.challengeLine) : null,
-      h(
-        "p",
-        { class: "trailhead__pitch" },
-        `${props.promptCount} Prompts \xB7 ${props.answerSeconds} Seconds each \xB7 Rarer is better`
-      ),
+      h("p", { class: "title-tagline" }, `${props.promptCount} Dartmouth prompts. ${props.answerSeconds} seconds each. Rarer answers climb higher.`),
       props.firstVisit ? ladder : null,
       start,
       error,
+      h("div", { class: "title-tabs" }, tab("How to play", props.onHowTo), tab("Your stats", props.onStats)),
       h(
         "p",
-        { class: "trailhead__meta" },
-        //climb number
-        `Climb #${props.climbNumber}. New climb every midnight - Dartmouth time`,
-        props.relaxed ? " Relaxed timer is on." : ""
+        { class: "title-plank wood" },
+        h("span", {}, "Climb ", h("b", {}, String(props.climbNumber))),
+        h("span", {}, "Streak ", h("b", {}, `${days} ${days === 1 ? "day" : "days"}`)),
+        h("span", {}, "New climb in ", countdown)
       ),
-      h("p", { class: "trailhead__links" }, howto),
+      h("p", { class: "trailhead__meta" }, "A new climb every midnight, Hanover time.", props.relaxed ? " Relaxed timer is on." : ""),
       props.persistent ? null : h("p", { class: "trailhead__warn" }, "This browser isn\u2019t saving data, so your streak won\u2019t survive a reload.")
     )
   );
-  return { key: "trailhead", el, focusTarget: () => start, refresh: sync };
+  let lastSecond = -1;
+  const frame = (now) => {
+    const s = Math.floor((props.nextResetAt - Date.now()) / 1e3);
+    if (s === lastSecond) return;
+    lastSecond = s;
+    countdown.textContent = fmtCountdown(Math.max(0, s) * 1e3);
+  };
+  const destroy = () => {
+    const mark = document.querySelector(".topbar__mark");
+    if (!mark || prefersReducedMotion()) return;
+    const a = sign.getBoundingClientRect();
+    const b = mark.getBoundingClientRect();
+    if (!a.width || !b.width) return;
+    sign.style.transformOrigin = "0 0";
+    sign.style.transition = `transform ${TITLE_LEAVE_MS}ms cubic-bezier(.65, 0, .25, 1), opacity 200ms ${TITLE_LEAVE_MS - 200}ms`;
+    sign.style.transform = `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${b.width / a.width})`;
+    sign.style.opacity = "0";
+  };
+  return { key: "trailhead", el, focusTarget: () => start, refresh: sync, frame, destroy };
 }
 
 // web/src/ui/toast.ts
@@ -2656,6 +3204,13 @@ var App = class {
     const climb = this.climb;
     const phase = this.record ? "summit" : climb?.phase ?? "trailhead";
     this.d.root.dataset.phase = phase;
+    document.documentElement.dataset.phase = phase;
+    this.d.effects.setCamera(phase === "trailhead" ? "title" : "follow");
+    const challenge = this.todaysChallenge();
+    this.d.effects.setGhost(challenge && phase !== "summit" ? challenge.ft : null);
+    const results = (this.record?.results ?? climb?.results ?? []).map((r2) => r2.outcome.kind === "accepted" ? r2.outcome.tier : "timeout");
+    const playing = phase === "read_in" || phase === "answering" || phase === "stamp";
+    this.d.topbar.setProgress(results, playing && climb ? climb.index : null, today.prompts.length);
     this.d.effects.setMood(phase === "answering" || phase === "read_in" ? "focus" : phase === "stamp" ? "stamp" : phase === "summit" ? "summit" : "idle");
     this.d.altimeter?.set(climb && !this.record ? climb.summary.elevationFt : this.record?.elevationFt ?? 0, phase === "stamp");
     const key = this.record ? `summit:${this.record.dateKey}` : climb.phase === "trailhead" ? "trailhead" : climb.phase === "stamp" ? `stamp:${climb.index}` : `prompt:${climb.index}`;
@@ -2716,20 +3271,24 @@ var App = class {
           void climb.begin();
         },
         onHowTo: () => this.openHowTo(),
+        onStats: () => this.openStats(),
+        streak: this.streak(),
+        nextResetAt: Date.parse(today.nextResetAt),
         challengeLine: this.todaysChallenge() ? `A friend reached ${this.todaysChallenge().ft.toLocaleString("en-US")} ft on today\u2019s climb. Can you climb higher?` : null
       });
     }
     if (key.startsWith("stamp:")) {
       return stampScreen(climb, {
         autoAdvance: !prefersReducedMotion(),
-        onNext: () => void climb.next()
+        onNext: () => void climb.next(),
+        fx: this.d.effects
       });
     }
     this.lastLowSecond = -1;
     return promptScreen(climb, (input) => {
       this.d.effects.tap();
       void climb.submit(input);
-    });
+    }, this.d.effects);
   }
   show(screen) {
     this.screen?.destroy?.();
@@ -2746,9 +3305,11 @@ var App = class {
       o.classList.add("screen--leave");
       o.setAttribute("aria-hidden", "true");
       o.inert = true;
-      setTimeout(() => o.remove(), 260);
+      for (const n of o.querySelectorAll("[id]")) n.removeAttribute("id");
+      for (const n of o.querySelectorAll("[data-phase]")) n.dataset.phase = "leaving";
+      setTimeout(() => o.remove(), Number(o.dataset.leaveMs ?? 260));
     }
-    stage.append(screen.el);
+    stage.prepend(screen.el);
     const target = screen.focusTarget?.();
     if (target && !this.d.sheet.isOpen) requestAnimationFrame(() => target.focus({ preventScroll: true }));
     if (screen.key.startsWith("summit")) window.scrollTo({ top: 0 });
@@ -2866,18 +3427,18 @@ var App = class {
 };
 
 // web/src/altimeter.ts
+var CLIMB_MS2 = 1700;
+var ease = (f) => f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
 function createAltimeter(root) {
   const top = GAME_CONFIG.summitFt;
-  const pct = (ft2) => `${ft2 / top * 100}%`;
-  const readout = h("span", { class: "alt__readout" }, "0 ft");
-  const marker = h("div", { class: "alt__marker" }, readout);
+  const pct = (ft2) => `${Math.min(ft2, top) / top * 100}%`;
+  const readout = h("b", { class: "alt__readout" }, "0 ft");
+  const marker = h("span", { class: "alt__marker" }, h("i"), readout);
   const rail = h(
     "div",
     { class: "alt__rail" },
     ...[1e3, 2e3, 3e3, 4e3].map((ft2) => h("span", { class: "alt__tick", style: `bottom: ${pct(ft2)}` }, `${ft2 / 1e3}k`)),
-    ...LANDMARKS.filter((l) => l.kind !== "start").map(
-      (l) => h("span", { class: `alt__mark alt__mark--${l.kind}`, style: `bottom: ${pct(l.ft)}`, "data-ft": String(l.ft) }, h("span", { class: "alt__label" }, l.kind === "summit" ? "Summit" : l.label))
-    ),
+    h("span", { class: "alt__tick alt__tick--summit", style: "bottom: 100%" }, "Summit"),
     marker
   );
   root.replaceChildren(rail);
@@ -2886,24 +3447,22 @@ function createAltimeter(root) {
   let raf = 0;
   const render = (ft2) => {
     marker.style.bottom = pct(ft2);
-    readout.textContent = `${Math.round(ft2).toLocaleString("en-US")} ft`;
-    for (const m of rail.querySelectorAll(".alt__mark")) m.dataset.passed = String(Number(m.dataset.ft) <= ft2);
+    readout.textContent = `${Math.round(Math.min(ft2, top)).toLocaleString("en-US")} ft`;
   };
   render(0);
   return {
     set(ft2, animate) {
       cancelAnimationFrame(raf);
       const from = shown;
-      shown = ft2;
-      if (!animate || ft2 <= from) return render(ft2);
+      shown = Math.min(ft2, top);
+      if (!animate || shown <= from) return render(shown);
       const start = performance.now();
-      const dur = 1500;
-      const stepFrame = (now) => {
-        const f = Math.min(1, (now - start) / dur);
-        render(from + (ft2 - from) * (f >= 1 ? 1 : Math.floor(f * 8) / 8));
-        if (f < 1) raf = requestAnimationFrame(stepFrame);
+      const step = (now) => {
+        const f = Math.min(1, (now - start) / CLIMB_MS2);
+        render(from + (shown - from) * ease(f));
+        if (f < 1) raf = requestAnimationFrame(step);
       };
-      raf = requestAnimationFrame(stepFrame);
+      raf = requestAnimationFrame(step);
     }
   };
 }
@@ -2997,6 +3556,53 @@ var Sound = class {
       src.start(t);
     });
   }
+  /** A short filtered noise burst: wood knocks, footsteps, stamps. */
+  knock(t, dur, freq, vol, type = "bandpass") {
+    const ctx = this.ctx;
+    const len = Math.max(1, Math.floor(ctx.sampleRate * dur));
+    const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+    const data = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    const filter = ctx.createBiquadFilter();
+    filter.type = type;
+    filter.frequency.value = freq;
+    filter.Q.value = 1.2;
+    const gain = ctx.createGain();
+    gain.gain.value = vol;
+    src.connect(filter).connect(gain).connect(this.master);
+    src.start(t);
+  }
+  /** Typing into the sign: a soft wood tap. */
+  key() {
+    this.play((t) => this.knock(t, 0.035, 1800 + Math.random() * 600, 0.3));
+  }
+  /** The prompt sign landing on its ropes. */
+  thud() {
+    this.play((t) => {
+      this.knock(t, 0.08, 220, 0.7, "lowpass");
+      this.tone(80, t, 0.1, "sine", 0.35, 50);
+    });
+  }
+  /** Crossing into a new zone of the mountain. */
+  zone() {
+    this.play((t) => {
+      this.tone(660, t, 0.25, "triangle", 0.25);
+      this.tone(990, t + 0.09, 0.35, "triangle", 0.2);
+    });
+  }
+  /** Passing a tier threshold on the way up; higher tiers ring higher. */
+  guide(index) {
+    this.play((t) => this.tone(300 + index * 90, t, 0.05, "triangle", 0.07));
+  }
+  /** The ink stamp landing on the register tag. */
+  stamp() {
+    this.play((t) => {
+      this.knock(t, 0.09, 260, 0.8, "lowpass");
+      this.tone(90, t, 0.12, "sine", 0.4, 50);
+    });
+  }
   tick(secondsLeft) {
     this.play((t) => this.tone(secondsLeft <= 2 ? 1320 : 990, t, 0.04, "square", 0.06));
   }
@@ -3013,6 +3619,11 @@ var Sound = class {
 function createEffects(scene2, sound2) {
   return {
     tap: () => sound2.tap(),
+    key: () => sound2.key(),
+    thud: () => sound2.thud(),
+    zone: () => sound2.zone(),
+    guide: (i) => sound2.guide(i),
+    stamp: () => sound2.stamp(),
     accepted(tier, ft2) {
       sound2.accepted(tier);
       scene2?.setElevation(ft2, true);
@@ -3033,14 +3644,18 @@ function createEffects(scene2, sound2) {
       sound2.fanfare(rankId === "summit" || rankId === "summit_push");
     },
     setElevation: (ft2, animate) => scene2?.setElevation(ft2, animate),
-    setMood: (m) => scene2?.setMood(m)
+    setMood: (m) => scene2?.setMood(m),
+    setCamera: (mode, pan) => scene2?.setCamera(mode, pan),
+    setGuides: (g) => scene2?.setGuides(g),
+    setGhost: (ft2) => scene2?.setGhost(ft2),
+    onFrame: (fn) => scene2?.onFrame(fn) ?? (() => void 0)
   };
 }
 
 // web/src/ui/icons.ts
 var wrap = (rects) => `<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false" fill="currentColor">${rects}</svg>`;
 var r = (x, y, w = 1, h2 = 1) => `<rect x="${x}" y="${y}" width="${w}" height="${h2}"/>`;
-var ICONS = {
+var ICONS2 = {
   help: wrap(r(4, 1, 4) + r(3, 2) + r(8, 2) + r(8, 3) + r(7, 4) + r(6, 5) + r(5, 6, 2) + r(5, 9, 2, 2)),
   stats: wrap(r(1, 7, 2, 4) + r(5, 4, 2, 7) + r(9, 1, 2, 10)),
   soundOn: wrap(r(1, 4, 2, 4) + r(3, 3, 1, 6) + r(4, 2, 1, 8) + r(5, 1, 1, 10) + r(7, 4, 1, 4) + r(9, 2, 1, 1) + r(10, 3, 1, 6) + r(9, 9, 1, 1)),
@@ -3050,27 +3665,9 @@ var ICONS = {
 };
 
 // web/src/shell.ts
-var MARQUEE_ITEMS = [
-  "BUS TO THE LODJ NOW BOARDING",
-  "SUNRIKE 3:00 AM",
-  "FOCO DARK SIDE",
-  "BLITZ (1)",
-  "SALTY DOG RAG",
-  "FLAIR REQUIRED",
-  "D-PLAN: ON OFF ON",
-  "FFB",
-  "BIG WEEKEND",
-  "OCCOM POND",
-  "SUMMIT 4,802 FT",
-  "NEW CLIMB EVERY MIDNIGHT ET"
-];
-var SIGN_STYLES = ["trail", "gold", "parchment", "ember", "night", "violet"];
-function renderMarquee(el) {
-  const items = () => MARQUEE_ITEMS.map((t, i) => h("span", { class: `marquee__item sign sign--${SIGN_STYLES[i % SIGN_STYLES.length]}` }, t));
-  el.replaceChildren(h("div", { class: "marquee__track" }, ...items(), ...items()));
-}
 function renderTopbar(el, handlers) {
   const meta = h("span", { class: "topbar__meta" });
+  const blazes = h("ol", { class: "blazes", "aria-label": "Prompts" });
   const sound2 = h("button", { class: "icon-btn", type: "button", "aria-label": "Sound", "aria-pressed": "true" });
   sound2.addEventListener("click", handlers.onToggleSound);
   const button = (label, icon, fn) => {
@@ -3079,16 +3676,18 @@ function renderTopbar(el, handlers) {
     return b;
   };
   el.replaceChildren(
-    h("div", { class: "topbar__left" }, h("p", { class: "topbar__mark" }, "DARTILLION"), meta),
+    h("div", { class: "topbar__left" }, h("p", { class: "topbar__mark" }, "Dartillion"), meta),
+    blazes,
     h(
       "nav",
       { class: "topbar__actions", "aria-label": "Game menu" },
       sound2,
-      button("How to play", ICONS.help, handlers.onHelp),
-      button("Your stats", ICONS.stats, handlers.onStats),
-      button("Settings", ICONS.settings, handlers.onSettings)
+      button("How to play", ICONS2.help, handlers.onHelp),
+      button("Your stats", ICONS2.stats, handlers.onStats),
+      button("Settings", ICONS2.settings, handlers.onSettings)
     )
   );
+  let lastProgress = "";
   return {
     setMeta(text) {
       meta.textContent = text;
@@ -3096,7 +3695,24 @@ function renderTopbar(el, handlers) {
     setSound(on) {
       sound2.setAttribute("aria-pressed", String(on));
       sound2.title = on ? "Sound on" : "Sound off";
-      sound2.replaceChildren(svg(on ? ICONS.soundOn : ICONS.soundOff));
+      sound2.replaceChildren(svg(on ? ICONS2.soundOn : ICONS2.soundOff));
+    },
+    setProgress(results, current, total) {
+      const key = `${results.join(",")}|${current}|${total}`;
+      if (key === lastProgress) return;
+      lastProgress = key;
+      blazes.replaceChildren(
+        ...Array.from({ length: total }, (_, i) => {
+          const r2 = results[i];
+          const label = r2 ? r2 === "timeout" ? "out of time" : TIERS[r2].label : i === current ? "now" : "to come";
+          return h("li", {
+            class: "blaze",
+            "data-state": r2 ? "done" : i === current ? "now" : "todo",
+            style: r2 ? `--chip: var(--tier-${r2})` : null,
+            "aria-label": `Prompt ${i + 1}, ${label}`
+          }, String(i + 1));
+        })
+      );
     }
   };
 }
@@ -3110,6 +3726,34 @@ function trackVisualViewport() {
   update();
   vv?.addEventListener("resize", update);
   window.addEventListener("resize", update);
+}
+
+// web/src/zone-rail.ts
+function createZoneRail(root, fx) {
+  const marks = ZONES.map((z) => h("div", { class: "zone-mark" }, h("i", { "aria-hidden": "true" }), h("span", {}, z.name)));
+  root.replaceChildren(...marks);
+  root.setAttribute("aria-hidden", "true");
+  let current = -1;
+  return fx.onFrame((view) => {
+    const height = window.innerHeight;
+    if (view.zone !== current) {
+      if (current >= 0 && view.zone > current && !view.phaseTitle) {
+        fx.zone();
+        const el = marks[view.zone];
+        el?.classList.remove("zone-mark--pulse");
+        void el?.offsetWidth;
+        el?.classList.add("zone-mark--pulse");
+      }
+      current = view.zone;
+    }
+    marks.forEach((el, i) => {
+      const natural = view.zoneYs[i] ?? -100;
+      const here = i === view.zone;
+      const y = here ? Math.min(natural, height * 0.86) : natural;
+      el.style.transform = `translateY(${Math.round(y)}px)`;
+      el.dataset.state = here ? "here" : natural < height * 0.08 || natural > height * 0.92 ? "off" : "dim";
+    });
+  });
 }
 
 // web/src/storage.ts
@@ -3208,7 +3852,7 @@ function createSheet(dialog) {
       clear(dialog);
       const titleId = "sheet-title";
       dialog.setAttribute("aria-labelledby", titleId);
-      const close = h("button", { class: "icon-btn sheet__close", type: "button", "aria-label": "Close" }, svg(ICONS.close));
+      const close = h("button", { class: "icon-btn sheet__close", type: "button", "aria-label": "Close" }, svg(ICONS2.close));
       close.addEventListener("click", () => dialog.close());
       dialog.append(
         h("div", { class: "frame" }, close, h("div", { class: "sheet__body" }, h("h2", { class: "sheet__title", id: titleId }, title), body))
@@ -3228,7 +3872,6 @@ function createSheet(dialog) {
 
 // web/src/main.ts
 trackVisualViewport();
-renderMarquee(document.getElementById("marquee"));
 var store = createStore(browserBackend());
 var sheet = createSheet(document.getElementById("sheet"));
 var app = null;
@@ -3246,6 +3889,8 @@ try {
   scene = null;
 }
 var sound = new Sound(() => store.data.settings.sound);
+var effects = createEffects(scene, sound);
+createZoneRail(document.getElementById("zones"), effects);
 app = new App({
   api: httpApi,
   store,
@@ -3253,7 +3898,7 @@ app = new App({
   root: document.getElementById("app"),
   sheet,
   topbar,
-  effects: createEffects(scene, sound),
+  effects,
   altimeter: createAltimeter(document.getElementById("altimeter")),
   previewDate: new URLSearchParams(location.search).get("date"),
   challenge: parseChallenge(location.search)

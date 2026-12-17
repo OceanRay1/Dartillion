@@ -183,6 +183,14 @@ export class App {
     const climb = this.climb;
     const phase = this.record ? 'summit' : climb?.phase ?? 'trailhead';
     this.d.root.dataset.phase = phase;
+    document.documentElement.dataset.phase = phase;
+    // The title frames the summit; everything else follows the moose. Switching pans the camera.
+    this.d.effects.setCamera(phase === 'trailhead' ? 'title' : 'follow');
+    const challenge = this.todaysChallenge();
+    this.d.effects.setGhost(challenge && phase !== 'summit' ? challenge.ft : null);
+    const results = (this.record?.results ?? climb?.results ?? []).map((r) => (r.outcome.kind === 'accepted' ? r.outcome.tier : 'timeout' as const));
+    const playing = phase === 'read_in' || phase === 'answering' || phase === 'stamp';
+    this.d.topbar.setProgress(results, playing && climb ? climb.index : null, today.prompts.length);
     this.d.effects.setMood(phase === 'answering' || phase === 'read_in' ? 'focus' : phase === 'stamp' ? 'stamp' : phase === 'summit' ? 'summit' : 'idle');
     this.d.altimeter?.set(climb && !this.record ? climb.summary.elevationFt : this.record?.elevationFt ?? 0, phase === 'stamp');
 
@@ -253,6 +261,9 @@ export class App {
           void climb!.begin();
         },
         onHowTo: () => this.openHowTo(),
+        onStats: () => this.openStats(),
+        streak: this.streak(),
+        nextResetAt: Date.parse(today.nextResetAt),
         challengeLine: this.todaysChallenge()
           ? `A friend reached ${this.todaysChallenge()!.ft.toLocaleString('en-US')} ft on today’s climb. Can you climb higher?`
           : null,
@@ -262,13 +273,14 @@ export class App {
       return stampScreen(climb!, {
         autoAdvance: !prefersReducedMotion(),
         onNext: () => void climb!.next(),
+        fx: this.d.effects,
       });
     }
     this.lastLowSecond = -1;
     return promptScreen(climb!, (input) => {
       this.d.effects.tap();
       void climb!.submit(input);
-    });
+    }, this.d.effects);
   }
 
   private show(screen: Screen): void {
@@ -287,9 +299,13 @@ export class App {
       o.classList.add('screen--leave');
       o.setAttribute('aria-hidden', 'true');
       o.inert = true;
-      setTimeout(() => o.remove(), 260);
+      // A leaving screen is only a picture now: it gives up its ids and phase so nothing mistakes it for the live one.
+      for (const n of o.querySelectorAll<HTMLElement>('[id]')) n.removeAttribute('id');
+      for (const n of o.querySelectorAll<HTMLElement>('[data-phase]')) n.dataset.phase = 'leaving';
+      setTimeout(() => o.remove(), Number(o.dataset.leaveMs ?? 260));
     }
-    stage.append(screen.el);
+    // The live screen goes first, so lookups (#answer, .prompt-card) never land on one that's leaving.
+    stage.prepend(screen.el);
     const target = screen.focusTarget?.();
     // Don't yank focus out of an open dialog.
     if (target && !this.d.sheet.isOpen) requestAnimationFrame(() => target.focus({ preventScroll: true }));

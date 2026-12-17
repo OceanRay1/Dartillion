@@ -1,28 +1,6 @@
+import { TIERS, type TierId } from '../../src/engine/tiers';
 import { h, svg } from './ui/dom';
 import { ICONS } from './ui/icons';
-
-/** Campus signage for the marquee. Atmosphere, not facts. */
-export const MARQUEE_ITEMS = [
-  'BUS TO THE LODJ NOW BOARDING',
-  'SUNRIKE 3:00 AM',
-  'FOCO DARK SIDE',
-  'BLITZ (1)',
-  'SALTY DOG RAG',
-  'FLAIR REQUIRED',
-  'D-PLAN: ON OFF ON',
-  'FFB',
-  'BIG WEEKEND',
-  'OCCOM POND',
-  'SUMMIT 4,802 FT',
-  'NEW CLIMB EVERY MIDNIGHT ET',
-];
-
-const SIGN_STYLES = ['trail', 'gold', 'parchment', 'ember', 'night', 'violet'] as const;
-
-export function renderMarquee(el: HTMLElement): void {
-  const items = () => MARQUEE_ITEMS.map((t, i) => h('span', { class: `marquee__item sign sign--${SIGN_STYLES[i % SIGN_STYLES.length]}` }, t));
-  el.replaceChildren(h('div', { class: 'marquee__track' }, ...items(), ...items()));
-}
 
 export interface TopbarHandlers {
   onHelp(): void;
@@ -34,10 +12,13 @@ export interface TopbarHandlers {
 export interface Topbar {
   setMeta(text: string): void;
   setSound(on: boolean): void;
+  /** One blaze per prompt: done ones take their tier colour, the current one is lit. */
+  setProgress(results: ReadonlyArray<TierId | 'timeout'>, current: number | null, total: number): void;
 }
 
 export function renderTopbar(el: HTMLElement, handlers: TopbarHandlers): Topbar {
   const meta = h('span', { class: 'topbar__meta' });
+  const blazes = h('ol', { class: 'blazes', 'aria-label': 'Prompts' });
   const sound = h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Sound', 'aria-pressed': 'true' });
   sound.addEventListener('click', handlers.onToggleSound);
   const button = (label: string, icon: string, fn: () => void) => {
@@ -46,7 +27,8 @@ export function renderTopbar(el: HTMLElement, handlers: TopbarHandlers): Topbar 
     return b;
   };
   el.replaceChildren(
-    h('div', { class: 'topbar__left' }, h('p', { class: 'topbar__mark' }, 'DARTILLION'), meta),
+    h('div', { class: 'topbar__left' }, h('p', { class: 'topbar__mark' }, 'Dartillion'), meta),
+    blazes,
     h(
       'nav',
       { class: 'topbar__actions', 'aria-label': 'Game menu' },
@@ -56,6 +38,7 @@ export function renderTopbar(el: HTMLElement, handlers: TopbarHandlers): Topbar 
       button('Settings', ICONS.settings, handlers.onSettings),
     ),
   );
+  let lastProgress = '';
   return {
     setMeta(text) {
       meta.textContent = text;
@@ -64,6 +47,23 @@ export function renderTopbar(el: HTMLElement, handlers: TopbarHandlers): Topbar 
       sound.setAttribute('aria-pressed', String(on));
       sound.title = on ? 'Sound on' : 'Sound off';
       sound.replaceChildren(svg(on ? ICONS.soundOn : ICONS.soundOff));
+    },
+    setProgress(results, current, total) {
+      const key = `${results.join(',')}|${current}|${total}`;
+      if (key === lastProgress) return;
+      lastProgress = key;
+      blazes.replaceChildren(
+        ...Array.from({ length: total }, (_, i) => {
+          const r = results[i];
+          const label = r ? (r === 'timeout' ? 'out of time' : TIERS[r].label) : i === current ? 'now' : 'to come';
+          return h('li', {
+            class: 'blaze',
+            'data-state': r ? 'done' : i === current ? 'now' : 'todo',
+            style: r ? `--chip: var(--tier-${r})` : null,
+            'aria-label': `Prompt ${i + 1}, ${label}`,
+          }, String(i + 1));
+        }),
+      );
     },
   };
 }

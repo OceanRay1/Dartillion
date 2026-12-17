@@ -1,6 +1,7 @@
 id: TRAD-0005
 text: "Name a Homecoming tradition"
 scope: "Anything that is, or was, part of Dartmouth Homecoming weekend."
+hint: "Part of Homecoming weekend, past or present."
 family: trad
 shape: recall
 slots: [3]

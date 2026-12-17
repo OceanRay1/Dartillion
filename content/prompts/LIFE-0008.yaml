@@ -1,6 +1,7 @@
 id: LIFE-0008
 text: "Name something you have to do to graduate from Dartmouth"
 scope: "Degree requirements and the other boxes every undergrad has to check. The swim test counts."
+hint: "Degree requirements. The swim test counts."
 family: life
 shape: recall
 slots: [1]

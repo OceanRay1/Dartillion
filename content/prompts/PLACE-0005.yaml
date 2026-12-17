@@ -1,6 +1,7 @@
 id: PLACE-0005
 text: "Name a place on campus to work out or play sports"
 scope: "Gyms, fields, rinks, courts, pools and trails that Dartmouth students use."
+hint: "Gyms, fields, rinks, pools and courts."
 family: place
 shape: recall
 slots: [1]

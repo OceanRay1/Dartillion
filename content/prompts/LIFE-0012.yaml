@@ -1,6 +1,7 @@
 id: LIFE-0012
 text: "Name a language you can study at Dartmouth"
 scope: "Any language taught in Dartmouth courses, modern or ancient."
+hint: "Modern or ancient, taught in a course."
 family: life
 shape: recall
 slots: [1]

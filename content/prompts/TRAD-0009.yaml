@@ -1,6 +1,7 @@
 id: TRAD-0009
 text: "Name something that happens on First-Year Trips"
 scope: "Moments, traditions and rituals of DOC First-Year Trips, from the bus ride to the Lodj."
+hint: "Moments from the bus ride to the Lodj."
 family: trad
 shape: recall
 slots: [2]

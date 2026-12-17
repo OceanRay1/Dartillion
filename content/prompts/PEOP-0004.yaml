@@ -1,6 +1,7 @@
 id: PEOP-0004
 text: "Name a fellowship, scholarship or prize Dartmouth students win"
 scope: "Major national and international awards, plus Dartmouth’s own named prizes and fellowships."
+hint: "National awards or Dartmouth’s own prizes."
 family: people
 shape: recall
 slots: [3]

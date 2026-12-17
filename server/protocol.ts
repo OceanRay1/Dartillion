@@ -9,6 +9,8 @@ export interface TodayPrompt {
   id: string;
   text: string;
   scope?: string;
+  /** One short line for under the prompt; `scope` is the full rule. */
+  hint?: string;
 }
 
 export interface ClientConfig {
@@ -50,7 +52,7 @@ export interface AnswerRequest {
 }
 
 export type AnswerResponse =
-  | { kind: 'accepted'; answerId: string; canonical: string; tier: TierId; points: number; corrected: boolean; judged?: boolean }
+  | { kind: 'accepted'; answerId: string; canonical: string; tier: TierId; points: number; corrected: boolean; judged?: boolean; roast?: string }
   | { kind: 'miss' }
   | { kind: 'ambiguous' }
   | { kind: 'invalid'; reason: 'empty' | 'too_long' }

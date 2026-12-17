@@ -40,6 +40,29 @@ export const LANDMARKS: readonly Landmark[] = [
   { ft: GAME_CONFIG.summitFt, label: 'Moosilauke summit, 4,802 ft', kind: 'summit' as const },
 ].sort((a, b) => a.ft - b.ft);
 
+const rankAt = (id: string) => CLIMB_RANKS.find((r) => r.id === id)?.minFraction ?? 0;
+
+/**
+ * The five painted zones of the mountain, bottom to top. The first four begin
+ * exactly where climb ranks begin; the summit cone starts at the Croo landmark.
+ */
+export const ZONES: ReadonlyArray<{ id: string; name: string; fraction: number; line: string }> = [
+  { id: 'lodj', name: 'Lodj woods', fraction: 0, line: 'Trailhead at the Lodj' },
+  { id: 'spruce', name: 'Spruce-fir', fraction: rankAt('sunriker'), line: RANK_LABELS.sunriker! },
+  { id: 'krummholz', name: 'Krummholz', fraction: rankAt('treeline'), line: RANK_LABELS.treeline! },
+  { id: 'ridge', name: 'The ridge', fraction: rankAt('ridge'), line: RANK_LABELS.ridge! },
+  { id: 'summit', name: 'Summit cone', fraction: 0.82, line: 'Croo-only from here' },
+];
+
+/** Index of the zone an elevation fraction falls in. */
+export function zoneAt(fraction: number): number {
+  let z = 0;
+  ZONES.forEach((zone, i) => {
+    if (fraction >= zone.fraction) z = i;
+  });
+  return z;
+}
+
 /** Landmarks crossed when climbing from `from` (exclusive) to `to` (inclusive). */
 export function passed(from: number, to: number): Landmark[] {
   return LANDMARKS.filter((l) => l.ft > from && l.ft <= to);

@@ -1,6 +1,7 @@
 id: LIFE-0007
 text: "Name a place Dartmouth students go for an off-campus study term"
 scope: "Cities, countries or programs offered as Dartmouth FSPs, LSAs or exchanges."
+hint: "FSPs, LSAs and exchange destinations."
 family: life
 shape: recall
 slots: [1]

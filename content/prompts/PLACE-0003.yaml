@@ -1,6 +1,7 @@
 id: PLACE-0003
 text: "Name a library or study spot on campus"
 scope: "Libraries, reading rooms and the spaces students actually study in."
+hint: "Libraries and places people actually study."
 family: place
 shape: recall
 slots: [2]

@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "contentHash": "60fc95848f675bdf",
+  "contentHash": "21e3cf63f98fc41b",
   "prompts": {
     "ATH-0001": {
       "id": "ATH-0001",
       "text": "Name a varsity or club sport at Dartmouth",
       "scope": "Any sport Dartmouth fields a varsity or club team in, men’s, women’s or coed.",
+      "hint": "Varsity or club teams, any gender.",
       "family": "athletics",
       "shape": "recall"
     },
@@ -13,6 +14,7 @@
       "id": "ATH-0002",
       "text": "Name a PE class or intramural sport at Dartmouth",
       "scope": "Classes that count toward the physical education requirement, or intramural sports.",
+      "hint": "PE classes or intramural sports.",
       "family": "athletics",
       "shape": "recall"
     },
@@ -20,6 +22,7 @@
       "id": "ATH-0003",
       "text": "Name a Dartmouth athletics venue",
       "scope": "Stadiums, arenas, fields, boathouses and ski areas Dartmouth teams use.",
+      "hint": "Stadiums, rinks, fields, boathouses and ski areas.",
       "family": "athletics",
       "shape": "recall"
     },
@@ -27,6 +30,7 @@
       "id": "ATH-0004",
       "text": "Name a team the Big Green plays against",
       "scope": "Any college Dartmouth varsity teams compete against, in the Ivy League or out of it.",
+      "hint": "Any college Dartmouth teams compete against.",
       "family": "athletics",
       "shape": "recall"
     },
@@ -34,6 +38,7 @@
       "id": "HIST-0001",
       "text": "Name a Dartmouth tradition that no longer exists",
       "scope": "Anything once held or done regularly at Dartmouth that has since stopped.",
+      "hint": "Once a regular thing here, now stopped.",
       "family": "history",
       "shape": "recall"
     },
@@ -41,6 +46,7 @@
       "id": "HIST-0002",
       "text": "Name a person a Dartmouth building, school or hall is named after",
       "scope": "The person, not the building: Baker, Hopkins, Rockefeller and so on.",
+      "hint": "The person, not the building.",
       "family": "history",
       "shape": "recall"
     },
@@ -48,6 +54,7 @@
       "id": "HIST-0003",
       "text": "Name a covered bridge in New Hampshire or Vermont",
       "scope": "Any covered bridge in either state, standing today. Use its usual name.",
+      "hint": "Standing covered bridges in New Hampshire or Vermont.",
       "family": "history",
       "shape": "recall"
     },
@@ -55,6 +62,7 @@
       "id": "HIST-0004",
       "text": "Name a former name of a Dartmouth building, place or program",
       "scope": "What a campus place or program used to be called. Its current name doesn’t count.",
+      "hint": "Old names only, not current ones.",
       "family": "history",
       "shape": "recall"
     },
@@ -62,6 +70,7 @@
       "id": "HIST-0005",
       "text": "Name a Dartmouth invention, discovery or first",
       "scope": "Things invented, coined, discovered or done first at Dartmouth or by its people.",
+      "hint": "Invented, coined or done first here.",
       "family": "history",
       "shape": "recall"
     },
@@ -69,6 +78,7 @@
       "id": "LIFE-0001",
       "text": "Name a piece of Dartmouth slang",
       "scope": "Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.",
+      "hint": "Dartmouth slang, not general college slang.",
       "family": "life",
       "shape": "recall"
     },
@@ -76,6 +86,7 @@
       "id": "LIFE-0002",
       "text": "Name a major or minor offered at Dartmouth",
       "scope": "Any undergraduate major or minor in the Arts and Sciences, including programs like Quantitative Social Science.",
+      "hint": "Undergraduate majors or minors in Arts and Sciences.",
       "family": "life",
       "shape": "recall"
     },
@@ -83,6 +94,7 @@
       "id": "LIFE-0003",
       "text": "Name a Dartmouth acronym or abbreviation",
       "scope": "Initialisms and abbreviations students use for Dartmouth places, offices, programs and groups.",
+      "hint": "Initialisms for campus places, offices and groups.",
       "family": "life",
       "shape": "recall"
     },
@@ -90,6 +102,7 @@
       "id": "LIFE-0004",
       "text": "Name a student performing arts group",
       "scope": "A cappella, dance, theater, comedy, music and spoken-word groups run by or for undergraduates.",
+      "hint": "A cappella, dance, theater, comedy and more.",
       "family": "life",
       "shape": "recall"
     },
@@ -97,6 +110,7 @@
       "id": "LIFE-0005",
       "text": "Name a job a student can have on campus",
       "scope": "Paid or volunteer roles undergraduates hold at Dartmouth.",
+      "hint": "Paid or volunteer student roles.",
       "family": "life",
       "shape": "recall"
     },
@@ -104,6 +118,7 @@
       "id": "LIFE-0006",
       "text": "Name something served at a Dartmouth dining location",
       "scope": "Foods and drinks you can get at FoCo, Collis, Novack, the Courtyard Café or other DDS spots.",
+      "hint": "Food or drinks from any DDS spot.",
       "family": "life",
       "shape": "recall"
     },
@@ -111,6 +126,7 @@
       "id": "LIFE-0007",
       "text": "Name a place Dartmouth students go for an off-campus study term",
       "scope": "Cities, countries or programs offered as Dartmouth FSPs, LSAs or exchanges.",
+      "hint": "FSPs, LSAs and exchange destinations.",
       "family": "life",
       "shape": "recall"
     },
@@ -118,6 +134,7 @@
       "id": "LIFE-0008",
       "text": "Name something you have to do to graduate from Dartmouth",
       "scope": "Degree requirements and the other boxes every undergrad has to check. The swim test counts.",
+      "hint": "Degree requirements. The swim test counts.",
       "family": "life",
       "shape": "recall"
     },
@@ -125,6 +142,7 @@
       "id": "LIFE-0009",
       "text": "Name a student club or organization at Dartmouth",
       "scope": "Any recognized undergraduate club, group or student organization.",
+      "hint": "Any recognized undergraduate group.",
       "family": "life",
       "shape": "recall"
     },
@@ -132,6 +150,7 @@
       "id": "LIFE-0010",
       "text": "Name a campus newspaper, magazine, radio station or other student media",
       "scope": "Publications, broadcasters and media groups by or for Dartmouth students, past or present.",
+      "hint": "Student publications and broadcasters, past or present.",
       "family": "life",
       "shape": "recall"
     },
@@ -139,6 +158,7 @@
       "id": "LIFE-0011",
       "text": "Name a Greek house or undergraduate society at Dartmouth",
       "scope": "Fraternities, sororities, gender-inclusive houses and senior societies, past or present.",
+      "hint": "Greek houses or senior societies, past or present.",
       "family": "life",
       "shape": "recall"
     },
@@ -146,6 +166,7 @@
       "id": "LIFE-0012",
       "text": "Name a language you can study at Dartmouth",
       "scope": "Any language taught in Dartmouth courses, modern or ancient.",
+      "hint": "Modern or ancient, taught in a course.",
       "family": "life",
       "shape": "recall"
     },
@@ -153,6 +174,7 @@
       "id": "LIFE-0013",
       "text": "Name a Dartmouth a cappella group",
       "scope": "Past or present both count.",
+      "hint": "Past or present both count.",
       "family": "life",
       "shape": "recall"
     },
@@ -160,6 +182,7 @@
       "id": "LIFE-0014",
       "text": "Name a Dartmouth student newspaper or magazine",
       "scope": "Past or present both count.",
+      "hint": "Past or present both count.",
       "family": "life",
       "shape": "recall"
     },
@@ -167,6 +190,7 @@
       "id": "OUT-0001",
       "text": "Name a peak, trail or building on Mount Moosilauke",
       "scope": "Anything on Dartmouth's mountain, past or present.",
+      "hint": "Peaks, trails or buildings, past or present.",
       "family": "out",
       "shape": "recall"
     },
@@ -174,6 +198,7 @@
       "id": "OUT-0002",
       "text": "Name a lake, pond, river or brook within 30 minutes of campus",
       "scope": "Any named body of water you could drive to from Hanover in about half an hour.",
+      "hint": "Named water about 30 minutes away.",
       "family": "out",
       "shape": "recall"
     },
@@ -181,6 +206,7 @@
       "id": "OUT-0003",
       "text": "Name a museum or gallery within an hour of Hanover",
       "scope": "Art, history and science museums, galleries and nature centers in New Hampshire or Vermont within about an hour’s drive.",
+      "hint": "Museums and galleries about an hour away.",
       "family": "out",
       "shape": "recall"
     },
@@ -188,6 +214,7 @@
       "id": "OUT-0004",
       "text": "Name an animal you might spot around Hanover",
       "scope": "Wild animals native to or common in the Upper Valley: mammals, birds, fish, reptiles, amphibians and insects all count.",
+      "hint": "Upper Valley wildlife, big or small.",
       "family": "out",
       "shape": "recall"
     },
@@ -195,6 +222,7 @@
       "id": "OUT-0005",
       "text": "Name a ski area within two hours of Hanover",
       "scope": "Downhill or Nordic ski areas in New Hampshire, Vermont or Massachusetts within about a two-hour drive.",
+      "hint": "Downhill or Nordic, within two hours.",
       "family": "out",
       "shape": "recall"
     },
@@ -202,6 +230,7 @@
       "id": "OUT-0006",
       "text": "Name a river in New Hampshire or Vermont",
       "scope": "Any named river in either state.",
+      "hint": "Any named river in either state.",
       "family": "out",
       "shape": "recall"
     },
@@ -209,6 +238,7 @@
       "id": "OUT-0007",
       "text": "Name a hiking trail or mountain within an hour of campus",
       "scope": "Named peaks, hills and trails within about an hour’s drive of Hanover.",
+      "hint": "Peaks, hills or trails within an hour.",
       "family": "out",
       "shape": "recall"
     },
@@ -216,6 +246,7 @@
       "id": "OUT-0008",
       "text": "Name a kind of tree you’d see around campus",
       "scope": "Trees growing in Hanover and the Upper Valley. Common names are fine.",
+      "hint": "Trees growing around the Upper Valley.",
       "family": "out",
       "shape": "recall"
     },
@@ -223,6 +254,7 @@
       "id": "OUT-0009",
       "text": "Name a winter activity you can do near Hanover",
       "scope": "Outdoor things to do in the snow and cold around the Upper Valley.",
+      "hint": "Outdoor things to do in snow.",
       "family": "out",
       "shape": "recall"
     },
@@ -230,6 +262,7 @@
       "id": "OUT-0010",
       "text": "Name a DOC club, cabin or trip",
       "scope": "Clubs under the Dartmouth Outing Club, its cabins and lodges, and its signature trips.",
+      "hint": "DOC clubs, cabins, lodges or signature trips.",
       "family": "out",
       "shape": "recall"
     },
@@ -237,6 +270,7 @@
       "id": "OUT-0011",
       "text": "Name a state park or state forest in New Hampshire or Vermont",
       "scope": "Any state park, forest or recreation area in either state.",
+      "hint": "State parks, forests or recreation areas.",
       "family": "out",
       "shape": "recall"
     },
@@ -244,6 +278,7 @@
       "id": "PEOP-0001",
       "text": "Name a notable person who attended Dartmouth",
       "scope": "Graduated or not. Faculty and presidents count only if they were also students.",
+      "hint": "Attended Dartmouth, graduated or not.",
       "family": "people",
       "shape": "recall"
     },
@@ -251,6 +286,7 @@
       "id": "PEOP-0002",
       "text": "Name a cultural celebration or heritage event on campus",
       "scope": "Holidays, heritage months and cultural festivals that Dartmouth students mark with events.",
+      "hint": "Holidays, heritage months and cultural festivals.",
       "family": "people",
       "shape": "recall"
     },
@@ -258,6 +294,7 @@
       "id": "PEOP-0003",
       "text": "Name a movie, show or book made by a Dartmouth alum or set at Dartmouth",
       "scope": "Written, created, produced or directed by an alum, or set at Dartmouth. Acting in it doesn’t count.",
+      "hint": "Made by an alum, or set here.",
       "family": "people",
       "shape": "recall"
     },
@@ -265,6 +302,7 @@
       "id": "PEOP-0004",
       "text": "Name a fellowship, scholarship or prize Dartmouth students win",
       "scope": "Major national and international awards, plus Dartmouth’s own named prizes and fellowships.",
+      "hint": "National awards or Dartmouth’s own prizes.",
       "family": "people",
       "shape": "recall"
     },
@@ -272,6 +310,7 @@
       "id": "PLACE-0001",
       "text": "Name a place to eat on campus or in downtown Hanover",
       "scope": "Dining halls, cafés, snack bars and restaurants on campus or along Main Street and Lebanon Street. Grocery stores count only if they have a café counter.",
+      "hint": "Dining halls, cafés and restaurants in Hanover.",
       "family": "place",
       "shape": "recall"
     },
@@ -279,6 +318,7 @@
       "id": "PLACE-0002",
       "text": "Name a residence hall at Dartmouth",
       "scope": "Any undergraduate dorm, past or present. Fraternity and sorority houses don’t count.",
+      "hint": "Undergrad dorms, past or present. No Greek houses.",
       "family": "place",
       "shape": "recall"
     },
@@ -286,6 +326,7 @@
       "id": "PLACE-0003",
       "text": "Name a library or study spot on campus",
       "scope": "Libraries, reading rooms and the spaces students actually study in.",
+      "hint": "Libraries and places people actually study.",
       "family": "place",
       "shape": "recall"
     },
@@ -293,6 +334,7 @@
       "id": "PLACE-0004",
       "text": "Name a research center or institute at Dartmouth",
       "scope": "Centers, institutes and labs, from the Rockefeller Center to the Dickey Center.",
+      "hint": "Centers, institutes and labs.",
       "family": "place",
       "shape": "recall"
     },
@@ -300,6 +342,7 @@
       "id": "PLACE-0005",
       "text": "Name a place on campus to work out or play sports",
       "scope": "Gyms, fields, rinks, courts, pools and trails that Dartmouth students use.",
+      "hint": "Gyms, fields, rinks, pools and courts.",
       "family": "place",
       "shape": "recall"
     },
@@ -307,6 +350,7 @@
       "id": "PLACE-0006",
       "text": "Name a building at Dartmouth where you’d go to class",
       "scope": "Academic buildings with classrooms, labs or lecture halls, past or present.",
+      "hint": "Academic buildings, past or present.",
       "family": "place",
       "shape": "recall"
     },
@@ -314,6 +358,7 @@
       "id": "PLACE-0007",
       "text": "Name a building on or facing the Green",
       "scope": "Any building whose front faces the Dartmouth Green, past or present.",
+      "hint": "Buildings facing the Green, past or present.",
       "family": "place",
       "shape": "recall"
     },
@@ -321,6 +366,7 @@
       "id": "PLACE-0008",
       "text": "Name a dorm cluster, house community or quad",
       "scope": "Groupings of residence halls and the six house communities.",
+      "hint": "Residence clusters and the six house communities.",
       "family": "place",
       "shape": "recall"
     },
@@ -328,6 +374,7 @@
       "id": "PLACE-0009",
       "text": "Name a statue, sculpture or piece of public art on campus",
       "scope": "Outdoor sculptures, murals and public art at Dartmouth, past or present.",
+      "hint": "Sculptures, murals and public art.",
       "family": "place",
       "shape": "recall"
     },
@@ -335,6 +382,7 @@
       "id": "PLACE-0010",
       "text": "Name a room, stage, gallery or space in the Hop or the Hood",
       "scope": "Named theaters, galleries, studios and spaces in the Hopkins Center or the Hood Museum.",
+      "hint": "Named spaces in the Hop or the Hood.",
       "family": "place",
       "shape": "recall"
     },
@@ -342,6 +390,7 @@
       "id": "PLACE-0011",
       "text": "Name a building at Dartmouth with “Hall” in its name",
       "scope": "Any campus building named something Hall, past or present.",
+      "hint": "Any building named something Hall.",
       "family": "place",
       "shape": "recall"
     },
@@ -349,6 +398,7 @@
       "id": "PLACE-0012",
       "text": "Name a pond, field or open space on campus",
       "scope": "Lawns, greens, ponds, parks and outdoor spaces on or next to campus.",
+      "hint": "Lawns, ponds, parks and open spaces.",
       "family": "place",
       "shape": "recall"
     },
@@ -356,6 +406,7 @@
       "id": "PLACE-0013",
       "text": "Name something called “Dartmouth ___”",
       "scope": "Anything whose name starts with Dartmouth: places, groups, publications, events. Type the whole name or just what follows Dartmouth.",
+      "hint": "Anything whose name starts with Dartmouth.",
       "family": "place",
       "shape": "recall"
     },
@@ -363,6 +414,7 @@
       "id": "PLACE-0014",
       "text": "Name something you’d see on a Dartmouth campus tour",
       "scope": "Buildings, spaces and sights a tour guide points out.",
+      "hint": "Sights a tour guide points out.",
       "family": "place",
       "shape": "recall"
     },
@@ -370,6 +422,7 @@
       "id": "TRAD-0001",
       "text": "Name a Winter Carnival event or tradition",
       "scope": "Past or present both count. Parties and general winter activities don't.",
+      "hint": "Past or present. Not parties.",
       "family": "trad",
       "shape": "recall"
     },
@@ -377,6 +430,7 @@
       "id": "TRAD-0002",
       "text": "Name a Big Weekend or other annual campus event",
       "scope": "Anything held every year by the College, the classes or student groups. Ordinary parties don’t count.",
+      "hint": "Yearly traditions only. Not ordinary parties.",
       "family": "trad",
       "shape": "recall"
     },
@@ -384,6 +438,7 @@
       "id": "TRAD-0003",
       "text": "Name something on a First-Year Trips packing list",
       "scope": "Gear, clothes or supplies a trippee is told to bring.",
+      "hint": "Gear, clothes or supplies trippees bring.",
       "family": "trad",
       "shape": "recall"
     },
@@ -391,6 +446,7 @@
       "id": "TRAD-0004",
       "text": "Name something students do on the Green",
       "scope": "Activities, events and traditions that happen on the Dartmouth Green.",
+      "hint": "Things that happen on the Green.",
       "family": "trad",
       "shape": "recall"
     },
@@ -398,6 +454,7 @@
       "id": "TRAD-0005",
       "text": "Name a Homecoming tradition",
       "scope": "Anything that is, or was, part of Dartmouth Homecoming weekend.",
+      "hint": "Part of Homecoming weekend, past or present.",
       "family": "trad",
       "shape": "recall"
     },
@@ -405,6 +462,7 @@
       "id": "TRAD-0006",
       "text": "Name a Dartmouth symbol or mascot, official or not",
       "scope": "Anything that stands for Dartmouth: emblems, colors, mascots, nicknames and icons. Retired mascots don’t count.",
+      "hint": "Emblems, colors and icons. No retired mascots.",
       "family": "trad",
       "shape": "recall"
     },
@@ -412,6 +470,7 @@
       "id": "TRAD-0007",
       "text": "Name a type of First-Year Trip",
       "scope": "The kinds of trips trippees can choose: hiking, paddling, cabin camping and so on.",
+      "hint": "Hiking, paddling, cabin camping and so on.",
       "family": "trad",
       "shape": "recall"
     },
@@ -419,6 +478,7 @@
       "id": "TRAD-0008",
       "text": "Name a Commencement or senior-year tradition",
       "scope": "Things seniors do in their last term, at Class Day or at Commencement.",
+      "hint": "Last term, Class Day or Commencement.",
       "family": "trad",
       "shape": "recall"
     },
@@ -426,6 +486,7 @@
       "id": "TRAD-0009",
       "text": "Name something that happens on First-Year Trips",
       "scope": "Moments, traditions and rituals of DOC First-Year Trips, from the bus ride to the Lodj.",
+      "hint": "Moments from the bus ride to the Lodj.",
       "family": "trad",
       "shape": "recall"
     },
@@ -433,6 +494,7 @@
       "id": "TRAD-0010",
       "text": "Name a Green Key tradition or event",
       "scope": "Anything that is, or was, part of Green Key weekend in the spring.",
+      "hint": "Part of Green Key weekend.",
       "family": "trad",
       "shape": "recall"
     },
@@ -440,6 +502,7 @@
       "id": "TRAD-0011",
       "text": "Name a tradition tied to your class year",
       "scope": "Traditions that follow a class through Dartmouth: things only first-years, sophomores, juniors or seniors do.",
+      "hint": "Things only one class year does.",
       "family": "trad",
       "shape": "recall"
     },
@@ -447,6 +510,7 @@
       "id": "TRAD-0012",
       "text": "Name a Dartmouth tradition from any season",
       "scope": "Any recurring Dartmouth tradition, past or present, from the Bonfire to the Polar Bear Swim.",
+      "hint": "Any recurring tradition, past or present.",
       "family": "trad",
       "shape": "recall"
     },
@@ -454,6 +518,7 @@
       "id": "UV-0001",
       "text": "Name a town or village in the Upper Valley",
       "scope": "Either side of the Connecticut River. Hanover itself doesn't count; you're already there.",
+      "hint": "Either side of the river. Not Hanover.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -461,6 +526,7 @@
       "id": "UV-0002",
       "text": "Name a street or road in Hanover",
       "scope": "Any named road inside the town of Hanover, NH, including its villages.",
+      "hint": "Any road in the town of Hanover.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -468,6 +534,7 @@
       "id": "UV-0003",
       "text": "Name a New England city or town worth a road trip",
       "scope": "Any city or town in New England over about 15,000 people. Hanover itself doesn’t count.",
+      "hint": "New England places over 15,000 people.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -475,6 +542,7 @@
       "id": "UV-0004",
       "text": "Name a weather or seasonal word every Hanover student learns",
       "scope": "Words for New England weather, seasons and what they do to campus. Not just any weather word: think “mud season.”",
+      "hint": "New England weather words, like mud season.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -482,6 +550,7 @@
       "id": "UV-0005",
       "text": "Name a famous New Hampshire or Vermont landmark",
       "scope": "Natural or human-made places either state is known for.",
+      "hint": "Places New Hampshire or Vermont are known for.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -489,6 +558,7 @@
       "id": "UV-0006",
       "text": "Name a food or drink New England is known for",
       "scope": "Dishes, products and brands associated with any of the six New England states.",
+      "hint": "Foods, products and brands from New England.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -496,6 +566,7 @@
       "id": "UV-0007",
       "text": "Name a shop or business in downtown Hanover (not a restaurant)",
       "scope": "Stores, banks, theaters, hotels and services on or near Main Street. Restaurants and cafés are a different prompt.",
+      "hint": "Stores and services. Not restaurants.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -503,6 +574,7 @@
       "id": "UV-0008",
       "text": "Name a college or university in New England",
       "scope": "Any accredited college or university in the six New England states. Dartmouth doesn’t count.",
+      "hint": "Any New England college except Dartmouth.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -510,6 +582,7 @@
       "id": "UV-0009",
       "text": "Name an off-campus spot students drive to on weekends",
       "scope": "Towns, stores, trailheads and attractions within about an hour that students make trips to.",
+      "hint": "Weekend spots within about an hour.",
       "family": "hanover",
       "shape": "recall"
     },
@@ -517,6 +590,7 @@
       "id": "WORD-0001",
       "text": "Name a word you can spell with the letters in MOOSILAUKE",
       "scope": "Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.",
+      "hint": "Four or more letters. Two O’s. No names.",
       "family": "word",
       "shape": "wordplay"
     },
@@ -524,6 +598,7 @@
       "id": "WORD-0002",
       "text": "Name a word you can spell with the letters in DARTMOUTH",
       "scope": "Four or more letters. Use each letter only as often as it appears (there are two T’s). No names.",
+      "hint": "Four or more letters. Two T’s. No names.",
       "family": "word",
       "shape": "wordplay"
     },
@@ -531,6 +606,7 @@
       "id": "WORD-0003",
       "text": "Name a word that contains GREEN",
       "scope": "Any dictionary word with “green” somewhere inside it. Not “green” itself, and no names.",
+      "hint": "Contains green. Not green itself. No names.",
       "family": "word",
       "shape": "wordplay"
     },
@@ -538,6 +614,7 @@
       "id": "WORD-0004",
       "text": "Name a word that starts with SNOW",
       "scope": "Any dictionary word beginning with “snow.” Not “snow” itself.",
+      "hint": "Starts with snow. Not snow itself.",
       "family": "word",
       "shape": "wordplay"
     }

@@ -1,6 +1,7 @@
 id: TRAD-0007
 text: "Name a type of First-Year Trip"
 scope: "The kinds of trips trippees can choose: hiking, paddling, cabin camping and so on."
+hint: "Hiking, paddling, cabin camping and so on."
 family: trad
 shape: recall
 slots: [2]

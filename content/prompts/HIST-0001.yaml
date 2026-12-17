@@ -1,6 +1,7 @@
 id: HIST-0001
 text: "Name a Dartmouth tradition that no longer exists"
 scope: "Anything once held or done regularly at Dartmouth that has since stopped."
+hint: "Once a regular thing here, now stopped."
 family: history
 shape: recall
 slots: [5]

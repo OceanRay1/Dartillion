@@ -1,6 +1,7 @@
 id: OUT-0010
 text: "Name a DOC club, cabin or trip"
 scope: "Clubs under the Dartmouth Outing Club, its cabins and lodges, and its signature trips."
+hint: "DOC clubs, cabins, lodges or signature trips."
 family: out
 shape: recall
 slots: [3]

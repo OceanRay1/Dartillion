@@ -1,6 +1,7 @@
 id: LIFE-0004
 text: "Name a student performing arts group"
 scope: "A cappella, dance, theater, comedy, music and spoken-word groups run by or for undergraduates."
+hint: "A cappella, dance, theater, comedy and more."
 family: life
 shape: recall
 slots: [2]

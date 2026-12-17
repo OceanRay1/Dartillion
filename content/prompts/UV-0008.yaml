@@ -1,6 +1,7 @@
 id: UV-0008
 text: "Name a college or university in New England"
 scope: "Any accredited college or university in the six New England states. Dartmouth doesn’t count."
+hint: "Any New England college except Dartmouth."
 family: hanover
 shape: recall
 slots: [5]

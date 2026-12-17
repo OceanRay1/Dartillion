@@ -1,6 +1,24 @@
 id: PLACE-0001
 text: "Name a place to eat on campus or in downtown Hanover"
 scope: "Dining halls, cafés, snack bars and restaurants on campus or along Main Street and Lebanon Street. Grocery stores count only if they have a café counter."
+hint: "Dining halls, cafés and restaurants in Hanover."
+# Reveal lines for specific answers (answer id: line). Roast the player, never a community.
+roasts:
+  foco: "You named the place you already ate at three times today."
+  starbucks: "Of every place in Hanover, you picked a chain. Iconic."
+  collis-cafe: "Smoothie-line veteran. Your order is a personality."
+  lous-restaurant: "Your parents took you here on Family Weekend. Twice."
+  novack-cafe: "You’ve bought a 1 a.m. bagel and called it dinner."
+  courtyard-cafe: "You know the Courtyard closes right before you’re hungry."
+  mollys: "Somebody’s parents were in town."
+  murphys-on-the-green: "You’ve waited 40 minutes for a booth and called it tradition."
+  king-arthur-flour-cafe: "You’ve cried in Baker-Berry, then bought a scone. Healing."
+  ramuntos: "Late-night slice energy. Your floor knows your order."
+  dirt-cowboy-cafe: "You have opinions about pour-over and you’ll share them."
+  umplebys: "You walk to South Street for a pastry. That’s commitment."
+  pine: "Someone’s parents are paying. Respect the hustle."
+  still-north-books-bar: "You own at least one tote bag about books."
+  morano-gelato: "Main Street in July. You definitely did Sophomore Summer."
 family: place
 shape: recall
 slots: [1]

@@ -59,6 +59,7 @@ export function compilePrompt(prompt: Prompt, content: ContentBundle): BankPromp
     index,
     answers,
     ...(rejects.length ? { rejects } : {}),
+    ...(Object.keys(prompt.roasts ?? {}).length ? { roasts: { ...prompt.roasts } } : {}),
     reveal: {
       lonePine: {
         answerId: prompt.lonePine,
@@ -90,7 +91,7 @@ export function compileContent(content: ContentBundle): { catalog: PublicCatalog
   };
 
   for (const p of live) {
-    catalog.prompts[p.id] = { id: p.id, text: p.text, ...(p.scope ? { scope: p.scope } : {}), family: p.family, shape: p.shape };
+    catalog.prompts[p.id] = { id: p.id, text: p.text, ...(p.scope ? { scope: p.scope } : {}), ...(p.hint ? { hint: p.hint } : {}), family: p.family, shape: p.shape };
     bank.meta[p.id] = { family: p.family, shape: p.shape, slots: [...p.slots], status: p.status };
     bank.prompts[p.id] = compilePrompt(p, content);
   }

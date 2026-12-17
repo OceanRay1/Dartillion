@@ -9,6 +9,7 @@ export interface PublicPrompt {
   id: string;
   text: string;
   scope?: string;
+  hint?: string;
   family: string;
   shape: string;
 }
@@ -48,6 +49,8 @@ export interface BankPrompt {
    * from its own question that would otherwise match an answer by accident.
    */
   rejects?: string[];
+  /** Reveal lines for specific answers, by answer id. Server-only, so answers never ship to browsers. */
+  roasts?: Record<string, string>;
 }
 
 export interface ServerBank {

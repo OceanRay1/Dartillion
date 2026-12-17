@@ -5,13 +5,13 @@ import { Sound } from './audio';
 import { createEffects } from './effects';
 import { Scene } from './scene/scene';
 import { prefersReducedMotion } from './ui/dom';
-import { renderMarquee, renderTopbar, trackVisualViewport } from './shell';
+import { renderTopbar, trackVisualViewport } from './shell';
+import { createZoneRail } from './zone-rail';
 import { browserBackend, createStore } from './storage';
 import { createSheet } from './ui/sheet';
 import { parseChallenge } from './share-text';
 
 trackVisualViewport();
-renderMarquee(document.getElementById('marquee')!);
 
 const store = createStore(browserBackend());
 const sheet = createSheet(document.getElementById('sheet') as HTMLDialogElement);
@@ -32,6 +32,9 @@ try {
 }
 const sound = new Sound(() => store.data.settings.sound);
 
+const effects = createEffects(scene, sound);
+createZoneRail(document.getElementById('zones')!, effects);
+
 app = new App({
   api: httpApi,
   store,
@@ -39,7 +42,7 @@ app = new App({
   root: document.getElementById('app')!,
   sheet,
   topbar,
-  effects: createEffects(scene, sound),
+  effects,
   altimeter: createAltimeter(document.getElementById('altimeter')!),
   previewDate: new URLSearchParams(location.search).get('date'),
   challenge: parseChallenge(location.search),

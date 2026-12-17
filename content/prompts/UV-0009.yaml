@@ -1,6 +1,7 @@
 id: UV-0009
 text: "Name an off-campus spot students drive to on weekends"
 scope: "Towns, stores, trailheads and attractions within about an hour that students make trips to."
+hint: "Weekend spots within about an hour."
 family: hanover
 shape: recall
 slots: [3]

@@ -1,6 +1,7 @@
 id: HIST-0002
 text: "Name a person a Dartmouth building, school or hall is named after"
 scope: "The person, not the building: Baker, Hopkins, Rockefeller and so on."
+hint: "The person, not the building."
 family: history
 shape: recall
 slots: [4]

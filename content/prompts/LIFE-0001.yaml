@@ -1,6 +1,7 @@
 id: LIFE-0001
 text: Name a piece of Dartmouth slang
 scope: Words, nicknames and abbreviations students use for Dartmouth things. General college slang doesn't count.
+hint: "Dartmouth slang, not general college slang."
 family: life
 shape: recall
 slots: [1, 2]

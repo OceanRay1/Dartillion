@@ -1,6 +1,7 @@
 id: WORD-0001
 text: Name a word you can spell with the letters in MOOSILAUKE
 scope: Four or more letters. Use each letter only as often as it appears (there are two O’s). No names.
+hint: "Four or more letters. Two O’s. No names."
 family: word
 shape: wordplay
 slots: [5]

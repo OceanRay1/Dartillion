@@ -1,6 +1,7 @@
 id: OUT-0003
 text: "Name a museum or gallery within an hour of Hanover"
 scope: "Art, history and science museums, galleries and nature centers in New Hampshire or Vermont within about an hour’s drive."
+hint: "Museums and galleries about an hour away."
 family: out
 shape: recall
 slots: [5]

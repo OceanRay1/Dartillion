@@ -64,6 +64,8 @@ export class Climb {
   lastCorrected = false;
   /** True when the AI judge (not the curated bank) accepted the last answer. */
   lastJudged = false;
+  /** The content's own reveal line for the last accepted answer, if it has one. */
+  lastRoast: string | null = null;
   /**
    * A typo fix the server wants the player to confirm (Krillion-style): the
    * box now shows `canonical`; submitting it again scores, editing clears it.
@@ -229,6 +231,7 @@ export class Climb {
     if (res.kind === 'accepted') {
       this.lastCorrected = res.corrected;
       this.lastJudged = res.judged === true;
+      this.lastRoast = res.roast ?? null;
     }
     this.dispatch({ type: 'SUBMIT', now: at, verdict });
     const after = this.state as GameState;

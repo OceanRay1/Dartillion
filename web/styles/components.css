@@ -1,169 +1,147 @@
-/* ---------- Pixel frame: notched corners from four edge shadows ---------- */
+/* ---------- Frames: parchment cards and wood planks, with notched pixel edges ---------- */
 .frame {
   --frame-bg: var(--parchment);
-  --frame-edge: var(--slate);
-  --frame-depth: rgba(4, 12, 8, 0.55);
+  --frame-edge: var(--char);
   position: relative;
   background: var(--frame-bg);
   color: var(--slate);
-  margin: var(--px);
+  margin: 6px;
   box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--frame-edge),
-    0 var(--px) 0 0 var(--frame-edge),
-    calc(var(--px) * -1) 0 0 0 var(--frame-edge),
-    var(--px) 0 0 0 var(--frame-edge),
-    0 calc(var(--px) * 3) 0 0 var(--frame-depth);
+    0 -5px 0 0 var(--frame-edge),
+    0 5px 0 0 var(--frame-edge),
+    -5px 0 0 0 var(--frame-edge),
+    5px 0 0 0 var(--frame-edge),
+    0 14px 0 0 rgba(0, 0, 0, 0.35);
 }
+/* Dark wood plank: the summit card, status card and other night panels. */
 .frame--night {
-  --frame-bg: rgba(14, 36, 25, 0.92);
-  --frame-edge: var(--ridge-light);
+  --frame-bg: var(--wood-dark);
+  --frame-edge: var(--char);
+  background: repeating-linear-gradient(90deg, var(--wood-dark) 0 22px, #3a2617 22px 50px, #40291a 50px 64px);
   color: var(--snow);
 }
 .frame--gold { --frame-edge: var(--gold-deep); }
+.wood {
+  background: repeating-linear-gradient(90deg, var(--wood) 0 22px, var(--wood-2) 22px 50px, var(--wood-3) 50px 64px);
+  box-shadow: 0 0 0 5px var(--char), 0 0 0 9px var(--char-deep), 0 10px 0 9px rgba(0, 0, 0, 0.35);
+}
 
-/* ---------- Buttons ---------- */
+/* ---------- Buttons: lantern-gold on a charred edge, pressed into the wood ---------- */
 .btn {
-  --btn-bg: var(--gold);
-  --btn-fg: var(--slate);
-  --btn-edge: var(--slate);
-  --btn-depth: var(--gold-deep);
-  position: relative;
+  appearance: none;
+  border: 0;
+  border-radius: 0;
+  padding: 12px 22px 14px;
+  min-height: 48px;
+  font: 700 var(--step-0)/1 var(--font-pixel);
+  color: var(--ink);
+  background: var(--gold);
+  box-shadow: inset 0 -6px 0 var(--gold-deep), 0 0 0 4px var(--char);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--s2);
-  min-height: 48px;
-  padding: var(--s2) var(--s5);
-  margin: var(--px) var(--px) calc(var(--px) * 2);
-  border: 0;
-  background: var(--btn-bg);
-  color: var(--btn-fg);
-  font-family: var(--font-pixel);
-  font-weight: 600;
-  font-size: var(--step-1);
-  letter-spacing: 0.02em;
-  line-height: 1.1;
-  text-decoration: none;
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--btn-edge),
-    0 var(--px) 0 0 var(--btn-edge),
-    calc(var(--px) * -1) 0 0 0 var(--btn-edge),
-    var(--px) 0 0 0 var(--btn-edge),
-    inset 0 calc(var(--px) * -1) 0 0 var(--btn-depth),
-    0 calc(var(--px) * 2) 0 0 var(--btn-edge);
-  transform: translateY(0);
-  transition: transform var(--dur-fast) var(--ease-step), filter var(--dur-fast);
-  user-select: none;
-  -webkit-tap-highlight-color: transparent;
+  gap: 10px;
+  transition: filter var(--dur-fast);
 }
-.btn:hover:not(:disabled) { filter: brightness(1.08); }
-.btn:active:not(:disabled) {
-  transform: translateY(var(--px));
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--btn-edge),
-    0 var(--px) 0 0 var(--btn-edge),
-    calc(var(--px) * -1) 0 0 0 var(--btn-edge),
-    var(--px) 0 0 0 var(--btn-edge),
-    inset 0 calc(var(--px) * -1) 0 0 var(--btn-depth),
-    0 var(--px) 0 0 var(--btn-edge);
-}
-.btn:disabled { filter: grayscale(0.7) brightness(0.7); }
-.btn--wide { width: calc(100% - var(--px) * 2); }
-.btn--quiet {
-  --btn-bg: var(--ridge);
-  --btn-fg: var(--snow);
-  --btn-edge: var(--ridge-light);
-  --btn-depth: #13301f;
-  font-size: var(--step-0);
-  min-height: 44px;
-  padding: var(--s2) var(--s4);
-}
-.btn--parchment {
-  --btn-bg: var(--parchment);
-  --btn-fg: var(--slate);
-  --btn-depth: var(--parchment-deep);
-  font-size: var(--step-0);
-  min-height: 44px;
-  padding: var(--s2) var(--s4);
+.btn:hover:not(:disabled) { filter: brightness(1.07); }
+.btn:active:not(:disabled) { transform: translateY(3px); box-shadow: inset 0 -3px 0 var(--gold-deep), 0 0 0 4px var(--char); }
+.btn:disabled { filter: grayscale(0.6) brightness(0.75); }
+.btn--wide { width: calc(100% - 8px); }
+.btn--quiet { background: rgba(8, 6, 4, 0.78); color: var(--snow); box-shadow: 0 0 0 2px #3a2c1c; }
+.btn--parchment { background: var(--parchment); box-shadow: inset 0 -6px 0 var(--parchment-deep), 0 0 0 4px var(--char); }
+.btn--plank { background: var(--wood); color: #f6e7c1; font-size: 1rem; min-height: 42px; padding: 10px 18px; box-shadow: 0 0 0 4px var(--char), 0 6px 0 4px rgba(0, 0, 0, 0.35); }
+.btn--plank:hover:not(:disabled) { color: var(--gold); filter: none; }
+.btn kbd, .stamp__next kbd {
+  font: 600 0.72rem/1 var(--font-pixel);
+  padding: 4px 6px 5px;
+  background: rgba(42, 26, 14, 0.16);
+  box-shadow: inset 0 -2px 0 rgba(42, 26, 14, 0.35);
 }
 
 .icon-btn {
-  display: inline-grid;
-  place-items: center;
   width: 44px;
   height: 44px;
   border: 0;
-  background: transparent;
-  color: var(--snow);
   padding: 0;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  background: var(--wood);
+  box-shadow: 0 0 0 4px var(--char), 0 6px 0 4px rgba(0, 0, 0, 0.35);
 }
-.icon-btn svg { width: 24px; height: 24px; shape-rendering: crispEdges; }
-.icon-btn:hover { color: var(--gold); }
-.icon-btn[aria-pressed='false'] { color: var(--mist); }
+.icon-btn svg { width: 22px; height: 22px; shape-rendering: crispEdges; }
+.icon-btn:hover { background: var(--wood-2); }
+.icon-btn[aria-pressed='false'] { color: #8a7350; }
 
-/* ---------- Top bar ---------- */
+/* ---------- Top bar: the wordmark plaque, prompt blazes, the menu ---------- */
 .topbar {
-  display: flex;
+  position: relative;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--s3);
-  padding: var(--s2) var(--s3) 0 var(--s4);
-  max-width: 64rem;
-  width: 100%;
-  margin: 0 auto;
+  gap: var(--s4);
+  padding: var(--s4) var(--edge) var(--s2);
 }
+.topbar__left { display: flex; align-items: center; gap: var(--s3); justify-self: start; min-width: 0; }
 .topbar__mark {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  letter-spacing: 0.06em;
-  color: var(--snow);
-  text-shadow: 0 2px 0 var(--green);
   margin: 0;
-  line-height: 1;
-}
-/* The trailhead has its own big wordmark. */
-.app[data-phase='trailhead'] .topbar__mark { visibility: hidden; }
-.topbar__meta {
-  white-space: nowrap;
-  font-family: var(--font-pixel);
+  padding: 8px 18px 10px;
+  font: 700 1.5rem/1 var(--font-pixel);
   color: var(--gold);
-  font-size: var(--step--1);
-  margin-left: var(--s3);
+  text-shadow: 0 3px 0 var(--char);
+  background: repeating-linear-gradient(90deg, var(--wood) 0 22px, var(--wood-2) 22px 50px, var(--wood-3) 50px 64px);
+  box-shadow: 0 0 0 4px var(--char), 0 6px 0 4px rgba(0, 0, 0, 0.35);
+  transition: opacity 260ms 700ms;
 }
-.topbar__left { display: flex; align-items: baseline; }
-.topbar__actions { display: flex; align-items: center; }
+/* On the title the big sign is the wordmark; the plaque fades in as the sign flies into its place. */
+.app[data-phase='trailhead'] .topbar__mark { opacity: 0; transition: none; }
+.topbar__meta { font: 600 0.9rem/1 var(--font-pixel); color: var(--kicker); background: rgba(8, 6, 4, 0.72); padding: 5px 8px; box-shadow: 0 0 0 1px #3a2c1c; }
+.topbar__meta:empty { display: none; }
+.app[data-phase='trailhead'] .topbar__meta { visibility: hidden; }
+.topbar__actions { display: flex; gap: 12px; justify-self: end; }
+/* Menus would open over a running clock; keep only sound during a prompt. */
+.app[data-phase='answering'] .topbar__actions .icon-btn:not(:first-child),
+.app[data-phase='read_in'] .topbar__actions .icon-btn:not(:first-child) { visibility: hidden; }
 
-/* ---------- Marquee ---------- */
-.marquee {
-  overflow: hidden;
-  background: var(--night-deep);
-  border-top: var(--px) solid var(--ridge);
-  color: var(--gold);
-  font-family: var(--font-pixel);
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-  padding: 6px 0;
+.blazes { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; transition: opacity 300ms, transform 400ms var(--ease-out); }
+.app[data-phase='trailhead'] .blazes, .app[data-phase='summit'] .blazes { opacity: 0; transform: translateY(-60px); pointer-events: none; }
+.blaze {
+  width: 30px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font: 700 1rem/1 var(--font-pixel);
+  color: #8d7a5a;
+  background: #3b3022;
+  box-shadow: 0 0 0 3px #1b140c, 0 5px 0 3px rgba(0, 0, 0, 0.35);
+  transition: background 300ms, color 300ms, transform 300ms var(--ease-out);
 }
-.marquee__track {
-  display: inline-flex;
-  animation: marquee 48s linear infinite;
+.blaze[data-state='now'] { background: #f6e7c1; color: var(--ink); transform: translateY(-3px); }
+.blaze[data-state='done'] { background: var(--chip); color: var(--ink); }
+
+@media (max-width: 40rem) {
+  /* Phones: plaque and menu on top, the prompt blazes on their own row. */
+  .topbar { grid-template-columns: 1fr auto; grid-template-areas: 'mark menu' 'blazes blazes'; gap: var(--s2) var(--s2); padding: var(--s3) var(--s3) var(--s2); }
+  .topbar__left { grid-area: mark; }
+  .topbar__actions { grid-area: menu; }
+  .blazes { grid-area: blazes; }
+  .app[data-phase='trailhead'] .blazes, .app[data-phase='summit'] .blazes { display: none; }
+  .topbar__mark { font-size: 1.05rem; padding: 6px 10px 8px; }
+  .topbar__meta { display: none; }
+  .blazes { gap: 5px; justify-self: center; }
+  .blaze { width: 20px; height: 26px; font-size: 0.75rem; }
+  .topbar__actions { gap: 8px; }
+  .icon-btn { width: 36px; height: 36px; }
+  .icon-btn svg { width: 18px; height: 18px; }
 }
-.marquee__item { padding: 0 var(--s4); }
-.marquee__item::after { content: '◆'; color: var(--green-bright); padding-left: var(--s4); font-size: 0.7em; vertical-align: 2px; }
-@keyframes marquee { to { transform: translateX(-50%); } }
-.app[data-phase='answering'] .marquee,
-.app[data-phase='read_in'] .marquee { visibility: hidden; }
 
 /* ---------- Tier chip ---------- */
 .tier-chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-pixel);
-  font-weight: 600;
-  font-size: 0.88rem;
-  line-height: 1;
+  font: 600 0.88rem/1 var(--font-pixel);
   padding: 5px 8px 4px;
   background: var(--chip, var(--tier-prospie));
   color: var(--slate);
@@ -178,16 +156,16 @@
   bottom: calc(var(--s8) + var(--safe-bottom));
   transform: translate(-50%, 200%);
   z-index: 20;
-  background: var(--snow);
-  color: var(--slate);
-  font-family: var(--font-pixel);
-  padding: var(--s2) var(--s4);
-  box-shadow: 0 0 0 var(--px) var(--slate), 0 calc(var(--px) * 3) 0 0 rgba(0, 0, 0, 0.45);
-  transition: transform var(--dur) var(--ease-step), visibility 0s linear var(--dur);
+  background: #120a05;
+  color: #f6e7c1;
+  font: 600 1rem/1.2 var(--font-pixel);
+  padding: 10px 16px;
+  box-shadow: 0 0 0 2px var(--gold), 0 8px 0 2px rgba(0, 0, 0, 0.45);
+  transition: transform var(--dur) var(--ease-out), visibility 0s linear var(--dur);
   pointer-events: none;
   visibility: hidden;
 }
-.toast[data-show='true'] { transform: translate(-50%, 0); visibility: visible; transition: transform var(--dur) var(--ease-step); }
+.toast[data-show='true'] { transform: translate(-50%, 0); visibility: visible; transition: transform var(--dur) var(--ease-out); }
 
 /* ---------- Sheet (dialog) ---------- */
 .sheet {
@@ -243,47 +221,3 @@
 .loader i:nth-child(2) { animation-delay: 150ms; }
 .loader i:nth-child(3) { animation-delay: 300ms; }
 @keyframes loader { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-
-@media (max-width: 26rem) {
-  .topbar { padding-left: var(--s3); padding-right: var(--s1); }
-  .topbar__left { flex-direction: column; align-items: flex-start; gap: 2px; }
-  .topbar__mark { font-size: 1rem; }
-  .topbar__meta { margin-left: 0; font-size: 0.8rem; }
-  .icon-btn { width: 40px; }
-}
-
-/* Menus would open over a running clock; keep only sound during a prompt. */
-.app[data-phase='answering'] .topbar__actions .icon-btn:not(:first-child),
-.app[data-phase='read_in'] .topbar__actions .icon-btn:not(:first-child) { visibility: hidden; }
-
-.tier-chip { font: 800 0.78rem/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.06em; padding: 6px 8px 5px; }
-.topbar__meta { font: 700 0.88rem/1 var(--font-body); }
-.marquee { font-size: 1rem; }
-
-/* ---------- Marquee as a strip of campus signs ---------- */
-.marquee { padding: 8px 0 7px; background: #061009; border-top: var(--px) solid var(--ridge); }
-.marquee__track { gap: 14px; align-items: center; animation-duration: 70s; }
-.marquee__item::after { content: none; }
-.sign {
-  display: inline-block; padding: 5px 10px 4px;
-  font: 600 0.95rem/1 var(--font-pixel); letter-spacing: 0.06em;
-  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.55), inset 0 -3px 0 rgba(0, 0, 0, 0.22);
-}
-.sign--trail { background: #2e6b4a; color: #f4eedd; box-shadow: 0 0 0 2px #f4eedd, 0 0 0 4px #0e2419; }
-.sign--gold { background: #d9a93e; color: #24272a; }
-.sign--parchment { background: #e6dab8; color: #24272a; }
-.sign--ember { background: #b8452f; color: #f4eedd; }
-.sign--night { background: #0e2419; color: #d9a93e; box-shadow: 0 0 0 2px #d9a93e; }
-.sign--violet { background: #5e4f94; color: #f4eedd; }
-
-/* ---------- Marquee pinned to the viewport, always visible ---------- */
-.marquee {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 3;
-  padding-bottom: calc(7px + var(--safe-bottom));
-}
-.app { padding-bottom: calc(46px + var(--safe-bottom)); }
-/* Visible during prompts too; only a phone keyboard hides it. */
-.app[data-phase='answering'] .marquee,
-.app[data-phase='read_in'] .marquee { visibility: visible; }
-.keyboard-open .marquee { visibility: hidden !important; }
-.keyboard-open .app { padding-bottom: 0; }

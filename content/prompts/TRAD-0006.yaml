@@ -1,6 +1,7 @@
 id: TRAD-0006
 text: "Name a Dartmouth symbol or mascot, official or not"
 scope: "Anything that stands for Dartmouth: emblems, colors, mascots, nicknames and icons. Retired mascots don’t count."
+hint: "Emblems, colors and icons. No retired mascots."
 family: trad
 shape: recall
 slots: [2]

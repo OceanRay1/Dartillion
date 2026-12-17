@@ -1,6 +1,7 @@
 id: PEOP-0003
 text: "Name a movie, show or book made by a Dartmouth alum or set at Dartmouth"
 scope: "Written, created, produced or directed by an alum, or set at Dartmouth. Acting in it doesn’t count."
+hint: "Made by an alum, or set here."
 family: people
 shape: recall
 slots: [5]

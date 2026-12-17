@@ -1,6 +1,7 @@
 id: OUT-0006
 text: "Name a river in New Hampshire or Vermont"
 scope: "Any named river in either state."
+hint: "Any named river in either state."
 family: out
 shape: recall
 slots: [4]

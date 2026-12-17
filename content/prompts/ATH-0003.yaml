@@ -1,6 +1,7 @@
 id: ATH-0003
 text: "Name a Dartmouth athletics venue"
 scope: "Stadiums, arenas, fields, boathouses and ski areas Dartmouth teams use."
+hint: "Stadiums, rinks, fields, boathouses and ski areas."
 family: athletics
 shape: recall
 slots: [4]

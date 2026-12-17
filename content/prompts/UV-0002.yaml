@@ -1,6 +1,7 @@
 id: UV-0002
 text: "Name a street or road in Hanover"
 scope: "Any named road inside the town of Hanover, NH, including its villages."
+hint: "Any road in the town of Hanover."
 family: hanover
 shape: recall
 slots: [4]

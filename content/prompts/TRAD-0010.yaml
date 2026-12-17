@@ -1,6 +1,7 @@
 id: TRAD-0010
 text: "Name a Green Key tradition or event"
 scope: "Anything that is, or was, part of Green Key weekend in the spring."
+hint: "Part of Green Key weekend."
 family: trad
 shape: recall
 slots: [2]
