@@ -1,17 +1,20 @@
 /**
  * Scaffold a new prompt:
  *   npm run content:new -- --family place --text "Name a residence hall at Dartmouth" [--slots 2,3] [--scope "..."]
- *                          [--use cat-acappella,page-student-orgs]
- * --use adds shared sources from content/harvest-library.yaml (see npm run content:library)
- * and copies any missing citations into sources.yaml. Then add a `seed` if you want one
- * and run npm run content:populate -- <ID>.
+ *                          [--use cat-acappella,page-student-orgs] [--no-discover] [--offline]
+ * Sources are found automatically from the prompt text (shared library, then a
+ * Wikipedia search for matching categories; see scripts/harvest/discover.ts).
+ * --use adds library sources by id first; --no-discover writes only those.
+ * Missing citations are copied into sources.yaml. Then: npm run content:populate -- <ID>.
  */
-import { existsSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadContent } from '../src/content/load';
-import { FAMILIES, FAMILY_PREFIX, type Family } from '../src/schedule/select';
+import { FAMILIES, type Family } from '../src/schedule/select';
 import { CONTENT_DIR } from './_shared';
 import { ensureCitations } from './harvest/citations';
+import { discoverSources, writeHarvest } from './harvest/discover';
+import { nextPromptId, promptYaml } from './harvest/prompt-file';
 
 const value = (n: string) => {
   const i = process.argv.indexOf(`--${n}`);
@@ -30,32 +33,18 @@ if (unknown.length) {
   console.error(`Not in content/harvest-library.yaml: ${unknown.join(', ')}. Find one with: npm run content:library -- --search <word>`);
   process.exit(1);
 }
-const prefix = FAMILY_PREFIX[family];
-const dir = join(CONTENT_DIR, 'prompts');
-const nums = readdirSync(dir).map((f) => new RegExp(`^${prefix}-(\\d{4})\\.yaml$`).exec(f)?.[1]).filter(Boolean).map(Number);
-const id = `${prefix}-${String((nums.length ? Math.max(...nums) : 0) + 1).padStart(4, '0')}`;
-const file = join(dir, `${id}.yaml`);
+const id = nextPromptId(CONTENT_DIR, family);
+const file = join(CONTENT_DIR, 'prompts', `${id}.yaml`);
 if (existsSync(file)) throw new Error(`${file} exists`);
-writeFileSync(file, `id: ${id}
-text: ${JSON.stringify(text)}
-scope: ${JSON.stringify(value('scope') ?? 'Past or present both count.')}
-family: ${family}
-shape: ${family === 'word' ? 'wordplay' : 'recall'}
-slots: [${value('slots') ?? '2, 3'}]
-status: draft
-lonePine: auto
-notAnswers: []
-# Spellings to accept automatically (see docs/CONTENT_GUIDE.md).
-aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
-# Starter answers, most common first. Their order sets their rarity.
-seed: []
-# Where to look. Kinds: wikipedia (page + sections), category, sparql, page (url), dictionary.
-# Every source needs an entry in sources.yaml for its citation.
-${uses.length ? `harvest:\n${uses.map((u) => `  - { use: ${u} }`).join('\n')}` : 'harvest: []'}
-#  - { source: wiki-example, kind: wikipedia, page: "Dartmouth College", sections: [Campus], pick: links }
-#  - { source: dartmouth-example, kind: page, url: "https://home.dartmouth.edu/...", pick: bullets }
-answers:
-`);
-const cited = ensureCitations(content, uses.map((use) => ({ use })), { contentDir: CONTENT_DIR });
+writeFileSync(file, promptYaml({ id, text, family, ...(value('scope') ? { scope: value('scope')! } : {}), ...(value('slots') ? { slots: value('slots')! } : {}) }));
+const discover = !process.argv.includes('--no-discover');
+const found = discover
+  ? await discoverSources(text, value('scope') ?? '', content.library ?? {}, { cacheDir: join(CONTENT_DIR, 'harvest-cache'), offline: process.argv.includes('--offline'), fetchImpl: fetch }, uses)
+  : { rules: uses.map((use) => ({ use })), lines: uses.map((u) => `  - { use: ${u} }`), notes: [] };
+writeHarvest(file, found.lines);
+const cited = ensureCitations(content, found.rules, { contentDir: CONTENT_DIR });
+console.log(`Created ${file}`);
+console.log(found.rules.length ? `Sources (${found.rules.length}):\n${found.lines.join('\n')}` : 'No sources found.');
+for (const n of found.notes) console.log(`  note: ${n}`);
 if (cited.length) console.log(`Added ${cited.length} citation${cited.length === 1 ? '' : 's'} to sources.yaml (check them): ${cited.join(', ')}`);
-console.log(`Created ${file}. ${uses.length ? 'Add a seed if you have one, then' : 'Add seed and harvest, then'}: npm run content:populate -- ${id}`);
+console.log(`Next: npm run content:populate -- ${id}`);

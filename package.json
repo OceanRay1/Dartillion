@@ -30,7 +30,8 @@
     "content:library": "tsx scripts/library.ts",
     "content:promote": "tsx scripts/promote.ts",
     "content:golden": "tsx scripts/golden.ts",
-    "content:list": "tsx scripts/list-prompts.ts"
+    "content:list": "tsx scripts/list-prompts.ts",
+    "content:import": "tsx scripts/import-batch.ts"
   },
   "dependencies": {
     "yaml": "^2.6.0",

@@ -43,6 +43,11 @@ export interface BankPrompt {
   index: MatchIndex;
   answers: Record<string, BankAnswer>;
   reveal: BankReveal;
+  /**
+   * Inputs that always miss (compact keys): the prompt's notAnswers plus words
+   * from its own question that would otherwise match an answer by accident.
+   */
+  rejects?: string[];
 }
 
 export interface ServerBank {

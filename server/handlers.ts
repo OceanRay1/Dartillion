@@ -182,7 +182,9 @@ export async function answer(ctx: ServerContext, body: Record<string, unknown>):
       res = { kind: 'accepted', answerId: result.answerId, canonical: result.canonical, tier: result.tier, points: result.points, corrected: result.corrected };
       break;
     case 'miss': {
-      const judged = await judgeMiss(ctx, claims.p, prompt, input as string);
+      // A rejected input (notAnswers, or a word from the question) is final: the judge
+      // never gets a second look, or it could accept what the content forbids.
+      const judged = result.rejected ? null : await judgeMiss(ctx, claims.p, prompt, input as string);
       if (judged) {
         await bestEffort(ctx.log.recordAnswer(claims.d, claims.p, judged.answerId, claims.v));
         res = judged;

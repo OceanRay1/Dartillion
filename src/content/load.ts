@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse } from 'yaml';
 import type { ZodError } from 'zod';
-import { PromptSchema, ScheduleSchema, SourcesFileSchema, type ContentBundle, LibraryFileSchema } from './schema';
+import { PromptSchema, ScheduleSchema, SourcesFileSchema, type ContentBundle, LibraryFileSchema, AliasFileSchema } from './schema';
 import type { Issue } from './issues';
 
 function zodIssues(file: string, error: ZodError): Issue[] {
@@ -38,6 +38,11 @@ export function loadContent(dir: string): { content: ContentBundle; issues: Issu
   const library = LibraryFileSchema.safeParse(libraryRaw ?? {});
   if (!library.success) issues.push(...zodIssues(rel(libraryPath), library.error));
 
+  const aliasesPath = join(dir, 'aliases.yaml');
+  const aliasesRaw = existsSync(aliasesPath) ? readYaml(aliasesPath, rel(aliasesPath), issues) : [];
+  const aliasGroups = AliasFileSchema.safeParse(aliasesRaw ?? []);
+  if (!aliasGroups.success) issues.push(...zodIssues(rel(aliasesPath), aliasGroups.error));
+
   const schedulePath = join(dir, 'schedule.yaml');
   const scheduleRaw = existsSync(schedulePath) ? readYaml(schedulePath, rel(schedulePath), issues) : undefined;
   const schedule = ScheduleSchema.safeParse(scheduleRaw ?? { launch: '2027-01-01', days: [] });
@@ -62,6 +67,7 @@ export function loadContent(dir: string): { content: ContentBundle; issues: Issu
     content: {
       sources: sources.success ? sources.data : {},
       library: library.success ? library.data : {},
+      aliases: aliasGroups.success ? aliasGroups.data : [],
       prompts,
       schedule: schedule.success ? schedule.data : { launch: '2027-01-01', days: [] },
     },

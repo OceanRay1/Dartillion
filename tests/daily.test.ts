@@ -4,6 +4,7 @@ import { cpSync, mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { lintContent } from '../src/content/lint';
+import { addDays } from '../src/schedule/dateKey';
 import { loadContent } from '../src/content/load';
 import { fakeLlm, type LlmRequest } from '../server/ai/llm';
 import { memoryStore } from '../server/ai/store';
@@ -47,7 +48,7 @@ function researcher(opts: { refute?: string[]; tinyFamily?: string } = {}) {
 
 function options(dir: string, extra: Partial<DailyOptions> = {}): DailyOptions {
   return {
-    contentDir: dir, today: '2027-01-04', llm: researcher(), store: memoryStore(), model: 'test',
+    contentDir: dir, today: '2027-01-08', llm: researcher(), store: memoryStore(), model: 'test',
     serve: ['verified', 'sourced'], aheadDays: 1, maxVerify: 20, maxGenerate: 6, timeoutMs: 1000, log: () => undefined,
     ...extra,
   };
@@ -69,7 +70,7 @@ test('source reliability comes from the domain', () => {
 test('learned answers: confirmed ones join the bank with their source; refuted ones are revoked', async () => {
   const dir = tempContent();
   const store = memoryStore();
-  const now = new Date('2027-01-04T20:00:00Z');
+  const now = new Date('2027-01-08T20:00:00Z');
   const j = (input: string, canonical: string) => parseJudgment(JSON.stringify({ valid: true, canonical, confidence: 0.95, signals: ['regional', 'niche'] }), input, 'm', now);
   await store.putIfAbsent('UV-0001', 'hartfordvillage', j('hartford village', 'Hartford Village'));
   await store.putIfAbsent('UV-0001', 'hartfordvillagevt', j('Hartford Village VT', 'Hartford Village'));
@@ -107,21 +108,29 @@ test('new prompts are kept only if they pass every content rule', async () => {
   assert.equal(readdirSync(join(dir, 'prompts')).filter((f) => f.startsWith('OUT-')).length, outsBefore, 'no file for the rejected draft');
 });
 
+/** The first day after everything already on the schedule (the dates move when the schedule does). */
+function firstOpenDay(dir: string): string {
+  const dates = loadContent(dir).content.schedule.days.map((d) => d.date).sort();
+  return addDays(dates[dates.length - 1]!, 1);
+}
+
 test('the autopilot schedules ahead from the existing pool, and researches when the pool runs out', async () => {
   const dir = tempContent();
+  const open = firstOpenDay(dir);
   // The current content fills the scheduled days and beyond without research.
-  const top = topUpSchedule(options(dir, { llm: null, today: '2026-12-30', aheadDays: 2 }));
-  // Dec 30 fills from the sourced prompts; Dec 31 can't reuse them under the 2-day rule.
-  assert.deepEqual(top, { added: ['2026-12-30'], stuckOn: '2026-12-31' });
+  const top = topUpSchedule(options(dir, { llm: null, today: open, aheadDays: 2 }));
+  // The first open day fills from the sourced prompts; the next can't reuse them under the 2-day rule.
+  assert.deepEqual(top, { added: [open], stuckOn: addDays(open, 1) });
   const { content } = loadContent(dir);
   assert.deepEqual(lintContent(content).filter((i) => i.level === 'error'), [], 'what it scheduled passes the content lint');
   const schedule = readFileSync(join(dir, 'schedule.yaml'), 'utf8');
-  assert.match(schedule, /- date: 2026-12-30\n    prompts: \[/);
+  assert.match(schedule, new RegExp(`- date: ${open}\\n    prompts: \\[`));
 });
 
 test('without an API key the autopilot only schedules from what exists', async () => {
   const dir = tempContent();
-  const r = await runDaily(options(dir, { llm: null, today: '2026-12-30' }));
+  const open = firstOpenDay(dir);
+  const r = await runDaily(options(dir, { llm: null, today: open }));
   assert.deepEqual(r.created, [], 'no research without a key');
-  assert.deepEqual(r.scheduled, ['2026-12-30']);
+  assert.deepEqual(r.scheduled, [open]);
 });

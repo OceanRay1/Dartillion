@@ -25,7 +25,8 @@ export interface FetchOptions {
 }
 
 export function cacheKey(spec: Harvest): string {
-  const sig = JSON.stringify([spec.kind, spec.page, spec.url, spec.category, spec.depth, spec.query, spec.contains, spec.startsWith, spec.endsWith]);
+  // `intersect` joins the key only when set, so every existing rule keeps its cache file.
+  const sig = JSON.stringify([spec.kind, spec.page, spec.url, spec.category, spec.depth, spec.query, spec.contains, spec.startsWith, spec.endsWith, ...(spec.intersect?.length ? [spec.intersect] : [])]);
   return `${spec.source}-${fnv1a(sig).toString(36)}.txt`;
 }
 
@@ -37,6 +38,89 @@ async function get(url: string, f: typeof fetch, accept = 'application/json'): P
     await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
   }
   throw new Error(`kept failing: ${url}`);
+}
+
+/** A Wikipedia article's lead, after redirects; null for missing or disambiguation pages. */
+export interface Summary {
+  /** The article it landed on (after following a redirect). */
+  title: string;
+  extract: string;
+}
+
+/** Leads for several titles at once (cached in harvest-cache/summaries.json). */
+export async function wikipediaSummaries(titles: readonly string[], o: Pick<FetchOptions, 'cacheDir' | 'offline' | 'fetchImpl'>): Promise<Record<string, Summary | null>> {
+  const file = join(o.cacheDir, 'summaries.json');
+  const cache = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Record<string, Summary | null>) : {};
+  const wanted = [...new Set(titles.filter((t) => t && !/[|#]/.test(t)))];
+  const missing = wanted.filter((t) => !(t in cache));
+  if (missing.length && !o.offline) {
+    try {
+      for (let i = 0; i < missing.length; i += 20) {
+        const batch = missing.slice(i, i + 20);
+        const url = `https://en.wikipedia.org/w/api.php?action=query&prop=extracts|pageprops&exintro=1&explaintext=1&exsentences=2&exlimit=20&ppprop=disambiguation&redirects=1&titles=${encodeURIComponent(batch.join('|'))}&format=json&formatversion=2&origin=*`;
+        const json = (await (await get(url, o.fetchImpl)).json()) as {
+          query?: {
+            normalized?: Array<{ from: string; to: string }>;
+            redirects?: Array<{ from: string; to: string }>;
+            pages?: Array<{ title: string; missing?: boolean; extract?: string; pageprops?: { disambiguation?: unknown } }>;
+          };
+        };
+        const step = new Map<string, string>([...(json.query?.normalized ?? []), ...(json.query?.redirects ?? [])].map((r) => [r.from, r.to]));
+        const pages = new Map((json.query?.pages ?? []).map((p) => [p.title, p]));
+        for (const t of batch) {
+          let at = t;
+          for (let hops = 0; hops < 3 && step.has(at); hops++) at = step.get(at)!;
+          const p = pages.get(at);
+          cache[t] = p && !p.missing && p.extract && !(p.pageprops && 'disambiguation' in p.pageprops) ? { title: p.title, extract: p.extract } : null;
+        }
+        await pause(100);
+      }
+      mkdirSync(o.cacheDir, { recursive: true });
+      writeFileSync(file, JSON.stringify(cache, null, 1));
+    } catch {
+      /* no summaries this run; the filler fact stays */
+    }
+  }
+  return Object.fromEntries(wanted.map((t) => [t, cache[t] ?? null]));
+}
+
+/**
+ * The first sentence of a lead, cleaned for the reveal: parentheticals
+ * (pronunciations, dates, "or the Aires") removed, 10 to 220 characters.
+ * Null when there is nothing usable ("may refer to", too long, too short).
+ */
+export function factSentence(extract: string): string | null {
+  let text = extract.replace(/\s+/g, ' ').trim();
+  for (let i = 0; i < 3; i++) text = text.replace(/\s*\([^()]*\)/g, '');
+  text = text.replace(/\s+,/g, ',').replace(/\s{2,}/g, ' ').trim();
+  if (/\bmay (also )?refer to\b|\bcan refer to\b/i.test(text)) return null;
+  // First sentence: a period followed by a capital, not inside "St." or initials like "J. R.".
+  const m = /^(.+?[a-z0-9”"')\]]{2}[.!?])(\s+[A-Z]|$)/.exec(text);
+  const first = (m ? m[1]! : text).trim();
+  return first.length >= 10 && first.length <= 220 ? first : null;
+}
+
+/** Article titles in a Wikipedia category (and its subcategories, to `depth`), up to 5,000. */
+export async function categoryMembers(category: string, depth: number, f: typeof fetch): Promise<string[]> {
+  const titles: string[] = [];
+  const queue: Array<[string, number]> = [[category, 0]];
+  const seen = new Set<string>();
+  while (queue.length && titles.length < 5000) {
+    const [cat, d] = queue.shift()!;
+    if (seen.has(cat)) continue;
+    seen.add(cat);
+    let cont: string | undefined;
+    do {
+      const url = `https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=${encodeURIComponent(`Category:${cat.replace(/^Category:/, '')}`)}&cmlimit=500&cmtype=page|subcat&format=json&formatversion=2&origin=*${cont ? `&cmcontinue=${encodeURIComponent(cont)}` : ''}`;
+      const json = (await (await get(url, f)).json()) as { query?: { categorymembers?: Array<{ title: string; ns: number }> }; continue?: { cmcontinue?: string } };
+      for (const m of json.query?.categorymembers ?? []) {
+        if (m.ns === 0) titles.push(m.title);
+        else if (m.ns === 14 && d < depth) queue.push([m.title, d + 1]);
+      }
+      cont = json.continue?.cmcontinue;
+    } while (cont);
+  }
+  return titles;
 }
 
 /** Other names found for each title or label: { "Dartmouth Aires": ["The Aires", …] }. */
@@ -64,6 +148,8 @@ function writeAliasFile(spec: Harvest, o: Pick<FetchOptions, 'cacheDir'>, map: A
 
 /** The most titles one source looks up; the rest keep the names they already have. */
 export const ALIAS_LOOKUP_CAP = 2000;
+/** At most this many redirects per article. */
+export const MAX_REDIRECTS_PER_TITLE = 15;
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /**
@@ -77,7 +163,9 @@ export async function wikipediaRedirects(titles: readonly string[], f: typeof fe
   const unique = [...new Set(titles.filter((t) => t && !/[|#]/.test(t)))].slice(0, ALIAS_LOOKUP_CAP);
   for (let i = 0; i < unique.length; i += 50) {
     const batch = unique.slice(i, i + 50);
-    const base = `https://en.wikipedia.org/w/api.php?action=query&prop=redirects|pageprops&ppprop=disambiguation&rdlimit=50&rdnamespace=0&format=json&formatversion=2&origin=*&titles=${encodeURIComponent(batch.join('|'))}`;
+    // rdshow=!fragment: skip redirects into one section of a page ("Dartmouth College#Athletics"),
+    // which name a part of the article, not the article.
+    const base = `https://en.wikipedia.org/w/api.php?action=query&prop=redirects|pageprops&ppprop=disambiguation&rdlimit=50&rdnamespace=0&rdshow=!fragment&format=json&formatversion=2&origin=*&titles=${encodeURIComponent(batch.join('|'))}`;
     let cont: Record<string, string> = {};
     const normalized = new Map<string, string>();
     const redirects = new Map<string, Set<string>>();
@@ -106,7 +194,8 @@ export async function wikipediaRedirects(titles: readonly string[], f: typeof fe
       const final = normalized.get(t) ?? t;
       if (skip.has(final)) continue;
       const set = redirects.get(final);
-      if (set?.size) found.set(t, set);
+      // A page with dozens of redirects is usually a broad topic, not one thing; keep the first few.
+      if (set?.size) found.set(t, new Set([...set].sort().slice(0, MAX_REDIRECTS_PER_TITLE)));
     }
     await pause(100);
   }
@@ -149,6 +238,8 @@ export async function fetchAliases(spec: Harvest, titles: readonly string[], o: 
   if (!spec.aliases || !['wikipedia', 'category', 'sparql'].includes(spec.kind)) return { map: {}, from: 'none' };
   const cached = readAliasFile(spec, o);
   if (spec.kind === 'sparql' || o.offline) return { map: cached ?? {}, from: cached ? 'cache' : 'none' };
+  // Nothing to look up (the source gave no answers this run): leave any cache alone.
+  if (!titles.length) return { map: cached ?? {}, from: cached ? 'cache' : 'none' };
   try {
     const map = await wikipediaRedirects(titles, o.fetchImpl);
     writeAliasFile(spec, o, map);
@@ -167,25 +258,15 @@ async function live(spec: Harvest, o: FetchOptions, keepAliases?: (m: AliasMap) 
       return json.parse.wikitext;
     }
     case 'category': {
-      const titles: string[] = [];
-      const queue: Array<[string, number]> = [[spec.category ?? '', 0]];
-      const seen = new Set<string>();
-      while (queue.length && titles.length < 5000) {
-        const [cat, depth] = queue.shift()!;
-        if (seen.has(cat)) continue;
-        seen.add(cat);
-        let cont: string | undefined;
-        do {
-          const url = `https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=${encodeURIComponent(`Category:${cat.replace(/^Category:/, '')}`)}&cmlimit=500&cmtype=page|subcat&format=json&formatversion=2&origin=*${cont ? `&cmcontinue=${encodeURIComponent(cont)}` : ''}`;
-          const json = (await (await get(url, o.fetchImpl)).json()) as { query?: { categorymembers?: Array<{ title: string; ns: number }> }; continue?: { cmcontinue?: string } };
-          for (const m of json.query?.categorymembers ?? []) {
-            if (m.ns === 0) titles.push(m.title);
-            else if (m.ns === 14 && depth < spec.depth) queue.push([m.title, depth + 1]);
-          }
-          cont = json.continue?.cmcontinue;
-        } while (cont);
+      const titles = await categoryMembers(spec.category ?? '', spec.depth, o.fetchImpl);
+      if (!spec.intersect?.length) return titles.join('\n');
+      // Only names in every listed category: "Collegiate a cappella groups" ∩ "Dartmouth College student organizations".
+      let keep = new Set(titles);
+      for (const other of spec.intersect) {
+        const members = new Set(await categoryMembers(other, 0, o.fetchImpl));
+        keep = new Set([...keep].filter((t) => members.has(t)));
       }
-      return titles.join('\n');
+      return [...keep].join('\n');
     }
     case 'sparql': {
       const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(spec.query ?? '')}`;

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contentHash": "f3ef892df8381075",
+  "contentHash": "d8e7381b856c2240",
   "prompts": {
     "ATH-0001": {
       "id": "ATH-0001",
@@ -146,6 +146,20 @@
       "id": "LIFE-0012",
       "text": "Name a language you can study at Dartmouth",
       "scope": "Any language taught in Dartmouth courses, modern or ancient.",
+      "family": "life",
+      "shape": "recall"
+    },
+    "LIFE-0013": {
+      "id": "LIFE-0013",
+      "text": "Name a Dartmouth a cappella group",
+      "scope": "Past or present both count.",
+      "family": "life",
+      "shape": "recall"
+    },
+    "LIFE-0014": {
+      "id": "LIFE-0014",
+      "text": "Name a Dartmouth student newspaper or magazine",
+      "scope": "Past or present both count.",
       "family": "life",
       "shape": "recall"
     },

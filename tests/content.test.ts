@@ -62,14 +62,14 @@ test('checkAnswer on real prompts', () => {
   const life = bank.prompts['LIFE-0001']!;
   const food = checkAnswer(life, 'Food Court');
   assert.equal(food.kind === 'accepted' && food.canonical, 'FoCo');
-  assert.deepEqual(checkAnswer(life, 'NARP'), { kind: 'miss' });
+  assert.deepEqual(checkAnswer(life, 'NARP'), { kind: 'miss', rejected: true }, 'a notAnswer is rejected outright (never judged)');
   assert.deepEqual(checkAnswer(life, ''), { kind: 'invalid', reason: 'empty' });
   assert.deepEqual(checkAnswer(life, 'x'.repeat(61)), { kind: 'invalid', reason: 'too_long' });
   const lone = checkAnswer(life, '’shmenu');
   assert.equal(lone.kind === 'accepted' && lone.tier, 'lone_pine');
   assert.equal(lone.kind === 'accepted' && lone.points, 100);
   const uv = bank.prompts['UV-0001']!;
-  assert.deepEqual(checkAnswer(uv, 'Hanover'), { kind: 'miss' });
+  assert.equal(checkAnswer(uv, 'Hanover').kind, 'miss');
   const typo = checkAnswer(uv, 'Pompanoosic');
   assert.equal(typo.kind === 'accepted' && typo.corrected, true);
   const word = bank.prompts['WORD-0001']!;
@@ -134,7 +134,7 @@ function fixture(overrides: Partial<Prompt> & { answers?: Prompt['answers'] }): 
   return {
     sources: SOURCES,
     prompts: [{ file: 'content/prompts/LIFE-0099.yaml', prompt: { ...base, ...overrides } }],
-    schedule: { launch: '2027-01-04', days: [] },
+    schedule: { launch: '2027-01-08', days: [] },
   };
 }
 
@@ -220,8 +220,8 @@ test('lint: verified prompts need a reviewer and only verified answers', () => {
 test('lint: schedule reruns inside the cooldown', () => {
   const b = fixture({});
   b.schedule.days = [
-    { date: '2027-01-04', prompts: ['LIFE-0099'] },
-    { date: '2027-01-05', prompts: ['LIFE-0099'] }, // inside the cooldown (GAME_CONFIG.rerunCooldownDays)
+    { date: '2027-01-08', prompts: ['LIFE-0099'] },
+    { date: '2027-01-09', prompts: ['LIFE-0099'] }, // inside the cooldown (GAME_CONFIG.rerunCooldownDays)
   ];
   assert.ok(codes(b).includes('rerun-too-soon'));
 });

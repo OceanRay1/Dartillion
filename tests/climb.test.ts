@@ -18,7 +18,7 @@ const { content } = loadContent(resolve(import.meta.dirname, '..', 'content'));
 const { bank, catalog } = compileContent(content);
 
 function harness(opts: { latencyMs?: number } = {}) {
-  let now = Date.parse('2027-01-04T20:00:00Z');
+  let now = Date.parse('2027-01-08T20:00:00Z');
   const ctx: ServerContext = { bank, catalog, secret: 's', now: () => now, log: noopLog, allowUnverified: true, allowDateOverride: false };
   const latency = opts.latencyMs ?? 0;
   const requests: string[] = [];
@@ -268,7 +268,7 @@ test('progress for another day or other prompts is ignored', async () => {
   const h = harness();
   const today = await todayFor(h);
   const stale: StoredProgress = {
-    dateKey: '2027-01-03', promptIds: today.prompts.map((p) => p.id), relaxed: false, tokens: [],
+    dateKey: '2027-01-07', promptIds: today.prompts.map((p) => p.id), relaxed: false, tokens: [],
     saved: { results: [], inFlight: 0 }, prompts: today.prompts, climbNumber: 0,
   };
   const climb = new Climb(h.deps, { today, deviceId: 'device-123456', relaxed: false, resumeFrom: stale });

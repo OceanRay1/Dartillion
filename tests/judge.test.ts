@@ -20,7 +20,7 @@ test('extractJson finds the object in fenced or chatty replies', () => {
 });
 
 test('parseJudgment: confidence gate, signal whitelist, tier from the rubric, never a Lone Pine', () => {
-  const now = new Date('2027-01-04T20:00:00Z');
+  const now = new Date('2027-01-08T20:00:00Z');
   const ok = parseJudgment('{"valid":true,"canonical":"Hartford Village","confidence":0.95,"signals":["regional","bogus","dictionary"],"rationale":"A village in Hartford, VT."}', 'hartford village', 'm', now);
   assert.equal(ok.valid, true);
   assert.deepEqual(ok.signals, ['regional']);
@@ -40,7 +40,7 @@ test('the judge prompt treats the player answer as data', () => {
 });
 
 function harness(respond: (req: LlmRequest) => string | Promise<string>) {
-  let now = Date.parse('2027-01-04T20:00:00Z');
+  let now = Date.parse('2027-01-08T20:00:00Z');
   const llm = fakeLlm(respond);
   const store = memoryStore();
   const ctx: ServerContext = {
@@ -48,7 +48,7 @@ function harness(respond: (req: LlmRequest) => string | Promise<string>) {
     judge: { llm, store, model: 'test-model', timeoutMs: 1000 },
   };
   const call = (method: string, path: string, body?: unknown) => route(ctx, method, new URL(path, 'http://x'), body);
-  const start = async (index: number) => ((await call('POST', '/api/start', { dateKey: '2027-01-04', index, deviceId: DEVICE })).body as StartResponse).token;
+  const start = async (index: number) => ((await call('POST', '/api/start', { dateKey: '2027-01-08', index, deviceId: DEVICE })).body as StartResponse).token;
   return { ctx, llm, store, call, start, advance: (ms: number) => (now += ms) };
 }
 
@@ -124,7 +124,7 @@ test('the reveal shows answers the judge accepted', async () => {
   for (let i = 0; i < 5; i++) tokens.push(await h.start(i));
   h.advance(3_000);
   await h.call('POST', '/api/answer', { token: tokens[3], input: 'hartford village' });
-  const res = await h.call('POST', '/api/reveal', { dateKey: '2027-01-04', tokens, answers: [null, null, null, 'ai-hartford-village', null] });
+  const res = await h.call('POST', '/api/reveal', { dateKey: '2027-01-08', tokens, answers: [null, null, null, 'ai-hartford-village', null] });
   assert.equal(res.status, 200);
   assert.equal((res.body as RevealResponse).reveals[3]!.yours?.canonical, 'Hartford Village');
 });

@@ -11,7 +11,7 @@ const rec = (tiers: Array<TierId | null>, relaxed = false): ClimbRecord => {
     outcome: t ? { kind: 'accepted' as const, answerId: t, canonical: t, tier: t, points: TIERS[t].points } : { kind: 'timeout' as const },
   }));
   const total = results.reduce((s, r) => s + (r.outcome.kind === 'accepted' ? r.outcome.points : 0), 0);
-  return { dateKey: '2027-01-04', climbNumber: 14, prompts: [], results, total, maxPoints: 500, elevationFt: Math.round((total / 500) * 4802), rankId: 'treeline', relaxed, finishedAt: 0, reveals: null, tokens: [] };
+  return { dateKey: '2027-01-08', climbNumber: 14, prompts: [], results, total, maxPoints: 500, elevationFt: Math.round((total / 500) * 4802), rankId: 'treeline', relaxed, finishedAt: 0, reveals: null, tokens: [] };
 };
 
 test('landmarks: ordered, ranks at rank thresholds, summit at 4,802', () => {

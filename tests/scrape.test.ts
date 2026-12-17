@@ -105,7 +105,7 @@ test('live path against recorded API shapes: appends, sources, lint-clean, idemp
           : { results: { bindings: [{ label: { value: 'Avery Fixturedale' }, links: { value: '30' } }] } };
     return new Response(JSON.stringify(body), { status: 200 });
   }) as unknown as typeof fetch;
-  const result = await scrape({ today: '2027-01-05', fetchImpl: fakeFetch, contentDir: dir, log: () => undefined });
+  const result = await scrape({ today: '2027-01-09', fetchImpl: fakeFetch, contentDir: dir, log: () => undefined });
   assert.equal(calls.length, 4);
   assert.ok(calls.every((u) => u.startsWith('https://en.wikipedia.org/w/api.php') || u.startsWith('https://query.wikidata.org/sparql')));
   assert.deepEqual(result['PEOP-0001']!.sort(), ['Avery Fixturedale', 'Blake Fixturedale', 'Carmen Fixturedale', 'Dana Fixturedale', 'Elliot Fixturedale']);
@@ -123,7 +123,7 @@ test('a failing source is skipped, not fatal', async () => {
   const dir = tempContent();
   const flaky = (async (url: string) => (url.includes('categorymembers') ? new Response('{"query":{"categorymembers":[{"title":"Avery Fixturedale","ns":0}]}}') : new Response('nope', { status: 404 }))) as unknown as typeof fetch;
   const logs: string[] = [];
-  const r = await scrape({ today: '2027-01-05', fetchImpl: flaky, contentDir: dir, log: (s) => logs.push(s) });
+  const r = await scrape({ today: '2027-01-09', fetchImpl: flaky, contentDir: dir, log: (s) => logs.push(s) });
   assert.deepEqual(r['PEOP-0001'], ['Avery Fixturedale']);
   assert.ok(logs.some((l) => /list: failed/.test(l)));
 });

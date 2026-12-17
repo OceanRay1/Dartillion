@@ -8,7 +8,7 @@ days:
   - date: 2027-01-07
     prompts: [LIFE-0002, PLACE-0002, TRAD-0003, UV-0002, OUT-0003]
   - date: 2027-01-08
-    prompts: [TRAD-0004, PLACE-0003, OUT-0004, HIST-0002, WORD-0003]
+    prompts: [LIFE-0001, TRAD-0001, PEOP-0001, UV-0001, WORD-0001]
   - date: 2027-01-09
     prompts: [LIFE-0003, OUT-0005, UV-0003, PLACE-0004, HIST-0003]
   - date: 2027-01-10
@@ -35,5 +35,5 @@ days:
     prompts: [PLACE-0014, ATH-0004, UV-0009, TRAD-0012, WORD-0001]
 
   # Test day used by the browser tests.
-  - date: 2027-01-04
-    prompts: [LIFE-0001, TRAD-0001, PEOP-0001, UV-0001, WORD-0001]
+  - date: 2027-01-21
+    prompts: [TRAD-0004, PLACE-0003, OUT-0004, HIST-0002, WORD-0003]

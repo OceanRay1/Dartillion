@@ -22,15 +22,15 @@ import { parse } from 'yaml';
 import { compactKey, normalizeKey } from '../../src/answers/normalize';
 import { lintContent, STARTER_SOURCE } from '../../src/content/lint';
 import { loadContent } from '../../src/content/load';
-import { ALIAS_KINDS, AnswerSchema, PromptSchema, resolveHarvest, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
+import { ALIAS_KINDS, AnswerSchema, HarvestSchema, PromptSchema, resolveHarvest, type HarvestRef, type Answer, type ContentBundle, type Harvest, type Prompt } from '../../src/content/schema';
 import type { SignalId } from '../../src/rarity/rubric';
 import { estimateTier } from '../../src/rarity/rubric';
 import { slugify } from '../../server/ai/slug';
 import { fnv1a } from '../../src/schedule/select';
 import { pickPage, pickWikitext } from './extract';
 import { ensureCitations } from './citations';
-import { fetchAliases, fetchSource, type FetchOptions } from './fetch';
-import { cleanName, cleanRedirects, expandAliases } from './names';
+import { factSentence, fetchAliases, fetchSource, wikipediaSummaries, type FetchOptions } from './fetch';
+import { cleanName, cleanRedirects, expandAliases, isSiteNavigation } from './names';
 
 export const MARKER = '  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---';
 export const STARTER = STARTER_SOURCE;
@@ -73,6 +73,8 @@ export interface PopulateReport {
   citationsAdded: string[];
   /** Other names kept across all sources (redirects and alternative labels). */
   aliasesAdded: number;
+  /** Where the Lone Pine's fact came from. */
+  lonePineFact: 'hand' | 'summary' | 'listed' | 'none';
 }
 
 interface Group {
@@ -113,10 +115,25 @@ export function seedlessPick(pool: readonly Answer[], fame: ReadonlyMap<string, 
 
 /** A source whose every name is an answer: a curated list, not a web page's links. */
 export function isTrusted(spec: Harvest): boolean {
-  if (spec.trust !== undefined) return spec.trust;
+  const flag = spec.trusted ?? spec.trust;
+  if (flag !== undefined) return flag;
+  // Official Dartmouth pages are trusted when the rule cuts out one part of the
+  // page (between two phrases, or a pattern). A whole page is mostly menus
+  // ("Admissions", "Financial Aid"), and a `keep` filter alone lets through
+  // anything that happens to match ("House Communities" for a residence hall).
+  if (spec.kind === 'page' && isOfficial(spec.url) && (spec.between || spec.pattern)) return true;
   if (spec.kind === 'sparql' || spec.kind === 'category' || spec.kind === 'dictionary') return true;
   if (spec.kind === 'wikipedia') return spec.pick === 'cells' || spec.pick === 'bullets';
   return false;
+}
+
+/** An official *.dartmouth.edu page. */
+export function isOfficial(url: string | undefined): boolean {
+  try {
+    return /(^|\.)dartmouth\.edu$/.test(new URL(url ?? '').hostname);
+  } catch {
+    return false;
+  }
 }
 
 /** Which website a source reads, so two pages of one site don't count as agreement. */
@@ -164,7 +181,8 @@ const q = (s: string) => JSON.stringify(s);
 
 export async function populatePrompt(
   file: string,
-  o: FetchOptions & { contentDir: string; dry?: boolean; log?: (s: string) => void; /** Collect aliases for every wikipedia, category and sparql rule that doesn't say otherwise. */ aliases?: boolean },
+  o: FetchOptions & { contentDir: string; dry?: boolean; log?: (s: string) => void; /** Collect aliases for every wikipedia, category and sparql rule that doesn't say otherwise. */ aliases?: boolean;
+    /** Rules to use when the prompt's own harvest is empty (discovery on a dry run). */ harvest?: Array<Harvest | HarvestRef> },
 ): Promise<PopulateReport> {
   const text = readFileSync(file, 'utf8');
   const head = text.includes(MARKER) ? text.slice(0, text.indexOf(MARKER)).replace(/\s+$/, '\n') : text.replace(/\s+$/, '\n');
@@ -228,8 +246,9 @@ export async function populatePrompt(
 
   const reports: SourceReport[] = [];
   // Any source without a citation gets one in sources.yaml (in memory only on a dry run).
-  const citationsAdded = ensureCitations(content, draft.harvest, { contentDir: o.contentDir, ...(o.dry ? { dry: true } : {}) });
-  const harvest = draft.harvest.map((h) => {
+  const rules = draft.harvest.length ? draft.harvest : (o.harvest ?? []);
+  const citationsAdded = ensureCitations(content, rules, { contentDir: o.contentDir, ...(o.dry ? { dry: true } : {}) });
+  const harvest = rules.map((h) => {
     const spec = resolveHarvest(h, content.library ?? {});
     return o.aliases && spec.aliases === undefined && ALIAS_KINDS.has(spec.kind) ? { ...spec, aliases: true } : spec;
   });
@@ -242,6 +261,7 @@ export async function populatePrompt(
         const [rawName, fameText] = line.split('\t');
         const c = cleanName(rawName ?? '', spec);
         if (!c) continue;
+        if (spec.kind === 'page' && isSiteNavigation(c.name)) continue;
         n += 1;
         addName(c.name, c.aliases, spec.source, null);
         const fame = Number(fameText);
@@ -400,6 +420,32 @@ export async function populatePrompt(
     }
   }
 
+  // The Lone Pine's fact: a hand-written one wins; otherwise the first sentence of
+  // its Wikipedia article (only when that article is about this answer), cited to
+  // the article. The "X is listed in Y" filler is the last resort.
+  let lonePineFact: PopulateReport['lonePineFact'] = 'none';
+  const lone = answers.find((a) => a.id === lonePine);
+  if (lone) {
+    if (draft.lonePineFact) lonePineFact = 'hand';
+    else if (!isWord) {
+      const names = [lone.canonical, ...lone.aliases.slice(0, 3)];
+      const own = new Set(names.map((n) => normalizeKey(n)));
+      const sums = await wikipediaSummaries(names, o);
+      for (const n of names) {
+        const sum = sums[n];
+        if (!sum || !own.has(normalizeKey(sum.title))) continue;
+        const sentence = factSentence(sum.extract);
+        if (!sentence) continue;
+        const src = `wiki-${slugify(sum.title)}`.slice(0, 60);
+        citationsAdded.push(...ensureCitations(content, [HarvestSchema.parse({ source: src, kind: 'wikipedia', page: sum.title })], { contentDir: o.contentDir, ...(o.dry ? { dry: true } : {}) }));
+        lone.fact = { text: sentence, sources: [src] };
+        lonePineFact = 'summary';
+        break;
+      }
+    }
+    if (lonePineFact === 'none' && lone.fact) lonePineFact = 'listed';
+  }
+
   // Sourced when every rule passes; otherwise draft. A verified prompt is never downgraded here.
   const prompt = (status: Prompt['status']): Prompt => ({ ...draft, status, lonePine, answers: [...draft.answers, ...answers] });
   const errorsFor = (p: Prompt) => {
@@ -427,7 +473,8 @@ export async function populatePrompt(
       rmSync(reviewFile);
     }
     const newHead = head
-      .replace(/^lonePine:.*$/m, `lonePine: ${lonePine}`)
+      // No Lone Pine yet (no answers): keep "auto" so the file still parses.
+      .replace(/^lonePine:.*$/m, `lonePine: ${lonePine || 'auto'}`)
       .replace(/^status:\s*\S+/m, `status: ${status}`)
       .replace(/^answers:\s*\[\]\s*$/m, 'answers:');
     const lines = answers.map((a) => {
@@ -449,5 +496,6 @@ export async function populatePrompt(
     accepted: answers.map((a) => a.canonical),
     citationsAdded,
     aliasesAdded,
+    lonePineFact,
   };
 }

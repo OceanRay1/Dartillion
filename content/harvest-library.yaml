@@ -737,7 +737,7 @@ cat-seuss-books:
 cat-seuss-characters:
   about: Dr. Seuss characters
   topics:
-  - books
+  - characters
   - seuss
   kind: category
   category: Dr. Seuss characters

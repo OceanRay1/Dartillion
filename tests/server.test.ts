@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { resolve } from 'node:path';
 import { compileContent } from '../src/content/compile';
+import { climbNumber } from '../src/schedule/dateKey';
 import { loadContent } from '../src/content/load';
 import { route, type ServerContext } from '../server/handlers';
 import { upstashLog, type AnswerLog } from '../server/log';
@@ -11,8 +12,8 @@ import { signToken, verifyToken } from '../server/token';
 const { content } = loadContent(resolve(import.meta.dirname, '..', 'content'));
 const { bank, catalog } = compileContent(content);
 
-// 2027-01-04 15:00 in Hanover (EST, UTC-5).
-const NOON = Date.parse('2027-01-04T20:00:00Z');
+// 2027-01-08 15:00 in Hanover (EST, UTC-5).
+const NOON = Date.parse('2027-01-08T20:00:00Z');
 
 function makeCtx(overrides: Partial<ServerContext> = {}) {
   let now = NOON;
@@ -34,11 +35,11 @@ const call = (ctx: ServerContext, method: string, path: string, body?: unknown) 
 const DEVICE = 'device-12345678';
 
 test('tokens sign, verify, and reject tampering', () => {
-  const token = signToken({ d: '2027-01-04', i: 0, p: 'LIFE-0001', v: DEVICE, s: 1, r: false }, 'k');
+  const token = signToken({ d: '2027-01-08', i: 0, p: 'LIFE-0001', v: DEVICE, s: 1, r: false }, 'k');
   assert.deepEqual(verifyToken(token, 'k')?.p, 'LIFE-0001');
   assert.equal(verifyToken(token, 'other'), null);
   const [body, sig] = token.split('.');
-  const forged = Buffer.from(JSON.stringify({ d: '2027-01-04', i: 0, p: 'LIFE-0001', v: DEVICE, s: 9e15, r: true })).toString('base64url');
+  const forged = Buffer.from(JSON.stringify({ d: '2027-01-08', i: 0, p: 'LIFE-0001', v: DEVICE, s: 9e15, r: true })).toString('base64url');
   assert.equal(verifyToken(`${forged}.${sig}`, 'k'), null);
   assert.equal(verifyToken(`${body}`, 'k'), null);
   assert.equal(verifyToken(42, 'k'), null);
@@ -49,23 +50,24 @@ test('today returns prompt text only, for the Hanover date', async () => {
   const res = await call(ctx, 'GET', '/api/today');
   assert.equal(res.status, 200);
   const body = res.body as TodayResponse;
-  assert.equal(body.dateKey, '2027-01-04');
-  assert.equal(body.climbNumber, 21, 'launch is 2026-12-15, so Jan 4 is Climb #21');
+  assert.equal(body.dateKey, '2027-01-08');
+  // Counted from the schedule's launch, whatever it is (it moves when the schedule does).
+  assert.equal(body.climbNumber, climbNumber('2027-01-08', content.schedule.launch));
   assert.equal(body.prompts.length, 5);
-  assert.equal(body.nextResetAt, '2027-01-05T05:00:00.000Z');
+  assert.equal(body.nextResetAt, '2027-01-09T05:00:00.000Z');
   assert.equal(body.config.answerMs, 25_000);
   const text = JSON.stringify(body);
   for (const leak of ['aliases', 'tier', 'blitzmail', 'lonePine', 'answers']) assert.ok(!text.includes(leak), leak);
 });
 
 test('a late-evening request still belongs to that Hanover day', async () => {
-  const { ctx } = makeCtx({ now: () => Date.parse('2027-01-05T04:30:00Z') }); // 23:30 EST
-  assert.equal(((await call(ctx, 'GET', '/api/today')).body as TodayResponse).dateKey, '2027-01-04');
+  const { ctx } = makeCtx({ now: () => Date.parse('2027-01-09T04:30:00Z') }); // 23:30 EST
+  assert.equal(((await call(ctx, 'GET', '/api/today')).body as TodayResponse).dateKey, '2027-01-08');
 });
 
 test('?date= is ignored unless overrides are allowed', async () => {
   const strict = makeCtx().ctx;
-  assert.equal(((await call(strict, 'GET', '/api/today?date=2027-03-01')).body as TodayResponse).dateKey, '2027-01-04');
+  assert.equal(((await call(strict, 'GET', '/api/today?date=2027-03-01')).body as TodayResponse).dateKey, '2027-01-08');
   const dev = makeCtx({ allowDateOverride: true }).ctx;
   assert.equal(((await call(dev, 'GET', '/api/today?date=2027-03-01')).body as TodayResponse).dateKey, '2027-03-01');
 });
@@ -84,7 +86,7 @@ test('the same date always gets the same prompts', async () => {
 });
 
 async function startPrompt(ctx: ServerContext, index: number, relaxed = false) {
-  const res = await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-04', index, deviceId: DEVICE, relaxed });
+  const res = await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-08', index, deviceId: DEVICE, relaxed });
   assert.equal(res.status, 200, JSON.stringify(res.body));
   return (res.body as StartResponse).token;
 }
@@ -98,7 +100,7 @@ test('answer flow: accepted, miss, ambiguous, invalid', async () => {
   assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: 'narp' })).body, { kind: 'miss' });
   assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: 'fxitz' })).body, { kind: 'ambiguous' });
   assert.deepEqual((await call(ctx, 'POST', '/api/answer', { token, input: '' })).body, { kind: 'invalid', reason: 'empty' });
-  assert.deepEqual(logged, [`answer 2027-01-04 LIFE-0001 foco ${DEVICE}`, 'miss 2027-01-04 LIFE-0001 narp']);
+  assert.deepEqual(logged, [`answer 2027-01-08 LIFE-0001 foco ${DEVICE}`, 'miss 2027-01-08 LIFE-0001 narp']);
 });
 
 test('answers after the window plus grace are late', async () => {
@@ -120,15 +122,15 @@ test('relaxed tokens get the longer window', async () => {
 test('bad tokens, bad indexes and closed days are rejected', async () => {
   const { ctx } = makeCtx();
   assert.equal((await call(ctx, 'POST', '/api/answer', { token: 'nope', input: 'x' })).status, 401);
-  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-04', index: 9, deviceId: DEVICE })).status, 400);
-  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-04', index: 0, deviceId: 'x' })).status, 400);
+  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-08', index: 9, deviceId: DEVICE })).status, 400);
+  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-08', index: 0, deviceId: 'x' })).status, 400);
   assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2026-12-01', index: 0, deviceId: DEVICE })).status, 409);
   assert.equal((await call(ctx, 'GET', '/api/nope')).status, 404);
 });
 
 test('yesterday’s climb can still be finished just after midnight', async () => {
-  const { ctx } = makeCtx({ now: () => Date.parse('2027-01-05T05:10:00Z') }); // 00:10 on the 5th
-  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-04', index: 0, deviceId: DEVICE })).status, 200);
+  const { ctx } = makeCtx({ now: () => Date.parse('2027-01-09T05:10:00Z') }); // 00:10 on the 5th
+  assert.equal((await call(ctx, 'POST', '/api/start', { dateKey: '2027-01-08', index: 0, deviceId: DEVICE })).status, 200);
 });
 
 test('reveal needs a token for every prompt and never exposes counts', async () => {
@@ -136,16 +138,16 @@ test('reveal needs a token for every prompt and never exposes counts', async () 
   const today = (await call(ctx, 'GET', '/api/today')).body as TodayResponse;
   const tokens: string[] = [];
   for (let i = 0; i < today.prompts.length; i++) tokens.push(await startPrompt(ctx, i));
-  const early = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens, answers: [null, null, null, null, null] });
+  const early = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-08', tokens, answers: [null, null, null, null, null] });
   assert.equal(early.status, 403, 'no reveal before the clocks have started');
   advanceClock(2_000);
 
-  const partial = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens: tokens.slice(0, 4), answers: [null, null, null, null] });
+  const partial = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-08', tokens: tokens.slice(0, 4), answers: [null, null, null, null] });
   assert.equal(partial.status, 400);
-  const swapped = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens: [tokens[1], tokens[0], ...tokens.slice(2)], answers: [null, null, null, null, null] });
+  const swapped = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-08', tokens: [tokens[1], tokens[0], ...tokens.slice(2)], answers: [null, null, null, null, null] });
   assert.equal(swapped.status, 403);
 
-  const res = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-04', tokens, answers: ['foco', null, 'not-a-real-id', null, null] });
+  const res = await call(ctx, 'POST', '/api/reveal', { dateKey: '2027-01-08', tokens, answers: ['foco', null, 'not-a-real-id', null, null] });
   assert.equal(res.status, 200);
   const { reveals } = res.body as RevealResponse;
   assert.equal(reveals.length, 5);
@@ -165,14 +167,14 @@ test('upstash log speaks the REST pipeline format', async () => {
     return new Response('[]', { status: 200 });
   }) as unknown as typeof fetch;
   const log = upstashLog('https://redis.example/', 'tok', fakeFetch);
-  await log.recordAnswer('2027-01-04', 'LIFE-0001', 'foco', DEVICE);
-  await log.recordMiss('2027-01-04', 'LIFE-0001', 'narp');
+  await log.recordAnswer('2027-01-08', 'LIFE-0001', 'foco', DEVICE);
+  await log.recordMiss('2027-01-08', 'LIFE-0001', 'narp');
   assert.equal(calls[0]!.url, 'https://redis.example/pipeline');
   assert.equal(calls[0]!.auth, 'Bearer tok');
   const evalCmd = (calls[0]!.body as unknown[][])[0]!;
   assert.equal(evalCmd[0], 'EVAL');
-  assert.deepEqual(evalCmd.slice(2, 7), [2, 'd:2027-01-04:LIFE-0001', 'c:2027-01-04:LIFE-0001', DEVICE, 'foco']);
-  assert.deepEqual((calls[1]!.body as unknown[][])[0], ['LPUSH', 'm:2027-01-04:LIFE-0001', 'narp']);
+  assert.deepEqual(evalCmd.slice(2, 7), [2, 'd:2027-01-08:LIFE-0001', 'c:2027-01-08:LIFE-0001', DEVICE, 'foco']);
+  assert.deepEqual((calls[1]!.body as unknown[][])[0], ['LPUSH', 'm:2027-01-08:LIFE-0001', 'narp']);
 });
 
 test('a failing log never breaks an answer', async () => {

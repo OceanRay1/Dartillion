@@ -5,6 +5,8 @@
  */
 import { createHash } from 'node:crypto';
 import { buildIndex } from '../answers/matcher';
+import { matchableAnswers } from './aliases';
+import { rejectKeys } from './negatives';
 import { TIER_IDS, type TierId } from '../engine/tiers';
 import { resolveTier } from '../rarity/rubric';
 import { fnv1a } from '../schedule/select';
@@ -16,6 +18,7 @@ const SAMPLES_PER_TIER = 2;
 export function contentHash(content: ContentBundle): string {
   const stable = JSON.stringify({
     sources: content.sources,
+    aliases: content.aliases ?? [],
     prompts: [...content.prompts].map((p) => p.prompt).sort((a, b) => (a.id < b.id ? -1 : 1)),
     schedule: content.schedule,
   });
@@ -23,10 +26,8 @@ export function contentHash(content: ContentBundle): string {
 }
 
 export function compilePrompt(prompt: Prompt, content: ContentBundle): BankPrompt {
-  const { index } = buildIndex(
-    prompt.answers.map((a) => ({ id: a.id, names: [a.canonical, ...a.aliases], exactOnly: a.exactOnly })),
-    { fuzzy: prompt.fuzzy },
-  );
+  // Own names plus campus-wide nicknames (content/aliases.yaml), the same set lint checks.
+  const { index } = buildIndex(matchableAnswers(prompt, content.aliases ?? []), { fuzzy: prompt.fuzzy });
 
   const answers: BankPrompt['answers'] = {};
   const byTier = new Map<TierId, Array<{ answerId: string; canonical: string }>>();
@@ -52,10 +53,12 @@ export function compilePrompt(prompt: Prompt, content: ContentBundle): BankPromp
 
   const lone = prompt.answers.find((a) => a.id === prompt.lonePine);
   const fact = lone?.fact;
+  const rejects = rejectKeys(prompt, index);
   return {
     id: prompt.id,
     index,
     answers,
+    ...(rejects.length ? { rejects } : {}),
     reveal: {
       lonePine: {
         answerId: prompt.lonePine,

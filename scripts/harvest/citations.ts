@@ -31,7 +31,9 @@ export function synthesizeCitation(spec: Harvest, today: string): Source | null 
       return spec.page ? { title: `${spec.page} (Wikipedia)`, publisher: 'Wikipedia', url: wiki(spec.page), accessed: today, reliability: 'tertiary' } : null;
     case 'category': {
       const cat = (spec.category ?? '').replace(/^Category:/, '');
-      return cat ? { title: `Wikipedia category: ${cat}`, publisher: 'Wikipedia', url: wiki(`Category:${cat}`), accessed: today, reliability: 'tertiary' } : null;
+      const also = (spec.intersect ?? []).map((c) => c.replace(/^Category:/, ''));
+      const title = also.length ? `Wikipedia categories: ${[cat, ...also].join(' ∩ ')}` : `Wikipedia category: ${cat}`;
+      return cat ? { title, publisher: 'Wikipedia', url: wiki(`Category:${cat}`), accessed: today, reliability: 'tertiary' } : null;
     }
     case 'sparql':
       return { title: `Wikidata query: ${spec.source}`, publisher: 'Wikidata', url: 'https://query.wikidata.org/', accessed: today, reliability: 'tertiary' };

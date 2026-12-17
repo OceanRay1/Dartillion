@@ -1,0 +1,37 @@
+- text: "Name a Dartmouth a cappella group"
+  family: life
+  seed:
+    - "The Dartmouth Aires | Aires"
+    - "The Dartmouth Brovertones | Brovertones"
+    - "The Dartmouth Decibelles | Decibelles"
+    - "The Dartmouth Dodecaphonics | Dodecs"
+    - "The Dartmouth Rockapellas | Rockapellas"
+    - "The Dartmouth Cords | Cords"
+    - "The Dartmouth Subtleties | Subtleties"
+  notAnswers:
+    - "Dartmouth Glee Club"
+    - "Dartmouth Symphony Orchestra"
+    - "Dartmouth Wind Ensemble"
+  lonePineCandidate: "The Dartmouth Subtleties"
+
+- text: "Name a Dartmouth student newspaper or magazine"
+  family: life
+  seed:
+    - "The Dartmouth | The D"
+    - "The Dartmouth Review | Review"
+    - "The Dartmouth Jack-O-Lantern | Jacko"
+    - "The Dartmouth Apologia"
+    - "Dartmouth Business Journal | DBJ"
+    - "Dartmouth Law Journal"
+    - "Dartmouth Undergraduate Journal of Science | DUJS"
+    - "Dartmouth Undergraduate Journal of Politics, Economics and Law | DUJPEL"
+    - "Dartmouth Journal of Undergraduate Research | DJUR"
+    - "The Stonefence Review"
+    - "The Dartmouth Mirror"
+    - "Dartmouth College Arts and Sciences Magazine"
+  notAnswers:
+    - "The Harvard Crimson"
+    - "The Yale Daily News"
+    - "The New York Times"
+    - "The Dartmouth Alumni Magazine"
+  lonePineCandidate: "The Stonefence Review"

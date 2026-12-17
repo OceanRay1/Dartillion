@@ -24,21 +24,21 @@ test('the estimate is a bell curve from how common the day’s answers are', () 
 
 test('each device counts once per day', async () => {
   const s = memoryScores();
-  await s.record('2027-01-04', 'dev-a', 200);
-  await s.record('2027-01-04', 'dev-a', 480);
-  await s.record('2027-01-04', 'dev-b', 210);
-  assert.equal((await s.bins('2027-01-04'))[8], 2);
-  assert.equal((await s.bins('2027-01-04')).reduce((a, b) => a + b, 0), 2);
+  await s.record('2027-01-08', 'dev-a', 200);
+  await s.record('2027-01-08', 'dev-a', 480);
+  await s.record('2027-01-08', 'dev-b', 210);
+  assert.equal((await s.bins('2027-01-08'))[8], 2);
+  assert.equal((await s.bins('2027-01-08')).reduce((a, b) => a + b, 0), 2);
 });
 
 test('the reveal carries the distribution and every listable answer by tier', async () => {
-  let now = Date.parse('2027-01-04T20:00:00Z');
+  let now = Date.parse('2027-01-08T20:00:00Z');
   const ctx: ServerContext = { bank, catalog, secret: 's', now: () => now, log: noopLog, allowUnverified: true, allowDateOverride: false, scores: memoryScores() };
   const call = (path: string, body: unknown) => route(ctx, 'POST', new URL(path, 'http://x'), body);
   const tokens: string[] = [];
-  for (let i = 0; i < 5; i++) tokens.push(((await call('/api/start', { dateKey: '2027-01-04', index: i, deviceId: 'device-12345678' })).body as StartResponse).token);
+  for (let i = 0; i < 5; i++) tokens.push(((await call('/api/start', { dateKey: '2027-01-08', index: i, deviceId: 'device-12345678' })).body as StartResponse).token);
   now += 3_000;
-  const res = (await call('/api/reveal', { dateKey: '2027-01-04', tokens, answers: ['blitz', null, null, null, null] })).body as RevealResponse;
+  const res = (await call('/api/reveal', { dateKey: '2027-01-08', tokens, answers: ['blitz', null, null, null, null] })).body as RevealResponse;
   assert.equal(res.distribution!.points, 10);
   assert.equal(res.distribution!.players, 1);
   assert.equal(res.distribution!.bins.length, BINS);

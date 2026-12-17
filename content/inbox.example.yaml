@@ -1,0 +1,45 @@
+# Example inbox for `npm run content:import`. Copy it to content/inbox.yaml (or paste
+# an AI's output there), preview with  npm run content:import -- --dry,  then run it.
+#
+# The names below only show the format. Check anything an AI writes against a real
+# source before you trust it: a seed is accepted as an answer without a second source.
+#
+# Per item:
+#   text               the question                                   (required)
+#   family             place | trad | life | out | people | history | athletics | hanover | word  (required)
+#   seed               answers, most common first. "Name | nickname | nickname" adds nicknames for
+#                      this prompt only                                (required, unless `use:` is given)
+#   notAnswers         guesses that must always miss (generic words, near-misses)
+#   aliases            campus-wide nicknames for content/aliases.yaml, one group per entry:
+#                      "Dartmouth Aires | The Aires | Aires". Limited to this family unless you
+#                      write { names: [...], families: [...] }. Only names that mean the same
+#                      thing everywhere belong here; put the rest in `seed`.
+#   lonePineCandidate  the seed answer to feature as the Lone Pine (by name or nickname)
+#   lonePineFact       optional: one true sentence about it (10-220 characters)
+#   scope, slots       optional: a clarifying sentence; the five daily slots it may fill (1-5)
+#   use                optional: shared sources to read as well (npm run content:library -- --search x)
+#   curated            default true (a seed list is the source); false when `use:` is given
+
+- text: "Name a Dartmouth a cappella group"
+  family: life
+  scope: "Past or present groups both count."
+  slots: [3, 4]
+  seed:
+    - "Dartmouth Aires | Aires | The Aires"
+    - "Dartmouth Cords | Cords | The Cords"
+    - "Dartmouth Decibelles | Decibelles"
+    - "Dartmouth Dodecaphonics | Dodecaphonics | Dodecs"
+    - "Dartmouth Subtleties | Subtleties"
+  notAnswers: ["a cappella", "group", "choir", "glee club"]
+  aliases:
+    - "Dartmouth Dodecaphonics | Dodecs"
+  lonePineCandidate: "Dartmouth Subtleties"
+
+- text: "Name a Dartmouth student newspaper or magazine"
+  family: life
+  seed:
+    - "The Dartmouth | The D"
+    - "The Dartmouth Review | the Review"
+    - "Dartmouth Jack-O-Lantern | Jacko | Jack-O-Lantern"
+  notAnswers: ["newspaper", "magazine", "paper"]
+  lonePineCandidate: "Jacko"

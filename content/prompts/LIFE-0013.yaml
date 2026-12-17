@@ -1,0 +1,31 @@
+id: LIFE-0013
+text: "Name a Dartmouth a cappella group"
+scope: "Past or present both count."
+family: life
+shape: recall
+slots: [2, 3]
+status: draft
+curated: true
+lonePine: the-dartmouth-subtleties
+notAnswers: ["Dartmouth Glee Club", "Dartmouth Symphony Orchestra", "Dartmouth Wind Ensemble"]
+# Spellings to accept automatically (see docs/CONTENT_GUIDE.md).
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first. Their order sets their rarity.
+seed:
+  - "The Dartmouth Aires | Aires"
+  - "The Dartmouth Brovertones | Brovertones"
+  - "The Dartmouth Decibelles | Decibelles"
+  - "The Dartmouth Dodecaphonics | Dodecs"
+  - "The Dartmouth Rockapellas | Rockapellas"
+  - "The Dartmouth Cords | Cords"
+  - "The Dartmouth Subtleties | Subtleties"
+harvest: []
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: the-dartmouth-subtleties, canonical: "The Dartmouth Subtleties", aliases: ["Subtleties", "The Dartmouth Subtlety", "The Dartmouth Subtletie", "Dartmouth Subtlety", "Dartmouth Subtletie"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Dartmouth Subtleties is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: the-dartmouth-aires, canonical: "The Dartmouth Aires", aliases: ["Aires", "The Dartmouth Aire", "Dartmouth Aire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-brovertones, canonical: "The Dartmouth Brovertones", aliases: ["Brovertones", "The Dartmouth Brovertone", "Dartmouth Brovertone"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-decibelles, canonical: "The Dartmouth Decibelles", aliases: ["Decibelles", "The Dartmouth Decibelle", "Dartmouth Decibelle"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-dodecaphonics, canonical: "The Dartmouth Dodecaphonics", aliases: ["Dodecs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-rockapellas, canonical: "The Dartmouth Rockapellas", aliases: ["Rockapellas", "The Dartmouth Rockapella", "Dartmouth Rockapella"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-cords, canonical: "The Dartmouth Cords", aliases: ["Cords", "The Dartmouth Cord", "Dartmouth Cord"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }

@@ -1,0 +1,41 @@
+id: LIFE-0014
+text: "Name a Dartmouth student newspaper or magazine"
+scope: "Past or present both count."
+family: life
+shape: recall
+slots: [2, 3]
+status: draft
+curated: true
+lonePine: the-stonefence-review
+notAnswers: ["The Harvard Crimson", "The Yale Daily News", "The New York Times", "The Dartmouth Alumni Magazine"]
+# Spellings to accept automatically (see docs/CONTENT_GUIDE.md).
+aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
+# Starter answers, most common first. Their order sets their rarity.
+seed:
+  - "The Dartmouth | The D"
+  - "The Dartmouth Review | Review"
+  - "The Dartmouth Jack-O-Lantern | Jacko"
+  - "The Dartmouth Apologia"
+  - "Dartmouth Business Journal | DBJ"
+  - "Dartmouth Law Journal"
+  - "Dartmouth Undergraduate Journal of Science | DUJS"
+  - "Dartmouth Undergraduate Journal of Politics, Economics and Law | DUJPEL"
+  - "Dartmouth Journal of Undergraduate Research | DJUR"
+  - "The Stonefence Review"
+  - "The Dartmouth Mirror"
+  - "Dartmouth College Arts and Sciences Magazine"
+harvest: []
+answers:
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: the-stonefence-review, canonical: "The Stonefence Review", aliases: ["The Stonefence Reviews", "Stonefence Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Stonefence Review is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The D", "The Dartmouths", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-review, canonical: "The Dartmouth Review", aliases: ["Review", "The Dartmouth Reviews", "Dartmouth Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-jack-o-lantern, canonical: "The Dartmouth Jack-O-Lantern", aliases: ["Jacko"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-apologia, canonical: "The Dartmouth Apologia", aliases: ["The Dartmouth Apologias", "Dartmouth Apologias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-business-journal, canonical: "Dartmouth Business Journal", aliases: ["DBJ", "Dartmouth Business Journals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-law-journal, canonical: "Dartmouth Law Journal", aliases: ["Dartmouth Law Journals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-undergraduate-journal-of-science, canonical: "Dartmouth Undergraduate Journal of Science", aliases: ["DUJS", "Dartmouth Undergraduate Journal of Sciences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-undergraduate-journal-of-politics-econ, canonical: "Dartmouth Undergraduate Journal of Politics, Economics and Law", aliases: ["DUJPEL"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-journal-of-undergraduate-research, canonical: "Dartmouth Journal of Undergraduate Research", aliases: ["DJUR", "Dartmouth Journal of Undergraduate Researchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-mirror, canonical: "The Dartmouth Mirror", aliases: ["The Dartmouth Mirrors", "Dartmouth Mirrors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-college-arts-and-sciences-magazine, canonical: "Dartmouth College Arts and Sciences Magazine", aliases: ["Dartmouth College Arts and Sciences Magazines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

@@ -1,7 +1,17 @@
 import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { loadContent } from '../../src/content/load';
+import { climbNumber } from '../../src/schedule/dateKey';
+import { FEEDBACK } from '../../web/src/copy';
 import { DESKTOP, MOBILE, RUN, answer, horizontalOverflow, open, playClimb, setup, waitForAnswering, waitForReveal, type Env } from './harness';
+
+/** The browser-test day and its climb number, from the schedule (both move when it does). */
+const TEST_DAY = '2027-01-08';
+const CLIMB = climbNumber(TEST_DAY, loadContent(resolve(import.meta.dirname, '..', '..', 'content')).content.schedule.launch);
+/** The miss message, from the game's own copy. */
+const MISS = FEEDBACK.miss;
 
 let env: Env;
 before(async () => (env = await setup()));
@@ -21,7 +31,7 @@ test('mobile: full climb, misses, stamps, summit, reveal', async () => {
   assert.equal(await horizontalOverflow(page), 0, 'no sideways scroll on the prompt');
 
   await answer(page, 'narp');
-  await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('Not on our list'));
+  await page.waitForFunction((miss) => document.querySelector('#answer-feedback')?.textContent?.includes(miss), MISS);
   assert.equal(await page.locator('.prompt-card').getAttribute('data-phase'), 'answering', 'a miss keeps the prompt open');
   await answer(page, 'fxitz');
   await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('more specific'));
@@ -70,16 +80,16 @@ test('desktop: full climb and sharing (copy text, save image)', async () => {
   await page.waitForFunction(() => document.getElementById('toast')?.textContent === 'Result copied');
   const copied = await page.evaluate(() => navigator.clipboard.readText());
   assert.equal(copied, [
-    'Dartillion #21 · 2,113 ft',
+    `Dartillion #${CLIMB} · 2,113 ft`,
     '▂▁▁▇█',
     'Above Treeline · 1 Lone Pine',
     'Passed: Tour guides stop walking backwards',
-    `Beat my climb: ${env.base}/?vs=2113&c=21`,
+    `Beat my climb: ${env.base}/?vs=2113&c=${CLIMB}`,
   ].join('\n'));
   for (const a of RUN) assert.ok(!copied.toLowerCase().includes(a.input), 'share text has no answers');
 
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save image' }).click()]);
-  assert.equal(download.suggestedFilename(), 'dartillion-21.png');
+  assert.equal(download.suggestedFilename(), `dartillion-${CLIMB}.png`);
   const png = await readFile((await download.path())!);
   assert.equal(png.subarray(1, 4).toString(), 'PNG');
   assert.equal(png.readUInt32BE(16), 1080, 'width');
@@ -210,14 +220,14 @@ test('menus that would open over a running clock are hidden during a prompt', as
 });
 
 test('a friend’s challenge link sets the height to beat, and the summit compares', async () => {
-  const { context, page } = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=21`);
+  const { context, page } = await open(env, MOBILE, `/?date=${TEST_DAY}&vs=3000&c=${CLIMB}`);
   await page.waitForSelector('.trailhead__challenge');
   assert.match(await page.locator('.trailhead__challenge').innerText(), /A friend reached 3,000 ft/);
   await playClimb(page);
   assert.equal(await page.locator('.summit__challenge').innerText(), '887 ft short of your friend’s 3,000 ft.');
   assert.match(await page.locator('.summit__chips').innerText(), /1\s*Lone Pine/);
   // A link for a different day's climb is ignored.
-  const other = await open(env, MOBILE, `/?date=2027-01-04&vs=3000&c=9`);
+  const other = await open(env, MOBILE, `/?date=2027-01-08&vs=3000&c=9`);
   await other.page.waitForSelector('.screen--trailhead');
   assert.equal(await other.page.locator('.trailhead__challenge').count(), 0);
   await other.context.close();
@@ -253,7 +263,7 @@ test('answers the bank lacks are judged on the spot and keep their score', async
   }
   await waitForAnswering(page);
   await answer(page, 'zzz town');
-  await page.waitForFunction(() => document.querySelector('#answer-feedback')?.textContent?.includes('Not on our list'));
+  await page.waitForFunction((miss) => document.querySelector('#answer-feedback')?.textContent?.includes(miss), MISS);
   await answer(page, 'w lebanon nh');
   await page.waitForSelector('.screen--stamp');
   assert.equal(await page.locator('.stamp__tier').innerText(), 'TRIPPEE', 'a new spelling of a known answer gets the known answer’s tier');
@@ -285,7 +295,7 @@ test('the sign marquee stays on screen on short laptops and during prompts', asy
     const ctx = await env.browser.newContext({ viewport });
     await ctx.route(/fonts\./, (r) => r.abort());
     const page = await ctx.newPage();
-    await page.goto(`${env.base}/?date=2027-01-04`);
+    await page.goto(`${env.base}/?date=2027-01-08`);
     await page.waitForSelector('.screen--trailhead');
     const inView = () => page.evaluate(() => {
       const m = document.getElementById('marquee')!;

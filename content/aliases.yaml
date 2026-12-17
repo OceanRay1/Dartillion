@@ -1,0 +1,81 @@
+# Campus-wide nicknames. Names in one group mean the same thing anywhere:
+# an answer called any of them also accepts the rest, in every prompt.
+#
+# Safe by construction (see src/content/aliases.ts): a nickname is skipped in
+# a prompt where another answer already has that name, two answers would claim
+# it, or it is a not-answer. Word puzzles and exactOnly answers never get them.
+#
+# Keep generic words out ("art", "green", "the river", "policy"): those belong
+# in one prompt's own aliases, not here. Use `families:` to limit a group.
+# Most of these come from nicknames already written in the prompts' seed lists.
+
+# Dining
+- names: ["Class of 1953 Commons", "53 Commons", "FoCo", "Food Court"]
+- names: ["Collis Café", "Collis Cafe"]
+- names: ["Collis Center", "Collis Center for Student Involvement"]
+- names: ["Novack Café", "Novack"]
+- names: ["Courtyard Café", "the Hop café", "Hop snack bar"]
+- names: ["King Arthur Flour Café", "King Arthur Café", "KAF"]
+- names: ["Lou’s Restaurant", "Lou’s Restaurant & Bakery", "Lou’s", "Lous"]
+- names: ["Murphy’s on the Green", "Murphy’s", "Murphys"]
+- names: ["Molly’s", "Molly’s Restaurant & Bar", "Mollys"]
+- names: ["Ramunto’s", "Ramunto’s Brick & Brew Pizzeria", "Ramuntos"]
+- names: ["Still North Books & Bar", "Still North"]
+
+# Buildings and libraries
+- names: ["Hopkins Center for the Arts", "Hopkins Center", "The Hop"]
+- names: ["Baker-Berry Library", "Baker-Berry", "Baker Berry", "BBL"]
+  note: "“Baker” and “Berry” alone are also common, but each is half of the library, so they stay prompt-specific."
+- names: ["Hood Museum of Art", "Hood Museum", "the Hood"]
+- names: ["Rauner Special Collections Library", "Rauner Library", "Rauner"]
+- names: ["Moosilauke Ravine Lodge", "Ravine Lodge", "the Lodj", "Lodj", "MRL"]
+- names: ["Alumni Gymnasium", "Alumni Gym"]
+- names: ["Leverone Field House", "Leverone"]
+- names: ["Dartmouth-Hitchcock Medical Center", "Dartmouth–Hitchcock Medical Center", "DHMC"]
+
+# Residence halls
+- names: ["New Hampshire Hall", "NH Hall", "New Hamp"]
+- names: ["Russell Sage", "Russell Sage Hall", "Sage"]
+- names: ["Fayerweather", "Fayerweather Hall", "Fayer"]
+- names: ["Massachusetts Hall", "Mass Hall"]
+
+# Schools
+- names: ["Tuck School of Business", "Tuck", "Tuck School"]
+- names: ["Thayer School of Engineering", "Thayer", "Thayer School"]
+- names: ["Geisel School of Medicine", "Geisel", "Dartmouth Medical School"]
+
+# Outdoors
+- names: ["Dartmouth Outing Club", "DOC", "the DOC"]
+- names: ["Dartmouth Skiway", "Skiway", "the Skiway"]
+- names: ["Mount Moosilauke", "Moosilauke", "Mt. Moosilauke"]
+- names: ["Appalachian Trail", "the AT"]
+- names: ["Cabin and Trail", "Cabin & Trail", "C&T"]
+- names: ["Ledyard Canoe Club", "Ledyard"]
+- names: ["Dartmouth Mountaineering Club", "DMC"]
+- names: ["First-Year Trips", "DOC Trips", "DOC First-Year Trips"]
+- names: ["Occom Pond", "Occom"]
+- names: ["Mascoma Lake", "Mascoma"]
+- names: ["Mount Sunapee", "Sunapee"]
+- names: ["Saskadena Six", "Suicide Six"]
+
+# Traditions and campus life
+- names: ["Winter Carnival", "Carnival", "Dartmouth Winter Carnival"]
+- names: ["Dartmouth Powwow", "Powwow", "Pow Wow"]
+- names: ["Polar Bear Swim", "polar plunge"]
+- names: ["Keggy the Keg", "Keggy"]
+- names: ["Green Key", "Green Key Weekend"]
+- names: ["The Dartmouth", "The D"]
+- names: ["D-Plan", "DPlan", "Dartmouth Plan"]
+
+# Colleges and universities
+- names: ["University of Pennsylvania", "Penn", "UPenn"]
+- names: ["University of New Hampshire", "UNH"]
+- names: ["University of Vermont", "UVM"]
+- names: ["Boston College", "BC"]
+- names: ["Boston University", "BU"]
+- names: ["Massachusetts Institute of Technology", "MIT"]
+- names: ["University of Massachusetts Amherst", "UMass Amherst", "UMass"]
+- names: ["University of Connecticut", "UConn"]
+- names: ["University of Rhode Island", "URI"]
+- names: ["Rhode Island School of Design", "RISD"]
+- names: ["Worcester Polytechnic Institute", "Worcester Polytechnic", "WPI"]

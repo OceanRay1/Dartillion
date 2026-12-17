@@ -11,8 +11,8 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { startServer } from '../../scripts/serve';
 
-export const DATE = '2027-01-04';
-/** Answers for the scheduled 2027-01-04 climb, with their expected tiers. */
+export const DATE = '2027-01-08';
+/** Answers for the scheduled 2027-01-08 climb, with their expected tiers. */
 export const RUN = [
   { input: 'flitz', tier: 'Tour Guide' },
   { input: 'polar plunge', tier: 'Prospie' },

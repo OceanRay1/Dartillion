@@ -3,6 +3,8 @@
  * Rules tighten as a prompt's status moves draft → sourced → verified.
  */
 import { buildIndex, findNearNeighbors, matchInput } from '../answers/matcher';
+import { matchableAnswers } from './aliases';
+import { promptTraps } from './negatives';
 import { normalizeKey } from '../answers/normalize';
 import { GAME_CONFIG, type GameConfig } from '../engine/config';
 import { estimateTier, ladderDistance, resolveTier } from '../rarity/rubric';
@@ -120,6 +122,10 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
     const estimate = estimateTier(lone.signals).tier;
     if (estimate !== 'uga' && estimate !== 'croo') gate('lone-pine-tier', `Lone Pine must estimate as UGA or Croo, not ${estimate}.`, lone.id);
     if (!lone.fact) gate('lone-pine-fact', 'Lone Pine needs a sourced fact for the reveal.', lone.id);
+    // The populate placeholder ("X is listed in Y") isn't a fact anyone learns from.
+    if (lone.fact && /\bis listed in\b/.test(lone.fact.text)) {
+      at('warn', 'lone-pine-fact-placeholder', 'Lone Pine fact is the "is listed in" placeholder. Populate replaces it from Wikipedia when it can; otherwise write lonePineFact.', lone.id);
+    }
     if (!lone.featurable) at('error', 'lone-pine-featurable', 'Lone Pine must be featurable.', lone.id);
     if (lone.verification !== 'verified') gate('lone-pine-unverified', 'Lone Pine must be verified.', lone.id);
     if (lone.fact && strict) {
@@ -133,11 +139,13 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
   // One warning per prompt, naming the first few; confirm them and cite a source, or remove them.
   const seeded = prompt.answers.filter((a) => a.sources.includes(STARTER_SOURCE));
   const unbacked = seeded.filter((a) => a.sources.every((s) => s === STARTER_SOURCE) && a.verification !== 'verified');
-  if (unbacked.length) {
+  // A curated prompt (curated: true, or no harvest sources at all) is a seed list by design:
+  // there is nothing else to back it up, so it isn't a problem to report.
+  const seedOnlyByDesign = prompt.curated === true || prompt.harvest.length === 0;
+  if (unbacked.length && !seedOnlyByDesign) {
     const names = unbacked.slice(0, 6).map((a) => a.canonical).join(', ');
     const more = unbacked.length > 6 ? ` and ${unbacked.length - 6} more` : '';
-    const why = prompt.harvest.length ? '' : ' This prompt has no harvest sources.';
-    at('warn', 'seed-unbacked', `${unbacked.length} of ${seeded.length} seed answers aren't backed by any other source: ${names}${more}.${why}`);
+    at('warn', 'seed-unbacked', `${unbacked.length} of ${seeded.length} seed answers aren't backed by any other source: ${names}${more}. If this list is hand-checked and has no source to find, add "curated: true".`);
   }
 
   // Pool size and distribution.
@@ -156,15 +164,17 @@ function lintPrompt(prompt: Prompt, file: string, content: ContentBundle, config
   if (prompt.status === 'verified' && prompt.reviewers.length === 0) at('error', 'no-reviewer', 'Verified prompts need a named reviewer.');
 
   // Matching: collisions, near neighbors, must-miss and must-match tests.
-  const { index, collisions } = buildIndex(
-    prompt.answers.map((a) => ({ id: a.id, names: [a.canonical, ...a.aliases], exactOnly: a.exactOnly })),
-    { fuzzy: prompt.fuzzy },
-  );
+  const { index, collisions } = buildIndex(matchableAnswers(prompt, content.aliases ?? []), { fuzzy: prompt.fuzzy });
   for (const c of collisions) {
     at('error', 'alias-collision', `Answers ${c.answerIds.join(' and ')} share the ${c.stage} key "${c.key}".`);
   }
   for (const n of findNearNeighbors(index)) {
     at('warn', 'near-neighbors', `"${n.keyA}" (${n.a}) and "${n.keyB}" (${n.b}) are ${n.distance} edit apart; typos between them return "be more specific."`);
+  }
+  // Words from the question that would match an answer by accident. The game rejects these
+  // automatically; reported so the author sees what a lazy guess would have hit.
+  for (const t of promptTraps(prompt, index)) {
+    at('warn', 'prompt-word-match', `"${t.input}" (from the question) would match ${t.answerId} by ${t.stage}; the game rejects it. Add it to notAnswers to make that explicit.`, t.answerId);
   }
   for (const input of prompt.notAnswers) {
     const r = matchInput(index, input);

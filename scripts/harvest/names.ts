@@ -67,6 +67,27 @@ export function cleanRedirects(canonical: string, redirects: readonly string[]):
   return out;
 }
 
+/**
+ * Menu labels that appear on nearly every Dartmouth web page. Dropped from
+ * page sources, so an official page can be trusted without its menus
+ * turning into answers. (A prompt that wants these, like "Name a Dartmouth
+ * office", should list them in its seed.)
+ */
+const SITE_NAVIGATION = new Set(
+  [
+    'skip to content', 'skip to main content', 'menu', 'search', 'home', 'about', 'more', 'news', 'events', 'giving',
+    'news media', 'contact', 'contact us', 'directory', 'apply', 'visit', 'admissions', 'outcomes', 'financial aid',
+    'degree finder', 'the student experience', 'academics', 'undergraduate arts & sciences', 'departments and programs',
+    'research, scholarship & creativity', 'centers & institutes', 'campus life', 'diversity & inclusion',
+    'athletics & recreation', 'student groups & activities', 'residential life', 'privacy', 'accessibility', 'login',
+    'log in', 'sign in', 'calendar', 'resources', 'quick links', 'back to top', 'share', 'print',
+  ].map((s) => normalizeKey(s)),
+);
+
+export function isSiteNavigation(s: string): boolean {
+  return SITE_NAVIGATION.has(normalizeKey(s));
+}
+
 export function looksLikeJunk(s: string): boolean {
   return JUNK_PATTERNS.some((re) => re.test(s));
 }

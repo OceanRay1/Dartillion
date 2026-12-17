@@ -190,23 +190,23 @@ var TIERS = Object.freeze({
     label: "Prospie",
     points: 10,
     glyph: "\u2581",
-    blurb: "You pronounce it \"dart-MOUTH\".",
+    blurb: "Straight off the brochure. The first answer anyone gives.",
     stamp: "Solid footing."
   },
   tour_guide: {
-  id: "tour_guide",
-  label: "Tour Guide",
-  points: 15,
-  glyph: "\u2582",
-  blurb: "A \"fun fact\" from your dimensions tour.",
-  stamp: "Every tour group hears that one."
+    id: "tour_guide",
+    label: "Tour Guide",
+    points: 15,
+    glyph: "\u2582",
+    blurb: "The \u201Cfun fact\u201D every tour group hears. Feels clever; everyone says it.",
+    stamp: "Every tour group hears that one."
   },
   trippee: {
     id: "trippee",
     label: "Trippee",
     points: 30,
     glyph: "\u2583",
-    blurb: "'30 a few weeks in. No frats yet.",
+    blurb: "A first-year a few weeks in. Past the obvious, still common.",
     stamp: "Now you\u2019re on the trail."
   },
   uga: {
@@ -214,7 +214,7 @@ var TIERS = Object.freeze({
     label: "UGA",
     points: 60,
     glyph: "\u2585",
-    blurb: "Your floor\u2019s UGA. Now we're talking.",
+    blurb: "Your floor\u2019s Undergraduate Advisor. Knows where everything is.",
     stamp: "UGA-level. Respect."
   },
   croo: {
@@ -222,7 +222,7 @@ var TIERS = Object.freeze({
     label: "Croo",
     points: 85,
     glyph: "\u2587",
-    blurb: "The insiders who run Trips. True pulls.",
+    blurb: "The upperclass insiders who run Trips. True deep cuts.",
     stamp: "Croo-level. Almost nobody knows that."
   },
   lone_pine: {
@@ -230,7 +230,7 @@ var TIERS = Object.freeze({
     label: "Lone Pine",
     points: 100,
     glyph: "\u2588",
-    blurb: "You could step in the bonfire unfazed.",
+    blurb: "The one answer per prompt we hoped someone would find.",
     stamp: "The Lone Pine. Nobody else is up here."
   }
 });
@@ -1609,10 +1609,10 @@ function howToBody(answerSeconds, promptCount) {
     h(
       "ol",
       { class: "howto__rules" },
-      h("li", {}, `${promptCount} Dartmouth prompts a day. Each one names a category.`),
-      h("li", {}, `You have ${answerSeconds} seconds to answer. Don't be slow.`),
+      h("li", {}, `${promptCount} prompts a day, the same for everyone. Each one names a category, like \u201CName a piece of Dartmouth slang.\u201D`),
+      h("li", {}, `You have ${answerSeconds} seconds to type one answer. Wrong guesses are free; keep trying until the clock runs out.`),
       h("li", {}, "Any valid answer climbs. Rarer answers climb higher."),
-      h("li", {}, "One climb per day, new every midnight - Dartmouth time.")
+      h("li", {}, "Your first accepted answer locks in. One climb per day, new every midnight Eastern.")
     ),
     h("h3", {}, "Who would say that?"),
     h(
@@ -1627,10 +1627,10 @@ function howToBody(answerSeconds, promptCount) {
       ))
     ),
     h("h3", {}, "The climb"),
-    h("p", {}, "Hike up Mount Moosilauke's 4,802-foot summit."),
+    h("p", {}, "Points become elevation on Mount Moosilauke. A perfect day lands on the 4,802-foot summit."),
     h("p", { class: "howto__ranks" }, CLIMB_RANKS.map((r2) => r2.label).join(", then "), "."),
     h("h3", {}, "Fine print"),
-    h("p", {}, "Some answers Rarity estimated 2) A few bugs 3) It's a game, chill out")
+    h("p", {}, "Rarity is estimated from documented signals about how well known each answer is, until enough people have played to measure it. Spelling, capitals and punctuation don\u2019t matter, and small typos are forgiven on longer answers.")
   );
 }
 function statsBody(store2, todayKey) {
@@ -2294,7 +2294,7 @@ function summitScreen(props) {
       )
     ),
     histogram,
-    h("p", { class: "climblog__title" }, "Climb log", h("span", {}, " \xB7 tap one to see every answer")),
+    h("p", { class: "climblog__title" }, "Climb log", h("span", {}, " \xB7 higher = rarer \xB7 tap one to see every answer")),
     log,
     chips(record, props.streak),
     props.challengeLine ? h("p", { class: "summit__challenge" }, props.challengeLine) : null,
@@ -2349,7 +2349,9 @@ function chips(record, streak) {
   return h(
     "ul",
     { class: "summit__chips" },
-
+    h("li", {}, h("strong", {}, String(Math.max(1, streak))), Math.max(1, streak) === 1 ? " trail day" : " trail days in a row"),
+    h("li", {}, h("strong", {}, String(pines)), pines === 1 ? " Lone Pine" : " Lone Pines"),
+    landmark.kind === "start" ? null : h("li", { class: "summit__chip-wide" }, "Reached: ", h("strong", {}, landmark.label))
   );
 }
 function renderHistogram(el, d, youFt) {

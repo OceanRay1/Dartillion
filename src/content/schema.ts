@@ -98,6 +98,21 @@ export const HarvestSchema = z
      */
     trust: z.boolean().optional(),
     /**
+     * Same as `trust` (either name works; `trusted` wins if both are set).
+     * Official *.dartmouth.edu pages default to trusted when the rule cuts out
+     * one part of the page (`between` or `pattern`); a whole page, or one only
+     * filtered with `keep`, stays untrusted: most of a page is site navigation.
+     */
+    trusted: z.boolean().optional(),
+    /**
+     * category: also require membership in each of these categories. A name
+     * counts only if it is in every one, e.g. "Collegiate a cappella groups"
+     * ∩ "Dartmouth College student organizations".
+     */
+    intersect: z.array(z.string()).optional(),
+    /** Why discovery picked this rule (written by content:new; informational). */
+    found: z.string().optional(),
+    /**
      * Also collect other names for each answer: Wikipedia redirects (the pages
      * that point at an article) and Wikidata alternative labels. Applies to
      * wikipedia, category and sparql sources. On by default for library
@@ -184,8 +199,23 @@ export const PromptSchema = z
     /** Wordplay: every answer must be spellable from these letters. */
     letters: z.string().regex(/^[a-z]+$/).optional(),
     minLength: z.number().int().min(1).optional(),
+    /**
+     * A hand- or AI-written seed list for something Wikipedia has no page for
+     * (clubs, a cappella, classes, traditions). Lint then skips the
+     * "seed answers no other source backs up" warning, since there is no
+     * other source to find them in. Every other check still runs: not-answers,
+     * duplicates, alias collisions, traps, pool size. `harvest: []` has the same effect.
+     */
+    curated: z.boolean().optional(),
     /** Inputs that must never be accepted. */
     notAnswers: z.array(z.string()).default([]),
+    /**
+     * Accept campus-wide nicknames from content/aliases.yaml. Default: on,
+     * except prompts that are about names themselves (former names, "named
+     * after", acronyms, nicknames, spellings), where a nickname is a
+     * different answer, or no answer at all.
+     */
+    campusAliases: z.boolean().optional(),
     /** Real typos that must match a specific answer. */
     typoTests: z.record(z.string(), slug).default({}),
     notes: z.string().optional(),
@@ -197,6 +227,22 @@ export const PromptSchema = z
     answers: z.array(AnswerSchema).min(1),
   })
   .strict();
+
+/**
+ * content/aliases.yaml: names that mean the same thing anywhere on campus.
+ * An answer called any one of `names` also accepts the others, in every
+ * prompt, unless that would clash with another answer or a not-answer.
+ */
+export const AliasGroupSchema = z
+  .object({
+    names: z.array(z.string().min(1)).min(2),
+    /** Only in prompts of these families (default: all). */
+    families: z.array(z.enum(FAMILIES)).optional(),
+    note: z.string().optional(),
+  })
+  .strict();
+export type AliasGroup = z.infer<typeof AliasGroupSchema>;
+export const AliasFileSchema = z.array(AliasGroupSchema);
 
 export type Harvest = z.infer<typeof HarvestSchema>;
 export type AliasRules = z.infer<typeof AliasRulesSchema>;
@@ -218,6 +264,8 @@ export interface ContentBundle {
   sources: Record<string, Source>;
   /** Shared harvest rules (content/harvest-library.yaml). */
   library?: Record<string, LibraryEntry>;
+  /** Campus-wide nicknames (content/aliases.yaml). */
+  aliases?: AliasGroup[];
   prompts: Array<{ file: string; prompt: Prompt }>;
   schedule: Schedule;
 }

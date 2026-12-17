@@ -12,6 +12,90 @@ lists, OpenStreetMap, and Dartmouth pages. A new prompt usually just picks a few
 Or read `docs/source-library.md`. **Trusted** sources add answers on their own.
 The rest only confirm answers in your `seed:` list or a second website.
 
+## Batch import: AI-written seed lists
+
+For clubs, a cappella groups, classes and traditions, where Wikipedia has no page
+to harvest, have an AI draft the whole prompt and let the pipeline check it.
+
+1. Paste the AI's YAML into `content/inbox.yaml` (format: `content/inbox.example.yaml`).
+2. Preview: `npm run content:import -- --dry`
+   Shows the IDs it will use, how many answers each prompt ends up with, which
+   nicknames it will merge, and anything it had to drop. Nothing is written.
+3. Run it: `npm run content:import`
+   For every item it creates `content/prompts/<ID>.yaml` (with `curated: true`),
+   merges new nicknames into `content/aliases.yaml` (no duplicates; it tells you how
+   many were new), runs populate, runs lint, and prints a summary.
+
+Safe to run twice: a prompt whose text is already in the game is skipped, and
+nicknames already in `aliases.yaml` aren't added again. A nickname group that would
+join two existing groups is refused, not merged silently.
+
+What it checks for you: duplicate seeds, a not-answer that is really an answer, a
+Lone Pine candidate that isn't in the seed list, and (via lint) alias collisions,
+words from the question that would match by accident, and pool size. A not-answer
+that is just a word from the question ("orchestra") is dropped, since the game rejects
+those anyway.
+
+**`curated: true`** (or `harvest: []`) means "this seed list is the source". Lint then
+skips the `seed-unbacked` warning for it. Every other check still runs. It's the default
+for imported prompts; it's off when an item lists `use:` sources.
+
+Seeds the AI invents are the one risk: a seed is accepted without a second source.
+Skim `content:list` and spot-check the answers before scheduling.
+
+Ask the AI like this:
+
+> Write a YAML list for the file below. One item per Dartmouth trivia prompt of the form
+> "Name a …". For each: `text`, `family` (place, trad, life, out, people, history,
+> athletics, hanover or word), `seed` (real answers only, most common first; write
+> "Official name | nickname | nickname" for nicknames students actually use),
+> `notAnswers` (generic words and near-misses that must NOT count), `aliases` (only
+> nicknames that mean the same thing everywhere on campus, as "Name | Name"),
+> `lonePineCandidate` (one real, lesser-known answer from the seed), and optionally
+> `scope`. Leave out anything you aren't sure exists.
+
+## Listing prompts
+
+    npm run content:list                  prompts that haven't been played (played ones are hidden)
+    npm run content:list -- --all         everything
+    npm run content:list -- --upcoming    scheduled for today or later
+    npm run content:list -- --drafts      status draft only
+    npm run content:list -- --today 2027-01-10   see it as of another day
+
+"Played" means every day the prompt is on `schedule.yaml` is before today. No files move.
+
+## 0. The hands-off way
+
+    npm run content:new -- --family life --text "Name a Dartmouth a cappella group"
+    npm run content:populate -- LIFE-0013
+
+`content:new` finds sources from the prompt text on its own
+(`scripts/harvest/discover.ts`), and writes each into `harvest:` with a
+`found:` note saying why:
+
+1. Shared library entries whose topics share the prompt's words. A source
+   must match every distinctive word ("senator" keeps the senators query,
+   not every alum), and entries whose cached copy is known to be empty are
+   skipped.
+2. A Wikipedia search for "Dartmouth <topic>": a category naming both
+   Dartmouth and the topic, or an intersection of a topic category and a
+   Dartmouth category (`intersect:`), e.g. Collegiate a cappella groups ∩
+   Dartmouth College student organizations.
+
+Add `--use <id>` to force a source, `--no-discover` to skip it, `--offline`
+to use only the cache. A fresh prompt with no harvest, seed or answers
+discovers on `content:populate` too (or any empty harvest with `--discover`).
+
+Campus nicknames (FoCo, the Hop, the Lodj, Mass Hall, …) live in
+`content/aliases.yaml` and apply to every prompt automatically, except where
+another answer has that name, two answers claim it, it's a not-answer, or the
+prompt is about names themselves (former names, "named after", acronyms).
+Set `campusAliases: true|false` on a prompt to override.
+
+Official `*.dartmouth.edu` pages are trusted when the rule cuts out part of
+the page (`between` or `pattern`); menus are dropped either way. Set
+`trusted: true` (or `trust:`) to trust any source.
+
 ## 1b. Start from the command line
 
     npm run content:new -- --family life --text "Name a Dartmouth a cappella group" --use cat-acappella,page-student-orgs
