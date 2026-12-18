@@ -1,0 +1,322 @@
+{{Short description|None}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=August 2023}}
+__NOTOC__
+This is a '''list of National Historic Landmarks in Vermont'''.  There are 18 [[National Historic Landmarks]] in Vermont.
+
+This is intended to be a complete list of properties and districts that are,  [[National Historic Landmarks]] in Vermont.  The locations of National Register properties and districts (at least for all showing latitude and longitude coordinates below) may be seen in an online map by clicking on "Map of all coordinates".<ref>{{NRHPGoogleMapFootnote}}</ref>
+
+==Key==
+{{GeoGroup}}
+{| class="wikitable"
+|-
+!{{NHL color}}|
+|National Historic Landmark
+|-
+!{{NHLD color}}|<sup>{{dagger}}</sup>
+|National Historic Landmark District
+|-
+!{{NHS color}}|<sup>{{hash-tag}}</sup>
+|National Historic Site, National Historical Park, National Memorial, or National Monument
+|-
+!{{NRHP-delisted color}}|<sup>{{asterisk|alt=Delisted Landmark}}</sup>
+|Delisted Landmark
+|}
+
+==List==
+{{NRHP header|NHL}}
+{{NRHP row|NHL
+|pos=1
+|article=Brown Covered Bridge
+|name=Brown Bridge
+|image=Brown Covered Bridge - Clarendon, Vermont.jpg
+|alt=A light brown wooden covered bridge seen from one side of the river it crosses, slightly below the portal. It is surrounded by green tree branches on either side.
+|date=2014-08-25
+|address=[[Shrewsbury, Vermont|Shrewsbury]]
+|lat=43.56618
+|lon=-72.91949
+|county=[[Rutland County, Vermont|Rutland]]
+|description=1880 [[covered bridge]] is outstanding example of [[Ithiel Town|Town]] lattice truss; may have been last bridge built by longtime bridgewright Nichols Powers.
+|refnum=74000250
+|commonscat=Brown Covered Bridge
+}}
+{{NRHP row|NHL
+|type=NHLD |key=<sup>{{dagger|alt=National Historic Landmark District}}</sup>
+|pos=2
+|article=Coolidge Homestead
+|name=Calvin Coolidge Homestead District
+|image=15 23 0700 coolidge homestead.jpg
+|alt=The Coolidge Homestead, 1976.
+|date=1965-06-23
+|address=[[Plymouth Notch]]
+|lat=43.5356
+|lon=-72.721639
+|county=[[Windsor County, Vermont|Windsor]]
+|description= Birthplace and family home of President [[Calvin Coolidge]].
+|refnum=66000794
+|commonscat=Calvin Coolidge Homestead District
+}}
+{{NRHP row|NHL
+|pos=3
+|article=Robert Frost Farm (Ripton, Vermont)
+|name=Robert Frost Farm
+|image=Robert Frost Cabin (Ripton, VT).jpg
+|alt=Robert Frost Cabin
+|date=1968-05-23
+|address=[[Ripton, Vermont|Ripton]]
+|lat=43.96639
+|lon=-73.00472
+|county=[[Addison County, Vermont|Addison]]
+|description= Homestead of author [[Robert Frost]], now owned by [[Middlebury College]].
+|refnum=68000046
+|commonscat=Robert Frost Farm (Ripton, Vermont)
+}}
+{{NRHP row|NHL
+|pos=4
+|article=George Perkins Marsh Boyhood Home
+|name=George Perkins Marsh Boyhood Home
+|image=George Marsh Home, Woodstock, Vermont.jpg
+|alt=George Perkins Marsh Boyhood Home
+|date=1967-06-11
+|address=[[Woodstock, Vermont|Woodstock]]
+|lat=43.6275
+|lon=-72.5183
+|county=[[Windsor County, Vermont|Windsor]]
+|description= Boyhood home of [[George Perkins Marsh]], an American diplomat and philologist, an early environmentalist. Now in the [[Marsh-Billings-Rockefeller National Historical Park]].
+|refnum=67000023
+}}
+{{NRHP row|NHL
+|pos=5
+|article=Justin Smith Morrill Homestead
+|name=Justin S. Morrill Homestead
+|image=Justin Smith Morrill House, Strafford, Vermont.jpg
+|date=1960-09-22
+|address=[[Strafford, Vermont|Strafford]]
+|lat=43.8610
+|lon=-72.3759
+|county=[[Orange County, Vermont|Orange]]
+|description= [[Gothic Revival architecture|Gothic Revival]] home of [[Justin Smith Morrill]], Vermont representative and senator known for the 1862 and 1890 [[Morrill Land-Grant Colleges Act]]s.
+|refnum=66000795
+|commonscat=Justin Smith Morrill House
+}}
+{{NRHP row|NHL
+|pos=6
+|article=Mount Independence (Vermont)
+|name=Mount Independence
+|image=Mount Independence on Lake Champlain, Orwell, Vermont.jpg
+|date=1972-11-28
+|address=[[Orwell, Vermont|Orwell]]
+|lat=43.82639
+|lon=-73.38028
+|county=[[Addison County, Vermont|Addison]]
+|description= Site of [[Fort Independence (Vermont)|Fort Independence]], an [[American Revolutionary War]] fortification built opposite [[Fort Ticonderoga]].
+|refnum= 71000079
+|commonscat=Mount Independence (Vermont)
+}}
+{{NRHP row|NHL
+|pos=7
+|article=Naulakha (Rudyard Kipling House)
+|name=Naulakha (Rudyard Kipling House)
+|image=Naulakha, Exterior View.JPG
+|date=1993-11-04
+|address=[[Dummerston, Vermont|Dummerston]]
+|lat=42.8986
+|lon=-72.56417
+|county=[[Windham County, Vermont|Windham]]
+|description= Home where [[Rudyard Kipling]] wrote ''[[The Jungle Book]]''.
+|refnum=79000231
+|commonscat=Naulakha (Rudyard Kipling house)
+}}
+{{NRHP row|NHL
+|pos=8
+|article=Robbins and Lawrence Armory and Machine Shop
+|name=Robbins and Lawrence Armory and Machine Shop
+|image=Robbins Workshop Windsor2.jpg
+|date=1966-11-13
+|address=[[Windsor, Vermont|Windsor]]
+|lat=43.4727
+|lon=-72.3897
+|county=[[Windsor County, Vermont|Windsor]]
+|description= Erected in 1846, this site is an excellent example of 19th-century American industrial architecture.
+|refnum=66000796
+|commonscat=American Precision Museum
+}}
+{{NRHP row|NHL
+|pos=9
+|article=Rockingham Meeting House
+|name=Rockingham Meeting House
+|image=Rockingham Meeting House.jpg
+|date=2000-05-16
+|address=[[Rockingham, Vermont|Rockingham]]
+|lat=43.1877
+|lon=-72.48694
+|county=[[Windham County, Vermont|Windham]]
+|description= A rare 18th-century New England meetinghouse of the "second period" type.
+|refnum=79000232
+|commonscat=Rockingham Meeting House
+}}
+{{NRHP row|NHL
+|pos=10
+|article=Rokeby (Ferrisburg, Vermont)
+|name=Rokeby
+|image=Rokeby.JPG
+|date=1997-12-09
+|address=[[Ferrisburg, Vermont|Ferrisburg]]
+|lat=44.2205
+|lon=-73.2380
+|county=[[Addison County, Vermont|Addison]]
+|description= This Robinson family farmstead is significant for its role in the Underground Railroad.
+|refnum=74000201
+}}
+{{NRHP row|NHL
+|pos=11
+|article=Round Church (Richmond, Vermont)
+|name=Round Church
+|image=Round church richmond vermont 20040808.jpg
+|date=1996-06-19
+|address=[[Richmond, Vermont|Richmond]]
+|lat=44.3989
+|lon=-72.9994
+|county=[[Chittenden County, Vermont|Chittenden]]
+|description= The Round Church, built in 1812–1813, is a rare, well-preserved example of a sixteen-sided meetinghouse.
+|refnum=74000355
+|commonscat=Old Round church, Vermont
+}}
+{{NRHP row|NHL
+|type=NHLD |key=<sup>{{dagger|alt=National Historic Landmark District}}</sup>
+|pos=12
+|article=Shelburne Farms
+|name=Shelburne Farms
+|image=Shelburne Farm VT.jpg
+|alt=Shelburne Farms
+|date=2001-01-03
+|address=[[Shelburne, Vermont|Shelburne]]
+|lat=44.3922
+|lon=-73.2572
+|county=[[Chittenden County, Vermont|Chittenden]]
+|description= Created in 1886 by Dr. William Seward Webb and Eliza Vanderbilt Webb as a model agricultural estate.
+|refnum=80000330
+|commonscat=Shelburne Farms
+}}
+{{NRHP row|NHL
+|pos=13
+|article=St. Johnsbury Athenaeum
+|name=St. Johnsbury Athenaeum
+|image=St. Johnsbury Athenaeum, VT.jpg
+|alt=St. Johnsbury Athenaeum
+|date=1996-06-19
+|address=[[St. Johnsbury, Vermont|St. Johnsbury]]
+|lat=44.4107
+|lon=-72.0189
+|county=[[Caledonia County, Vermont|Caledonia]]
+|description= Significant due to its architecture, its American paintings and books from its original role as a public library and free art gallery, and its funding by [[Horace Fairbanks]], manufacturer of the world's first platform [[Weighing scale|scale]].
+|refnum=96000970
+|commonscat=St. Johnsbury Athenaeum
+}}
+{{NRHP row|NHL
+|pos=14
+|article=Socialist Labor Party Hall
+|name=Socialist Labor Party Hall
+|date=2000-05-16
+|address=[[Barre (city), Vermont|Barre]]
+|lat=44.1983
+|lon=-72.5075
+|county=[[Washington County, Vermont|Washington]]
+|description= A place where socialist, anarchist, and labor anarchist politics were debated.
+|refnum=98001267
+|image=Socialist Labor Party Hall, Barre VT.jpg
+|commonscat=Socialist Labor Party Hall
+}}
+{{NRHP row|NHL
+|pos=15
+|article=Stellafane Observatory
+|name=Stellafane Observatory
+|image=Stellafane Observatory.JPG
+|alt=Stellafane Observatory
+|date=1989-12-20
+|address=[[North Springfield, Vermont|North Springfield]]
+|lat=43.2761
+|lon=-72.5193
+|county=[[Windsor County, Vermont|Windsor]]
+|description= Contains original clubhouse of the Springfield Telescope Makers, Inc. (1924), and the first large optical telescope (1930) built and owned by that kind of amateur society.
+|refnum=77000107
+|commonscat=Stellafane
+}}
+{{NRHP row|NHL
+|pos=16
+|article=Ticonderoga (steamboat)
+|name=Ticonderoga (Side-paddle-wheel Lakeboat)
+|image=Ferry TICONDEROGA, Route 7, Shelburne (Chittenden County, Vermont).jpg
+|alt=
+|date=1964-01-28
+|address=[[Shelburne, Vermont|Shelburne]]
+|lat=44.3749
+|lon=-73.2315
+|county=[[Chittenden County, Vermont|Chittenden]]
+|description= {{convert|220|ft|m|adj=on}} steamboat built in Shelburne in 1906.
+|refnum=66000797
+|commonscat=Ticonderoga (ship, 1906)
+}}
+{{NRHP row|NHL
+|pos=17
+|article=Vermont State House
+|name=Vermont Statehouse
+|image=Vermont State House front.jpg
+|date=1970-12-30
+|address=[[Montpelier, Vermont|Montpelier]]
+|lat=44.2604
+|lon=-72.5808
+|county=[[Washington County, Vermont|Washington]]
+|description= The capitol and seat of the state's legislative branch of government.
+|refnum=70000739
+|commonscat=Vermont State House
+}}
+{{NRHP row|NHL
+|pos=18
+|article=Emma Willard House
+|name=Emma Willard House
+|image=EmmaWillardHouse.jpg
+|date=1965-12-21
+|address=[[Middlebury, Vermont|Middlebury]]
+|lat=44.0056
+|lon=-73.1747
+|county=[[Addison County, Vermont|Addison]]
+|description= Home of [[Emma Willard]], an influential pioneer in the development of women's education in the United States.
+|refnum=66000798
+}}
+|}
+
+==Former landmark==
+{|class="wikitable sortable plainrowheaders" style="width:98%"
+! scope="col" width="18%" | Landmark name<br />
+! scope="col" class="unsortable" | Image<br />
+! scope="col"| Year listed<br />
+! scope="col"| Locality<br />
+! scope="col"| County<br />
+! scope="col" class="unsortable"| Description<br />
+|-
+| [[Robert Frost Farm (South Shaftsbury, Vermont)|Robert Frost Farm, "The Gully"]]
+| [[Image:FrostFarmSouthShaftsburyVT.jpg|100px]]
+| Designated 1968, withdrawn 1986
+| [[South Shaftsbury, Vermont|South Shaftsbury]]
+| [[Bennington County, Vermont|Bennington]]
+| This property was the residence of poet [[Robert Frost]] between 1929 and 1938.  Many of the poems from his [[Pulitzer Prize]]-winning ''Collected Poems'' (1930) and ''A Further Range'' (1937) were written here.  The property remained in the Frost family until 1963.  Extensive renovations to the buildings after 1979 led the Park Service to withdraw the landmark designation.<ref>{{cite web|url=http://www.cr.nps.gov/nhl/DOE_dedesignations/Frost.htm|archive-url=https://web.archive.org/web/20030703033919/http://www.cr.nps.gov/nhl/DOE_dedesignations/Frost.htm|url-status=dead|archive-date=July 3, 2003|title=Withdrawal of National Historic Landmark Designation: Robert Frost Farm|publisher=National Park Service|accessdate=2012-03-12}}</ref>
+|}
+
+==See also==
+{{commons category|National Historic Landmarks in Vermont}}
+*[[National Register of Historic Places listings in Vermont]]
+*[[List of National Historic Landmarks by state]]
+*[[List of National Natural Landmarks in Vermont]]
+
+== References ==
+{{reflist}}
+
+{{NHLs in VT}}
+{{NHLbyState}}
+{{National Register of Historic Places}}
+{{Vermont}}
+
+[[Category:Lists of National Historic Landmarks by state|Vermont]]
+[[Category:National Historic Landmarks in Vermont| ]]
+[[Category:Lists of National Register of Historic Places in Vermont|*National historic landmarks]]

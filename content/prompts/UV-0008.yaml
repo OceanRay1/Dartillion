@@ -6,22 +6,129 @@ family: hanover
 shape: recall
 slots: [5]
 status: draft
-lonePine: granite-state-college
-notAnswers: ["dartmouth", "dartmouth college"]
+lonePine: maine-college-of-art-design
+notAnswers: ["Hanover High School", "Phillips Exeter Academy", "Berkshire School"]
 aliasRules: { stripSuffixes: [" College", " University"], stripPrefixes: ["University of "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Harvard | Harvard University", "Yale | Yale University", "Brown | Brown University", "MIT | Massachusetts Institute of Technology", "Boston College | BC", "Boston University | BU", "Tufts", "Northeastern", "UVM | University of Vermont", "UNH | University of New Hampshire", "Middlebury", "Williams", "Amherst", "Bowdoin", "Colby", "Bates", "Wesleyan", "Trinity", "Smith", "Mount Holyoke", "Wellesley", "Brandeis", "UMass | UMass Amherst", "UConn | University of Connecticut", "URI | University of Rhode Island", "Providence College", "Holy Cross", "Babson", "Bentley", "Emerson", "Berklee", "RISD | Rhode Island School of Design", "Keene State", "Plymouth State", "Colby-Sawyer", "Saint Anselm", "Southern New Hampshire University", "Norwich University", "Champlain College", "Saint Michael’s", "Bennington", "Castleton", "Vermont Law School", "Bard College at Simon’s Rock", "Clark University", "WPI | Worcester Polytechnic", "Quinnipiac", "Fairfield", "Connecticut College", "Coast Guard Academy", "Hampshire College", "Suffolk", "Simmons", "Olin", "Colby College", "University of Maine", "Bryant", "Roger Williams", "Wheaton", "Stonehill", "Merrimack", "Endicott", "Franklin Pierce", "New England College", "Granite State College"]
+seed:
+  - "Harvard | Harvard University"
+  - "Yale | Yale University"
+  - "Brown | Brown University"
+  - "MIT | Massachusetts Institute of Technology"
+  - "Boston College | BC"
+  - "Boston University | BU"
+  - "Tufts"
+  - "Northeastern"
+  - "UVM | University of Vermont"
+  - "UNH | University of New Hampshire"
+  - "Middlebury | Middlebury College"
+  - "Williams | Williams College"
+  - "Amherst | Amherst College"
+  - "Bowdoin | Bowdoin College"
+  - "Colby"
+  - "Bates | Bates College"
+  - "Wesleyan"
+  - "Trinity | Trinity College"
+  - "Smith | Smith College"
+  - "Mount Holyoke | Mount Holyoke College"
+  - "Wellesley"
+  - "Brandeis"
+  - "UMass | UMass Amherst"
+  - "UConn | University of Connecticut"
+  - "URI | University of Rhode Island"
+  - "Providence College"
+  - "Holy Cross | College of the Holy Cross"
+  - "Babson | Babson College"
+  - "Bentley"
+  - "Emerson | Emerson College"
+  - "Berklee"
+  - "RISD | Rhode Island School of Design"
+  - "Keene State | Keene State College"
+  - "Plymouth State"
+  - "Colby-Sawyer | Colby-Sawyer College"
+  - "Saint Anselm | Saint Anselm College"
+  - "Southern New Hampshire University | SNHU"
+  - "Norwich University"
+  - "Champlain College"
+  - "Saint Michael’s | Saint Michael's College"
+  - "Bennington"
+  - "Castleton"
+  - "Vermont Law School"
+  - "Bard College at Simon’s Rock"
+  - "Clark University"
+  - "WPI | Worcester Polytechnic"
+  - "Quinnipiac"
+  - "Fairfield"
+  - "Connecticut College"
+  - "Coast Guard Academy"
+  - "Hampshire College"
+  - "Suffolk"
+  - "Simmons"
+  - "Olin"
+  - "Colby College"
+  - "University of Maine"
+  - "Bryant"
+  - "Roger Williams"
+  - "Wheaton | Wheaton College"
+  - "Stonehill | Stonehill College"
+  - "Merrimack | Merrimack College"
+  - "Endicott | Endicott College"
+  - "Franklin Pierce"
+  - "New England College"
+  - "Granite State College"
+  - "Dartmouth College"
+  - "Northeastern University"
+  - "Tufts University"
+  - "Wesleyan University"
+  - "University of Massachusetts Amherst"
+  - "Brandeis University"
+  - "Worcester Polytechnic Institute"
+  - "Plymouth State University"
+  - "Franklin Pierce University"
+  - "Rivier University"
+  - "Suffolk University"
+  - "Lesley University"
+  - "Wentworth Institute of Technology"
+  - "Massachusetts College of Art and Design"
+  - "Massachusetts College of Pharmacy and Health Sciences"
+  - "Johnson & Wales University"
+  - "Salve Regina University"
+  - "Roger Williams University"
+  - "Bryant University"
+  - "Quinnipiac University"
+  - "Sacred Heart University"
+  - "Fairfield University"
+  - "University of Hartford"
+  - "Central Connecticut State University"
+  - "Eastern Connecticut State University"
+  - "Western New England University"
+  - "Springfield College"
+  - "Simmons University"
+  - "Bentley University"
+  - "Gordon College"
+  - "Regis College"
+  - "Salem State University"
+  - "Fitchburg State University"
+  - "Framingham State University"
+  - "Bridgewater State University"
+  - "Westfield State University"
+  - "University of Massachusetts Boston"
+  - "University of Massachusetts Lowell"
+  - "University of Massachusetts Dartmouth"
+  - "University of Massachusetts Chan Medical School"
+  - "University of Southern Maine"
+  - "Bunker Hill Community College"
+  - "Berklee College of Music"
+  - "Massachusetts Maritime Academy"
+  - "Maine College of Art & Design"
+  - "Vermont State University"
+  - "Castleton University"
+  - "Goddard College"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
-harvest:
-  - { source: "wiki-colleges-nh", kind: "wikipedia", page: "List of colleges and universities in New Hampshire", pick: "cells", maxWords: 8 }
-  - { source: "wiki-colleges-vt", kind: "wikipedia", page: "List of colleges and universities in Vermont", pick: "cells", maxWords: 8 }
-  - { source: "wiki-colleges-ma", kind: "wikipedia", page: "List of colleges and universities in Massachusetts", pick: "cells", maxWords: 8 }
-  - { source: "wiki-colleges-me", kind: "wikipedia", page: "List of colleges and universities in Maine", pick: "cells", maxWords: 8 }
-  - { source: "wiki-colleges-ct", kind: "wikipedia", page: "List of colleges and universities in Connecticut", pick: "cells", maxWords: 8 }
-  - { source: "wiki-colleges-ri", kind: "wikipedia", page: "List of colleges and universities in Rhode Island", pick: "cells", maxWords: 8 }
+harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: granite-state-college, canonical: "Granite State College", aliases: ["Granite State Colleges", "Granite State", "Granite States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Granite State College is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: maine-college-of-art-design, canonical: "Maine College of Art & Design", aliases: ["Maine College of Art & Designs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Maine College of Art & Design is a private art school in Portland, Maine.", sources: [wiki-maine-college-of-art-design] } }
   - { id: harvard, canonical: "Harvard", aliases: ["Harvard University", "Harvards"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: yale, canonical: "Yale", aliases: ["Yale University", "Yales"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: brown, canonical: "Brown", aliases: ["Brown University", "Browns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -32,36 +139,36 @@ answers:
   - { id: northeastern, canonical: "Northeastern", aliases: ["Northeasterns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: uvm, canonical: "UVM", aliases: ["University of Vermont"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: unh, canonical: "UNH", aliases: ["University of New Hampshire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: middlebury, canonical: "Middlebury", aliases: ["Middleburies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: williams, canonical: "Williams", aliases: ["William"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: amherst, canonical: "Amherst", aliases: ["Amhersts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bowdoin, canonical: "Bowdoin", aliases: ["Bowdoins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: colby, canonical: "Colby", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bates, canonical: "Bates", aliases: ["Bate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wesleyan, canonical: "Wesleyan", aliases: ["Wesleyans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: trinity, canonical: "Trinity", aliases: ["Trinities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: smith, canonical: "Smith", aliases: ["Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-holyoke, canonical: "Mount Holyoke", aliases: ["Mt Holyoke", "Mount Holyokes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wellesley, canonical: "Wellesley", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: brandeis, canonical: "Brandeis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: umass, canonical: "UMass", aliases: ["UMass Amherst"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: middlebury, canonical: "Middlebury", aliases: ["Middlebury College", "Middleburies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: williams, canonical: "Williams", aliases: ["Williams College", "William"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: amherst, canonical: "Amherst", aliases: ["Amherst College", "Amhersts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bowdoin, canonical: "Bowdoin", aliases: ["Bowdoin College", "Bowdoins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: colby, canonical: "Colby", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bates, canonical: "Bates", aliases: ["Bates College", "Bate"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wesleyan, canonical: "Wesleyan", aliases: ["Wesleyans"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: trinity, canonical: "Trinity", aliases: ["Trinity College", "Trinities"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smith, canonical: "Smith", aliases: ["Smith College", "Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-holyoke, canonical: "Mount Holyoke", aliases: ["Mount Holyoke College", "Mt Holyoke", "Mount Holyokes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wellesley, canonical: "Wellesley", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brandeis, canonical: "Brandeis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: umass, canonical: "UMass", aliases: ["UMass Amherst"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: uconn, canonical: "UConn", aliases: ["University of Connecticut", "UConns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: uri, canonical: "URI", aliases: ["University of Rhode Island"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: providence-college, canonical: "Providence College", aliases: ["Providence Colleges", "Providence", "Providences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: holy-cross, canonical: "Holy Cross", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: babson, canonical: "Babson", aliases: ["Babsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: holy-cross, canonical: "Holy Cross", aliases: ["College of the Holy Cross"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: babson, canonical: "Babson", aliases: ["Babson College", "Babsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bentley, canonical: "Bentley", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: emerson, canonical: "Emerson", aliases: ["Emersons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: emerson, canonical: "Emerson", aliases: ["Emerson College", "Emersons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: berklee, canonical: "Berklee", aliases: ["Berklees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: risd, canonical: "RISD", aliases: ["Rhode Island School of Design", "RISDs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: keene-state, canonical: "Keene State", aliases: ["Keene States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keene-state, canonical: "Keene State", aliases: ["Keene State College", "Keene States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: plymouth-state, canonical: "Plymouth State", aliases: ["Plymouth States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: colby-sawyer, canonical: "Colby-Sawyer", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: saint-anselm, canonical: "Saint Anselm", aliases: ["St Anselm", "Saint Anselms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: southern-new-hampshire-university, canonical: "Southern New Hampshire University", aliases: ["Southern New Hampshire Universities", "Southern New Hampshire", "Southern New Hampshires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: colby-sawyer, canonical: "Colby-Sawyer", aliases: ["Colby-Sawyer College"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: saint-anselm, canonical: "Saint Anselm", aliases: ["Saint Anselm College", "St Anselm", "Saint Anselms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: southern-new-hampshire-university, canonical: "Southern New Hampshire University", aliases: ["SNHU", "Southern New Hampshire Universities", "Southern New Hampshire", "Southern New Hampshires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: norwich-university, canonical: "Norwich University", aliases: ["Norwich Universities", "Norwich", "Norwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: champlain-college, canonical: "Champlain College", aliases: ["Champlain Colleges", "Champlain", "Champlains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: saint-michaels, canonical: "Saint Michael’s", aliases: ["St Michael’s"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: saint-michaels, canonical: "Saint Michael’s", aliases: ["Saint Michael's College", "St Michael’s"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bennington, canonical: "Bennington", aliases: ["Benningtons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: castleton, canonical: "Castleton", aliases: ["Castletons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: vermont-law-school, canonical: "Vermont Law School", aliases: ["Vermont Law Schools"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -74,15 +181,63 @@ answers:
   - { id: coast-guard-academy, canonical: "Coast Guard Academy", aliases: ["Coast Guard Academies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hampshire-college, canonical: "Hampshire College", aliases: ["Hampshire Colleges", "Hampshire", "Hampshires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: suffolk, canonical: "Suffolk", aliases: ["Suffolks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: simmons, canonical: "Simmons", aliases: ["Simmon"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: olin, canonical: "Olin", aliases: ["Olins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: colby-college, canonical: "Colby College", aliases: ["Colby Colleges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: university-of-maine, canonical: "University of Maine", aliases: ["University of Maines", "Maine", "Maines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bryant, canonical: "Bryant", aliases: ["Bryants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: roger-williams, canonical: "Roger Williams", aliases: ["Roger William"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wheaton, canonical: "Wheaton", aliases: ["Wheatons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: stonehill, canonical: "Stonehill", aliases: ["Stonehills"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: merrimack, canonical: "Merrimack", aliases: ["Merrimacks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: endicott, canonical: "Endicott", aliases: ["Endicotts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: franklin-pierce, canonical: "Franklin Pierce", aliases: ["Franklin Pierces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: new-england-college, canonical: "New England College", aliases: ["New England Colleges", "New England", "New Englands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: simmons, canonical: "Simmons", aliases: ["Simmon"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: olin, canonical: "Olin", aliases: ["Olins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: colby-college, canonical: "Colby College", aliases: ["Colby Colleges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-maine, canonical: "University of Maine", aliases: ["University of Maines", "Maine", "Maines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bryant, canonical: "Bryant", aliases: ["Bryants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: roger-williams, canonical: "Roger Williams", aliases: ["Roger William"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wheaton, canonical: "Wheaton", aliases: ["Wheaton College", "Wheatons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stonehill, canonical: "Stonehill", aliases: ["Stonehill College", "Stonehills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: merrimack, canonical: "Merrimack", aliases: ["Merrimack College", "Merrimacks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: endicott, canonical: "Endicott", aliases: ["Endicott College", "Endicotts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: franklin-pierce, canonical: "Franklin Pierce", aliases: ["Franklin Pierces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: new-england-college, canonical: "New England College", aliases: ["New England Colleges", "New England", "New Englands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: granite-state-college, canonical: "Granite State College", aliases: ["Granite State Colleges", "Granite State", "Granite States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-college, canonical: "Dartmouth College", aliases: ["Dartmouth Colleges", "Dartmouth", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: northeastern-university, canonical: "Northeastern University", aliases: ["Northeastern Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tufts-university, canonical: "Tufts University", aliases: ["Tufts Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wesleyan-university, canonical: "Wesleyan University", aliases: ["Wesleyan Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-massachusetts-amherst, canonical: "University of Massachusetts Amherst", aliases: ["University of Massachusetts Amhersts", "Massachusetts Amherst", "Massachusetts Amhersts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brandeis-university, canonical: "Brandeis University", aliases: ["Brandeis Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: worcester-polytechnic-institute, canonical: "Worcester Polytechnic Institute", aliases: ["Worcester Polytechnic Institutes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: plymouth-state-university, canonical: "Plymouth State University", aliases: ["Plymouth State Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: franklin-pierce-university, canonical: "Franklin Pierce University", aliases: ["Franklin Pierce Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rivier-university, canonical: "Rivier University", aliases: ["Rivier Universities", "Rivier", "Riviers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: suffolk-university, canonical: "Suffolk University", aliases: ["Suffolk Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lesley-university, canonical: "Lesley University", aliases: ["Lesley Universities", "Lesley"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wentworth-institute-of-technology, canonical: "Wentworth Institute of Technology", aliases: ["Wentworth Institute of Technologies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-college-of-art-and-design, canonical: "Massachusetts College of Art and Design", aliases: ["Massachusetts College of Art and Designs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-college-of-pharmacy-and-health-sci, canonical: "Massachusetts College of Pharmacy and Health Sciences", aliases: ["Massachusetts College of Pharmacy and Health Science"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: johnson-wales-university, canonical: "Johnson & Wales University", aliases: ["Johnson & Wales Universities", "Johnson & Wales", "Johnson and Wales", "Johnson & Wale"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salve-regina-university, canonical: "Salve Regina University", aliases: ["Salve Regina Universities", "Salve Regina", "Salve Reginas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: roger-williams-university, canonical: "Roger Williams University", aliases: ["Roger Williams Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bryant-university, canonical: "Bryant University", aliases: ["Bryant Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quinnipiac-university, canonical: "Quinnipiac University", aliases: ["Quinnipiac Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sacred-heart-university, canonical: "Sacred Heart University", aliases: ["Sacred Heart Universities", "Sacred Heart", "Sacred Hearts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fairfield-university, canonical: "Fairfield University", aliases: ["Fairfield Universities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-hartford, canonical: "University of Hartford", aliases: ["University of Hartfords", "Hartford", "Hartfords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: central-connecticut-state-university, canonical: "Central Connecticut State University", aliases: ["Central Connecticut State Universities", "Central Connecticut State", "Central Connecticut States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eastern-connecticut-state-university, canonical: "Eastern Connecticut State University", aliases: ["Eastern Connecticut State Universities", "Eastern Connecticut State", "Eastern Connecticut States"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: western-new-england-university, canonical: "Western New England University", aliases: ["Western New England Universities", "Western New England", "Western New Englands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: springfield-college, canonical: "Springfield College", aliases: ["Springfield Colleges", "Springfield", "Springfields"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: simmons-university, canonical: "Simmons University", aliases: ["Simmons Universities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bentley-university, canonical: "Bentley University", aliases: ["Bentley Universities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gordon-college, canonical: "Gordon College", aliases: ["Gordon Colleges", "Gordon", "Gordons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: regis-college, canonical: "Regis College", aliases: ["Regis Colleges", "Regis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salem-state-university, canonical: "Salem State University", aliases: ["Salem State Universities", "Salem State", "Salem States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fitchburg-state-university, canonical: "Fitchburg State University", aliases: ["Fitchburg State Universities", "Fitchburg State", "Fitchburg States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: framingham-state-university, canonical: "Framingham State University", aliases: ["Framingham State Universities", "Framingham State", "Framingham States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bridgewater-state-university, canonical: "Bridgewater State University", aliases: ["Bridgewater State Universities", "Bridgewater State", "Bridgewater States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: westfield-state-university, canonical: "Westfield State University", aliases: ["Westfield State Universities", "Westfield State", "Westfield States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-massachusetts-boston, canonical: "University of Massachusetts Boston", aliases: ["University of Massachusetts Bostons", "Massachusetts Boston", "Massachusetts Bostons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-massachusetts-lowell, canonical: "University of Massachusetts Lowell", aliases: ["University of Massachusetts Lowells", "Massachusetts Lowell", "Massachusetts Lowells"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-massachusetts-dartmouth, canonical: "University of Massachusetts Dartmouth", aliases: ["University of Massachusetts Dartmouths", "Massachusetts Dartmouth", "Massachusetts Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-massachusetts-chan-medical-school, canonical: "University of Massachusetts Chan Medical School", aliases: ["University of Massachusetts Chan Medical Schools", "Massachusetts Chan Medical School", "Massachusetts Chan Medical Schools"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: university-of-southern-maine, canonical: "University of Southern Maine", aliases: ["University of Southern Maines", "Southern Maine", "Southern Maines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bunker-hill-community-college, canonical: "Bunker Hill Community College", aliases: ["Bunker Hill Community Colleges", "Bunker Hill Community", "Bunker Hill Communities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berklee-college-of-music, canonical: "Berklee College of Music", aliases: ["Berklee College of Musics"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-maritime-academy, canonical: "Massachusetts Maritime Academy", aliases: ["Massachusetts Maritime Academies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vermont-state-university, canonical: "Vermont State University", aliases: ["Vermont State Universities", "Vermont State", "Vermont States"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: castleton-university, canonical: "Castleton University", aliases: ["Castleton Universities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: goddard-college, canonical: "Goddard College", aliases: ["Goddard Colleges", "Goddard", "Goddards"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

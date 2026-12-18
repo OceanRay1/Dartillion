@@ -6,59 +6,122 @@ family: out
 shape: recall
 slots: [4]
 status: draft
-lonePine: neshobe-river
-notAnswers: []
+lonePine: ompompanoosuc-river
+notAnswers: ["Hudson River", "Charles River", "Kennebec River", "Penobscot River"]
 aliasRules: { stripSuffixes: [" River"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Connecticut River", "Merrimack River", "White River", "Ottauquechee River", "Mascoma River", "Pemigewasset River", "Androscoggin River", "Winooski River", "Lamoille River", "Saco River", "Contoocook River", "Piscataqua River", "Ammonoosuc River", "Baker River", "Sugar River", "Ompompanoosuc River", "West River", "Black River", "Williams River", "Waits River", "Wells River", "Passumpsic River", "Otter Creek", "Missisquoi River", "Batten Kill", "Deerfield River", "Mad River", "Souhegan River", "Suncook River", "Ashuelot River", "Swift River", "Israel River", "Gale River", "Smith River", "Cocheco River", "Lamprey River", "Exeter River", "Isinglass River", "Saxtons River", "Nulhegan River", "Clyde River", "Barton River", "Dog River", "New Haven River", "Neshobe River"]
+seed:
+  - "Connecticut River"
+  - "Merrimack River"
+  - "White River"
+  - "Ottauquechee River"
+  - "Mascoma River"
+  - "Pemigewasset River"
+  - "Androscoggin River"
+  - "Winooski River"
+  - "Lamoille River"
+  - "Saco River"
+  - "Contoocook River"
+  - "Piscataqua River"
+  - "Ammonoosuc River"
+  - "Baker River"
+  - "Sugar River"
+  - "Ompompanoosuc River"
+  - "West River"
+  - "Black River"
+  - "Williams River"
+  - "Waits River"
+  - "Wells River"
+  - "Passumpsic River"
+  - "Otter Creek"
+  - "Missisquoi River"
+  - "Batten Kill"
+  - "Deerfield River"
+  - "Mad River"
+  - "Souhegan River"
+  - "Suncook River"
+  - "Ashuelot River"
+  - "Swift River"
+  - "Israel River"
+  - "Gale River"
+  - "Smith River"
+  - "Cocheco River"
+  - "Lamprey River"
+  - "Exeter River"
+  - "Isinglass River"
+  - "Saxtons River"
+  - "Nulhegan River"
+  - "Clyde River"
+  - "Barton River"
+  - "Dog River"
+  - "New Haven River"
+  - "Neshobe River"
+  - "Piscataquog River"
+  - "Warner River"
+  - "Blackwater River"
+  - "Cold River"
+  - "Walloomsac River"
+  - "Hoosic River"
+  - "Johns River"
+  - "Milan Brook"
+  - "Madison River"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-rivers-nh", kind: "wikipedia", page: "List of rivers of New Hampshire", pick: "links", keep: "River|Brook|Creek|Kill|Stream" }
   - { source: "wiki-rivers-vt", kind: "wikipedia", page: "List of rivers of Vermont", pick: "links", keep: "River|Brook|Creek|Kill|Stream" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: neshobe-river, canonical: "Neshobe River", aliases: ["Neshobe Rivers", "Neshobe", "Neshobes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Neshobe River is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers", "Connecticut", "Connecticuts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: merrimack-river, canonical: "Merrimack River", aliases: ["Merrimack Rivers", "Merrimack", "Merrimacks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: white-river, canonical: "White River", aliases: ["White Rivers", "White", "Whites"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ottauquechee-river, canonical: "Ottauquechee River", aliases: ["Ottauquechee Rivers", "Ottauquechee", "Ottauquechees"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mascoma-river, canonical: "Mascoma River", aliases: ["Mascoma Rivers", "Mascoma", "Mascomas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pemigewasset-river, canonical: "Pemigewasset River", aliases: ["Pemigewasset Rivers", "Pemigewasset", "Pemigewassets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: androscoggin-river, canonical: "Androscoggin River", aliases: ["Androscoggin Rivers", "Androscoggin", "Androscoggins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: winooski-river, canonical: "Winooski River", aliases: ["Winooski Rivers", "Winooski", "Winooskis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lamoille-river, canonical: "Lamoille River", aliases: ["Lamoille Rivers", "Lamoille", "Lamoilles"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: saco-river, canonical: "Saco River", aliases: ["Saco Rivers", "Saco", "Sacos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: contoocook-river, canonical: "Contoocook River", aliases: ["Contoocook Rivers", "Contoocook", "Contoocooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: piscataqua-river, canonical: "Piscataqua River", aliases: ["Piscataqua Rivers", "Piscataqua", "Piscataquas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ammonoosuc-river, canonical: "Ammonoosuc River", aliases: ["Ammonoosuc Rivers", "Ammonoosuc", "Ammonoosucs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: baker-river, canonical: "Baker River", aliases: ["Baker Rivers", "Baker", "Bakers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sugar-river, canonical: "Sugar River", aliases: ["Sugar Rivers", "Sugar", "Sugars"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ompompanoosuc-river, canonical: "Ompompanoosuc River", aliases: ["Ompompanoosuc Rivers", "Ompompanoosuc", "Ompompanoosucs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: west-river, canonical: "West River", aliases: ["West Rivers", "West", "Wests"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: black-river, canonical: "Black River", aliases: ["Black Rivers", "Black", "Blacks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: williams-river, canonical: "Williams River", aliases: ["Williams Rivers", "Williams", "William"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: waits-river, canonical: "Waits River", aliases: ["Waits Rivers", "Waits", "Wait"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wells-river, canonical: "Wells River", aliases: ["Wells Rivers", "Wells", "Well"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: passumpsic-river, canonical: "Passumpsic River", aliases: ["Passumpsic Rivers", "Passumpsic", "Passumpsics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: otter-creek, canonical: "Otter Creek", aliases: ["Otter Creeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: missisquoi-river, canonical: "Missisquoi River", aliases: ["Missisquoi Rivers", "Missisquoi", "Missisquois"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: batten-kill, canonical: "Batten Kill", aliases: ["Batten Kills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: deerfield-river, canonical: "Deerfield River", aliases: ["Deerfield Rivers", "Deerfield", "Deerfields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mad-river, canonical: "Mad River", aliases: ["Mad Rivers", "Mad"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: souhegan-river, canonical: "Souhegan River", aliases: ["Souhegan Rivers", "Souhegan", "Souhegans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: suncook-river, canonical: "Suncook River", aliases: ["Suncook Rivers", "Suncook", "Suncooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ashuelot-river, canonical: "Ashuelot River", aliases: ["Ashuelot Rivers", "Ashuelot", "Ashuelots"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: swift-river, canonical: "Swift River", aliases: ["Swift Rivers", "Swift", "Swifts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: israel-river, canonical: "Israel River", aliases: ["Israel Rivers", "Israel", "Israels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gale-river, canonical: "Gale River", aliases: ["Gale Rivers", "Gale", "Gales"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: smith-river, canonical: "Smith River", aliases: ["Smith Rivers", "Smith", "Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cocheco-river, canonical: "Cocheco River", aliases: ["Cocheco Rivers", "Cocheco", "Cochecos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lamprey-river, canonical: "Lamprey River", aliases: ["Lamprey Rivers", "Lamprey"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: exeter-river, canonical: "Exeter River", aliases: ["Exeter Rivers", "Exeter", "Exeters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: isinglass-river, canonical: "Isinglass River", aliases: ["Isinglass Rivers", "Isinglass"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: saxtons-river, canonical: "Saxtons River", aliases: ["Saxtons Rivers", "Saxtons", "Saxton"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: nulhegan-river, canonical: "Nulhegan River", aliases: ["Nulhegan Rivers", "Nulhegan", "Nulhegans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: clyde-river, canonical: "Clyde River", aliases: ["Clyde Rivers", "Clyde", "Clydes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: barton-river, canonical: "Barton River", aliases: ["Barton Rivers", "Barton", "Bartons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dog-river, canonical: "Dog River", aliases: ["Dog Rivers", "Dog"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: new-haven-river, canonical: "New Haven River", aliases: ["New Haven Rivers", "New Haven", "New Havens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ompompanoosuc-river, canonical: "Ompompanoosuc River", aliases: ["Ompompanoosuc Rivers", "Ompompanoosuc", "Ompompanoosucs"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "The Ompompanoosuc River is a river, about 25 miles long, in eastern Vermont in the United States.", sources: [wiki-ompompanoosuc-river] } }
+  - { id: connecticut-river, canonical: "Connecticut River", aliases: ["Connecticut Rivers", "Connecticut", "Connecticuts"], sources: [wiki-rivers-nh, wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: merrimack-river, canonical: "Merrimack River", aliases: ["Merrimack Rivers", "Merrimack", "Merrimacks"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: white-river, canonical: "White River", aliases: ["White Rivers", "White", "Whites"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ottauquechee-river, canonical: "Ottauquechee River", aliases: ["Ottauquechee Rivers", "Ottauquechee", "Ottauquechees"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mascoma-river, canonical: "Mascoma River", aliases: ["Mascoma Rivers", "Mascoma", "Mascomas"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: pemigewasset-river, canonical: "Pemigewasset River", aliases: ["Pemigewasset Rivers", "Pemigewasset", "Pemigewassets"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: androscoggin-river, canonical: "Androscoggin River", aliases: ["Androscoggin Rivers", "Androscoggin", "Androscoggins"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: winooski-river, canonical: "Winooski River", aliases: ["Winooski Rivers", "Winooski", "Winooskis"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lamoille-river, canonical: "Lamoille River", aliases: ["Lamoille Rivers", "Lamoille", "Lamoilles"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: saco-river, canonical: "Saco River", aliases: ["Saco Rivers", "Saco", "Sacos"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: contoocook-river, canonical: "Contoocook River", aliases: ["Contoocook Rivers", "Contoocook", "Contoocooks"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: piscataqua-river, canonical: "Piscataqua River", aliases: ["Piscataqua Rivers", "Piscataqua", "Piscataquas"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ammonoosuc-river, canonical: "Ammonoosuc River", aliases: ["Ammonoosuc Rivers", "Ammonoosuc", "Ammonoosucs"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: baker-river, canonical: "Baker River", aliases: ["Baker Rivers", "Baker", "Bakers"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: sugar-river, canonical: "Sugar River", aliases: ["Sugar Rivers", "Sugar", "Sugars"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: west-river, canonical: "West River", aliases: ["West Rivers", "West", "Wests"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: black-river, canonical: "Black River", aliases: ["Black Rivers", "Black", "Blacks"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: williams-river, canonical: "Williams River", aliases: ["Williams Rivers", "Williams", "William"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: waits-river, canonical: "Waits River", aliases: ["Waits Rivers", "Waits", "Wait"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: wells-river, canonical: "Wells River", aliases: ["Wells Rivers", "Wells", "Well"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: passumpsic-river, canonical: "Passumpsic River", aliases: ["Passumpsic Rivers", "Passumpsic", "Passumpsics"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: otter-creek, canonical: "Otter Creek", aliases: ["Otter Creeks"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: missisquoi-river, canonical: "Missisquoi River", aliases: ["Missisquoi Rivers", "Missisquoi", "Missisquois"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: batten-kill, canonical: "Batten Kill", aliases: ["Batten Kills"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: deerfield-river, canonical: "Deerfield River", aliases: ["Deerfield Rivers", "Deerfield", "Deerfields"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mad-river, canonical: "Mad River", aliases: ["Mad Rivers", "Mad"], sources: [wiki-rivers-nh, wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: souhegan-river, canonical: "Souhegan River", aliases: ["Souhegan Rivers", "Souhegan", "Souhegans"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: suncook-river, canonical: "Suncook River", aliases: ["Suncook Rivers", "Suncook", "Suncooks"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ashuelot-river, canonical: "Ashuelot River", aliases: ["Ashuelot Rivers", "Ashuelot", "Ashuelots"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: swift-river, canonical: "Swift River", aliases: ["Swift Rivers", "Swift", "Swifts"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: israel-river, canonical: "Israel River", aliases: ["Israel Rivers", "Israel", "Israels"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: gale-river, canonical: "Gale River", aliases: ["Gale Rivers", "Gale", "Gales"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: smith-river, canonical: "Smith River", aliases: ["Smith Rivers", "Smith", "Smiths"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cocheco-river, canonical: "Cocheco River", aliases: ["Cocheco Rivers", "Cocheco", "Cochecos"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lamprey-river, canonical: "Lamprey River", aliases: ["Lamprey Rivers", "Lamprey"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: exeter-river, canonical: "Exeter River", aliases: ["Exeter Rivers", "Exeter", "Exeters"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: isinglass-river, canonical: "Isinglass River", aliases: ["Isinglass Rivers", "Isinglass"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: saxtons-river, canonical: "Saxtons River", aliases: ["Saxtons Rivers", "Saxtons", "Saxton"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: nulhegan-river, canonical: "Nulhegan River", aliases: ["Nulhegan Rivers", "Nulhegan", "Nulhegans"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: clyde-river, canonical: "Clyde River", aliases: ["Clyde Rivers", "Clyde", "Clydes"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: barton-river, canonical: "Barton River", aliases: ["Barton Rivers", "Barton", "Bartons"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: dog-river, canonical: "Dog River", aliases: ["Dog Rivers", "Dog"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: new-haven-river, canonical: "New Haven River", aliases: ["New Haven Rivers", "New Haven", "New Havens"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: neshobe-river, canonical: "Neshobe River", aliases: ["Neshobe Rivers", "Neshobe", "Neshobes"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: piscataquog-river, canonical: "Piscataquog River", aliases: ["Piscataquog Rivers", "Piscataquog", "Piscataquogs"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: warner-river, canonical: "Warner River", aliases: ["Warner Rivers", "Warner", "Warners"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: blackwater-river, canonical: "Blackwater River", aliases: ["Blackwater Rivers", "Blackwater", "Blackwaters"], sources: [wiki-rivers-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cold-river, canonical: "Cold River", aliases: ["Cold Rivers", "Cold", "Colds"], sources: [wiki-rivers-nh, wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: walloomsac-river, canonical: "Walloomsac River", aliases: ["Walloomsac Rivers", "Walloomsac", "Walloomsacs"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hoosic-river, canonical: "Hoosic River", aliases: ["Hoosic Rivers", "Hoosic", "Hoosics"], sources: [wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: johns-river, canonical: "Johns River", aliases: ["Johns Rivers", "Johns", "John"], sources: [wiki-rivers-nh, wiki-rivers-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: milan-brook, canonical: "Milan Brook", aliases: ["Milan Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: madison-river, canonical: "Madison River", aliases: ["Madison Rivers", "Madison", "Madisons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

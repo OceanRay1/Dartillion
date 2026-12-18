@@ -5,12 +5,43 @@ hint: "Peaks, trails or buildings, past or present."
 family: out
 shape: recall
 slots: [3, 4, 5]
-status: draft              # fails the 30-answer gate; fold into a wider Outing Club prompt
+status: sourced              # fails the 30-answer gate; fold into a wider Outing Club prompt
 lonePine: summit-camp
+notAnswers: ["Mount Cardigan", "Moose Mountain", "Mount Washington"]
 notes: >
   Kept as a draft to show the pool-size gate working. South Peak elevation
   conflicts between sources (4,523 ft vs 4,560 ft), so no elevation facts.
-seed: ["Gorge Brook Trail", "Beaver Brook Trail", "Glencliff Trail", "Carriage Road", "Snapper Trail", "Ridge Trail", "Hurricane Trail", "Asquam-Ridge Trail", "Benton Trail", "Tunnel Brook Trail", "Jobildunk Ravine", "Gorge Brook", "Baker River", "Mount Jim", "the summit", "Moosilauke summit"]
+seed:
+  - "Gorge Brook Trail"
+  - "Beaver Brook Trail"
+  - "Glencliff Trail"
+  - "Carriage Road"
+  - "Snapper Trail"
+  - "Ridge Trail"
+  - "Hurricane Trail"
+  - "Asquam-Ridge Trail"
+  - "Benton Trail"
+  - "Tunnel Brook Trail"
+  - "Jobildunk Ravine"
+  - "Gorge Brook"
+  - "Baker River"
+  - "Mount Jim"
+  - "the summit"
+  - "Moosilauke summit"
+  - "Mount Moosilauke | Moosilauke"
+  - "Mount Waternomee"
+  - "Mount Braley"
+  - "Mount Clough"
+  - "Mount Kirkham"
+  - "Sayre Peak"
+  - "Hurricane Mountain"
+  - "Bald Hill"
+  - "Chokecherry Hill"
+  - "Merrill Ski Loop"
+  - "Great Bear Cabin"
+  - "John Rand Cabin"
+  - "Beaver Brook Shelter"
+  - "Jeffers Brook Shelter"
 harvest:
   - { source: "wiki-moosilauke", kind: "wikipedia", page: "Mount Moosilauke", pick: "links", keep: "Trail|Peak|Ravine|Brook|Road|Lodge|Mount|River|Notch" }
   - { source: "wiki-ravine-lodge", kind: "wikipedia", page: "Moosilauke Ravine Lodge", pick: "links", keep: "Trail|Peak|Ravine|Brook|Road|Lodge|Bunkhouse|Camp|Cabin" }
@@ -38,8 +69,8 @@ answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
   - { id: gorge-brook-trail, canonical: "Gorge Brook Trail", aliases: ["Gorge Brook Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: beaver-brook-trail, canonical: "Beaver Brook Trail", aliases: ["Beaver Brook Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: snapper-trail, canonical: "Snapper Trail", aliases: ["Snapper Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ridge-trail, canonical: "Ridge Trail", aliases: ["Ridge Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snapper-trail, canonical: "Snapper Trail", aliases: ["Snapper Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ridge-trail, canonical: "Ridge Trail", aliases: ["Ridge Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hurricane-trail, canonical: "Hurricane Trail", aliases: ["Hurricane Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: asquam-ridge-trail, canonical: "Asquam-Ridge Trail", aliases: ["Asquam-Ridge Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: benton-trail, canonical: "Benton Trail", aliases: ["Benton Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -47,6 +78,20 @@ answers:
   - { id: jobildunk-ravine, canonical: "Jobildunk Ravine", aliases: ["Jobildunk Ravines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gorge-brook, canonical: "Gorge Brook", aliases: ["Gorge Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: baker-river, canonical: "Baker River", aliases: ["Baker Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-jim, canonical: "Mount Jim", aliases: ["Mt Jim"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-summit, canonical: "The summit", aliases: ["The summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: moosilauke-summit, canonical: "Moosilauke summit", aliases: ["Moosilauke summits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-jim, canonical: "Mount Jim", aliases: ["Mt Jim"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-summit, canonical: "The summit", aliases: ["The summits", "summits"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moosilauke-summit, canonical: "Moosilauke summit", aliases: ["Moosilauke summits"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-moosilauke, canonical: "Mount Moosilauke", aliases: ["Moosilauke", "Mt Moosilauke", "Mount Moosilaukes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-waternomee, canonical: "Mount Waternomee", aliases: ["Mt Waternomee", "Mount Waternomees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-braley, canonical: "Mount Braley", aliases: ["Mt Braley"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-clough, canonical: "Mount Clough", aliases: ["Mt Clough", "Mount Cloughs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-kirkham, canonical: "Mount Kirkham", aliases: ["Mt Kirkham", "Mount Kirkhams"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sayre-peak, canonical: "Sayre Peak", aliases: ["Sayre Peaks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hurricane-mountain, canonical: "Hurricane Mountain", aliases: ["Hurricane Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bald-hill, canonical: "Bald Hill", aliases: ["Bald Hills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chokecherry-hill, canonical: "Chokecherry Hill", aliases: ["Chokecherry Hills"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: merrill-ski-loop, canonical: "Merrill Ski Loop", aliases: ["Merrill Ski Loops"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: great-bear-cabin, canonical: "Great Bear Cabin", aliases: ["Great Bear Cabins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: john-rand-cabin, canonical: "John Rand Cabin", aliases: ["John Rand Cabins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beaver-brook-shelter, canonical: "Beaver Brook Shelter", aliases: ["Beaver Brook Shelters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jeffers-brook-shelter, canonical: "Jeffers Brook Shelter", aliases: ["Jeffers Brook Shelters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

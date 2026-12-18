@@ -6,28 +6,74 @@ family: history
 shape: recall
 slots: [4]
 status: draft
-lonePine: david-mclaughlin
-notAnswers: []
+lonePine: levi-woodbury
+notAnswers: ["Anonymous Hall"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: true, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Eleazar Wheelock", "Fisher Ames Baker", "Ernest Martin Hopkins", "Nelson Rockefeller", "Theodor Geisel", "Sylvanus Thayer", "Edward Tuck", "John Kemeny", "John Sloan Dickey", "Daniel Webster", "Samson Occom", "Collis P. Huntington", "Peter Novack", "Leon Black", "Russell Sage", "Margaret Olivia Sage", "George Bissell", "Richard Hovey", "Earl of Dartmouth", "Frank Guarini", "Steve Cohen", "David McLaughlin"]
+seed:
+  - "Eleazar Wheelock"
+  - "Fisher Ames Baker"
+  - "Ernest Martin Hopkins"
+  - "Nelson Rockefeller"
+  - "Theodor Geisel"
+  - "Sylvanus Thayer"
+  - "Edward Tuck"
+  - "John Kemeny"
+  - "John Sloan Dickey"
+  - "Daniel Webster"
+  - "Samson Occom"
+  - "Collis P. Huntington"
+  - "Peter Novack"
+  - "Leon Black"
+  - "Russell Sage"
+  - "Margaret Olivia Sage"
+  - "George Bissell"
+  - "Richard Hovey"
+  - "Earl of Dartmouth"
+  - "Frank Guarini"
+  - "Steve Cohen"
+  - "David McLaughlin"
+  - "George Fisher Baker"
+  - "David T. Berry"
+  - "John Wentworth"
+  - "John D. Rockefeller Jr."
+  - "Peter Kiewit"
+  - "Herman Rauner"
+  - "Marguerite Rauner"
+  - "Diana Lewinstein"
+  - "Stephen Lewinstein"
+  - "Buddy Teevens"
+  - "Red Rolfe"
+  - "Robert Frost"
+  - "Ralph Butterfield"
+  - "Frank J. Guarini"
+  - "Alexis Boss"
+  - "Alan Gordon"
+  - "Karl Michael"
+  - "William Jewett Tucker"
+  - "Samuel Bartlett"
+  - "Levi Woodbury"
+  - "Salmon P. Chase"
+  - "Harry Bates Thayer"
+  - "Ralph W. W. Brown"
+  - "Corey Ford"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-cat-dartmouth-buildings", kind: "category", category: "Dartmouth College buildings", depth: 1 }
   - { source: "campus-map", kind: "page", pick: "links", maxWords: 5, url: "https://home.dartmouth.edu/about/campus-map" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: david-mclaughlin, canonical: "David McLaughlin", aliases: ["David McLaughlins", "Dave McLaughlin"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "David McLaughlin is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: levi-woodbury, canonical: "Levi Woodbury", aliases: ["Levi Woodburies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Levi Woodbury was an American attorney, jurist, and Democratic politician from New Hampshire.", sources: [wiki-levi-woodbury] } }
   - { id: eleazar-wheelock, canonical: "Eleazar Wheelock", aliases: ["Eleazar Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fisher-ames-baker, canonical: "Fisher Ames Baker", aliases: ["Fisher Ames Bakers", "Fisher Baker"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ernest-martin-hopkins, canonical: "Ernest Martin Hopkins", aliases: ["Ernest Martin Hopkin", "Ernest Hopkins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: nelson-rockefeller, canonical: "Nelson Rockefeller", aliases: ["Nelson Rockefellers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: theodor-geisel, canonical: "Theodor Geisel", aliases: ["Theodor Geisels"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sylvanus-thayer, canonical: "Sylvanus Thayer", aliases: ["Sylvanus Thayers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: edward-tuck, canonical: "Edward Tuck", aliases: ["Edward Tucks", "Ed Tuck"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: john-kemeny, canonical: "John Kemeny", aliases: ["John Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: john-sloan-dickey, canonical: "John Sloan Dickey", aliases: ["John Dickey"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: daniel-webster, canonical: "Daniel Webster", aliases: ["Daniel Websters", "Dan Webster"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sylvanus-thayer, canonical: "Sylvanus Thayer", aliases: ["Sylvanus Thayers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: edward-tuck, canonical: "Edward Tuck", aliases: ["Edward Tucks", "Ed Tuck"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: john-kemeny, canonical: "John Kemeny", aliases: ["John Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: john-sloan-dickey, canonical: "John Sloan Dickey", aliases: ["John Dickey"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: daniel-webster, canonical: "Daniel Webster", aliases: ["Daniel Websters", "Dan Webster"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: samson-occom, canonical: "Samson Occom", aliases: ["Samson Occoms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: collis-p-huntington, canonical: "Collis P. Huntington", aliases: ["Collis P. Huntingtons", "Collis Huntington"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: peter-novack, canonical: "Peter Novack", aliases: ["Peter Novacks", "Pete Novack"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -36,6 +82,30 @@ answers:
   - { id: margaret-olivia-sage, canonical: "Margaret Olivia Sage", aliases: ["Margaret Olivia Sages", "Margaret Sage"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: george-bissell, canonical: "George Bissell", aliases: ["George Bissells"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: richard-hovey, canonical: "Richard Hovey", aliases: ["Dick Hovey", "Rich Hovey"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: earl-of-dartmouth, canonical: "Earl of Dartmouth", aliases: ["Earl of Dartmouths", "Earl Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: frank-guarini, canonical: "Frank Guarini", aliases: ["Frank Guarinis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: steve-cohen, canonical: "Steve Cohen", aliases: ["Steve Cohens", "Steven Cohen", "Stephen Cohen"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: earl-of-dartmouth, canonical: "Earl of Dartmouth", aliases: ["Earl of Dartmouths", "Earl Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frank-guarini, canonical: "Frank Guarini", aliases: ["Frank Guarinis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: steve-cohen, canonical: "Steve Cohen", aliases: ["Steve Cohens", "Steven Cohen", "Stephen Cohen"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: david-mclaughlin, canonical: "David McLaughlin", aliases: ["David McLaughlins", "Dave McLaughlin"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: george-fisher-baker, canonical: "George Fisher Baker", aliases: ["George Fisher Bakers", "George Baker"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: david-t-berry, canonical: "David T. Berry", aliases: ["David T. Berries", "David Berry", "Dave Berry"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: john-wentworth, canonical: "John Wentworth", aliases: ["John Wentworths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: john-d-rockefeller-jr, canonical: "John D. Rockefeller Jr.", aliases: ["John D. Rockefeller", "John Rockefeller"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peter-kiewit, canonical: "Peter Kiewit", aliases: ["Peter Kiewits", "Pete Kiewit"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: herman-rauner, canonical: "Herman Rauner", aliases: ["Herman Rauners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marguerite-rauner, canonical: "Marguerite Rauner", aliases: ["Marguerite Rauners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: diana-lewinstein, canonical: "Diana Lewinstein", aliases: ["Diana Lewinsteins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stephen-lewinstein, canonical: "Stephen Lewinstein", aliases: ["Stephen Lewinsteins", "Steve Lewinstein"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: buddy-teevens, canonical: "Buddy Teevens", aliases: ["Buddy Teeven"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-rolfe, canonical: "Red Rolfe", aliases: ["Red Rolfes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: robert-frost, canonical: "Robert Frost", aliases: ["Robert Frosts", "Bob Frost", "Rob Frost"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ralph-butterfield, canonical: "Ralph Butterfield", aliases: ["Ralph Butterfields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frank-j-guarini, canonical: "Frank J. Guarini", aliases: ["Frank J. Guarinis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alexis-boss, canonical: "Alexis Boss", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alan-gordon, canonical: "Alan Gordon", aliases: ["Alan Gordons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: karl-michael, canonical: "Karl Michael", aliases: ["Karl Michaels"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: william-jewett-tucker, canonical: "William Jewett Tucker", aliases: ["William Jewett Tuckers", "William Tucker", "Bill Tucker", "Will Tucker"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: samuel-bartlett, canonical: "Samuel Bartlett", aliases: ["Samuel Bartletts", "Sam Bartlett"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salmon-p-chase, canonical: "Salmon P. Chase", aliases: ["Salmon P. Chases", "Salmon Chase"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: harry-bates-thayer, canonical: "Harry Bates Thayer", aliases: ["Harry Bates Thayers", "Harry Thayer"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ralph-w-w-brown, canonical: "Ralph W. W. Brown", aliases: ["Ralph W. W. Browns", "Ralph Brown"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: corey-ford, canonical: "Corey Ford", aliases: ["Corey Fords"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

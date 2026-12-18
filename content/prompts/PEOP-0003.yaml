@@ -6,31 +6,98 @@ family: people
 shape: recall
 slots: [5]
 status: draft
-lonePine: confessions-of-an-ivy-league-frat-boy
-notAnswers: []
+lonePine: the-art-of-fielding
+notAnswers: ["Dead Poets Society", "Good Will Hunting", "Legally Blonde", "A Beautiful Mind"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Animal House", "The Cat in the Hat", "Green Eggs and Ham", "How the Grinch Stole Christmas!", "Grey’s Anatomy", "Game of Thrones", "The Office", "The Mindy Project", "Scandal", "Never Have I Ever", "Mister Rogers’ Neighborhood", "Rudolph the Red-Nosed Reindeer", "Oh, the Places You’ll Go!", "The Lorax", "Horton Hears a Who!", "One Fish Two Fish Red Fish Blue Fish", "Fox in Socks", "Hop on Pop", "The Sneetches", "Yertle the Turtle", "How to Get Away with Murder", "Bridgerton", "The Sex Lives of College Girls", "3 Body Problem", "The 25th Hour", "The Graduate", "Get Smart", "Winter Carnival", "A River Runs Through It", "Love Medicine", "The Round House", "The Night Watchman", "The Hemingses of Monticello", "On the Waterfront", "What Makes Sammy Run?", "Confessions of an Ivy League Frat Boy"]
+seed:
+  - "Animal House"
+  - "The Cat in the Hat"
+  - "Green Eggs and Ham"
+  - "How the Grinch Stole Christmas!"
+  - "Grey’s Anatomy"
+  - "Game of Thrones"
+  - "The Office"
+  - "The Mindy Project"
+  - "Scandal"
+  - "Never Have I Ever"
+  - "Mister Rogers’ Neighborhood"
+  - "Rudolph the Red-Nosed Reindeer"
+  - "Oh, the Places You’ll Go!"
+  - "The Lorax"
+  - "Horton Hears a Who!"
+  - "One Fish Two Fish Red Fish Blue Fish"
+  - "Fox in Socks"
+  - "Hop on Pop"
+  - "The Sneetches"
+  - "Yertle the Turtle"
+  - "How to Get Away with Murder"
+  - "Bridgerton"
+  - "The Sex Lives of College Girls"
+  - "3 Body Problem"
+  - "The 25th Hour"
+  - "The Graduate"
+  - "Get Smart"
+  - "Winter Carnival"
+  - "A River Runs Through It"
+  - "Love Medicine"
+  - "The Round House"
+  - "The Night Watchman"
+  - "The Hemingses of Monticello"
+  - "On the Waterfront"
+  - "What Makes Sammy Run?"
+  - "Confessions of an Ivy League Frat Boy"
+  - "The Simpsons"
+  - "The 40-Year-Old Virgin"
+  - "The Hangover"
+  - "The Social Network"
+  - "The Catcher in the Rye"
+  - "The Great Gatsby"
+  - "The Secret History"
+  - "The Art of Fielding"
+  - "The Goldfinch"
+  - "The Amazing Adventures of Kavalier & Clay"
+  - "The Corrections"
+  - "The Emperor's Children"
+  - "The Nanny Diaries"
+  - "The Last Days of Ptolemy Grey"
+  - "The Last of the Mohicans"
+  - "The House of Mirth"
+  - "The Ice Storm"
+  - "The Squid and the Whale"
+  - "The West Wing"
+  - "The Newsroom"
+  - "The Good Wife"
+  - "30 Rock"
+  - "Late Night with Conan O'Brien"
+  - "The Daily Show"
+  - "The Colbert Report"
+  - "The Onion"
+  - "The Dartmouth"
+  - "The Love Story"
+  - "The Rules of Attraction"
+  - "The Idiot"
+  - "The Namesake"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-alumni-list", kind: "wikipedia", page: "List of Dartmouth College alumni", pick: "lines", pattern: "''(?<name>[^']{3,60})''" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: confessions-of-an-ivy-league-frat-boy, canonical: "Confessions of an Ivy League Frat Boy", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Confessions of an Ivy League Frat Boy is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: animal-house, canonical: "Animal House", aliases: ["Animal Houses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-art-of-fielding, canonical: "The Art of Fielding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Art of Fielding is a 2011 novel by American author Chad Harbach.", sources: [wiki-the-art-of-fielding] } }
+  - { id: animal-house, canonical: "Animal House", aliases: ["Animal Houses"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: the-cat-in-the-hat, canonical: "The Cat in the Hat", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: green-eggs-and-ham, canonical: "Green Eggs and Ham", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: how-the-grinch-stole-christmas, canonical: "How the Grinch Stole Christmas!", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: greys-anatomy, canonical: "Grey’s Anatomy", aliases: ["Grey’s Anatomies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: game-of-thrones, canonical: "Game of Thrones", aliases: ["Game of Throne"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-office, canonical: "The Office", aliases: ["The Offices", "Offices"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-mindy-project, canonical: "The Mindy Project", aliases: ["The Mindy Projects", "Mindy Projects"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: scandal, canonical: "Scandal", aliases: ["Scandals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: never-have-i-ever, canonical: "Never Have I Ever", aliases: ["Never Have I Evers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mister-rogers-neighborhood, canonical: "Mister Rogers’ Neighborhood", aliases: ["Mister Rogers’ Neighborhoods"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rudolph-the-red-nosed-reindeer, canonical: "Rudolph the Red-Nosed Reindeer", aliases: ["Rudolph the Red-Nosed Reindeers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: oh-the-places-youll-go, canonical: "Oh, the Places You’ll Go!", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-lorax, canonical: "The Lorax", aliases: ["The Loraxs", "Loraxs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: game-of-thrones, canonical: "Game of Thrones", aliases: ["Game of Throne"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-office, canonical: "The Office", aliases: ["The Offices", "Offices"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-mindy-project, canonical: "The Mindy Project", aliases: ["The Mindy Projects", "Mindy Projects"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: scandal, canonical: "Scandal", aliases: ["Scandals"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: never-have-i-ever, canonical: "Never Have I Ever", aliases: ["Never Have I Evers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mister-rogers-neighborhood, canonical: "Mister Rogers’ Neighborhood", aliases: ["Mister Rogers’ Neighborhoods"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rudolph-the-red-nosed-reindeer, canonical: "Rudolph the Red-Nosed Reindeer", aliases: ["Rudolph the Red-Nosed Reindeers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oh-the-places-youll-go, canonical: "Oh, the Places You’ll Go!", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-lorax, canonical: "The Lorax", aliases: ["The Loraxs", "Loraxs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: horton-hears-a-who, canonical: "Horton Hears a Who!", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: one-fish-two-fish-red-fish-blue-fish, canonical: "One Fish Two Fish Red Fish Blue Fish", aliases: ["One Fish Two Fish Red Fish Blue Fishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fox-in-socks, canonical: "Fox in Socks", aliases: ["Fox in Sock"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -41,14 +108,45 @@ answers:
   - { id: bridgerton, canonical: "Bridgerton", aliases: ["Bridgertons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-sex-lives-of-college-girls, canonical: "The Sex Lives of College Girls", aliases: ["The Sex Lives of College Girl", "Sex Lives of College Girl"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: 3-body-problem, canonical: "3 Body Problem", aliases: ["3 Body Problems"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-25th-hour, canonical: "The 25th Hour", aliases: ["The 25th Hours", "25th Hours"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-graduate, canonical: "The Graduate", aliases: ["The Graduates", "Graduates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-25th-hour, canonical: "The 25th Hour", aliases: ["The 25th Hours", "25th Hours"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-graduate, canonical: "The Graduate", aliases: ["The Graduates", "Graduates"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: get-smart, canonical: "Get Smart", aliases: ["Get Smarts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: a-river-runs-through-it, canonical: "A River Runs Through It", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: love-medicine, canonical: "Love Medicine", aliases: ["Love Medicines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-round-house, canonical: "The Round House", aliases: ["The Round Houses", "Round Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-night-watchman, canonical: "The Night Watchman", aliases: ["The Night Watchmans", "Night Watchmans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-hemingses-of-monticello, canonical: "The Hemingses of Monticello", aliases: ["The Hemingses of Monticellos", "Hemingses of Monticellos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: on-the-waterfront, canonical: "On the Waterfront", aliases: ["On the Waterfronts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: what-makes-sammy-run, canonical: "What Makes Sammy Run?", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: a-river-runs-through-it, canonical: "A River Runs Through It", aliases: [], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: love-medicine, canonical: "Love Medicine", aliases: ["Love Medicines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-round-house, canonical: "The Round House", aliases: ["The Round Houses", "Round Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-night-watchman, canonical: "The Night Watchman", aliases: ["The Night Watchmans", "Night Watchmans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hemingses-of-monticello, canonical: "The Hemingses of Monticello", aliases: ["The Hemingses of Monticellos", "Hemingses of Monticellos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: on-the-waterfront, canonical: "On the Waterfront", aliases: ["On the Waterfronts"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: what-makes-sammy-run, canonical: "What Makes Sammy Run?", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: confessions-of-an-ivy-league-frat-boy, canonical: "Confessions of an Ivy League Frat Boy", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-simpsons, canonical: "The Simpsons", aliases: ["The Simpson", "Simpson"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-40-year-old-virgin, canonical: "The 40-Year-Old Virgin", aliases: ["The 40-Year-Old Virgins", "40-Year-Old Virgins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hangover, canonical: "The Hangover", aliases: ["The Hangovers", "Hangovers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-social-network, canonical: "The Social Network", aliases: ["The Social Networks", "Social Networks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-catcher-in-the-rye, canonical: "The Catcher in the Rye", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-great-gatsby, canonical: "The Great Gatsby", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-secret-history, canonical: "The Secret History", aliases: ["The Secret Histories", "Secret Histories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-goldfinch, canonical: "The Goldfinch", aliases: ["The Goldfinchs", "Goldfinchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-amazing-adventures-of-kavalier-clay, canonical: "The Amazing Adventures of Kavalier & Clay", aliases: ["The Amazing Adventures of Kavalier & Clays", "Amazing Adventures of Kavalier & Clays"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-corrections, canonical: "The Corrections", aliases: ["The Correction", "Correction"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-emperors-children, canonical: "The Emperor's Children", aliases: ["The Emperor's Childrens", "Emperor's Childrens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-nanny-diaries, canonical: "The Nanny Diaries", aliases: ["The Nanny Diary", "The Nanny Diarie", "Nanny Diary", "Nanny Diarie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-last-days-of-ptolemy-grey, canonical: "The Last Days of Ptolemy Grey", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-last-of-the-mohicans, canonical: "The Last of the Mohicans", aliases: ["The Last of the Mohican", "Last of the Mohican"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-house-of-mirth, canonical: "The House of Mirth", aliases: ["The House of Mirths", "House of Mirths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-ice-storm, canonical: "The Ice Storm", aliases: ["The Ice Storms", "Ice Storms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-squid-and-the-whale, canonical: "The Squid and the Whale", aliases: ["The Squid and the Whales", "Squid and the Whales"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-west-wing, canonical: "The West Wing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-newsroom, canonical: "The Newsroom", aliases: ["The Newsrooms", "Newsrooms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-good-wife, canonical: "The Good Wife", aliases: ["The Good Wifes", "Good Wifes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 30-rock, canonical: "30 Rock", aliases: ["30 Rocks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: late-night-with-conan-obrien, canonical: "Late Night with Conan O'Brien", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-daily-show, canonical: "The Daily Show", aliases: ["The Daily Shows", "Daily Shows"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-colbert-report, canonical: "The Colbert Report", aliases: ["The Colbert Reports", "Colbert Reports"], sources: [wiki-alumni-list, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-onion, canonical: "The Onion", aliases: ["The Onions", "Onions"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-love-story, canonical: "The Love Story", aliases: ["The Love Stories", "Love Stories"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-rules-of-attraction, canonical: "The Rules of Attraction", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-idiot, canonical: "The Idiot", aliases: ["The Idiots", "Idiots"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-namesake, canonical: "The Namesake", aliases: ["The Namesakes", "Namesakes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

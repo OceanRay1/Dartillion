@@ -6,25 +6,57 @@ family: place
 shape: recall
 slots: [2]
 status: draft
-lonePine: living-learning-communities
-notAnswers: []
+lonePine: cutter-shabazz-quad
+notAnswers: ["Greek Row", "Tuck Mall", "The Green", "West End"]
 aliasRules: { stripSuffixes: [" House", " Cluster"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the River", "Choates", "Gold Coast", "East Wheelock", "McLaughlin Cluster", "Fayerweathers", "Mass Row", "Topliff", "North Park", "Allen House", "East Wheelock House", "McLaughlin House", "North Park House", "School House", "South House", "West House", "Ripley-Woodward-Smith", "Russell Sage-Butterfield", "Tower Room", "the Lodge", "Bildner-Hitchcock", "Wheeler", "River Cluster", "Brace Commons", "Channing Cox", "Living Learning Communities"]
+seed:
+  - "the River"
+  - "Choates | Choate Cluster"
+  - "Gold Coast"
+  - "East Wheelock"
+  - "McLaughlin Cluster"
+  - "Fayerweathers"
+  - "Mass Row"
+  - "Topliff"
+  - "North Park"
+  - "Allen House"
+  - "East Wheelock House"
+  - "McLaughlin House"
+  - "North Park House"
+  - "School House"
+  - "South House"
+  - "West House"
+  - "Ripley-Woodward-Smith"
+  - "Russell Sage-Butterfield"
+  - "Tower Room"
+  - "the Lodge"
+  - "Bildner-Hitchcock"
+  - "Wheeler"
+  - "River Cluster"
+  - "Brace Commons"
+  - "Channing Cox"
+  - "Living Learning Communities"
+  - "Massachusetts Row"
+  - "Fayerweather Cluster | The Fayes"
+  - "Webster Avenue"
+  - "North Park Apartments"
+  - "Fahey-McLane"
+  - "Cutter-Shabazz Quad"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "dartmouth-house-communities", kind: "page", pick: "links", maxWords: 4, url: "https://students.dartmouth.edu/house-communities/" }
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["House communities", "Residential"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: living-learning-communities, canonical: "Living Learning Communities", aliases: ["Living Learning Community", "Living Learning Communitie"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Living Learning Communities is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: cutter-shabazz-quad, canonical: "Cutter-Shabazz Quad", aliases: ["Cutter-Shabazz Quads"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Cutter-Shabazz Quad is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: the-river, canonical: "the River", aliases: ["the Rivers", "Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: choates, canonical: "Choates", aliases: ["Choate"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: choates, canonical: "Choates", aliases: ["Choate Cluster", "Choate"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: east-wheelock, canonical: "East Wheelock", aliases: ["East Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mclaughlin-cluster, canonical: "McLaughlin Cluster", aliases: ["McLaughlin Clusters", "McLaughlin", "McLaughlins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fayerweathers, canonical: "Fayerweathers", aliases: ["Fayerweather"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: topliff, canonical: "Topliff", aliases: ["Topliffs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: north-park, canonical: "North Park", aliases: ["North Parks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: allen-house, canonical: "Allen House", aliases: ["Allen Houses", "Allen", "Allens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -39,7 +71,13 @@ answers:
   - { id: tower-room, canonical: "Tower Room", aliases: ["Tower Rooms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-lodge, canonical: "the Lodge", aliases: ["the Lodges", "Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bildner-hitchcock, canonical: "Bildner-Hitchcock", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wheeler, canonical: "Wheeler", aliases: ["Wheelers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: river-cluster, canonical: "River Cluster", aliases: ["River Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: brace-commons, canonical: "Brace Commons", aliases: ["Brace Common"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: channing-cox, canonical: "Channing Cox", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wheeler, canonical: "Wheeler", aliases: ["Wheelers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: river-cluster, canonical: "River Cluster", aliases: ["River Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brace-commons, canonical: "Brace Commons", aliases: ["Brace Common"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: channing-cox, canonical: "Channing Cox", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: living-learning-communities, canonical: "Living Learning Communities", aliases: ["Living Learning Community", "Living Learning Communitie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-row, canonical: "Massachusetts Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fayerweather-cluster, canonical: "Fayerweather Cluster", aliases: ["The Fayes", "Fayerweather Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: webster-avenue, canonical: "Webster Avenue", aliases: ["Webster Avenues"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-park-apartments, canonical: "North Park Apartments", aliases: ["North Park Apartment"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fahey-mclane, canonical: "Fahey-McLane", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

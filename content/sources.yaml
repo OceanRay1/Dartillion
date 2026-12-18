@@ -2227,3 +2227,163 @@ page-osm-uv-trails:
   url: https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv(name%3Bfalse)%5D%3Bway(43.60%2C-72.40%2C43.85%2C-72.10)%5Bhighway~%22path%7Cfootway%7Ctrack%22%5D%5Bname%5D%3Bout%3B
   accessed: '2026-12-15'
   reliability: secondary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-triathlon:
+  title: Triathlon (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Triathlon
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-racquetball:
+  title: Racquetball (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Racquetball
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-levi-woodbury:
+  title: Levi Woodbury (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Levi_Woodbury
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-amarna:
+  title: Amarna (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Amarna
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-ukrainians:
+  title: Ukrainians (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ukrainians
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-cornish-colony-museum:
+  title: Cornish Colony Museum (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Cornish_Colony_Museum
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-eastern-newt:
+  title: Eastern newt (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Eastern_newt
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-rikert-outdoor-center:
+  title: Rikert Outdoor Center (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Rikert_Outdoor_Center
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-ompompanoosuc-river:
+  title: Ompompanoosuc River (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Ompompanoosuc_River
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-kettle-pond-state-park:
+  title: Kettle Pond State Park (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Kettle_Pond_State_Park
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-nowruz:
+  title: Nowruz (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Nowruz
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-the-art-of-fielding:
+  title: The Art of Fielding (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/The_Art_of_Fielding
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-yenching-academy:
+  title: Yenching Academy (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Yenching_Academy
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-hallgarten:
+  title: Hallgarten (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Hallgarten
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-humanitarian-engineering:
+  title: Humanitarian engineering (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Humanitarian_engineering
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-powwow:
+  title: Powwow (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Powwow
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-saint-gaudens-national-historical-park:
+  title: Saint-Gaudens National Historical Park (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Saint-Gaudens_National_Historical_Park
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-johnnycake:
+  title: Johnnycake (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Johnnycake
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-maine-college-of-art-design:
+  title: Maine College of Art & Design (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Maine_College_of_Art_%26_Design
+  accessed: 2026-12-18
+  reliability: tertiary
+
+# Added automatically on 2026-12-18 from the harvest rule. Check the title and reliability.
+wiki-northeast-slopes:
+  title: Northeast Slopes (Wikipedia)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Northeast_Slopes
+  accessed: 2026-12-18
+  reliability: tertiary

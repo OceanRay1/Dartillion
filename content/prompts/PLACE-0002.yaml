@@ -6,11 +6,68 @@ family: place
 shape: recall
 slots: [2]
 status: draft
-lonePine: choates
-notAnswers: ["dorm", "frat"]
+lonePine: hallgarten-hall
+notAnswers: ["dorm", "frat", "Alpha Delta", "Phi Delta Alpha", "Kappa Kappa Kappa", "Hanover Inn"]
 aliasRules: { stripSuffixes: [" Hall", " Halls", " House"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Mass Row", "Bissell", "Cohen", "McLaughlin", "Topliff", "New Hampshire Hall | New Hamp | NH Hall", "Russell Sage | Sage", "Butterfield", "Fayerweather | Fayer | Fayerweathers", "Richardson", "Wheeler", "Smith", "Woodward", "Hitchcock", "Brown", "Little", "Bildner", "Andres", "Zimmerman", "Morton", "Gile", "Streeter", "Lord", "Ripley", "French", "Judge", "Massachusetts Hall | Mass Hall", "Middle Mass", "North Mass", "South Mass", "East Wheelock", "Fahey", "McLane", "Gold Coast", "Choates"]
+seed:
+  - "Mass Row"
+  - "Bissell | Bissell Hall"
+  - "Cohen | Cohen Hall"
+  - "McLaughlin"
+  - "Topliff | Topliff Hall"
+  - "New Hampshire Hall | New Hamp | NH Hall"
+  - "Russell Sage | Sage | Russell Sage Hall"
+  - "Butterfield | Butterfield Hall"
+  - "Fayerweather | Fayer | Fayerweathers | Fayerweather Hall"
+  - "Richardson | Richardson Hall"
+  - "Wheeler | Wheeler Hall"
+  - "Smith"
+  - "Woodward | Woodward Hall"
+  - "Hitchcock"
+  - "Brown | Brown Hall"
+  - "Little | Little Hall"
+  - "Bildner"
+  - "Andres | Andres Hall"
+  - "Zimmerman"
+  - "Morton | Morton Hall"
+  - "Gile | Gile Hall"
+  - "Streeter | Streeter Hall"
+  - "Lord | Lord Hall"
+  - "Ripley | Ripley Hall"
+  - "French | French Hall"
+  - "Judge | Judge Hall"
+  - "Massachusetts Hall | Mass Hall"
+  - "Middle Mass"
+  - "North Mass"
+  - "South Mass"
+  - "East Wheelock"
+  - "Fahey | Fahey Hall"
+  - "McLane | McLane Hall"
+  - "Gold Coast"
+  - "Choates | Choate House"
+  - "McLaughlin Cluster"
+  - "East Wheelock Cluster"
+  - "The Lodge"
+  - "Mary Ripley Hall"
+  - "Mid Massachusetts Hall"
+  - "North Massachusetts Hall"
+  - "South Massachusetts Hall"
+  - "Berry Hall"
+  - "Thomas Hall"
+  - "Webster Hall"
+  - "Hallgarten Hall"
+  - "Hinman Hall"
+  - "Cutter Hall"
+  - "Crosby Hall"
+  - "Foley House"
+  - "Mid Fayerweather Hall"
+  - "North Fayerweather Hall"
+  - "South Fayerweather Hall"
+  - "West House"
+  - "East House"
+  - "North House"
+  - "South House"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "dartmouth-residential-life", kind: "page", pick: "links", maxWords: 4, keep: "Hall|Ho(use|tel)|Cluster|Mass|Bissell|Cohen|Russell|Choate|Fay|Topliff|Wheeler|Hitchcock|Cox|Fahey|Mc", drop: "Office|Policy|Apply", url: "https://students.dartmouth.edu/residential-life/" }
@@ -18,38 +75,60 @@ harvest:
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Residential", "Housing", "House communities"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: choates, canonical: "Choates", aliases: ["Choate"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Choates is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: hallgarten-hall, canonical: "Hallgarten Hall", aliases: ["Hallgarten Halls", "Hallgarten", "Hallgartens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hallgarten is a surname.", sources: [wiki-hallgarten] } }
   - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bissell, canonical: "Bissell", aliases: ["Bissells"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cohen, canonical: "Cohen", aliases: ["Cohens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bissell, canonical: "Bissell", aliases: ["Bissell Hall", "Bissells"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cohen, canonical: "Cohen", aliases: ["Cohen Hall", "Cohens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mclaughlin, canonical: "McLaughlin", aliases: ["McLaughlins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: topliff, canonical: "Topliff", aliases: ["Topliffs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: topliff, canonical: "Topliff", aliases: ["Topliff Hall", "Topliffs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: new-hampshire-hall, canonical: "New Hampshire Hall", aliases: ["New Hamp", "NH Hall", "New Hampshire Halls", "New Hampshire", "New Hampshires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: russell-sage, canonical: "Russell Sage", aliases: ["Sage", "Russell Sages"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: butterfield, canonical: "Butterfield", aliases: ["Butterfields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fayerweather, canonical: "Fayerweather", aliases: ["Fayer", "Fayerweathers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: richardson, canonical: "Richardson", aliases: ["Richardsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wheeler, canonical: "Wheeler", aliases: ["Wheelers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: smith, canonical: "Smith", aliases: ["Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: woodward, canonical: "Woodward", aliases: ["Woodwards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: russell-sage, canonical: "Russell Sage", aliases: ["Sage", "Russell Sage Hall", "Russell Sages"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: butterfield, canonical: "Butterfield", aliases: ["Butterfield Hall", "Butterfields"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fayerweather, canonical: "Fayerweather", aliases: ["Fayer", "Fayerweathers", "Fayerweather Hall"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: richardson, canonical: "Richardson", aliases: ["Richardson Hall", "Richardsons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wheeler, canonical: "Wheeler", aliases: ["Wheeler Hall", "Wheelers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smith, canonical: "Smith", aliases: ["Smiths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodward, canonical: "Woodward", aliases: ["Woodward Hall", "Woodwards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hitchcock, canonical: "Hitchcock", aliases: ["Hitchcocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: brown, canonical: "Brown", aliases: ["Browns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: little, canonical: "Little", aliases: ["Littles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brown, canonical: "Brown", aliases: ["Brown Hall", "Browns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: little, canonical: "Little", aliases: ["Little Hall", "Littles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bildner, canonical: "Bildner", aliases: ["Bildners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: andres, canonical: "Andres", aliases: ["Andre"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: andres, canonical: "Andres", aliases: ["Andres Hall", "Andre"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: zimmerman, canonical: "Zimmerman", aliases: ["Zimmermans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: morton, canonical: "Morton", aliases: ["Mortons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gile, canonical: "Gile", aliases: ["Giles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: streeter, canonical: "Streeter", aliases: ["Streeters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lord, canonical: "Lord", aliases: ["Lords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ripley, canonical: "Ripley", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: judge, canonical: "Judge", aliases: ["Judges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morton, canonical: "Morton", aliases: ["Morton Hall", "Mortons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gile, canonical: "Gile", aliases: ["Gile Hall", "Giles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: streeter, canonical: "Streeter", aliases: ["Streeter Hall", "Streeters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lord, canonical: "Lord", aliases: ["Lord Hall", "Lords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ripley, canonical: "Ripley", aliases: ["Ripley Hall"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french, canonical: "French", aliases: ["French Hall", "Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: judge, canonical: "Judge", aliases: ["Judge Hall", "Judges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: massachusetts-hall, canonical: "Massachusetts Hall", aliases: ["Mass Hall", "Massachusetts Halls", "Massachusetts", "Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: middle-mass, canonical: "Middle Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: north-mass, canonical: "North Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: south-mass, canonical: "South Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: east-wheelock, canonical: "East Wheelock", aliases: ["East Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fahey, canonical: "Fahey", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mclane, canonical: "McLane", aliases: ["McLanes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-mass, canonical: "North Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-mass, canonical: "South Mass", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: east-wheelock, canonical: "East Wheelock", aliases: ["East Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fahey, canonical: "Fahey", aliases: ["Fahey Hall"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mclane, canonical: "McLane", aliases: ["McLane Hall", "McLanes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gold-coast, canonical: "Gold Coast", aliases: ["Gold Coasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: choates, canonical: "Choates", aliases: ["Choate House", "Choate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mclaughlin-cluster, canonical: "McLaughlin Cluster", aliases: ["McLaughlin Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: east-wheelock-cluster, canonical: "East Wheelock Cluster", aliases: ["East Wheelock Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-lodge, canonical: "The Lodge", aliases: ["The Lodges", "Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mary-ripley-hall, canonical: "Mary Ripley Hall", aliases: ["Mary Ripley Halls", "Mary Ripley"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mid-massachusetts-hall, canonical: "Mid Massachusetts Hall", aliases: ["Mid Massachusetts Halls", "Mid Massachusetts", "Mid Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-massachusetts-hall, canonical: "North Massachusetts Hall", aliases: ["North Massachusetts Halls", "North Massachusetts", "North Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-massachusetts-hall, canonical: "South Massachusetts Hall", aliases: ["South Massachusetts Halls", "South Massachusetts", "South Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berry-hall, canonical: "Berry Hall", aliases: ["Berry Halls", "Berry", "Berries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thomas-hall, canonical: "Thomas Hall", aliases: ["Thomas Halls", "Thomas", "Thoma"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: webster-hall, canonical: "Webster Hall", aliases: ["Webster Halls", "Webster", "Websters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hinman-hall, canonical: "Hinman Hall", aliases: ["Hinman Halls", "Hinman", "Hinmans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cutter-hall, canonical: "Cutter Hall", aliases: ["Cutter Halls", "Cutter", "Cutters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: crosby-hall, canonical: "Crosby Hall", aliases: ["Crosby Halls", "Crosby"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foley-house, canonical: "Foley House", aliases: ["Foley Houses", "Foley"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mid-fayerweather-hall, canonical: "Mid Fayerweather Hall", aliases: ["Mid Fayerweather Halls", "Mid Fayerweather", "Mid Fayerweathers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-fayerweather-hall, canonical: "North Fayerweather Hall", aliases: ["North Fayerweather Halls", "North Fayerweather", "North Fayerweathers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-fayerweather-hall, canonical: "South Fayerweather Hall", aliases: ["South Fayerweather Halls", "South Fayerweather", "South Fayerweathers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-house, canonical: "West House", aliases: ["West Houses", "West", "Wests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: east-house, canonical: "East House", aliases: ["East Houses", "East", "Easts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-house, canonical: "North House", aliases: ["North Houses", "North", "Norths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-house, canonical: "South House", aliases: ["South Houses", "South", "Souths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

@@ -7,7 +7,7 @@ shape: recall
 slots: [2, 3]
 status: sourced            # every answer sourced; three Wikipedia-only answers still need checking; needs a human reviewer
 lonePine: queen-of-the-snows
-notAnswers: [green key, homecoming, bonfire, snowball fight]
+notAnswers: ["green key", "homecoming", "snowball fight", "First-Year Trips", "Spring Fling"]
 typoTests:
   snow sculpure: snow-sculpture
   dogsled race: human-dogsled-race
@@ -18,6 +18,25 @@ notes: >
   year is 1994 in most student-press histories and 1995 in one; the first
   meet was February 1910, but sources differ on when it was first called
   Winter Carnival.
+seed:
+  - "Snow Sculpture Competition"
+  - "Winter Carnival Parade"
+  - "Winter Carnival Dance"
+  - "Ledyard Challenge"
+  - "Ski Jumping Competition"
+  - "Dartmouth Outing Club Winter Carnival"
+  - "Winter Carnival Broomball"
+  - "Winter Carnival Hockey Game"
+  - "Winter Carnival Ski Races"
+  - "Winter Carnival Snowshoe Race"
+  - "Winter Carnival Bonfire"
+  - "Winter Carnival Ice Palace"
+  - "Winter Carnival Drag Ball"
+  - "Winter Carnival Queen Pageant"
+  - "Winter Carnival Carnival Ball"
+  - "Winter Carnival Film Festival"
+  - "Winter Carnival Comedy Show"
+  - "Winter Carnival Tubing"
 answers:
   - id: snow-sculpture
     canonical: snow sculpture
@@ -237,3 +256,22 @@ answers:
     sources: [d-2009-carnival]
     signals: [media_staple, off_prompt]
     note: Listed among Carnival's winter activities in 2009 coverage.
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: snow-sculpture-competition, canonical: "Snow Sculpture Competition", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-parade, canonical: "Winter Carnival Parade", aliases: ["Winter Carnival Parades"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-dance, canonical: "Winter Carnival Dance", aliases: ["Winter Carnival Dances"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ledyard-challenge, canonical: "Ledyard Challenge", aliases: ["Ledyard Challenges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ski-jumping-competition, canonical: "Ski Jumping Competition", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-outing-club-winter-carnival, canonical: "Dartmouth Outing Club Winter Carnival", aliases: ["Dartmouth Outing Club Winter Carnivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-broomball, canonical: "Winter Carnival Broomball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-hockey-game, canonical: "Winter Carnival Hockey Game", aliases: ["Winter Carnival Hockey Games"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-ski-races, canonical: "Winter Carnival Ski Races", aliases: ["Winter Carnival Ski Race"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-snowshoe-race, canonical: "Winter Carnival Snowshoe Race", aliases: ["Winter Carnival Snowshoe Races"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-bonfire, canonical: "Winter Carnival Bonfire", aliases: ["Winter Carnival Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-ice-palace, canonical: "Winter Carnival Ice Palace", aliases: ["Winter Carnival Ice Palaces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-drag-ball, canonical: "Winter Carnival Drag Ball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-queen-pageant, canonical: "Winter Carnival Queen Pageant", aliases: ["Winter Carnival Queen Pageants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-carnival-ball, canonical: "Winter Carnival Carnival Ball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-film-festival, canonical: "Winter Carnival Film Festival", aliases: ["Winter Carnival Film Festivals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-comedy-show, canonical: "Winter Carnival Comedy Show", aliases: ["Winter Carnival Comedy Shows"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival-tubing, canonical: "Winter Carnival Tubing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

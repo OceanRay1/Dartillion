@@ -22,10 +22,49 @@ shape: recall
 slots: [2]
 status: draft
 lonePine: dartmouth-powwow
-notAnswers: ["party", "darty"]
+notAnswers: ["party", "darty", "Random fraternity party", "Regular Saturday night", "Finals Week", "Reading Days"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Homecoming | Dartmouth Night", "Winter Carnival | Carnival", "Green Key", "Commencement", "First-Year Trips | Trips | DOC Trips", "Convocation", "Class Day", "Dartmouth Powwow | Powwow | Pow Wow", "Sophomore Summer", "Family Weekend", "Dimensions", "Senior Week", "Bonfire", "Polar Bear Swim | polar plunge", "Hums", "Matriculation", "Investiture", "Dartmouth Idol", "Spring Pow-Wow", "Holi", "Diwali", "Lunar New Year", "Alumni Reunions"]
+seed:
+  - "Homecoming | Dartmouth Night | Dartmouth Homecoming"
+  - "Winter Carnival | Carnival"
+  - "Green Key"
+  - "Commencement"
+  - "First-Year Trips | Trips | DOC Trips"
+  - "Convocation"
+  - "Class Day"
+  - "Dartmouth Powwow | Powwow | Pow Wow"
+  - "Sophomore Summer"
+  - "Family Weekend | Dartmouth Family Weekend"
+  - "Dimensions"
+  - "Senior Week"
+  - "Bonfire"
+  - "Polar Bear Swim | polar plunge"
+  - "Hums"
+  - "Matriculation"
+  - "Investiture"
+  - "Dartmouth Idol"
+  - "Spring Pow-Wow"
+  - "Holi"
+  - "Diwali"
+  - "Lunar New Year"
+  - "Alumni Reunions"
+  - "Big Green Weekend | Big Weekend"
+  - "Spring Fling"
+  - "Dartmouth on Location"
+  - "Dartmouth Entrepreneurial Network Startup Week"
+  - "Dartmouth Film Festival"
+  - "Dartmouth Greek Week"
+  - "Dartmouth Relay for Life"
+  - "Dartmouth Sustainability Week"
+  - "Dartmouth Humanitarian Engineering Summit"
+  - "Dartmouth Undergraduate Research Symposium"
+  - "Dartmouth Student Assembly Winter Carnival"
+  - "Dartmouth Welcome Week"
+  - "Dartmouth Alumni Weekend"
+  - "Dartmouth Commencement Weekend"
+  - "Dartmouth Reunions"
+  - "Dartmouth Club Sports Championships"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
@@ -33,26 +72,42 @@ harvest:
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Traditions"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Powwow", "Pow Wow", "Dartmouth Powwows"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [niche], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Dartmouth Powwow is listed in History and Traditions.", sources: [history-traditions] } }
-  - { id: homecoming, canonical: "Homecoming", aliases: ["Dartmouth Night"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-powwow, canonical: "Dartmouth Powwow", aliases: ["Powwow", "Pow Wow", "Dartmouth Powwows"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [niche], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "A powwow is a gathering with dances held by many Native American and Canadian First Nations communities.", sources: [wiki-powwow] } }
+  - { id: homecoming, canonical: "Homecoming", aliases: ["Dartmouth Night", "Dartmouth Homecoming"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Carnival", "Winter Carnivals"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: green-key, canonical: "Green Key", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: commencement, canonical: "Commencement", aliases: ["Commencements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["Trips", "DOC Trips", "First-Year Trip"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: convocation, canonical: "Convocation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: class-day, canonical: "Class Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: convocation, canonical: "Convocation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-day, canonical: "Class Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sophomore-summer, canonical: "Sophomore Summer", aliases: ["Sophomore Summers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: family-weekend, canonical: "Family Weekend", aliases: ["Family Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: family-weekend, canonical: "Family Weekend", aliases: ["Dartmouth Family Weekend", "Family Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dimensions, canonical: "Dimensions", aliases: ["Dimension"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-week, canonical: "Senior Week", aliases: ["Senior Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bonfire, canonical: "Bonfire", aliases: ["Bonfires"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bonfire, canonical: "Bonfire", aliases: ["Bonfires"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: polar-bear-swim, canonical: "Polar Bear Swim", aliases: ["polar plunge", "Polar Bear Swims"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: matriculation, canonical: "Matriculation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: investiture, canonical: "Investiture", aliases: ["Investitures"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-idol, canonical: "Dartmouth Idol", aliases: ["Dartmouth Idols"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: spring-pow-wow, canonical: "Spring Pow-Wow", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: holi, canonical: "Holi", aliases: ["Holis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: diwali, canonical: "Diwali", aliases: ["Diwalis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lunar-new-year, canonical: "Lunar New Year", aliases: ["Lunar New Years"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alumni-reunions, canonical: "Alumni Reunions", aliases: ["Alumni Reunion"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: holi, canonical: "Holi", aliases: ["Holis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: diwali, canonical: "Diwali", aliases: ["Diwalis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lunar-new-year, canonical: "Lunar New Year", aliases: ["Lunar New Years"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alumni-reunions, canonical: "Alumni Reunions", aliases: ["Alumni Reunion"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: big-green-weekend, canonical: "Big Green Weekend", aliases: ["Big Weekend", "Big Green Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spring-fling, canonical: "Spring Fling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-on-location, canonical: "Dartmouth on Location", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-entrepreneurial-network-startup-week, canonical: "Dartmouth Entrepreneurial Network Startup Week", aliases: ["Dartmouth Entrepreneurial Network Startup Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-film-festival, canonical: "Dartmouth Film Festival", aliases: ["Dartmouth Film Festivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-greek-week, canonical: "Dartmouth Greek Week", aliases: ["Dartmouth Greek Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-relay-for-life, canonical: "Dartmouth Relay for Life", aliases: ["Dartmouth Relay for Lifes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-sustainability-week, canonical: "Dartmouth Sustainability Week", aliases: ["Dartmouth Sustainability Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-humanitarian-engineering-summit, canonical: "Dartmouth Humanitarian Engineering Summit", aliases: ["Dartmouth Humanitarian Engineering Summits"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-undergraduate-research-symposium, canonical: "Dartmouth Undergraduate Research Symposium", aliases: ["Dartmouth Undergraduate Research Symposiums"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-student-assembly-winter-carnival, canonical: "Dartmouth Student Assembly Winter Carnival", aliases: ["Dartmouth Student Assembly Winter Carnivals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-welcome-week, canonical: "Dartmouth Welcome Week", aliases: ["Dartmouth Welcome Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-alumni-weekend, canonical: "Dartmouth Alumni Weekend", aliases: ["Dartmouth Alumni Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-commencement-weekend, canonical: "Dartmouth Commencement Weekend", aliases: ["Dartmouth Commencement Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-reunions, canonical: "Dartmouth Reunions", aliases: ["Dartmouth Reunion"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-club-sports-championships, canonical: "Dartmouth Club Sports Championships", aliases: ["Dartmouth Club Sports Championship"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

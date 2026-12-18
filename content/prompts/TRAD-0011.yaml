@@ -6,28 +6,77 @@ family: trad
 shape: recall
 slots: [3]
 status: draft
-lonePine: class-reunions
-notAnswers: []
+lonePine: senior-last-lecture
+notAnswers: ["Green Key", "Winter Carnival", "Homecoming"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["First-Year Trips", "Sophomore Summer", "Class Day", "Commencement", "class numerals", "the Worst Class Ever chant", "Matriculation", "Convocation", "Senior Week", "senior cane", "Senior Symposium", "class gift", "Sophomore Summer Tubestock", "freshman beanies", "class reunions"]
+seed:
+  - "First-Year Trips | Trips"
+  - "Sophomore Summer"
+  - "Class Day"
+  - "Commencement"
+  - "class numerals"
+  - "the Worst Class Ever chant"
+  - "Matriculation"
+  - "Convocation"
+  - "Senior Week"
+  - "senior cane"
+  - "Senior Symposium"
+  - "class gift"
+  - "Sophomore Summer Tubestock"
+  - "freshman beanies"
+  - "class reunions"
+  - "Freshman Bonfire Lap"
+  - "Sophomore Summer on Campus"
+  - "Junior Year Abroad"
+  - "Study Abroad"
+  - "Senior Class Gift"
+  - "Senior Class Photo"
+  - "Senior Society Induction"
+  - "Senior Salute"
+  - "Senior Prom"
+  - "Senior Toast"
+  - "Senior Dinner"
+  - "Graduation Procession"
+  - "Senior Last Lecture"
+  - "Freshman Class Photo"
+  - "Freshman Orientation"
+  - "Freshman Fall"
+  - "Sophomore Summer Internship"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: class-reunions, canonical: "Class reunions", aliases: ["Class reunion"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Class reunions is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["First-Year Trip"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: senior-last-lecture, canonical: "Senior Last Lecture", aliases: ["Senior Last Lectures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Senior Last Lecture is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: first-year-trips, canonical: "First-Year Trips", aliases: ["Trips", "First-Year Trip"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: sophomore-summer, canonical: "Sophomore Summer", aliases: ["Sophomore Summers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: class-day, canonical: "Class Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: commencement, canonical: "Commencement", aliases: ["Commencements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: class-numerals, canonical: "Class numerals", aliases: ["Class numeral"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-worst-class-ever-chant, canonical: "the Worst Class Ever chant", aliases: ["the Worst Class Ever chants", "Worst Class Ever chants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: matriculation, canonical: "Matriculation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: commencement, canonical: "Commencement", aliases: ["Commencements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-numerals, canonical: "Class numerals", aliases: ["Class numeral"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-worst-class-ever-chant, canonical: "the Worst Class Ever chant", aliases: ["the Worst Class Ever chants", "Worst Class Ever chants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: matriculation, canonical: "Matriculation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: convocation, canonical: "Convocation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-week, canonical: "Senior Week", aliases: ["Senior Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-cane, canonical: "Senior cane", aliases: ["Senior canes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-symposium, canonical: "Senior Symposium", aliases: ["Senior Symposiums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: class-gift, canonical: "Class gift", aliases: ["Class gifts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sophomore-summer-tubestock, canonical: "Sophomore Summer Tubestock", aliases: ["Sophomore Summer Tubestocks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: freshman-beanies, canonical: "Freshman beanies", aliases: ["Freshman beany", "Freshman beanie"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sophomore-summer-tubestock, canonical: "Sophomore Summer Tubestock", aliases: ["Sophomore Summer Tubestocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-beanies, canonical: "Freshman beanies", aliases: ["Freshman beany", "Freshman beanie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-reunions, canonical: "Class reunions", aliases: ["Class reunion"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-bonfire-lap, canonical: "Freshman Bonfire Lap", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sophomore-summer-on-campus, canonical: "Sophomore Summer on Campus", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: junior-year-abroad, canonical: "Junior Year Abroad", aliases: ["Junior Year Abroads"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: study-abroad, canonical: "Study Abroad", aliases: ["Study Abroads"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-class-gift, canonical: "Senior Class Gift", aliases: ["Senior Class Gifts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-class-photo, canonical: "Senior Class Photo", aliases: ["Senior Class Photos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-society-induction, canonical: "Senior Society Induction", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-salute, canonical: "Senior Salute", aliases: ["Senior Salutes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-prom, canonical: "Senior Prom", aliases: ["Senior Proms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-toast, canonical: "Senior Toast", aliases: ["Senior Toasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-dinner, canonical: "Senior Dinner", aliases: ["Senior Dinners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: graduation-procession, canonical: "Graduation Procession", aliases: ["Graduation Processions"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-class-photo, canonical: "Freshman Class Photo", aliases: ["Freshman Class Photos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-orientation, canonical: "Freshman Orientation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-fall, canonical: "Freshman Fall", aliases: ["Freshman Falls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sophomore-summer-internship, canonical: "Sophomore Summer Internship", aliases: ["Sophomore Summer Internships"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

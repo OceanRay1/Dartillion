@@ -6,11 +6,84 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: ta
-notAnswers: ["lol", "omg"]
+lonePine: fysep
+notAnswers: ["lol", "omg", "Ivy League", "NCAA", "SAT", "GPA"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["FoCo", "DOC", "FFB", "KAF", "DDS", "LSA", "FSP", "DBA", "D-Plan | DPlan", "TL", "UGA", "ORL", "OPAL", "CS", "QSS", "ENGS", "BVAC", "ECSC", "LSC", "DALI", "DHMC", "AT", "PBK", "IFC", "Panhell", "NPHC", "WDCR", "LNC", "MDF", "MRL", "OPO", "H-Croo", "NAD", "AAm", "WGSS", "The D | the Dartmouth", "X-hour", "TA"]
+seed:
+  - "FoCo | Class of 1953 Commons"
+  - "DOC | Dartmouth Outing Club"
+  - "FFB | First Floor Berry"
+  - "KAF | King Arthur Flour"
+  - "DDS | Dartmouth Dining Services"
+  - "LSA | Language Study Abroad"
+  - "FSP | Foreign Study Program"
+  - "DBA | Declining Balance Account"
+  - "D-Plan | DPlan | Dartmouth Plan"
+  - "TL"
+  - "UGA"
+  - "ORL"
+  - "OPAL | Office of Pluralism and Leadership"
+  - "CS"
+  - "QSS"
+  - "ENGS"
+  - "BVAC"
+  - "ECSC"
+  - "LSC"
+  - "DALI | Dartmouth Applied Learning and Innovation"
+  - "DHMC"
+  - "AT"
+  - "PBK"
+  - "IFC"
+  - "Panhell"
+  - "NPHC"
+  - "WDCR | Dartmouth College Radio"
+  - "LNC"
+  - "MDF"
+  - "MRL"
+  - "OPO | Outdoor Programs Office"
+  - "H-Croo"
+  - "NAD"
+  - "AAm"
+  - "WGSS"
+  - "The D | the Dartmouth"
+  - "X-hour"
+  - "TA"
+  - "COSO | Committee on Student Organizations"
+  - "UFC | Undergraduate Finance Committee"
+  - "DOSA | Dean of Student Affairs"
+  - "OED | Office of External and Developmental Programs"
+  - "ORC | Outdoor Recreation Center"
+  - "DCAL | Dartmouth Center for the Advancement of Learning"
+  - "DCAD | Dartmouth Center for the Advancement of Digital Arts"
+  - "DALI Lab | Dartmouth Applied Learning and Innovation Lab"
+  - "TSA | Technology Services at Dartmouth"
+  - "ITS | Information Technology Services"
+  - "D-PATH | Dartmouth Pre-Health Advising"
+  - "LSP | Language Study Program"
+  - "DSP | Domestic Study Program"
+  - "RAP | Residential Academic Program"
+  - "FYSEP | First-Year Student Enrichment Program"
+  - "FYRE | First-Year Research Experience"
+  - "DCSI | Dartmouth Center for Social Impact"
+  - "DTV | Dartmouth Television"
+  - "WFRD | 99 Rock"
+  - "DPU | Dartmouth Political Union"
+  - "DIPP | Dartmouth Investment and Philanthropy Program"
+  - "DFA | Dartmouth Finance Association"
+  - "DMC | Dartmouth Mountaineering Club"
+  - "DGB | Dartmouth Green"
+  - "BEMA | Big Empty Meeting Area"
+  - "PB | Programming Board"
+  - "SAF | Student Activities Fee"
+  - "S&S | Safety and Security"
+  - "H-PO | Hanover Police"
+  - "2FB | Second Floor Berry"
+  - "3FB | Third Floor Berry"
+  - "4FB | Fourth Floor Berry"
+  - "BETA | Beta Alpha Omega"
+  - "GLOS | Greek Leadership Organization"
+  - "CFS | Center for Financial Stability"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-glossary", kind: "page", pick: "bold", maxWords: 4, url: "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary" }
@@ -19,41 +92,76 @@ harvest:
   - { source: "home-a-z", kind: "page", pick: "links", keep: "^[A-Z&.-]{2,7}$", url: "https://home.dartmouth.edu/a-z-site-index" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: ta, canonical: "TA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "TA is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: foco, canonical: "FoCo", aliases: ["FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: doc, canonical: "DOC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ffb, canonical: "FFB", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kaf, canonical: "KAF", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dds, canonical: "DDS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lsa, canonical: "LSA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fsp, canonical: "FSP", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dba, canonical: "DBA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: d-plan, canonical: "D-Plan", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tl, canonical: "TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: orl, canonical: "ORL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: opal, canonical: "OPAL", aliases: ["OPALs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cs, canonical: "CS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: qss, canonical: "QSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fysep, canonical: "FYSEP", aliases: ["First-Year Student Enrichment Program", "FYSEPs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "FYSEP is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: foco, canonical: "FoCo", aliases: ["Class of 1953 Commons", "FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: doc, canonical: "DOC", aliases: ["Dartmouth Outing Club"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ffb, canonical: "FFB", aliases: ["First Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kaf, canonical: "KAF", aliases: ["King Arthur Flour"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dds, canonical: "DDS", aliases: ["Dartmouth Dining Services"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsa, canonical: "LSA", aliases: ["Language Study Abroad"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fsp, canonical: "FSP", aliases: ["Foreign Study Program"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dba, canonical: "DBA", aliases: ["Declining Balance Account"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: d-plan, canonical: "D-Plan", aliases: ["Dartmouth Plan"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tl, canonical: "TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orl, canonical: "ORL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: opal, canonical: "OPAL", aliases: ["Office of Pluralism and Leadership", "OPALs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cs, canonical: "CS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: qss, canonical: "QSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: engs, canonical: "ENGS", aliases: ["ENG"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bvac, canonical: "BVAC", aliases: ["BVACs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lsc, canonical: "LSC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dali, canonical: "DALI", aliases: ["DALIs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali, canonical: "DALI", aliases: ["Dartmouth Applied Learning and Innovation", "DALIs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dhmc, canonical: "DHMC", aliases: ["DHMCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: at, canonical: "AT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pbk, canonical: "PBK", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ifc, canonical: "IFC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: panhell, canonical: "Panhell", aliases: ["Panhells"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: nphc, canonical: "NPHC", aliases: ["NPHCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wdcr, canonical: "WDCR", aliases: ["WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wdcr, canonical: "WDCR", aliases: ["Dartmouth College Radio", "WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lnc, canonical: "LNC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mdf, canonical: "MDF", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mrl, canonical: "MRL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: opo, canonical: "OPO", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: h-croo, canonical: "H-Croo", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: nad, canonical: "NAD", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: aam, canonical: "AAm", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wgss, canonical: "WGSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-d, canonical: "The D", aliases: ["the Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: x-hour, canonical: "X-hour", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: opo, canonical: "OPO", aliases: ["Outdoor Programs Office"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: h-croo, canonical: "H-Croo", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nad, canonical: "NAD", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aam, canonical: "AAm", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wgss, canonical: "WGSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-d, canonical: "The D", aliases: ["the Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: x-hour, canonical: "X-hour", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ta, canonical: "TA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: coso, canonical: "COSO", aliases: ["Committee on Student Organizations", "COSOs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ufc, canonical: "UFC", aliases: ["Undergraduate Finance Committee"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dosa, canonical: "DOSA", aliases: ["Dean of Student Affairs", "DOSAs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oed, canonical: "OED", aliases: ["Office of External and Developmental Programs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orc, canonical: "ORC", aliases: ["Outdoor Recreation Center"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dcal, canonical: "DCAL", aliases: ["Dartmouth Center for the Advancement of Learning", "DCALs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dcad, canonical: "DCAD", aliases: ["Dartmouth Center for the Advancement of Digital Arts", "DCADs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali-lab, canonical: "DALI Lab", aliases: ["Dartmouth Applied Learning and Innovation Lab"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tsa, canonical: "TSA", aliases: ["Technology Services at Dartmouth"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: its, canonical: "ITS", aliases: ["Information Technology Services"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: d-path, canonical: "D-PATH", aliases: ["Dartmouth Pre-Health Advising"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsp, canonical: "LSP", aliases: ["Language Study Program"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dsp, canonical: "DSP", aliases: ["Domestic Study Program"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rap, canonical: "RAP", aliases: ["Residential Academic Program"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fyre, canonical: "FYRE", aliases: ["First-Year Research Experience", "FYREs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dcsi, canonical: "DCSI", aliases: ["Dartmouth Center for Social Impact", "DCSIs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dtv, canonical: "DTV", aliases: ["Dartmouth Television"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wfrd, canonical: "WFRD", aliases: ["99 Rock", "WFRDs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dpu, canonical: "DPU", aliases: ["Dartmouth Political Union"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dipp, canonical: "DIPP", aliases: ["Dartmouth Investment and Philanthropy Program", "DIPPs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dfa, canonical: "DFA", aliases: ["Dartmouth Finance Association"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dmc, canonical: "DMC", aliases: ["Dartmouth Mountaineering Club"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dgb, canonical: "DGB", aliases: ["Dartmouth Green"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bema, canonical: "BEMA", aliases: ["Big Empty Meeting Area", "BEMAs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pb, canonical: "PB", aliases: ["Programming Board"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: saf, canonical: "SAF", aliases: ["Student Activities Fee"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: s-s, canonical: "S&S", aliases: ["Safety and Security"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: h-po, canonical: "H-PO", aliases: ["Hanover Police"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 2fb, canonical: "2FB", aliases: ["Second Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 3fb, canonical: "3FB", aliases: ["Third Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 4fb, canonical: "4FB", aliases: ["Fourth Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beta, canonical: "BETA", aliases: ["Beta Alpha Omega", "BETAs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: glos, canonical: "GLOS", aliases: ["Greek Leadership Organization", "GLO"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cfs, canonical: "CFS", aliases: ["Center for Financial Stability"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

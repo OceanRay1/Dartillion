@@ -6,60 +6,162 @@ family: out
 shape: recall
 slots: [4]
 status: draft
-lonePine: kill-kare-state-park
-notAnswers: []
+lonePine: kettle-pond-state-park
+notAnswers: ["Acadia National Park", "Baxter State Park", "Adirondack Park"]
 aliasRules: { stripSuffixes: [" State Park", " State Forest"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Franconia Notch State Park", "Crawford Notch State Park", "Mount Sunapee State Park", "Quechee State Park", "Cardigan State Park", "Monadnock State Park", "Pillsbury State Park", "Wellington State Park", "Rollins State Park", "Echo Lake State Park", "Bear Brook State Park", "Pawtuckaway State Park", "Hampton Beach State Park", "Odiorne Point State Park", "Kingston State Park", "White Lake State Park", "Gilmanton", "Mount Ascutney State Park", "Coolidge State Park", "Calvin Coolidge State Forest", "Groton State Forest", "Smugglers’ Notch State Park", "Mount Philo State Park", "Lake Willoughby", "Silver Lake State Park", "Gifford Woods State Park", "Thetford Hill State Park", "Camel’s Hump State Park", "Mount Mansfield State Forest", "Underhill State Park", "Button Bay State Park", "Branbury State Park", "Emerald Lake State Park", "Lake Shaftsbury State Park", "Woodford State Park", "Molly Stark State Park", "Townshend State Park", "Jamaica State Park", "Fort Dummer State Park", "Allis State Park", "Elmore State Park", "Little River State Park", "Lake Carmi State Park", "Burton Island State Park", "Grand Isle State Park", "Kill Kare State Park"]
+seed:
+  - "Franconia Notch State Park"
+  - "Crawford Notch State Park"
+  - "Mount Sunapee State Park"
+  - "Quechee State Park"
+  - "Cardigan State Park"
+  - "Monadnock State Park"
+  - "Pillsbury State Park"
+  - "Wellington State Park"
+  - "Rollins State Park"
+  - "Echo Lake State Park"
+  - "Bear Brook State Park"
+  - "Pawtuckaway State Park"
+  - "Hampton Beach State Park"
+  - "Odiorne Point State Park"
+  - "Kingston State Park"
+  - "White Lake State Park"
+  - "Gilmanton"
+  - "Mount Ascutney State Park"
+  - "Coolidge State Park"
+  - "Calvin Coolidge State Forest"
+  - "Groton State Forest"
+  - "Smugglers’ Notch State Park"
+  - "Mount Philo State Park"
+  - "Lake Willoughby"
+  - "Silver Lake State Park"
+  - "Gifford Woods State Park"
+  - "Thetford Hill State Park"
+  - "Camel’s Hump State Park"
+  - "Mount Mansfield State Forest"
+  - "Underhill State Park"
+  - "Button Bay State Park"
+  - "Branbury State Park"
+  - "Emerald Lake State Park"
+  - "Lake Shaftsbury State Park"
+  - "Woodford State Park"
+  - "Molly Stark State Park"
+  - "Townshend State Park"
+  - "Jamaica State Park"
+  - "Fort Dummer State Park"
+  - "Allis State Park"
+  - "Elmore State Park"
+  - "Little River State Park"
+  - "Lake Carmi State Park"
+  - "Burton Island State Park"
+  - "Grand Isle State Park"
+  - "Kill Kare State Park"
+  - "Mount Monadnock State Park"
+  - "Ellacoya State Park"
+  - "Milan Hill State Park"
+  - "Greenfield State Park"
+  - "Winslow State Park"
+  - "Cardigan Mountain State Park"
+  - "Mollidgewock State Park"
+  - "Rhododendron State Park"
+  - "Jericho Mountain State Park"
+  - "Coleman State Park"
+  - "Maidstone State Park"
+  - "Half Moon Pond State Park"
+  - "Kettle Pond State Park"
+  - "New Discovery State Park"
+  - "Ricker Pond State Park"
+  - "Green River Reservoir State Park"
+  - "Bomoseen State Park"
+  - "Knight Point State Park"
+  - "North Hero State Park"
+  - "Camp Plymouth State Park"
+  - "Coolidge State Forest"
+  - "Green Mountain National Forest"
+  - "White Mountain National Forest"
+  - "Pisgah State Forest"
+  - "Pawtuckaway State Forest"
+  - "Kearsarge State Forest"
+  - "Cardigan State Forest"
+  - "Wadleigh State Park"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-parks-nh", kind: "wikipedia", page: "List of New Hampshire state parks", pick: "links", keep: "State Park|State Forest|Notch|Beach|Recreation|Lake" }
   - { source: "wiki-parks-vt", kind: "wikipedia", page: "List of Vermont state parks", pick: "links", keep: "State Park|State Forest|Notch|Lake|Recreation" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: kill-kare-state-park, canonical: "Kill Kare State Park", aliases: ["Kill Kare State Parks", "Kill Kare", "Kill Kares"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Kill Kare State Park is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: franconia-notch-state-park, canonical: "Franconia Notch State Park", aliases: ["Franconia Notch State Parks", "Franconia Notch", "Franconia Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: crawford-notch-state-park, canonical: "Crawford Notch State Park", aliases: ["Crawford Notch State Parks", "Crawford Notch", "Crawford Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-sunapee-state-park, canonical: "Mount Sunapee State Park", aliases: ["Mt Sunapee State Park", "Mount Sunapee State Parks", "Mount Sunapee", "Mt Sunapee", "Mount Sunapees"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: quechee-state-park, canonical: "Quechee State Park", aliases: ["Quechee State Parks", "Quechee", "Quechees"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kettle-pond-state-park, canonical: "Kettle Pond State Park", aliases: ["Kettle Pond State Parks", "Kettle Pond", "Kettle Ponds"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Kettle Pond State Park is a state park near Marshfield, Vermont, in the United States.", sources: [wiki-kettle-pond-state-park] } }
+  - { id: franconia-notch-state-park, canonical: "Franconia Notch State Park", aliases: ["Franconia Notch State Parks", "Franconia Notch", "Franconia Notchs"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: crawford-notch-state-park, canonical: "Crawford Notch State Park", aliases: ["Crawford Notch State Parks", "Crawford Notch", "Crawford Notchs"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mount-sunapee-state-park, canonical: "Mount Sunapee State Park", aliases: ["Mt Sunapee State Park", "Mount Sunapee State Parks", "Mount Sunapee", "Mt Sunapee", "Mount Sunapees"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: quechee-state-park, canonical: "Quechee State Park", aliases: ["Quechee State Parks", "Quechee", "Quechees"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: cardigan-state-park, canonical: "Cardigan State Park", aliases: ["Cardigan State Parks", "Cardigan", "Cardigans"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: monadnock-state-park, canonical: "Monadnock State Park", aliases: ["Monadnock State Parks", "Monadnock", "Monadnocks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pillsbury-state-park, canonical: "Pillsbury State Park", aliases: ["Pillsbury State Parks", "Pillsbury", "Pillsburies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wellington-state-park, canonical: "Wellington State Park", aliases: ["Wellington State Parks", "Wellington", "Wellingtons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rollins-state-park, canonical: "Rollins State Park", aliases: ["Rollins State Parks", "Rollins", "Rollin"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: echo-lake-state-park, canonical: "Echo Lake State Park", aliases: ["Echo Lake State Parks", "Echo Lake", "Echo Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bear-brook-state-park, canonical: "Bear Brook State Park", aliases: ["Bear Brook State Parks", "Bear Brook", "Bear Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pawtuckaway-state-park, canonical: "Pawtuckaway State Park", aliases: ["Pawtuckaway State Parks", "Pawtuckaway", "Pawtuckaways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hampton-beach-state-park, canonical: "Hampton Beach State Park", aliases: ["Hampton Beach State Parks", "Hampton Beach", "Hampton Beachs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: odiorne-point-state-park, canonical: "Odiorne Point State Park", aliases: ["Odiorne Point State Parks", "Odiorne Point", "Odiorne Points"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kingston-state-park, canonical: "Kingston State Park", aliases: ["Kingston State Parks", "Kingston", "Kingstons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: white-lake-state-park, canonical: "White Lake State Park", aliases: ["White Lake State Parks", "White Lake", "White Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: monadnock-state-park, canonical: "Monadnock State Park", aliases: ["Monadnock State Parks", "Monadnock", "Monadnocks"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: pillsbury-state-park, canonical: "Pillsbury State Park", aliases: ["Pillsbury State Parks", "Pillsbury", "Pillsburies"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: wellington-state-park, canonical: "Wellington State Park", aliases: ["Wellington State Parks", "Wellington", "Wellingtons"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: rollins-state-park, canonical: "Rollins State Park", aliases: ["Rollins State Parks", "Rollins", "Rollin"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: echo-lake-state-park, canonical: "Echo Lake State Park", aliases: ["Echo Lake State Parks", "Echo Lake", "Echo Lakes"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bear-brook-state-park, canonical: "Bear Brook State Park", aliases: ["Bear Brook State Parks", "Bear Brook", "Bear Brooks"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: pawtuckaway-state-park, canonical: "Pawtuckaway State Park", aliases: ["Pawtuckaway State Parks", "Pawtuckaway", "Pawtuckaways"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hampton-beach-state-park, canonical: "Hampton Beach State Park", aliases: ["Hampton Beach State Parks", "Hampton Beach", "Hampton Beachs"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: odiorne-point-state-park, canonical: "Odiorne Point State Park", aliases: ["Odiorne Point State Parks", "Odiorne Point", "Odiorne Points"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: kingston-state-park, canonical: "Kingston State Park", aliases: ["Kingston State Parks", "Kingston", "Kingstons"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: white-lake-state-park, canonical: "White Lake State Park", aliases: ["White Lake State Parks", "White Lake", "White Lakes"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: gilmanton, canonical: "Gilmanton", aliases: ["Gilmantons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-ascutney-state-park, canonical: "Mount Ascutney State Park", aliases: ["Mt Ascutney State Park", "Mount Ascutney State Parks", "Mount Ascutney", "Mt Ascutney"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: coolidge-state-park, canonical: "Coolidge State Park", aliases: ["Coolidge State Parks", "Coolidge", "Coolidges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-ascutney-state-park, canonical: "Mount Ascutney State Park", aliases: ["Mt Ascutney State Park", "Mount Ascutney State Parks", "Mount Ascutney", "Mt Ascutney"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: coolidge-state-park, canonical: "Coolidge State Park", aliases: ["Coolidge State Parks", "Coolidge", "Coolidges"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: calvin-coolidge-state-forest, canonical: "Calvin Coolidge State Forest", aliases: ["Calvin Coolidge State Forests", "Calvin Coolidge", "Calvin Coolidges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: groton-state-forest, canonical: "Groton State Forest", aliases: ["Groton State Forests", "Groton", "Grotons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: smugglers-notch-state-park, canonical: "Smugglers’ Notch State Park", aliases: ["Smugglers’ Notch State Parks", "Smugglers’ Notch", "Smugglers’ Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-philo-state-park, canonical: "Mount Philo State Park", aliases: ["Mt Philo State Park", "Mount Philo State Parks", "Mount Philo", "Mt Philo", "Mount Philos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smugglers-notch-state-park, canonical: "Smugglers’ Notch State Park", aliases: ["Smugglers’ Notch State Parks", "Smugglers’ Notch", "Smugglers’ Notchs"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mount-philo-state-park, canonical: "Mount Philo State Park", aliases: ["Mt Philo State Park", "Mount Philo State Parks", "Mount Philo", "Mt Philo", "Mount Philos"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: lake-willoughby, canonical: "Lake Willoughby", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: silver-lake-state-park, canonical: "Silver Lake State Park", aliases: ["Silver Lake State Parks", "Silver Lake", "Silver Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gifford-woods-state-park, canonical: "Gifford Woods State Park", aliases: ["Gifford Woods State Parks", "Gifford Woods", "Gifford Wood"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: thetford-hill-state-park, canonical: "Thetford Hill State Park", aliases: ["Thetford Hill State Parks", "Thetford Hill", "Thetford Hills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: camels-hump-state-park, canonical: "Camel’s Hump State Park", aliases: ["Camel’s Hump State Parks", "Camel’s Hump", "Camel’s Humps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: silver-lake-state-park, canonical: "Silver Lake State Park", aliases: ["Silver Lake State Parks", "Silver Lake", "Silver Lakes"], sources: [wiki-parks-nh, wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: gifford-woods-state-park, canonical: "Gifford Woods State Park", aliases: ["Gifford Woods State Parks", "Gifford Woods", "Gifford Wood"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: thetford-hill-state-park, canonical: "Thetford Hill State Park", aliases: ["Thetford Hill State Parks", "Thetford Hill", "Thetford Hills"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: camels-hump-state-park, canonical: "Camel’s Hump State Park", aliases: ["Camel’s Hump State Parks", "Camel’s Hump", "Camel’s Humps"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: mount-mansfield-state-forest, canonical: "Mount Mansfield State Forest", aliases: ["Mt Mansfield State Forest", "Mount Mansfield State Forests", "Mount Mansfield", "Mt Mansfield", "Mount Mansfields"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: underhill-state-park, canonical: "Underhill State Park", aliases: ["Underhill State Parks", "Underhill", "Underhills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: button-bay-state-park, canonical: "Button Bay State Park", aliases: ["Button Bay State Parks", "Button Bay"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: branbury-state-park, canonical: "Branbury State Park", aliases: ["Branbury State Parks", "Branbury", "Branburies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: emerald-lake-state-park, canonical: "Emerald Lake State Park", aliases: ["Emerald Lake State Parks", "Emerald Lake", "Emerald Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lake-shaftsbury-state-park, canonical: "Lake Shaftsbury State Park", aliases: ["Lake Shaftsbury State Parks", "Lake Shaftsbury", "Lake Shaftsburies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: woodford-state-park, canonical: "Woodford State Park", aliases: ["Woodford State Parks", "Woodford", "Woodfords"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: molly-stark-state-park, canonical: "Molly Stark State Park", aliases: ["Molly Stark State Parks", "Molly Stark", "Molly Starks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: townshend-state-park, canonical: "Townshend State Park", aliases: ["Townshend State Parks", "Townshend", "Townshends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: jamaica-state-park, canonical: "Jamaica State Park", aliases: ["Jamaica State Parks", "Jamaica", "Jamaicas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fort-dummer-state-park, canonical: "Fort Dummer State Park", aliases: ["Ft Dummer State Park", "Fort Dummer State Parks", "Fort Dummer", "Ft Dummer", "Fort Dummers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: allis-state-park, canonical: "Allis State Park", aliases: ["Allis State Parks", "Allis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: elmore-state-park, canonical: "Elmore State Park", aliases: ["Elmore State Parks", "Elmore", "Elmores"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: little-river-state-park, canonical: "Little River State Park", aliases: ["Little River State Parks", "Little River", "Little Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lake-carmi-state-park, canonical: "Lake Carmi State Park", aliases: ["Lake Carmi State Parks", "Lake Carmi", "Lake Carmis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: burton-island-state-park, canonical: "Burton Island State Park", aliases: ["Burton Island State Parks", "Burton Island", "Burton Islands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: grand-isle-state-park, canonical: "Grand Isle State Park", aliases: ["Grand Isle State Parks", "Grand Isle", "Grand Isles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: underhill-state-park, canonical: "Underhill State Park", aliases: ["Underhill State Parks", "Underhill", "Underhills"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: button-bay-state-park, canonical: "Button Bay State Park", aliases: ["Button Bay State Parks", "Button Bay"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: branbury-state-park, canonical: "Branbury State Park", aliases: ["Branbury State Parks", "Branbury", "Branburies"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: emerald-lake-state-park, canonical: "Emerald Lake State Park", aliases: ["Emerald Lake State Parks", "Emerald Lake", "Emerald Lakes"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lake-shaftsbury-state-park, canonical: "Lake Shaftsbury State Park", aliases: ["Lake Shaftsbury State Parks", "Lake Shaftsbury", "Lake Shaftsburies"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: woodford-state-park, canonical: "Woodford State Park", aliases: ["Woodford State Parks", "Woodford", "Woodfords"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: molly-stark-state-park, canonical: "Molly Stark State Park", aliases: ["Molly Stark State Parks", "Molly Stark", "Molly Starks"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: townshend-state-park, canonical: "Townshend State Park", aliases: ["Townshend State Parks", "Townshend", "Townshends"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: jamaica-state-park, canonical: "Jamaica State Park", aliases: ["Jamaica State Parks", "Jamaica", "Jamaicas"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: fort-dummer-state-park, canonical: "Fort Dummer State Park", aliases: ["Ft Dummer State Park", "Fort Dummer State Parks", "Fort Dummer", "Ft Dummer", "Fort Dummers"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: allis-state-park, canonical: "Allis State Park", aliases: ["Allis State Parks", "Allis"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: elmore-state-park, canonical: "Elmore State Park", aliases: ["Elmore State Parks", "Elmore", "Elmores"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: little-river-state-park, canonical: "Little River State Park", aliases: ["Little River State Parks", "Little River", "Little Rivers"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lake-carmi-state-park, canonical: "Lake Carmi State Park", aliases: ["Lake Carmi State Parks", "Lake Carmi", "Lake Carmis"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: burton-island-state-park, canonical: "Burton Island State Park", aliases: ["Burton Island State Parks", "Burton Island", "Burton Islands"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: grand-isle-state-park, canonical: "Grand Isle State Park", aliases: ["Grand Isle State Parks", "Grand Isle", "Grand Isles"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: kill-kare-state-park, canonical: "Kill Kare State Park", aliases: ["Kill Kare State Parks", "Kill Kare", "Kill Kares"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mount-monadnock-state-park, canonical: "Mount Monadnock State Park", aliases: ["Mt Monadnock State Park", "Mount Monadnock State Parks", "Mount Monadnock", "Mt Monadnock", "Mount Monadnocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ellacoya-state-park, canonical: "Ellacoya State Park", aliases: ["Ellacoya State Parks", "Ellacoya", "Ellacoyas"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: milan-hill-state-park, canonical: "Milan Hill State Park", aliases: ["Milan Hill State Parks", "Milan Hill", "Milan Hills"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: greenfield-state-park, canonical: "Greenfield State Park", aliases: ["Greenfield State Parks", "Greenfield", "Greenfields"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: winslow-state-park, canonical: "Winslow State Park", aliases: ["Winslow State Parks", "Winslow", "Winslows"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cardigan-mountain-state-park, canonical: "Cardigan Mountain State Park", aliases: ["Cardigan Mountain State Parks", "Cardigan Mountain", "Cardigan Mountains"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: mollidgewock-state-park, canonical: "Mollidgewock State Park", aliases: ["Mollidgewock State Parks", "Mollidgewock", "Mollidgewocks"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: rhododendron-state-park, canonical: "Rhododendron State Park", aliases: ["Rhododendron State Parks", "Rhododendron", "Rhododendrons"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: jericho-mountain-state-park, canonical: "Jericho Mountain State Park", aliases: ["Jericho Mountain State Parks", "Jericho Mountain", "Jericho Mountains"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: coleman-state-park, canonical: "Coleman State Park", aliases: ["Coleman State Parks", "Coleman", "Colemans"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: maidstone-state-park, canonical: "Maidstone State Park", aliases: ["Maidstone State Parks", "Maidstone", "Maidstones"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: half-moon-pond-state-park, canonical: "Half Moon Pond State Park", aliases: ["Half Moon Pond State Parks", "Half Moon Pond", "Half Moon Ponds"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: new-discovery-state-park, canonical: "New Discovery State Park", aliases: ["New Discovery State Parks", "New Discovery", "New Discoveries"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ricker-pond-state-park, canonical: "Ricker Pond State Park", aliases: ["Ricker Pond State Parks", "Ricker Pond", "Ricker Ponds"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: green-river-reservoir-state-park, canonical: "Green River Reservoir State Park", aliases: ["Green River Reservoir State Parks", "Green River Reservoir", "Green River Reservoirs"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: bomoseen-state-park, canonical: "Bomoseen State Park", aliases: ["Bomoseen State Parks", "Bomoseen", "Bomoseens"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: knight-point-state-park, canonical: "Knight Point State Park", aliases: ["Knight Point State Parks", "Knight Point", "Knight Points"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: north-hero-state-park, canonical: "North Hero State Park", aliases: ["North Hero State Parks", "North Hero", "North Heros"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: camp-plymouth-state-park, canonical: "Camp Plymouth State Park", aliases: ["Camp Plymouth State Parks", "Camp Plymouth", "Camp Plymouths"], sources: [wiki-parks-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: coolidge-state-forest, canonical: "Coolidge State Forest", aliases: ["Coolidge State Forests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-mountain-national-forest, canonical: "Green Mountain National Forest", aliases: ["Green Mountain National Forests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-mountain-national-forest, canonical: "White Mountain National Forest", aliases: ["White Mountain National Forests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pisgah-state-forest, canonical: "Pisgah State Forest", aliases: ["Pisgah State Forests", "Pisgah", "Pisgahs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pawtuckaway-state-forest, canonical: "Pawtuckaway State Forest", aliases: ["Pawtuckaway State Forests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kearsarge-state-forest, canonical: "Kearsarge State Forest", aliases: ["Kearsarge State Forests", "Kearsarge", "Kearsarges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cardigan-state-forest, canonical: "Cardigan State Forest", aliases: ["Cardigan State Forests"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wadleigh-state-park, canonical: "Wadleigh State Park", aliases: ["Wadleigh State Parks", "Wadleigh", "Wadleighs"], sources: [wiki-parks-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }

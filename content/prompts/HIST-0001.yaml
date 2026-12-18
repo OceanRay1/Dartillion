@@ -6,11 +6,36 @@ family: history
 shape: recall
 slots: [5]
 status: draft
-lonePine: luge-run
-notAnswers: []
+lonePine: the-freshman-sweep
+notAnswers: ["First-Year Trips", "Green Key", "Ledyard Challenge", "Dartmouth Night"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Queen of the Snows", "freshman beanies", "Carnival ball", "keg jump", "Outdoor Evening", "the ’shmenu", "Hums", "Dartmouth Indian mascot", "Psi U keg jump", "Tubestock", "compulsory chapel", "freshman rules", "luge run"]
+seed:
+  - "Queen of the Snows | Winter Carnival Queen"
+  - "freshman beanies | Freshman Caps"
+  - "Carnival ball"
+  - "keg jump"
+  - "Outdoor Evening"
+  - "the ’shmenu"
+  - "Hums"
+  - "Dartmouth Indian mascot"
+  - "Psi U keg jump"
+  - "Tubestock"
+  - "compulsory chapel"
+  - "freshman rules"
+  - "luge run"
+  - "Cane Rush"
+  - "Wet Down"
+  - "Football Rush"
+  - "Old Chariot Races"
+  - "Indian Head Graduation Canes"
+  - "Freshman Football Rush"
+  - "Rushing the Field at Homecoming | Freshman Field Rush"
+  - "Freshman Fagging"
+  - "Freshman Class Lap-Running"
+  - "The Freshman Sweep"
+  - "Sophomore-Freshman Tug of War"
+  - "Freshman-Sophomore Interclass Cane Competition"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "d-2009-dartspeak", kind: "page", pick: "bold", url: "https://www.thedartmouth.com/article/2009/07/here-lies-the-life-death-and-legacy-of-dartspeak" }
@@ -18,16 +43,28 @@ harvest:
   - { source: "dartmouth-greek-history", kind: "page", pick: "bold", url: "https://www.thedartmouth.com/article/2025/09/friel-a-history-of-greek-life-at-dartmouth" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: luge-run, canonical: "Luge run", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Luge run is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: queen-of-the-snows, canonical: "Queen of the Snows", aliases: ["Queen of the Snow"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: freshman-beanies, canonical: "Freshman beanies", aliases: ["Freshman beany", "Freshman beanie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-freshman-sweep, canonical: "The Freshman Sweep", aliases: ["The Freshman Sweeps", "Freshman Sweeps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Freshman Sweep is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: queen-of-the-snows, canonical: "Queen of the Snows", aliases: ["Winter Carnival Queen", "Queen of the Snow"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-beanies, canonical: "Freshman beanies", aliases: ["Freshman Caps", "Freshman beany", "Freshman beanie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: carnival-ball, canonical: "Carnival ball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: keg-jump, canonical: "Keg jump", aliases: ["Keg jumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: outdoor-evening, canonical: "Outdoor Evening", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keg-jump, canonical: "Keg jump", aliases: ["Keg jumps"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: outdoor-evening, canonical: "Outdoor Evening", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-shmenu, canonical: "The ’shmenu", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-indian-mascot, canonical: "Dartmouth Indian mascot", aliases: ["Dartmouth Indian mascots"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: psi-u-keg-jump, canonical: "Psi U keg jump", aliases: ["Psi U keg jumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tubestock, canonical: "Tubestock", aliases: ["Tubestocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: compulsory-chapel, canonical: "Compulsory chapel", aliases: ["Compulsory chapels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: freshman-rules, canonical: "Freshman rules", aliases: ["Freshman rule"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-rules, canonical: "Freshman rules", aliases: ["Freshman rule"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: luge-run, canonical: "Luge run", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cane-rush, canonical: "Cane Rush", aliases: ["Cane Rushs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wet-down, canonical: "Wet Down", aliases: ["Wet Downs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: football-rush, canonical: "Football Rush", aliases: ["Football Rushs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: old-chariot-races, canonical: "Old Chariot Races", aliases: ["Old Chariot Race"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: indian-head-graduation-canes, canonical: "Indian Head Graduation Canes", aliases: ["Indian Head Graduation Cane"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-football-rush, canonical: "Freshman Football Rush", aliases: ["Freshman Football Rushs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rushing-the-field-at-homecoming, canonical: "Rushing the Field at Homecoming", aliases: ["Freshman Field Rush"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-fagging, canonical: "Freshman Fagging", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-class-lap-running, canonical: "Freshman Class Lap-Running", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sophomore-freshman-tug-of-war, canonical: "Sophomore-Freshman Tug of War", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-sophomore-interclass-cane-competition, canonical: "Freshman-Sophomore Interclass Cane Competition", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

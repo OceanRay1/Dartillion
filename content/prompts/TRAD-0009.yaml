@@ -6,11 +6,69 @@ family: trad
 shape: recall
 slots: [2]
 status: draft
-lonePine: square-dancing
-notAnswers: []
+lonePine: participate-in-a-tripper-sing
+notAnswers: ["Attend a Lecture", "Take Midterms", "Rush a Fraternity", "Move Into Your Dorm"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the Croo show", "sunrike", "the Lodj", "dancing the Salty Dog Rag", "H-Croo welcome", "flair", "the bus ride", "the Ravine Lodge", "telling the Doc Benton story", "the trippee drop-off", "meeting your TL", "the Skiway", "the Sklodj", "swimming", "cooking over a stove", "trip songs", "the Alma Mater", "the Moosilauke hike", "getting your flair", "square dancing"]
+seed:
+  - "the Croo show"
+  - "sunrike"
+  - "the Lodj"
+  - "dancing the Salty Dog Rag"
+  - "H-Croo welcome"
+  - "flair"
+  - "the bus ride"
+  - "the Ravine Lodge"
+  - "telling the Doc Benton story"
+  - "the trippee drop-off"
+  - "meeting your TL"
+  - "the Skiway"
+  - "the Sklodj"
+  - "swimming"
+  - "cooking over a stove"
+  - "trip songs"
+  - "the Alma Mater"
+  - "the Moosilauke hike"
+  - "getting your flair"
+  - "square dancing"
+  - "Sing Songs"
+  - "Hike"
+  - "Eat Meals Together"
+  - "Make New Friends"
+  - "Camp Outdoors"
+  - "Sleep in Cabins"
+  - "Meet Upperclassmen"
+  - "Play Games"
+  - "Go Canoeing"
+  - "Go Swimming"
+  - "Tell Stories"
+  - "Roast Marshmallows"
+  - "Make S'mores"
+  - "Go Backpacking"
+  - "Visit the DOC Lodj"
+  - "Ride the Bus to the Trip Site"
+  - "Meet Your Trippees"
+  - "Meet Your Trip Leader"
+  - "Learn Dartmouth Traditions"
+  - "Learn the Dartmouth Alma Mater"
+  - "Visit the Moosilauke Ravine Lodge"
+  - "Eat at the Lodj"
+  - "Participate in a Tripper Sing"
+  - "Sing the Alma Mater"
+  - "Play Icebreaker Games"
+  - "Share Personal Stories"
+  - "Explore the Outdoors"
+  - "Learn Outdoor Skills"
+  - "Do Trail Work"
+  - "Go Rock Climbing"
+  - "Go Mountain Biking"
+  - "Paddle a Canoe"
+  - "Sleep in a Tent"
+  - "Stay in a Cabin"
+  - "Have a Campfire"
+  - "Meet Other First-Years"
+  - "Get Your Trip Assignment"
+  - "Take a Group Photo"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-halsey-trips", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean" }
@@ -18,23 +76,61 @@ harvest:
   - { source: "adm-halsey-hcroo", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/node/51846" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: square-dancing, canonical: "Square dancing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Square dancing is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: participate-in-a-tripper-sing, canonical: "Participate in a Tripper Sing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Participate in a Tripper Sing is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: the-croo-show, canonical: "the Croo show", aliases: ["the Croo shows", "Croo shows"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sunrike, canonical: "Sunrike", aliases: ["Sunrikes"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: the-lodj, canonical: "the Lodj", aliases: ["the Lodjs", "Lodjs"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: dancing-the-salty-dog-rag, canonical: "dancing the Salty Dog Rag", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: h-croo-welcome, canonical: "H-Croo welcome", aliases: ["H-Croo welcomes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: flair, canonical: "Flair", aliases: ["Flairs"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: the-bus-ride, canonical: "The bus ride", aliases: ["The bus rides", "bus rides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-ravine-lodge, canonical: "the Ravine Lodge", aliases: ["the Ravine Lodges", "Ravine Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: telling-the-doc-benton-story, canonical: "telling the Doc Benton story", aliases: ["telling the Doc Benton stories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-trippee-drop-off, canonical: "The trippee drop-off", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: meeting-your-tl, canonical: "meeting your TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-skiway, canonical: "the Skiway", aliases: ["the Skiways", "Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-sklodj, canonical: "the Sklodj", aliases: ["the Sklodjs", "Sklodjs"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: h-croo-welcome, canonical: "H-Croo welcome", aliases: ["H-Croo welcomes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: flair, canonical: "Flair", aliases: ["Flairs"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-bus-ride, canonical: "The bus ride", aliases: ["The bus rides", "bus rides"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-ravine-lodge, canonical: "the Ravine Lodge", aliases: ["the Ravine Lodges", "Ravine Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: telling-the-doc-benton-story, canonical: "telling the Doc Benton story", aliases: ["telling the Doc Benton stories"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-trippee-drop-off, canonical: "The trippee drop-off", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meeting-your-tl, canonical: "meeting your TL", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-skiway, canonical: "the Skiway", aliases: ["the Skiways", "Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-sklodj, canonical: "the Sklodj", aliases: ["the Sklodjs", "Sklodjs"], sources: [adm-halsey-trips, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: swimming, canonical: "Swimming", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cooking-over-a-stove, canonical: "Cooking over a stove", aliases: ["Cooking over a stoves"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: trip-songs, canonical: "Trip songs", aliases: ["Trip song"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-alma-mater, canonical: "the Alma Mater", aliases: ["the Alma Maters", "Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-moosilauke-hike, canonical: "the Moosilauke hike", aliases: ["the Moosilauke hikes", "Moosilauke hikes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: getting-your-flair, canonical: "Getting your flair", aliases: ["Getting your flairs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-alma-mater, canonical: "the Alma Mater", aliases: ["the Alma Maters", "Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-moosilauke-hike, canonical: "the Moosilauke hike", aliases: ["the Moosilauke hikes", "Moosilauke hikes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: getting-your-flair, canonical: "Getting your flair", aliases: ["Getting your flairs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: square-dancing, canonical: "Square dancing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sing-songs, canonical: "Sing Songs", aliases: ["Sing Song"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hike, canonical: "Hike", aliases: ["Hikes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eat-meals-together, canonical: "Eat Meals Together", aliases: ["Eat Meals Togethers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: make-new-friends, canonical: "Make New Friends", aliases: ["Make New Friend"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: camp-outdoors, canonical: "Camp Outdoors", aliases: ["Camp Outdoor"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sleep-in-cabins, canonical: "Sleep in Cabins", aliases: ["Sleep in Cabin"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meet-upperclassmen, canonical: "Meet Upperclassmen", aliases: ["Meet Upperclassmens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-games, canonical: "Play Games", aliases: ["Play Game"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: go-canoeing, canonical: "Go Canoeing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: go-swimming, canonical: "Go Swimming", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tell-stories, canonical: "Tell Stories", aliases: ["Tell Story", "Tell Storie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: roast-marshmallows, canonical: "Roast Marshmallows", aliases: ["Roast Marshmallow"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: make-smores, canonical: "Make S'mores", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: go-backpacking, canonical: "Go Backpacking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: visit-the-doc-lodj, canonical: "Visit the DOC Lodj", aliases: ["Visit the DOC Lodjs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ride-the-bus-to-the-trip-site, canonical: "Ride the Bus to the Trip Site", aliases: ["Ride the Bus to the Trip Sites"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meet-your-trippees, canonical: "Meet Your Trippees", aliases: ["Meet Your Trippee"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meet-your-trip-leader, canonical: "Meet Your Trip Leader", aliases: ["Meet Your Trip Leaders"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: learn-dartmouth-traditions, canonical: "Learn Dartmouth Traditions", aliases: ["Learn Dartmouth Tradition"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: learn-the-dartmouth-alma-mater, canonical: "Learn the Dartmouth Alma Mater", aliases: ["Learn the Dartmouth Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: visit-the-moosilauke-ravine-lodge, canonical: "Visit the Moosilauke Ravine Lodge", aliases: ["Visit the Moosilauke Ravine Lodges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eat-at-the-lodj, canonical: "Eat at the Lodj", aliases: ["Eat at the Lodjs", "Eat"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sing-the-alma-mater, canonical: "Sing the Alma Mater", aliases: ["Sing the Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-icebreaker-games, canonical: "Play Icebreaker Games", aliases: ["Play Icebreaker Game"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: share-personal-stories, canonical: "Share Personal Stories", aliases: ["Share Personal Story", "Share Personal Storie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: explore-the-outdoors, canonical: "Explore the Outdoors", aliases: ["Explore the Outdoor"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: learn-outdoor-skills, canonical: "Learn Outdoor Skills", aliases: ["Learn Outdoor Skill"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: do-trail-work, canonical: "Do Trail Work", aliases: ["Do Trail Works"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: go-rock-climbing, canonical: "Go Rock Climbing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: go-mountain-biking, canonical: "Go Mountain Biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paddle-a-canoe, canonical: "Paddle a Canoe", aliases: ["Paddle a Canoes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sleep-in-a-tent, canonical: "Sleep in a Tent", aliases: ["Sleep in a Tents"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stay-in-a-cabin, canonical: "Stay in a Cabin", aliases: ["Stay in a Cabins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: have-a-campfire, canonical: "Have a Campfire", aliases: ["Have a Campfires"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meet-other-first-years, canonical: "Meet Other First-Years", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: get-your-trip-assignment, canonical: "Get Your Trip Assignment", aliases: ["Get Your Trip Assignments"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: take-a-group-photo, canonical: "Take a Group Photo", aliases: ["Take a Group Photos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

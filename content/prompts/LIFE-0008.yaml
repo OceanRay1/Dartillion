@@ -6,28 +6,78 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: wellness-requirement
-notAnswers: []
+lonePine: complete-the-world-culture-requirement
+notAnswers: ["Take the SAT", "Apply to Dartmouth", "Join a Fraternity", "Study Abroad"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["swim test | swim requirement", "PE requirement | PE | gym requirement | phys ed", "language requirement | language", "distributive requirements | distribs | distributives", "writing requirement", "first-year seminar | FYS | freshman seminar", "Writing 5", "culminating experience | culminating", "world culture requirement", "35 courses", "residency requirement", "sophomore summer", "Writing 2-3", "QDS", "TAS", "SCI", "TLA", "SOC", "INT", "LIT", "ART", "TMV", "NW", "CI", "Western culture", "non-Western culture", "culture and identity", "wellness requirement | wellness"]
+seed:
+  - "swim test | swim requirement"
+  - "PE requirement | PE | gym requirement | phys ed"
+  - "language requirement | language"
+  - "distributive requirements | distribs | distributives"
+  - "writing requirement"
+  - "first-year seminar | FYS | freshman seminar"
+  - "Writing 5"
+  - "culminating experience | culminating"
+  - "world culture requirement"
+  - "35 courses"
+  - "residency requirement"
+  - "sophomore summer"
+  - "Writing 2-3"
+  - "QDS"
+  - "TAS"
+  - "SCI"
+  - "TLA"
+  - "SOC"
+  - "INT"
+  - "LIT"
+  - "ART"
+  - "TMV"
+  - "NW"
+  - "CI"
+  - "Western culture"
+  - "non-Western culture"
+  - "culture and identity"
+  - "wellness requirement | wellness"
+  - "Complete the Required Number of Courses"
+  - "Complete the Writing Requirement"
+  - "Complete the First-Year Writing Requirement"
+  - "Complete the Distributive Requirements"
+  - "Complete the World Culture Requirement"
+  - "Complete the Language Requirement"
+  - "Complete the Major"
+  - "Complete the Culminating Experience"
+  - "Complete the Physical Education Requirement"
+  - "Pass the Swim Test"
+  - "Complete the Sophomore Year"
+  - "Earn the Required Number of Credits"
+  - "Complete the Residence Requirement"
+  - "Complete the First-Year Seminar"
+  - "Complete the First-Year Language Requirement"
+  - "Complete the First-Year Course"
+  - "Complete the Major's Prerequisites"
+  - "Complete the Senior Year"
+  - "Submit a Senior Thesis (if required by major)"
+  - "Maintain Good Academic Standing"
+  - "Resolve Incomplete Grades"
+  - "Pay Outstanding College Bills"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-glossary", kind: "page", pick: "bold", maxWords: 4, url: "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary" }
   - { source: "adm-wellness-pe", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-groulx/my-favorite-requirement-wellness-education-dartmouth" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: wellness-requirement, canonical: "Wellness requirement", aliases: ["wellness", "Wellness requirements"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Wellness requirement is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: complete-the-world-culture-requirement, canonical: "Complete the World Culture Requirement", aliases: ["Complete the World Culture Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Complete the World Culture Requirement is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: swim-test, canonical: "Swim test", aliases: ["swim requirement", "Swim tests"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pe-requirement, canonical: "PE requirement", aliases: ["PE", "gym requirement", "phys ed", "PE requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: language-requirement, canonical: "Language requirement", aliases: ["language", "Language requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: distributive-requirements, canonical: "Distributive requirements", aliases: ["distribs", "distributives", "Distributive requirement"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: writing-requirement, canonical: "Writing requirement", aliases: ["Writing requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: first-year-seminar, canonical: "First-year seminar", aliases: ["FYS", "freshman seminar", "First-year seminars"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: writing-5, canonical: "Writing 5", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: culminating-experience, canonical: "Culminating experience", aliases: ["culminating", "Culminating experiences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: world-culture-requirement, canonical: "World culture requirement", aliases: ["World culture requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: 35-courses, canonical: "35 courses", aliases: ["35 course"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: writing-5, canonical: "Writing 5", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: culminating-experience, canonical: "Culminating experience", aliases: ["culminating", "Culminating experiences"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: world-culture-requirement, canonical: "World culture requirement", aliases: ["World culture requirements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 35-courses, canonical: "35 courses", aliases: ["35 course"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: residency-requirement, canonical: "Residency requirement", aliases: ["Residency requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sophomore-summer, canonical: "Sophomore summer", aliases: ["Sophomore summers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: writing-2-3, canonical: "Writing 2-3", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -41,7 +91,29 @@ answers:
   - { id: art, canonical: "ART", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tmv, canonical: "TMV", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: nw, canonical: "NW", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ci, canonical: "CI", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: western-culture, canonical: "Western culture", aliases: ["Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: non-western-culture, canonical: "non-Western culture", aliases: ["non-Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: culture-and-identity, canonical: "Culture and identity", aliases: ["Culture and identities"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ci, canonical: "CI", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: western-culture, canonical: "Western culture", aliases: ["Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: non-western-culture, canonical: "non-Western culture", aliases: ["non-Western cultures"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: culture-and-identity, canonical: "Culture and identity", aliases: ["Culture and identities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wellness-requirement, canonical: "Wellness requirement", aliases: ["wellness", "Wellness requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-required-number-of-courses, canonical: "Complete the Required Number of Courses", aliases: ["Complete the Required Number of Course"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-writing-requirement, canonical: "Complete the Writing Requirement", aliases: ["Complete the Writing Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-first-year-writing-requirement, canonical: "Complete the First-Year Writing Requirement", aliases: ["Complete the First-Year Writing Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-distributive-requirements, canonical: "Complete the Distributive Requirements", aliases: ["Complete the Distributive Requirement"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-language-requirement, canonical: "Complete the Language Requirement", aliases: ["Complete the Language Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-major, canonical: "Complete the Major", aliases: ["Complete the Majors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-culminating-experience, canonical: "Complete the Culminating Experience", aliases: ["Complete the Culminating Experiences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-physical-education-requirement, canonical: "Complete the Physical Education Requirement", aliases: ["Complete the Physical Education Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pass-the-swim-test, canonical: "Pass the Swim Test", aliases: ["Pass the Swim Tests"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-sophomore-year, canonical: "Complete the Sophomore Year", aliases: ["Complete the Sophomore Years"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: earn-the-required-number-of-credits, canonical: "Earn the Required Number of Credits", aliases: ["Earn the Required Number of Credit"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-residence-requirement, canonical: "Complete the Residence Requirement", aliases: ["Complete the Residence Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-first-year-seminar, canonical: "Complete the First-Year Seminar", aliases: ["Complete the First-Year Seminars"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-first-year-language-requirement, canonical: "Complete the First-Year Language Requirement", aliases: ["Complete the First-Year Language Requirements"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-first-year-course, canonical: "Complete the First-Year Course", aliases: ["Complete the First-Year Courses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-majors-prerequisites, canonical: "Complete the Major's Prerequisites", aliases: ["Complete the Major's Prerequisite"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: complete-the-senior-year, canonical: "Complete the Senior Year", aliases: ["Complete the Senior Years"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: submit-a-senior-thesis-if-required-by-major, canonical: "Submit a Senior Thesis (if required by major)", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maintain-good-academic-standing, canonical: "Maintain Good Academic Standing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: resolve-incomplete-grades, canonical: "Resolve Incomplete Grades", aliases: ["Resolve Incomplete Grade"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pay-outstanding-college-bills, canonical: "Pay Outstanding College Bills", aliases: ["Pay Outstanding College Bill"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

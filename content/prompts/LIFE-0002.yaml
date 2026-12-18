@@ -7,10 +7,74 @@ shape: recall
 slots: [1]
 status: sourced
 lonePine: middle-eastern-studies
-notAnswers: ["major", "minor", "undeclared"]
+notAnswers: ["major", "minor", "undeclared", "Business Administration", "Pre-Med", "Pre-Law", "Computer Engineering", "Political Science"]
 aliasRules: { stripSuffixes: [" Studies", " Sciences"], stripPrefixes: [], person: false, acronyms: true }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Economics | econ | ec", "Government | gov | govy", "Computer Science | CS | comp sci", "Engineering Sciences | engineering | ENGS", "Biology | bio", "History", "Psychology | psych", "English", "Mathematics | math | maths", "Neuroscience | neuro", "Chemistry | chem", "Physics | phys", "Philosophy | philo", "Anthropology | anthro", "Sociology | soc", "Environmental Studies | ENVS | enviro", "Geography", "Earth Sciences | EARS", "Art History | art hist", "Studio Art | art", "Film and Media Studies | film | FAMS", "Theater | theatre", "Music", "Classics", "Linguistics", "Religion", "Women’s, Gender, and Sexuality Studies | WGSS", "Native American and Indigenous Studies | NAIS", "African and African American Studies | AAAS", "Asian Societies, Cultures, and Languages | AMELC | ASCL", "Latin American, Latino, and Caribbean Studies", "Middle Eastern Studies", "Jewish Studies", "French", "Spanish", "German Studies", "Italian", "Russian", "Comparative Literature | comp lit", "Quantitative Social Science | QSS", "Cognitive Science | cog sci", "Public Policy | policy", "Human-Centered Design | HCD", "Astronomy", "Biomedical Engineering | BME", "Digital Arts", "Global Health", "Education", "Medieval and Renaissance Studies", "International Studies", "Biological Chemistry", "Mathematical Data Science", "Architecture", "Creative Writing", "Portuguese", "Arabic", "Hebrew", "Japanese", "Chinese"]
+seed:
+  - "Economics | econ | ec"
+  - "Government | gov | govy"
+  - "Computer Science | CS | comp sci"
+  - "Engineering Sciences | engineering | ENGS"
+  - "Biology | bio"
+  - "History"
+  - "Psychology | psych"
+  - "English"
+  - "Mathematics | math | maths"
+  - "Neuroscience | neuro"
+  - "Chemistry | chem"
+  - "Physics | phys"
+  - "Philosophy | philo"
+  - "Anthropology | anthro"
+  - "Sociology | soc"
+  - "Environmental Studies | ENVS | enviro"
+  - "Geography"
+  - "Earth Sciences | EARS | Earth Science"
+  - "Art History | art hist"
+  - "Studio Art | art"
+  - "Film and Media Studies | film | FAMS"
+  - "Theater | theatre"
+  - "Music"
+  - "Classics"
+  - "Linguistics"
+  - "Religion"
+  - "Women’s, Gender, and Sexuality Studies | WGSS"
+  - "Native American and Indigenous Studies | NAIS"
+  - "African and African American Studies | AAAS"
+  - "Asian Societies, Cultures, and Languages | AMELC | ASCL"
+  - "Latin American, Latino, and Caribbean Studies"
+  - "Middle Eastern Studies"
+  - "Jewish Studies"
+  - "French"
+  - "Spanish"
+  - "German Studies"
+  - "Italian"
+  - "Russian"
+  - "Comparative Literature | comp lit"
+  - "Quantitative Social Science | QSS"
+  - "Cognitive Science | cog sci"
+  - "Public Policy | policy"
+  - "Human-Centered Design | HCD"
+  - "Astronomy"
+  - "Biomedical Engineering | BME"
+  - "Digital Arts"
+  - "Global Health"
+  - "Education"
+  - "Medieval and Renaissance Studies"
+  - "International Studies"
+  - "Biological Chemistry"
+  - "Mathematical Data Science"
+  - "Architecture"
+  - "Creative Writing"
+  - "Portuguese"
+  - "Arabic"
+  - "Hebrew"
+  - "Japanese"
+  - "Chinese"
+  - "French and Italian"
+  - "Spanish and Portuguese"
+  - "Climate Science"
+  - "Psychological and Brain Sciences"
+  - "Physics and Astronomy"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   # The A–Z list between the two "[m] = minor only" legends is every major and minor.
@@ -19,7 +83,7 @@ harvest:
   - { source: "academic-advising-departments", kind: "page", pick: "links", maxWords: 8, url: "https://acad.dartmouth.edu/about/academic-departments-programs" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: middle-eastern-studies, canonical: "Middle Eastern Studies", aliases: ["Middle Eastern Study", "Middle Eastern Studie", "Middle Eastern", "Middle Easterns", "MES"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Middle Eastern Studies is listed in Majors & Minors.", sources: [adm-majors] } }
+  - { id: middle-eastern-studies, canonical: "Middle Eastern Studies", aliases: ["Middle Eastern Study", "Middle Eastern Studie", "Middle Eastern", "Middle Easterns", "MES"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [niche], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Middle Eastern Studies is listed in Majors & Minors.", sources: [adm-majors] } }
   - { id: economics, canonical: "Economics", aliases: ["econ", "ec"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: government, canonical: "Government", aliases: ["gov", "govy", "Governments"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: computer-science, canonical: "Computer Science", aliases: ["CS", "comp sci", "Computer Sciences"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
@@ -50,7 +114,7 @@ answers:
   - { id: native-american-and-indigenous-studies, canonical: "Native American and Indigenous Studies", aliases: ["NAIS", "Native American and Indigenous Study", "Native American and Indigenous Studie", "Native American and Indigenous", "Native American & Indigenous"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: african-and-african-american-studies, canonical: "African and African American Studies", aliases: ["AAAS", "African and African American Study", "African and African American Studie", "African and African American", "African & African American", "African and African Americans"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: asian-societies-cultures-and-languages, canonical: "Asian Societies, Cultures, and Languages", aliases: ["AMELC", "ASCL", "Asian Societies, Cultures, and Language"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
-  - { id: latin-american-latino-and-caribbean-studies, canonical: "Latin American, Latino, and Caribbean Studies", aliases: ["Latin American, Latino, and Caribbean Study", "Latin American, Latino, and Caribbean Studie", "Latin American, Latino, and Caribbean", "Latin American, Latino, & Caribbean", "Latin American, Latino, and Caribbeans", "LALCS"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 2 harvested sources." }
+  - { id: latin-american-latino-and-caribbean-studies, canonical: "Latin American, Latino, and Caribbean Studies", aliases: ["Latin American, Latino, and Caribbean Study", "Latin American, Latino, and Caribbean Studie", "Latin American, Latino, and Caribbean", "Latin American, Latino, & Caribbean", "Latin American, Latino, and Caribbeans", "LALCS"], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: jewish-studies, canonical: "Jewish Studies", aliases: ["Jewish Study", "Jewish Studie", "Jewish", "Jewishs"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: spanish, canonical: "Spanish", aliases: ["Spanishs"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
@@ -67,7 +131,7 @@ answers:
   - { id: digital-arts, canonical: "Digital Arts", aliases: ["Digital Art"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: global-health, canonical: "Global Health", aliases: ["Global Healths"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: education, canonical: "Education", aliases: [], sources: [adm-majors, academic-departments, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 2 harvested sources." }
-  - { id: medieval-and-renaissance-studies, canonical: "Medieval and Renaissance Studies", aliases: ["Medieval and Renaissance Study", "Medieval and Renaissance Studie", "Medieval and Renaissance", "Medieval & Renaissance", "Medieval and Renaissances", "MRS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: medieval-and-renaissance-studies, canonical: "Medieval and Renaissance Studies", aliases: ["Medieval and Renaissance Study", "Medieval and Renaissance Studie", "Medieval and Renaissance", "Medieval & Renaissance", "Medieval and Renaissances", "MRS"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: international-studies, canonical: "International Studies", aliases: ["International Study", "International Studie", "International", "Internationals"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: biological-chemistry, canonical: "Biological Chemistry", aliases: ["Biological Chemistries"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: mathematical-data-science, canonical: "Mathematical Data Science", aliases: ["Mathematical Data Sciences", "MDS"], sources: [adm-majors, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
@@ -78,6 +142,11 @@ answers:
   - { id: hebrew, canonical: "Hebrew", aliases: ["Hebrews"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: japanese, canonical: "Japanese", aliases: ["Japaneses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chinese, canonical: "Chinese", aliases: ["Chineses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french-and-italian, canonical: "French and Italian", aliases: ["French and Italians"], sources: [academic-departments, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: spanish-and-portuguese, canonical: "Spanish and Portuguese", aliases: ["Spanish and Portugueses"], sources: [academic-departments, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: climate-science, canonical: "Climate Science", aliases: ["Climate Sciences"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: psychological-and-brain-sciences, canonical: "Psychological and Brain Sciences", aliases: ["Psychological and Brain Science", "Psychological and Brain", "Psychological & Brain", "Psychological and Brains", "PBS"], sources: [academic-departments, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: physics-and-astronomy, canonical: "Physics and Astronomy", aliases: ["Physics and Astronomies"], sources: [academic-departments, dartillion-starter], verification: verified, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: ancient-history, canonical: "Ancient History", aliases: ["Ancient Histories"], sources: [adm-majors], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: applied-mathematics-for-biological-and-social-sc, canonical: "Applied Mathematics for Biological and Social Sciences", aliases: ["Applied Mathematics for Biological and Social Science", "Applied Mathematics for Biological and Social", "Applied Mathematics for Biological & Social", "Applied Mathematics for Biological and Socials", "AMBSS"], sources: [adm-majors], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: applied-mathematics-for-physical-and-engineering, canonical: "Applied Mathematics for Physical and Engineering Sciences", aliases: ["Applied Mathematics for Physical and Engineering Science", "Applied Mathematics for Physical and Engineering", "Applied Mathematics for Physical & Engineering", "AMPES"], sources: [adm-majors], verification: verified, signals: [niche], note: "Listed by 1 harvested source." }

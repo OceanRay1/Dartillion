@@ -6,18 +6,133 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: ghana
-notAnswers: ["abroad"]
+lonePine: dakar-senegal
+notAnswers: ["abroad", "Hanover, New Hampshire", "Boston, Massachusetts", "Dartmouth College", "Home"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["London", "Barcelona", "Rome", "Paris", "Berlin", "Tokyo", "Beijing", "Buenos Aires", "Cape Town", "Edinburgh", "Dublin", "Madrid", "Florence", "Lyon", "Toulouse", "Rabat", "Morocco", "Kyoto", "Shanghai", "Seoul", "Mexico City", "Puebla", "Rio de Janeiro", "Lisbon", "Prague", "Vienna", "Copenhagen", "Stockholm", "Oxford", "Glasgow", "Jerusalem", "Hyderabad", "Kenya", "Costa Rica", "Brazil", "Spain", "France", "Italy", "Japan", "China", "Germany", "Ireland", "Washington DC", "Hong Kong", "Chile", "Argentina", "South Africa", "Greece", "Athens", "Peru", "Ecuador", "Galápagos", "Senegal", "Ghana"]
+seed:
+  - "London"
+  - "Barcelona"
+  - "Rome"
+  - "Paris"
+  - "Berlin"
+  - "Tokyo"
+  - "Beijing"
+  - "Buenos Aires"
+  - "Cape Town"
+  - "Edinburgh"
+  - "Dublin"
+  - "Madrid"
+  - "Florence"
+  - "Lyon"
+  - "Toulouse"
+  - "Rabat"
+  - "Morocco"
+  - "Kyoto"
+  - "Shanghai"
+  - "Seoul"
+  - "Mexico City"
+  - "Puebla"
+  - "Rio de Janeiro"
+  - "Lisbon"
+  - "Prague"
+  - "Vienna"
+  - "Copenhagen"
+  - "Stockholm"
+  - "Oxford"
+  - "Glasgow"
+  - "Jerusalem"
+  - "Hyderabad"
+  - "Kenya"
+  - "Costa Rica"
+  - "Brazil"
+  - "Spain"
+  - "France"
+  - "Italy"
+  - "Japan"
+  - "China"
+  - "Germany"
+  - "Ireland"
+  - "Washington DC"
+  - "Hong Kong"
+  - "Chile"
+  - "Argentina"
+  - "South Africa"
+  - "Greece"
+  - "Athens"
+  - "Peru"
+  - "Ecuador"
+  - "Galápagos"
+  - "Senegal"
+  - "Ghana"
+  - "London, England"
+  - "Paris, France"
+  - "Rome, Italy"
+  - "Berlin, Germany"
+  - "Barcelona, Spain"
+  - "Madrid, Spain"
+  - "Seville, Spain"
+  - "Granada, Spain"
+  - "Florence, Italy"
+  - "Beijing, China"
+  - "Shanghai, China"
+  - "Tokyo, Japan"
+  - "Kyoto, Japan"
+  - "Cairo, Egypt"
+  - "Cape Town, South Africa"
+  - "Accra, Ghana"
+  - "Dakar, Senegal"
+  - "Nairobi, Kenya"
+  - "Moscow, Russia"
+  - "St. Petersburg, Russia"
+  - "Buenos Aires, Argentina"
+  - "Santiago, Chile"
+  - "Quito, Ecuador"
+  - "Lima, Peru"
+  - "Cusco, Peru"
+  - "Mexico City, Mexico"
+  - "Oaxaca, Mexico"
+  - "Havana, Cuba"
+  - "San José, Costa Rica"
+  - "Bangkok, Thailand"
+  - "Kathmandu, Nepal"
+  - "Delhi, India"
+  - "Mumbai, India"
+  - "Seoul, South Korea"
+  - "Auckland, New Zealand"
+  - "Dublin, Ireland"
+  - "Edinburgh, Scotland"
+  - "Copenhagen, Denmark"
+  - "Reykjavik, Iceland"
+  - "Prague, Czech Republic"
+  - "Vienna, Austria"
+  - "Geneva, Switzerland"
+  - "Athens, Greece"
+  - "Istanbul, Turkey"
+  - "Jerusalem, Israel"
+  - "Amman, Jordan"
+  - "Sydney, Australia"
+  - "Melbourne, Australia"
+  - "Hanoi, Vietnam"
+  - "Ho Chi Minh City, Vietnam"
+  - "Tunis, Tunisia"
+  - "Marrakech, Morocco"
+  - "Dar es Salaam, Tanzania"
+  - "Freiburg, Germany"
+  - "Quebec City, Canada"
+  - "Montreal, Canada"
+  - "New York City, USA"
+  - "Washington, DC, USA"
+  - "Chicago, USA"
+  - "San Francisco, USA"
+  - "Los Angeles, USA"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-study-world", kind: "page", pick: "links", maxWords: 4, url: "https://admissions.dartmouth.edu/majors-minors/study-around-world" }
   - { source: "adm-study-world", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/majors-minors/study-around-world" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: ghana, canonical: "Ghana", aliases: ["Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Ghana is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: dakar-senegal, canonical: "Dakar, Senegal", aliases: ["Dakar, Senegals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Dakar, Senegal is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: london, canonical: "London", aliases: ["Londons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: barcelona, canonical: "Barcelona", aliases: ["Barcelonas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rome, canonical: "Rome", aliases: ["Romes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -29,18 +144,18 @@ answers:
   - { id: cape-town, canonical: "Cape Town", aliases: ["Cape Towns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: edinburgh, canonical: "Edinburgh", aliases: ["Edinburghs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dublin, canonical: "Dublin", aliases: ["Dublins"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: madrid, canonical: "Madrid", aliases: ["Madrids"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: florence, canonical: "Florence", aliases: ["Florences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lyon, canonical: "Lyon", aliases: ["Lyons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: toulouse, canonical: "Toulouse", aliases: ["Toulouses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rabat, canonical: "Rabat", aliases: ["Rabats"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: morocco, canonical: "Morocco", aliases: ["Moroccos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kyoto, canonical: "Kyoto", aliases: ["Kyotos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: shanghai, canonical: "Shanghai", aliases: ["Shanghais"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: seoul, canonical: "Seoul", aliases: ["Seouls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mexico-city, canonical: "Mexico City", aliases: ["Mexico Cities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: puebla, canonical: "Puebla", aliases: ["Pueblas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rio-de-janeiro, canonical: "Rio de Janeiro", aliases: ["Rio de Janeiros"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: madrid, canonical: "Madrid", aliases: ["Madrids"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: florence, canonical: "Florence", aliases: ["Florences"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lyon, canonical: "Lyon", aliases: ["Lyons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: toulouse, canonical: "Toulouse", aliases: ["Toulouses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rabat, canonical: "Rabat", aliases: ["Rabats"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morocco, canonical: "Morocco", aliases: ["Moroccos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kyoto, canonical: "Kyoto", aliases: ["Kyotos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shanghai, canonical: "Shanghai", aliases: ["Shanghais"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: seoul, canonical: "Seoul", aliases: ["Seouls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mexico-city, canonical: "Mexico City", aliases: ["Mexico Cities"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: puebla, canonical: "Puebla", aliases: ["Pueblas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rio-de-janeiro, canonical: "Rio de Janeiro", aliases: ["Rio de Janeiros"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lisbon, canonical: "Lisbon", aliases: ["Lisbons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: prague, canonical: "Prague", aliases: ["Pragues"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: vienna, canonical: "Vienna", aliases: ["Viennas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -62,12 +177,73 @@ answers:
   - { id: ireland, canonical: "Ireland", aliases: ["Irelands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: washington-dc, canonical: "Washington DC", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hong-kong, canonical: "Hong Kong", aliases: ["Hong Kongs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chile, canonical: "Chile", aliases: ["Chiles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: argentina, canonical: "Argentina", aliases: ["Argentinas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: south-africa, canonical: "South Africa", aliases: ["South Africas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: greece, canonical: "Greece", aliases: ["Greeces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: athens, canonical: "Athens", aliases: ["Athen"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: peru, canonical: "Peru", aliases: ["Perus"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ecuador, canonical: "Ecuador", aliases: ["Ecuadors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: galapagos, canonical: "Galápagos", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: senegal, canonical: "Senegal", aliases: ["Senegals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chile, canonical: "Chile", aliases: ["Chiles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: argentina, canonical: "Argentina", aliases: ["Argentinas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-africa, canonical: "South Africa", aliases: ["South Africas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: greece, canonical: "Greece", aliases: ["Greeces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: athens, canonical: "Athens", aliases: ["Athen"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peru, canonical: "Peru", aliases: ["Perus"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ecuador, canonical: "Ecuador", aliases: ["Ecuadors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: galapagos, canonical: "Galápagos", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senegal, canonical: "Senegal", aliases: ["Senegals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ghana, canonical: "Ghana", aliases: ["Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: london-england, canonical: "London, England", aliases: ["London, Englands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paris-france, canonical: "Paris, France", aliases: ["Paris, Frances"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rome-italy, canonical: "Rome, Italy", aliases: ["Rome, Italies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berlin-germany, canonical: "Berlin, Germany", aliases: ["Berlin, Germanies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barcelona-spain, canonical: "Barcelona, Spain", aliases: ["Barcelona, Spains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: madrid-spain, canonical: "Madrid, Spain", aliases: ["Madrid, Spains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: seville-spain, canonical: "Seville, Spain", aliases: ["Seville, Spains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: granada-spain, canonical: "Granada, Spain", aliases: ["Granada, Spains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: florence-italy, canonical: "Florence, Italy", aliases: ["Florence, Italies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beijing-china, canonical: "Beijing, China", aliases: ["Beijing, Chinas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shanghai-china, canonical: "Shanghai, China", aliases: ["Shanghai, Chinas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tokyo-japan, canonical: "Tokyo, Japan", aliases: ["Tokyo, Japans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kyoto-japan, canonical: "Kyoto, Japan", aliases: ["Kyoto, Japans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cairo-egypt, canonical: "Cairo, Egypt", aliases: ["Cairo, Egypts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cape-town-south-africa, canonical: "Cape Town, South Africa", aliases: ["Cape Town, South Africas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: accra-ghana, canonical: "Accra, Ghana", aliases: ["Accra, Ghanas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nairobi-kenya, canonical: "Nairobi, Kenya", aliases: ["Nairobi, Kenyas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moscow-russia, canonical: "Moscow, Russia", aliases: ["Moscow, Russias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: st-petersburg-russia, canonical: "St. Petersburg, Russia", aliases: ["Saint Petersburg, Russia", "St. Petersburg, Russias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: buenos-aires-argentina, canonical: "Buenos Aires, Argentina", aliases: ["Buenos Aires, Argentinas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: santiago-chile, canonical: "Santiago, Chile", aliases: ["Santiago, Chiles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quito-ecuador, canonical: "Quito, Ecuador", aliases: ["Quito, Ecuadors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lima-peru, canonical: "Lima, Peru", aliases: ["Lima, Perus"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cusco-peru, canonical: "Cusco, Peru", aliases: ["Cusco, Perus"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mexico-city-mexico, canonical: "Mexico City, Mexico", aliases: ["Mexico City, Mexicos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oaxaca-mexico, canonical: "Oaxaca, Mexico", aliases: ["Oaxaca, Mexicos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: havana-cuba, canonical: "Havana, Cuba", aliases: ["Havana, Cubas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: san-jose-costa-rica, canonical: "San José, Costa Rica", aliases: ["San José, Costa Ricas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bangkok-thailand, canonical: "Bangkok, Thailand", aliases: ["Bangkok, Thailands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kathmandu-nepal, canonical: "Kathmandu, Nepal", aliases: ["Kathmandu, Nepals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delhi-india, canonical: "Delhi, India", aliases: ["Delhi, Indias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mumbai-india, canonical: "Mumbai, India", aliases: ["Mumbai, Indias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: seoul-south-korea, canonical: "Seoul, South Korea", aliases: ["Seoul, South Koreas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: auckland-new-zealand, canonical: "Auckland, New Zealand", aliases: ["Auckland, New Zealands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dublin-ireland, canonical: "Dublin, Ireland", aliases: ["Dublin, Irelands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: edinburgh-scotland, canonical: "Edinburgh, Scotland", aliases: ["Edinburgh, Scotlands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: copenhagen-denmark, canonical: "Copenhagen, Denmark", aliases: ["Copenhagen, Denmarks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: reykjavik-iceland, canonical: "Reykjavik, Iceland", aliases: ["Reykjavik, Icelands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: prague-czech-republic, canonical: "Prague, Czech Republic", aliases: ["Prague, Czech Republics"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vienna-austria, canonical: "Vienna, Austria", aliases: ["Vienna, Austrias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: geneva-switzerland, canonical: "Geneva, Switzerland", aliases: ["Geneva, Switzerlands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: athens-greece, canonical: "Athens, Greece", aliases: ["Athens, Greeces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: istanbul-turkey, canonical: "Istanbul, Turkey", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jerusalem-israel, canonical: "Jerusalem, Israel", aliases: ["Jerusalem, Israels"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: amman-jordan, canonical: "Amman, Jordan", aliases: ["Amman, Jordans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sydney-australia, canonical: "Sydney, Australia", aliases: ["Sydney, Australias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: melbourne-australia, canonical: "Melbourne, Australia", aliases: ["Melbourne, Australias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanoi-vietnam, canonical: "Hanoi, Vietnam", aliases: ["Hanoi, Vietnams"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ho-chi-minh-city-vietnam, canonical: "Ho Chi Minh City, Vietnam", aliases: ["Ho Chi Minh City, Vietnams"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tunis-tunisia, canonical: "Tunis, Tunisia", aliases: ["Tunis, Tunisias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marrakech-morocco, canonical: "Marrakech, Morocco", aliases: ["Marrakech, Moroccos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dar-es-salaam-tanzania, canonical: "Dar es Salaam, Tanzania", aliases: ["Dar es Salaam, Tanzanias"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freiburg-germany, canonical: "Freiburg, Germany", aliases: ["Freiburg, Germanies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quebec-city-canada, canonical: "Quebec City, Canada", aliases: ["Quebec City, Canadas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: montreal-canada, canonical: "Montreal, Canada", aliases: ["Montreal, Canadas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: new-york-city-usa, canonical: "New York City, USA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: washington-dc-usa, canonical: "Washington, DC, USA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicago-usa, canonical: "Chicago, USA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: san-francisco-usa, canonical: "San Francisco, USA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: los-angeles-usa, canonical: "Los Angeles, USA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

@@ -6,32 +6,64 @@ family: out
 shape: recall
 slots: [5]
 status: draft
-lonePine: shelburne-museum
-notAnswers: []
+lonePine: cornish-colony-museum
+notAnswers: ["Dartmouth Green", "Baker-Berry Library", "Quechee Gorge"]
 aliasRules: { stripSuffixes: [" Museum", " Gallery", " Museum of Art", " Nature Center"], stripPrefixes: ["The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Hood Museum of Art", "Montshire Museum of Science", "VINS Nature Center", "Saint-Gaudens National Historical Park", "Billings Farm & Museum", "Jaffe-Friede Gallery", "Strauss Gallery", "Rauner Special Collections Library", "Enfield Shaker Museum", "American Precision Museum", "Woodstock History Center", "Marsh-Billings-Rockefeller National Historical Park", "Aidron Duckworth Art Museum", "AVA Gallery", "Upper Valley Art League", "Fells Historic Estate", "Fort at No. 4", "Hildene", "Vermont Institute of Natural Science", "Library Arts Center", "Mount Kearsarge Indian Museum", "Currier Museum of Art", "SEE Science Center", "Shelburne Museum", "Fleming Museum"]
+seed:
+  - "Hood Museum of Art | The Hood"
+  - "Montshire Museum of Science | Montshire"
+  - "VINS Nature Center"
+  - "Saint-Gaudens National Historical Park"
+  - "Billings Farm & Museum"
+  - "Jaffe-Friede Gallery"
+  - "Strauss Gallery"
+  - "Rauner Special Collections Library"
+  - "Enfield Shaker Museum"
+  - "American Precision Museum"
+  - "Woodstock History Center"
+  - "Marsh-Billings-Rockefeller National Historical Park"
+  - "Aidron Duckworth Art Museum"
+  - "AVA Gallery"
+  - "Upper Valley Art League"
+  - "Fells Historic Estate"
+  - "Fort at No. 4"
+  - "Hildene"
+  - "Vermont Institute of Natural Science | VINS"
+  - "Library Arts Center"
+  - "Mount Kearsarge Indian Museum"
+  - "Currier Museum of Art"
+  - "SEE Science Center"
+  - "Shelburne Museum"
+  - "Fleming Museum"
+  - "AVA Gallery and Art Center | AVA"
+  - "New England Transportation Institute and Museum"
+  - "Windsor Historical Society Museum"
+  - "Cornish Colony Museum"
+  - "Bradford Historical Society Museum"
+  - "Newbury Historical Society Museum"
+  - "White River Valley Museum"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-museums-nh", kind: "wikipedia", page: "List of museums in New Hampshire", pick: "cells" }
   - { source: "wiki-museums-vt", kind: "wikipedia", page: "List of museums in Vermont", pick: "cells" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: shelburne-museum, canonical: "Shelburne Museum", aliases: ["Shelburne Museums", "Shelburne", "Shelburnes"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Shelburne Museum is listed in List of museums in Vermont.", sources: [wiki-museums-vt] } }
-  - { id: hood-museum-of-art, canonical: "Hood Museum of Art", aliases: ["Hood", "Hoods"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: montshire-museum-of-science, canonical: "Montshire Museum of Science", aliases: ["Montshire Museum of Sciences"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: cornish-colony-museum, canonical: "Cornish Colony Museum", aliases: ["Cornish Colony Museums", "Cornish Colony", "Cornish Colonies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Cornish Colony Museum was located in Windsor, Vermont.", sources: [wiki-cornish-colony-museum] } }
+  - { id: hood-museum-of-art, canonical: "Hood Museum of Art", aliases: ["The Hood", "Hood", "Hoods"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: montshire-museum-of-science, canonical: "Montshire Museum of Science", aliases: ["Montshire", "Montshire Museum of Sciences"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: vins-nature-center, canonical: "VINS Nature Center", aliases: ["VINS Nature Centre", "VINS Nature Centers", "VINS", "VIN"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: saint-gaudens-national-historical-park, canonical: "Saint-Gaudens National Historical Park", aliases: ["St-Gaudens National Historical Park", "Saint-Gaudens National Historical Parks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: billings-farm-museum, canonical: "Billings Farm & Museum", aliases: ["Billings Farm & Museums", "Billings Farm &"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: jaffe-friede-gallery, canonical: "Jaffe-Friede Gallery", aliases: ["Jaffe-Friede Galleries", "Jaffe-Friede"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: strauss-gallery, canonical: "Strauss Gallery", aliases: ["Strauss Galleries", "Strauss"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jaffe-friede-gallery, canonical: "Jaffe-Friede Gallery", aliases: ["Jaffe-Friede Galleries", "Jaffe-Friede"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: strauss-gallery, canonical: "Strauss Gallery", aliases: ["Strauss Galleries", "Strauss"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rauner-special-collections-library, canonical: "Rauner Special Collections Library", aliases: ["Rauner Special Collections Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: enfield-shaker-museum, canonical: "Enfield Shaker Museum", aliases: ["Enfield Shaker Museums", "Enfield Shaker", "Enfield Shakers"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: american-precision-museum, canonical: "American Precision Museum", aliases: ["American Precision Museums", "American Precision", "American Precisions"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: woodstock-history-center, canonical: "Woodstock History Center", aliases: ["Woodstock History Centre", "Woodstock History Centers"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: marsh-billings-rockefeller-national-historical-p, canonical: "Marsh-Billings-Rockefeller National Historical Park", aliases: ["Marsh-Billings-Rockefeller National Historical Parks"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: aidron-duckworth-art-museum, canonical: "Aidron Duckworth Art Museum", aliases: ["Aidron Duckworth Art Museums", "Aidron Duckworth Art"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: ava-gallery, canonical: "AVA Gallery", aliases: ["AVA Galleries", "AVA"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ava-gallery, canonical: "AVA Gallery", aliases: ["AVA Galleries", "AVA"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: upper-valley-art-league, canonical: "Upper Valley Art League", aliases: ["Upper Valley Art Leagues"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fells-historic-estate, canonical: "Fells Historic Estate", aliases: ["Fells Historic Estates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fort-at-no-4, canonical: "Fort at No. 4", aliases: ["Ft at No. 4"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -41,7 +73,14 @@ answers:
   - { id: mount-kearsarge-indian-museum, canonical: "Mount Kearsarge Indian Museum", aliases: ["Mt Kearsarge Indian Museum", "Mount Kearsarge Indian Museums", "Mount Kearsarge Indian", "Mt Kearsarge Indian", "Mount Kearsarge Indians"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: currier-museum-of-art, canonical: "Currier Museum of Art", aliases: ["Currier", "Curriers"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: see-science-center, canonical: "SEE Science Center", aliases: ["SEE Science Centre", "SEE Science Centers"], sources: [wiki-museums-nh, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: fleming-museum, canonical: "Fleming Museum", aliases: ["Fleming Museums", "Fleming"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shelburne-museum, canonical: "Shelburne Museum", aliases: ["Shelburne Museums", "Shelburne", "Shelburnes"], sources: [wiki-museums-vt, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: fleming-museum, canonical: "Fleming Museum", aliases: ["Fleming Museums", "Fleming"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ava-gallery-and-art-center, canonical: "AVA Gallery and Art Center", aliases: ["AVA Gallery and Art Centre", "AVA Gallery and Art Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: new-england-transportation-institute-and-museum, canonical: "New England Transportation Institute and Museum", aliases: ["New England Transportation Institute and Museums", "New England Transportation Institute and"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: windsor-historical-society-museum, canonical: "Windsor Historical Society Museum", aliases: ["Windsor Historical Society Museums", "Windsor Historical Society", "Windsor Historical Societies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bradford-historical-society-museum, canonical: "Bradford Historical Society Museum", aliases: ["Bradford Historical Society Museums", "Bradford Historical Societies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: newbury-historical-society-museum, canonical: "Newbury Historical Society Museum", aliases: ["Newbury Historical Society Museums", "Newbury Historical Society", "Newbury Historical Societies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-river-valley-museum, canonical: "White River Valley Museum", aliases: ["White River Valley Museums", "White River Valley"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: abbot-spaulding-house, canonical: "Abbot-Spaulding House", aliases: ["Abbot-Spaulding Houses"], sources: [wiki-museums-nh], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: abenaki-indian-museum, canonical: "Abenaki Indian Museum", aliases: ["Abenaki Indian Museums", "Abenaki Indian", "Abenaki Indians"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: academy-hall-museum, canonical: "Academy Hall Museum", aliases: ["Academy Hall Museums", "Academy Hall", "Academy Halls"], sources: [wiki-museums-nh], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
@@ -73,7 +112,7 @@ answers:
   - { id: birds-of-vermont-museum, canonical: "Birds of Vermont Museum", aliases: ["Birds of Vermont Museums", "Birds of Vermont", "Birds of Vermonts"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: black-river-academy-museum, canonical: "Black River Academy Museum", aliases: ["Black River Academy Museums", "Black River Academy", "Black River Academies"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: boscawen-historical-museum, canonical: "Boscawen Historical Museum", aliases: ["Boscawen Historical Museums", "Boscawen Historical", "Boscawen Historicals"], sources: [wiki-museums-nh], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
-  - { id: bradford-historical-society, canonical: "Bradford Historical Society", aliases: ["Bradford Historical Societies"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
+  - { id: bradford-historical-society, canonical: "Bradford Historical Society", aliases: [], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: braintree-hill-meeting-house, canonical: "Braintree Hill Meeting House", aliases: ["Braintree Hill Meeting Houses"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: brattleboro-history-center, canonical: "Brattleboro History Center", aliases: ["Brattleboro History Centre", "Brattleboro History Centers"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: brattleboro-museum-and-art-center, canonical: "Brattleboro Museum and Art Center", aliases: ["Brattleboro Museum and Art Centre", "Brattleboro Museum and Art Centers"], sources: [wiki-museums-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

@@ -6,26 +6,65 @@ family: trad
 shape: recall
 slots: [2]
 status: draft
-lonePine: the-class-gift
-notAnswers: []
+lonePine: senior-last-lecture
+notAnswers: ["First-Year Trips", "Homecoming Bonfire", "Green Key", "Winter Carnival"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Commencement", "Class Day", "the senior cane", "Senior Symposium", "the Lone Pine stump", "smashing clay pipes", "Senior Week", "Baccalaureate", "the Wheelock Succession", "Class Day speech", "valedictory address", "the Old Pine", "Phi Beta Kappa", "Senior Fellows", "senior thesis", "the Commencement address", "honorary degrees", "the class gift"]
+seed:
+  - "Commencement"
+  - "Class Day"
+  - "the senior cane"
+  - "Senior Symposium"
+  - "the Lone Pine stump"
+  - "smashing clay pipes"
+  - "Senior Week"
+  - "Baccalaureate"
+  - "the Wheelock Succession"
+  - "Class Day speech"
+  - "valedictory address"
+  - "the Old Pine"
+  - "Phi Beta Kappa"
+  - "Senior Fellows"
+  - "senior thesis"
+  - "the Commencement address"
+  - "honorary degrees"
+  - "the class gift"
+  - "Senior Prom"
+  - "Senior Sunrise"
+  - "Senior Sunset"
+  - "Senior Dinner"
+  - "Senior Toast"
+  - "Senior Parade"
+  - "Walking Across the Green"
+  - "Graduation Gown"
+  - "Wearing the Dartmouth Green"
+  - "Class Photo"
+  - "Senior Class Gift"
+  - "Senior Society Induction"
+  - "Pine Ceremony"
+  - "Alumni Induction"
+  - "Receiving the Dartmouth Diploma"
+  - "Commencement Procession"
+  - "Class Day Address"
+  - "Senior Last Lecture"
+  - "Senior Send-Off"
+  - "Moving Out of the Dorms"
+  - "Graduation Cap Decorating"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Traditions", "Commencement"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: the-class-gift, canonical: "The class gift", aliases: ["The class gifts", "class gifts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The class gift is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: senior-last-lecture, canonical: "Senior Last Lecture", aliases: ["Senior Last Lectures"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Senior Last Lecture is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: commencement, canonical: "Commencement", aliases: ["Commencements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: class-day, canonical: "Class Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-senior-cane, canonical: "The senior cane", aliases: ["The senior canes", "senior canes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-symposium, canonical: "Senior Symposium", aliases: ["Senior Symposiums"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-lone-pine-stump, canonical: "the Lone Pine stump", aliases: ["the Lone Pine stumps", "Lone Pine stumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: smashing-clay-pipes, canonical: "Smashing clay pipes", aliases: ["Smashing clay pipe"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: senior-week, canonical: "Senior Week", aliases: ["Senior Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: baccalaureate, canonical: "Baccalaureate", aliases: ["Baccalaureates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-lone-pine-stump, canonical: "the Lone Pine stump", aliases: ["the Lone Pine stumps", "Lone Pine stumps"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: smashing-clay-pipes, canonical: "Smashing clay pipes", aliases: ["Smashing clay pipe"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-week, canonical: "Senior Week", aliases: ["Senior Weeks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baccalaureate, canonical: "Baccalaureate", aliases: ["Baccalaureates"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-wheelock-succession, canonical: "the Wheelock Succession", aliases: ["the Wheelock Successions", "Wheelock Successions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: class-day-speech, canonical: "Class Day speech", aliases: ["Class Day speechs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: valedictory-address, canonical: "Valedictory address", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -33,5 +72,26 @@ answers:
   - { id: phi-beta-kappa, canonical: "Phi Beta Kappa", aliases: ["Phi Beta Kappas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-fellows, canonical: "Senior Fellows", aliases: ["Senior Fellow"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: senior-thesis, canonical: "Senior thesis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-commencement-address, canonical: "the Commencement address", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: honorary-degrees, canonical: "Honorary degrees", aliases: ["Honorary degree"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-commencement-address, canonical: "the Commencement address", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: honorary-degrees, canonical: "Honorary degrees", aliases: ["Honorary degree"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-class-gift, canonical: "The class gift", aliases: ["The class gifts", "class gifts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-prom, canonical: "Senior Prom", aliases: ["Senior Proms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-sunrise, canonical: "Senior Sunrise", aliases: ["Senior Sunrises"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-sunset, canonical: "Senior Sunset", aliases: ["Senior Sunsets"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-dinner, canonical: "Senior Dinner", aliases: ["Senior Dinners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-toast, canonical: "Senior Toast", aliases: ["Senior Toasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-parade, canonical: "Senior Parade", aliases: ["Senior Parades"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: walking-across-the-green, canonical: "Walking Across the Green", aliases: ["Walking Across the Greens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: graduation-gown, canonical: "Graduation Gown", aliases: ["Graduation Gowns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wearing-the-dartmouth-green, canonical: "Wearing the Dartmouth Green", aliases: ["Wearing the Dartmouth Greens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-photo, canonical: "Class Photo", aliases: ["Class Photos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-class-gift, canonical: "Senior Class Gift", aliases: ["Senior Class Gifts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-society-induction, canonical: "Senior Society Induction", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pine-ceremony, canonical: "Pine Ceremony", aliases: ["Pine Ceremonies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alumni-induction, canonical: "Alumni Induction", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: receiving-the-dartmouth-diploma, canonical: "Receiving the Dartmouth Diploma", aliases: ["Receiving the Dartmouth Diplomas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: commencement-procession, canonical: "Commencement Procession", aliases: ["Commencement Processions"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-day-address, canonical: "Class Day Address", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-send-off, canonical: "Senior Send-Off", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moving-out-of-the-dorms, canonical: "Moving Out of the Dorms", aliases: ["Moving Out of the Dorm"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: graduation-cap-decorating, canonical: "Graduation Cap Decorating", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

@@ -6,7 +6,7 @@ import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { mergeAliasGroups } from '../scripts/harvest/alias-registry';
 import { nextPromptId, promptYaml } from '../scripts/harvest/prompt-file';
-import { formatReport, importBatch, prepareItem, InboxItemSchema } from '../scripts/import-lib';
+import { formatReport, importBatch, mergeSeeds, prepareItem, rewriteHead, InboxItemSchema } from '../scripts/import-lib';
 import { filterPrompts, playedState, scheduleNote, scheduledDates } from '../scripts/list-filter';
 import { compileContent } from '../src/content/compile';
 import { lintContent } from '../src/content/lint';
@@ -178,6 +178,14 @@ test('import: dry run writes nothing; the real run creates, merges, populates an
   assert.ok(existsSync(join(dir, 'prompts', 'LIFE-0013.yaml')));
 });
 
+test('import: an inbox pasted with its ```yaml fence still reads', async () => {
+  const dir = tempContent();
+  writeFileSync(join(dir, 'inbox.yaml'), '```yaml\n- text: "Name a Dartmouth fence test item"\n  family: life\n  seed: ["Alpha Thing", "Beta Thing"]\n```\n');
+  const r = await importBatch({ contentDir: dir, inboxFile: join(dir, 'inbox.yaml'), dry: true, offline: true, fetchImpl: never });
+  assert.equal(r.prompts.length, 1);
+  assert.deepEqual(r.invalid, []);
+});
+
 test('import: a missing or non-list inbox is a clear error', async () => {
   const dir = tempContent();
   await assert.rejects(importBatch({ contentDir: dir, inboxFile: join(dir, 'nope.yaml'), offline: true }), /No inbox file/);
@@ -229,4 +237,80 @@ test('content:list hides played prompts by default; --all, --upcoming and --draf
   assert.equal(scheduleNote(['2027-01-06'], '2027-01-08'), 'played 2027-01-06');
   assert.equal(scheduleNote(['2027-01-06', '2027-01-10'], '2027-01-08'), 'next 2027-01-10');
   assert.equal(scheduleNote(undefined, '2027-01-08'), null);
+});
+
+test('seed merge: existing answers keep their place and name; new ones are appended; nicknames never stolen', () => {
+  const r = mergeSeeds(
+    ['Collis Café | Collis', 'Novack Café', 'Pine'],
+    ['Collis Cafe | Collis Coffee', 'Lou’s Restaurant | Lou’s', 'Novack | Collis', 'Ramekin'],
+    ['Hand Written Answer'],
+  );
+  assert.deepEqual(r.seed, ['Collis Café | Collis | Collis Coffee', 'Novack Café | Novack', 'Pine', 'Lou’s Restaurant | Lou’s', 'Ramekin']);
+  assert.equal(r.added, 2, 'Lou’s and Ramekin');
+  assert.equal(r.nicknamesAdded, 2, '"Collis Coffee"; "Novack" (the same café, read the way the game reads it); "Collis" stays with its owner');
+  assert.equal(mergeSeeds([], ['Hand Written Answer | HWA'], ['Hand Written Answer']).alreadyAnswers, 1, 'already a hand-written answer');
+});
+
+test('rewriteHead changes only seed, notAnswers and lonePine, in any of the file shapes', () => {
+  const marker = '# --- Harvested ---';
+  const flowFile = `id: X\nlonePine: a\nnotAnswers: [old]\n# keep me\nseed: ["a", "b"]\nharvest: []\nanswers:\n${marker}\n  - { id: a }\n`;
+  const out = rewriteHead(flowFile, marker, { seed: ['a', 'b', 'c | cc'], notAnswers: ['old', 'new'], lonePine: 'c' });
+  assert.equal(out, `id: X\nlonePine: c\nnotAnswers: ["old", "new"]\n# keep me\nseed:\n  - "a"\n  - "b"\n  - "c | cc"\nharvest: []\nanswers:\n${marker}\n  - { id: a }\n`);
+  const blockFile = `id: X\nlonePine: a\nnotAnswers: []\nseed:\n  - "a"\nharvest: []\nanswers:\n`;
+  assert.match(rewriteHead(blockFile, marker, { seed: ['a', 'b'] }), /seed:\n {2}- "a"\n {2}- "b"\nharvest/);
+  const handFile = `id: X\nlonePine: a\nnotAnswers: []\nanswers:\n  - id: a\n`;
+  assert.match(rewriteHead(handFile, marker, { seed: ['z'] }), /seed:\n {2}- "z"\nanswers:\n {2}- id: a/, 'a seed is added before hand-written answers');
+  assert.equal(rewriteHead(handFile, marker, {}), handFile, 'nothing asked, nothing changed');
+});
+
+test('import with id: adds to an existing prompt, keeps its hand-picked Lone Pine, and a rerun changes nothing', async () => {
+  const dir = tempContent();
+  const inboxFile = join(dir, 'inbox.yaml');
+  writeFileSync(inboxFile, `
+- id: ATH-0001
+  text: "Name a varsity or club sport at Dartmouth"
+  family: athletics
+  seed: ["Ice hockey | puck", "Curling", "Sailing"]
+  notAnswers: ["intramurals", "sailing"]
+  lonePineCandidate: "Curling"
+- id: PEOP-0001
+  text: "Name a notable Dartmouth alum"
+  family: people
+  seed: ["Theodor Geisel | Dr. Seuss"]
+  lonePineCandidate: "Theodor Geisel"
+- id: ATH-0001
+  text: "Name a duplicated item"
+  family: athletics
+  seed: ["x"]
+- id: PLACE-0001
+  text: "Name a place to eat"
+  family: life
+  seed: ["x"]
+`);
+  const beforeAth = readFileSync(join(dir, 'prompts', 'ATH-0001.yaml'), 'utf8');
+  const beforePeop = readFileSync(join(dir, 'prompts', 'PEOP-0001.yaml'), 'utf8');
+  const dry = await importBatch({ contentDir: dir, inboxFile, dry: true, offline: true, fetchImpl: never });
+  assert.equal(readFileSync(join(dir, 'prompts', 'ATH-0001.yaml'), 'utf8'), beforeAth, 'dry run writes nothing');
+  assert.ok(dry.invalid.some((s) => /appears twice/.test(s)) && dry.invalid.some((s) => /is family place/.test(s)));
+
+  const r = await importBatch({ contentDir: dir, inboxFile, offline: true, fetchImpl: never });
+  const ath = r.prompts.find((p) => p.id === 'ATH-0001')!;
+  assert.equal(ath.update!.seedAdded, 1, 'Curling; ice hockey and sailing were already there');
+  assert.equal(ath.update!.nicknamesAdded, 1, '"puck"');
+  assert.deepEqual(ath.errors, []);
+  assert.ok(ath.notes.some((n) => /"sailing" (is an answer here|is also a seed answer)/.test(n)), "a not-answer that is really an answer is dropped");
+  const file = readFileSync(join(dir, 'prompts', 'ATH-0001.yaml'), 'utf8');
+  assert.match(file, /^lonePine: curling$/m);
+  assert.match(file, /^notAnswers: \["intramurals"\]$/m);
+  assert.match(file, /- "ice hockey \| hockey \| puck"/, 'the existing canonical name is kept');
+  assert.equal(file.split('\n').find((l) => l.startsWith('id:')), beforeAth.split('\n').find((l) => l.startsWith('id:')));
+  assert.equal(readFileSync(join(dir, 'prompts', 'PEOP-0001.yaml'), 'utf8'), beforePeop, 'nothing new for PEOP-0001: untouched, hand-picked Lone Pine kept');
+
+  const { bank } = compileContent(loadContent(dir).content);
+  assert.equal(checkAnswer(bank.prompts['ATH-0001']!, 'curling').kind, 'accepted');
+  assert.equal(checkAnswer(bank.prompts['ATH-0001']!, 'puck').kind, 'accepted');
+
+  const again = await importBatch({ contentDir: dir, inboxFile, offline: true, fetchImpl: never });
+  assert.ok(again.prompts.every((p) => p.notes.includes('nothing new to add')), 'a second run changes nothing');
+  assert.equal(readFileSync(join(dir, 'prompts', 'ATH-0001.yaml'), 'utf8'), file);
 });

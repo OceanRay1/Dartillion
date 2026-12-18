@@ -6,41 +6,113 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: phi-sigma-psi
-notAnswers: ["frat", "sorority"]
+lonePine: amarna
+notAnswers: ["frat", "sorority", "Dartmouth Outing Club", "Dartmouth Student Assembly", "Harvard Final Clubs", "Yale Secret Societies"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Alpha Delta", "Psi Upsilon", "Sigma Phi Epsilon", "Phi Delta Alpha", "Chi Heorot", "Theta Delta Chi", "Beta Alpha Omega", "Zeta Psi", "Kappa Kappa Kappa", "Gamma Delta Chi", "Alpha Chi Alpha", "Sigma Nu", "Alpha Theta", "Phi Tau", "Tabard", "Alpha Phi", "Kappa Delta", "Sigma Delta", "Kappa Kappa Gamma", "Chi Gamma Epsilon", "Epsilon Kappa Theta", "Alpha Xi Delta", "Alpha Kappa Alpha", "Delta Sigma Theta", "Alpha Phi Alpha", "Lambda Upsilon Lambda", "Sigma Lambda Upsilon", "Phi Kappa Psi", "Casque and Gauntlet", "Sphinx", "Dragon", "Phoenix", "Cobra", "Fire & Skoal", "Abaris", "Griffin", "Panarchy", "Amarna", "Alpha Pi Omega", "Delta Delta Delta", "Alpha Omicron Pi", "Chi Delta", "Phi Sigma Psi"]
+seed:
+  - "Alpha Delta | AD | Delta Alpha | DA"
+  - "Psi Upsilon | Psi U"
+  - "Sigma Phi Epsilon | Sig Ep"
+  - "Phi Delta Alpha | Phi Delt"
+  - "Chi Heorot | Heorot"
+  - "Theta Delta Chi | TDX"
+  - "Beta Alpha Omega | BAO"
+  - "Zeta Psi | Zete"
+  - "Kappa Kappa Kappa | Tri-Kap"
+  - "Gamma Delta Chi"
+  - "Alpha Chi Alpha | AXA"
+  - "Sigma Nu | SNU"
+  - "Alpha Theta | AT"
+  - "Phi Tau"
+  - "Tabard"
+  - "Alpha Phi"
+  - "Kappa Delta"
+  - "Sigma Delta | Sigma Delt"
+  - "Kappa Kappa Gamma"
+  - "Chi Gamma Epsilon | Chi Gam"
+  - "Epsilon Kappa Theta | EKT"
+  - "Alpha Xi Delta"
+  - "Alpha Kappa Alpha"
+  - "Delta Sigma Theta"
+  - "Alpha Phi Alpha"
+  - "Lambda Upsilon Lambda"
+  - "Sigma Lambda Upsilon"
+  - "Phi Kappa Psi"
+  - "Casque and Gauntlet"
+  - "Sphinx"
+  - "Dragon"
+  - "Phoenix"
+  - "Cobra"
+  - "Fire & Skoal"
+  - "Abaris"
+  - "Griffin"
+  - "Panarchy"
+  - "Amarna"
+  - "Alpha Pi Omega"
+  - "Delta Delta Delta | Tri-Delt"
+  - "Alpha Omicron Pi"
+  - "Chi Delta"
+  - "Phi Sigma Psi"
+  - "Bones Gate | BG"
+  - "Delta Gamma | DG"
+  - "Delta Kappa Epsilon | DKE | Kappa Delta Epsilon | KDE"
+  - "Kappa Pi Kappa | Pi Kap"
+  - "Sigma Alpha Epsilon | SAE"
+  - "Sigma Theta Epsilon | Sig Thet"
+  - "Kappa Alpha Psi"
+  - "Omega Psi Phi"
+  - "Phi Beta Sigma"
+  - "Iota Phi Theta"
+  - "Lambda Chi Alpha"
+  - "Beta Psi"
+  - "Alpha Sigma Phi"
+  - "Kappa Sigma"
+  - "Delta Tau Delta"
+  - "Sigma Chi"
+  - "Sigma Alpha Mu"
+  - "Phi Gamma Delta"
+  - "Alpha Tau Omega"
+  - "Pi Lambda Phi"
+  - "Kappa Alpha Theta"
+  - "Pi Beta Phi"
+  - "Chi Omega"
+  - "Delta Phi Epsilon"
+  - "Sigma Sigma Sigma"
+  - "Theta Chi"
+  - "Delta Upsilon"
+  - "Phi Kappa Sigma | Phi Sigma Kappa"
+  - "Phi Mu"
+  - "Alpha Epsilon Pi"
+  - "Delta Zeta"
+  - "Gamma Phi Beta"
+  - "Sigma Tau Gamma"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
-harvest:
-  - { source: "greek-life-societies", kind: "page", pick: "links", maxWords: 6, url: "https://students.dartmouth.edu/greek-life/councils/undergraduate-societies" }
-  - { source: "greek-life-societies", kind: "page", pick: "headings", maxWords: 6, url: "https://students.dartmouth.edu/greek-life/councils/undergraduate-societies" }
-  - { source: "wiki-greek", kind: "wikipedia", page: "Dartmouth College fraternities and sororities", pick: "bullets", maxWords: 6 }
-  - { source: "wiki-greek", kind: "wikipedia", page: "Dartmouth College fraternities and sororities", pick: "cells", maxWords: 6 }
+harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: phi-sigma-psi, canonical: "Phi Sigma Psi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Phi Sigma Psi is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: alpha-delta, canonical: "Alpha Delta", aliases: ["Alpha Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: psi-upsilon, canonical: "Psi Upsilon", aliases: ["Psi Upsilons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sigma-phi-epsilon, canonical: "Sigma Phi Epsilon", aliases: ["Sigma Phi Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: phi-delta-alpha, canonical: "Phi Delta Alpha", aliases: ["Phi Delta Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chi-heorot, canonical: "Chi Heorot", aliases: ["Chi Heorots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: theta-delta-chi, canonical: "Theta Delta Chi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: beta-alpha-omega, canonical: "Beta Alpha Omega", aliases: ["Beta Alpha Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: zeta-psi, canonical: "Zeta Psi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kappa-kappa-kappa, canonical: "Kappa Kappa Kappa", aliases: ["Kappa Kappa Kappas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gamma-delta-chi, canonical: "Gamma Delta Chi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alpha-chi-alpha, canonical: "Alpha Chi Alpha", aliases: ["Alpha Chi Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sigma-nu, canonical: "Sigma Nu", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alpha-theta, canonical: "Alpha Theta", aliases: ["Alpha Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: phi-tau, canonical: "Phi Tau", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tabard, canonical: "Tabard", aliases: ["Tabards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alpha-phi, canonical: "Alpha Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: amarna, canonical: "Amarna", aliases: ["Amarnas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Amarna is an extensive ancient Egyptian archaeological site containing the ruins of Akhetaten, the capital city during the late Eighteenth Dynasty.", sources: [wiki-amarna] } }
+  - { id: alpha-delta, canonical: "Alpha Delta", aliases: ["AD", "Delta Alpha", "DA", "Alpha Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: psi-upsilon, canonical: "Psi Upsilon", aliases: ["Psi U", "Psi Upsilons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-phi-epsilon, canonical: "Sigma Phi Epsilon", aliases: ["Sig Ep", "Sigma Phi Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-delta-alpha, canonical: "Phi Delta Alpha", aliases: ["Phi Delt", "Phi Delta Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chi-heorot, canonical: "Chi Heorot", aliases: ["Heorot", "Chi Heorots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: theta-delta-chi, canonical: "Theta Delta Chi", aliases: ["TDX"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beta-alpha-omega, canonical: "Beta Alpha Omega", aliases: ["BAO", "Beta Alpha Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: zeta-psi, canonical: "Zeta Psi", aliases: ["Zete"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kappa-kappa-kappa, canonical: "Kappa Kappa Kappa", aliases: ["Tri-Kap", "Kappa Kappa Kappas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gamma-delta-chi, canonical: "Gamma Delta Chi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-chi-alpha, canonical: "Alpha Chi Alpha", aliases: ["AXA", "Alpha Chi Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-nu, canonical: "Sigma Nu", aliases: ["SNU"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-theta, canonical: "Alpha Theta", aliases: ["AT", "Alpha Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-tau, canonical: "Phi Tau", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tabard, canonical: "Tabard", aliases: ["Tabards"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-phi, canonical: "Alpha Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kappa-delta, canonical: "Kappa Delta", aliases: ["Kappa Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sigma-delta, canonical: "Sigma Delta", aliases: ["Sigma Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-delta, canonical: "Sigma Delta", aliases: ["Sigma Delt", "Sigma Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kappa-kappa-gamma, canonical: "Kappa Kappa Gamma", aliases: ["Kappa Kappa Gammas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chi-gamma-epsilon, canonical: "Chi Gamma Epsilon", aliases: ["Chi Gamma Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: epsilon-kappa-theta, canonical: "Epsilon Kappa Theta", aliases: ["Epsilon Kappa Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chi-gamma-epsilon, canonical: "Chi Gamma Epsilon", aliases: ["Chi Gam", "Chi Gamma Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: epsilon-kappa-theta, canonical: "Epsilon Kappa Theta", aliases: ["EKT", "Epsilon Kappa Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: alpha-xi-delta, canonical: "Alpha Xi Delta", aliases: ["Alpha Xi Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: alpha-kappa-alpha, canonical: "Alpha Kappa Alpha", aliases: ["Alpha Kappa Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: delta-sigma-theta, canonical: "Delta Sigma Theta", aliases: ["Delta Sigma Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -55,10 +127,43 @@ answers:
   - { id: cobra, canonical: "Cobra", aliases: ["Cobras"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fire-skoal, canonical: "Fire & Skoal", aliases: ["Fire & Skoals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: abaris, canonical: "Abaris", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: griffin, canonical: "Griffin", aliases: ["Griffins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: panarchy, canonical: "Panarchy", aliases: ["Panarchies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: amarna, canonical: "Amarna", aliases: ["Amarnas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alpha-pi-omega, canonical: "Alpha Pi Omega", aliases: ["Alpha Pi Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: delta-delta-delta, canonical: "Delta Delta Delta", aliases: ["Delta Delta Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alpha-omicron-pi, canonical: "Alpha Omicron Pi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chi-delta, canonical: "Chi Delta", aliases: ["Chi Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: griffin, canonical: "Griffin", aliases: ["Griffins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: panarchy, canonical: "Panarchy", aliases: ["Panarchies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-pi-omega, canonical: "Alpha Pi Omega", aliases: ["Alpha Pi Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-delta-delta, canonical: "Delta Delta Delta", aliases: ["Tri-Delt", "Delta Delta Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-omicron-pi, canonical: "Alpha Omicron Pi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chi-delta, canonical: "Chi Delta", aliases: ["Chi Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-sigma-psi, canonical: "Phi Sigma Psi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bones-gate, canonical: "Bones Gate", aliases: ["BG", "Bones Gates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-gamma, canonical: "Delta Gamma", aliases: ["DG", "Delta Gammas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-kappa-epsilon, canonical: "Delta Kappa Epsilon", aliases: ["DKE", "Kappa Delta Epsilon", "KDE", "Delta Kappa Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kappa-pi-kappa, canonical: "Kappa Pi Kappa", aliases: ["Pi Kap", "Kappa Pi Kappas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-alpha-epsilon, canonical: "Sigma Alpha Epsilon", aliases: ["SAE", "Sigma Alpha Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-theta-epsilon, canonical: "Sigma Theta Epsilon", aliases: ["Sig Thet", "Sigma Theta Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kappa-alpha-psi, canonical: "Kappa Alpha Psi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: omega-psi-phi, canonical: "Omega Psi Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-beta-sigma, canonical: "Phi Beta Sigma", aliases: ["Phi Beta Sigmas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: iota-phi-theta, canonical: "Iota Phi Theta", aliases: ["Iota Phi Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lambda-chi-alpha, canonical: "Lambda Chi Alpha", aliases: ["Lambda Chi Alphas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beta-psi, canonical: "Beta Psi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-sigma-phi, canonical: "Alpha Sigma Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kappa-sigma, canonical: "Kappa Sigma", aliases: ["Kappa Sigmas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-tau-delta, canonical: "Delta Tau Delta", aliases: ["Delta Tau Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-chi, canonical: "Sigma Chi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-alpha-mu, canonical: "Sigma Alpha Mu", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-gamma-delta, canonical: "Phi Gamma Delta", aliases: ["Phi Gamma Deltas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-tau-omega, canonical: "Alpha Tau Omega", aliases: ["Alpha Tau Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pi-lambda-phi, canonical: "Pi Lambda Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kappa-alpha-theta, canonical: "Kappa Alpha Theta", aliases: ["Kappa Alpha Thetas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pi-beta-phi, canonical: "Pi Beta Phi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chi-omega, canonical: "Chi Omega", aliases: ["Chi Omegas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-phi-epsilon, canonical: "Delta Phi Epsilon", aliases: ["Delta Phi Epsilons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-sigma-sigma, canonical: "Sigma Sigma Sigma", aliases: ["Sigma Sigma Sigmas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: theta-chi, canonical: "Theta Chi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-upsilon, canonical: "Delta Upsilon", aliases: ["Delta Upsilons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-kappa-sigma, canonical: "Phi Kappa Sigma", aliases: ["Phi Sigma Kappa", "Phi Kappa Sigmas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: phi-mu, canonical: "Phi Mu", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alpha-epsilon-pi, canonical: "Alpha Epsilon Pi", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delta-zeta, canonical: "Delta Zeta", aliases: ["Delta Zetas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gamma-phi-beta, canonical: "Gamma Phi Beta", aliases: ["Gamma Phi Betas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sigma-tau-gamma, canonical: "Sigma Tau Gamma", aliases: ["Sigma Tau Gammas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

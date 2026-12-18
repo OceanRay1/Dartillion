@@ -6,18 +6,60 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: indonesian
-notAnswers: ["english"]
+lonePine: ukrainian
+notAnswers: ["english", "Dutch", "Norwegian"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Spanish", "French", "Chinese", "Japanese", "German", "Italian", "Arabic", "Russian", "Portuguese", "Latin", "Ancient Greek", "Hebrew", "Korean", "Hindi", "Turkish", "Swahili", "Persian", "Modern Greek", "Mandarin", "Biblical Hebrew", "Sanskrit", "Tibetan", "Urdu", "Yoruba", "Ojibwe", "Cherokee", "Navajo", "Lakota", "Catalan", "Irish", "Yiddish", "Polish", "Ukrainian", "Wolof", "American Sign Language", "Quechua", "Haitian Creole", "Bengali", "Vietnamese", "Thai", "Indonesian"]
+seed:
+  - "Spanish"
+  - "French"
+  - "Chinese"
+  - "Japanese"
+  - "German"
+  - "Italian"
+  - "Arabic"
+  - "Russian"
+  - "Portuguese"
+  - "Latin"
+  - "Ancient Greek"
+  - "Hebrew"
+  - "Korean"
+  - "Hindi"
+  - "Turkish"
+  - "Swahili"
+  - "Persian"
+  - "Modern Greek"
+  - "Mandarin"
+  - "Biblical Hebrew"
+  - "Sanskrit"
+  - "Tibetan"
+  - "Urdu"
+  - "Yoruba"
+  - "Ojibwe"
+  - "Cherokee"
+  - "Navajo"
+  - "Lakota"
+  - "Catalan"
+  - "Irish"
+  - "Yiddish"
+  - "Polish"
+  - "Ukrainian"
+  - "Wolof"
+  - "American Sign Language"
+  - "Quechua"
+  - "Haitian Creole"
+  - "Bengali"
+  - "Vietnamese"
+  - "Thai"
+  - "Indonesian"
+  - "Greek"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-languages", kind: "page", pick: "links", maxWords: 3, url: "https://admissions.dartmouth.edu/majors-minors/languages-dartmouth" }
   - { source: "adm-languages", kind: "page", pick: "bold", maxWords: 3, url: "https://admissions.dartmouth.edu/majors-minors/languages-dartmouth" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: indonesian, canonical: "Indonesian", aliases: ["Indonesians"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Indonesian is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: ukrainian, canonical: "Ukrainian", aliases: ["Ukrainians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Ukrainians are an East Slavic ethnic group native to Ukraine.", sources: [wiki-ukrainians] } }
   - { id: spanish, canonical: "Spanish", aliases: ["Spanishs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: french, canonical: "French", aliases: ["Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chinese, canonical: "Chinese", aliases: ["Chineses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -50,11 +92,12 @@ answers:
   - { id: irish, canonical: "Irish", aliases: ["Irishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: yiddish, canonical: "Yiddish", aliases: ["Yiddishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: polish, canonical: "Polish", aliases: ["Polishs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ukrainian, canonical: "Ukrainian", aliases: ["Ukrainians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wolof, canonical: "Wolof", aliases: ["Wolofs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wolof, canonical: "Wolof", aliases: ["Wolofs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: american-sign-language, canonical: "American Sign Language", aliases: ["American Sign Languages"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: quechua, canonical: "Quechua", aliases: ["Quechuas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: haitian-creole, canonical: "Haitian Creole", aliases: ["Haitian Creoles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bengali, canonical: "Bengali", aliases: ["Bengalis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: vietnamese, canonical: "Vietnamese", aliases: ["Vietnameses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: thai, canonical: "Thai", aliases: ["Thais"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: indonesian, canonical: "Indonesian", aliases: ["Indonesians"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: greek, canonical: "Greek", aliases: ["Greeks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

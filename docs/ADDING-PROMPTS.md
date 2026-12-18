@@ -43,16 +43,54 @@ for imported prompts; it's off when an item lists `use:` sources.
 Seeds the AI invents are the one risk: a seed is accepted without a second source.
 Skim `content:list` and spot-check the answers before scheduling.
 
-Ask the AI like this:
+Give the AI this (add your prompts at the end), then paste its output into `content/inbox.yaml`:
 
-> Write a YAML list for the file below. One item per Dartmouth trivia prompt of the form
-> "Name a …". For each: `text`, `family` (place, trad, life, out, people, history,
-> athletics, hanover or word), `seed` (real answers only, most common first; write
-> "Official name | nickname | nickname" for nicknames students actually use),
-> `notAnswers` (generic words and near-misses that must NOT count), `aliases` (only
-> nicknames that mean the same thing everywhere on campus, as "Name | Name"),
-> `lonePineCandidate` (one real, lesser-known answer from the seed), and optionally
-> `scope`. Leave out anything you aren't sure exists.
+````text
+You are generating accurate, clean answer banks for "Dartillion," a Krillion-style Dartmouth College trivia game.
+
+Output ONLY a YAML list, with NO commentary and NO code fences. Use exactly this shape for each item:
+
+- text: "<prompt text>"
+  family: <family>
+  seed:
+    - "Canonical Answer | nickname | nickname"
+    - "Another Canonical Answer | nickname"
+  notAnswers:
+    - "tempting wrong answer"
+  lonePineCandidate: "Canonical Answer"
+
+Field rules:
+- text: the prompt exactly as given, in double quotes, with no backticks.
+- family: one of place, trad, life, out, people, history, athletics, hanover, word.
+- seed: each item is the canonical name first, then optional nicknames, separated by " | ". Put nicknames on the same line. Never give a nickname its own item.
+- notAnswers: only real tempting wrong answers, such as generic words or things in the wrong category.
+- lonePineCandidate: must be the canonical name of one seed item, exactly as written there. Pick a real but less famous one.
+- Do not write an aliases field. Do not add any other fields.
+
+Rules:
+1. No duplicate entities. Every seed item must be a distinct real-world entity. Put an abbreviation or alternate name only after " | " on the entity it belongs to, never as a separate item (so "Class of 1953 Commons | FoCo", not two items).
+2. No padding. Do not list sub-events, variations or sub-components of an entity you have already listed. Do not generate repeated templated entries.
+3. Accuracy over length. Stop when you run out of answers you are genuinely confident exist. Never pad with guesses, minor variations or borderline fits to reach a count.
+4. Unique nicknames. Each nickname may appear on only one seed item, and it must not be the same as any other canonical name in the list.
+5. Exact category fit. Every seed item must satisfy the prompt text exactly. Put borderline or related-but-wrong things into notAnswers.
+6. Self-check before outputting: confirm that lonePineCandidate appears as a canonical name in seed, that no nickname repeats across items, and that every seed item really exists at Dartmouth (or is what the prompt asks for). Remove anything you are not sure of.
+
+Prompts for this batch:
+1. family: life, text: "Name a Dartmouth a cappella group"
+````
+
+The `aliases:` field is optional and means *campus-wide* nicknames (it feeds `content/aliases.yaml`).
+Per-prompt nicknames belong in `seed` after the " | ". Both shapes are in `content/inbox.example.yaml`.
+
+### Adding answers to existing prompts
+
+Give an inbox item the prompt's `id:` and the importer **adds to that prompt** instead of
+creating one: existing answers keep their names and order, the AI's new answers are
+appended (an AI spelling of an existing answer just adds a nickname), new not-answers are
+merged, a hand-picked Lone Pine is kept, and the prompt is repopulated and linted. Items
+without `id:` create new prompts, as before. Nothing changes when there is nothing new.
+
+`docs/AI-REFRESH.md` has every existing prompt, with its id, in ready-to-send batches.
 
 ## Listing prompts
 

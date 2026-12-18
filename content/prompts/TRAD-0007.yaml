@@ -6,11 +6,48 @@ family: trad
 shape: recall
 slots: [2]
 status: draft
-lonePine: birding
-notAnswers: []
+lonePine: trail-maintenance
+notAnswers: ["Fraternity Rush", "Classroom Orientation", "Greek House Tour", "Dartmouth Graduation"]
 aliasRules: { stripSuffixes: [" trip", " trips"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["hiking", "canoeing", "kayaking", "cabin camping", "climbing", "biking", "fishing", "horseback riding", "organic farming", "whitewater", "backpacking", "rock climbing", "nature photography", "service", "flatwater", "mountain biking", "road biking", "paddling", "birding"]
+seed:
+  - "hiking"
+  - "canoeing"
+  - "kayaking"
+  - "cabin camping"
+  - "climbing"
+  - "biking"
+  - "fishing"
+  - "horseback riding"
+  - "organic farming"
+  - "whitewater"
+  - "backpacking"
+  - "rock climbing"
+  - "nature photography"
+  - "service"
+  - "flatwater"
+  - "mountain biking"
+  - "road biking"
+  - "paddling"
+  - "birding"
+  - "Camping"
+  - "Caving"
+  - "Whitewater Paddling"
+  - "Flatwater Paddling"
+  - "Trail Maintenance"
+  - "Community Service"
+  - "Nature Exploration"
+  - "Birdwatching"
+  - "Farm Trips"
+  - "Arts and Crafts"
+  - "Photography"
+  - "Environmental Education"
+  - "Yoga"
+  - "Running"
+  - "Wilderness Survival"
+  - "Sailing"
+  - "Outdoor Cooking"
+  - "Backcountry Exploration"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-halsey-trips", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-halsey/trippees-lodj-croo-what-does-it-mean" }
@@ -18,15 +55,15 @@ harvest:
   - { source: "dartmouth-outdoor-programs", kind: "page", pick: "links", maxWords: 4, url: "https://outdoors.dartmouth.edu/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: birding, canonical: "Birding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Birding is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: trail-maintenance, canonical: "Trail Maintenance", aliases: ["Trail Maintenances"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Trail Maintenance is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: hiking, canonical: "Hiking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: canoeing, canonical: "Canoeing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kayaking, canonical: "Kayaking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cabin-camping, canonical: "Cabin camping", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: climbing, canonical: "Climbing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: biking, canonical: "Biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fishing, canonical: "Fishing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: horseback-riding, canonical: "Horseback riding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: climbing, canonical: "Climbing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: biking, canonical: "Biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fishing, canonical: "Fishing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: horseback-riding, canonical: "Horseback riding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: organic-farming, canonical: "Organic farming", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: whitewater, canonical: "Whitewater", aliases: ["Whitewaters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: backpacking, canonical: "Backpacking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -35,5 +72,24 @@ answers:
   - { id: service, canonical: "Service", aliases: ["Services"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: flatwater, canonical: "Flatwater", aliases: ["Flatwaters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mountain-biking, canonical: "Mountain biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: road-biking, canonical: "Road biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: paddling, canonical: "Paddling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: road-biking, canonical: "Road biking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paddling, canonical: "Paddling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: birding, canonical: "Birding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: camping, canonical: "Camping", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: caving, canonical: "Caving", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: whitewater-paddling, canonical: "Whitewater Paddling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: flatwater-paddling, canonical: "Flatwater Paddling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: community-service, canonical: "Community Service", aliases: ["Community Services"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nature-exploration, canonical: "Nature Exploration", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: birdwatching, canonical: "Birdwatching", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: farm-trips, canonical: "Farm Trips", aliases: ["Farm Trip", "Farm", "Farms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: arts-and-crafts, canonical: "Arts and Crafts", aliases: ["Arts and Craft"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: photography, canonical: "Photography", aliases: ["Photographies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: environmental-education, canonical: "Environmental Education", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yoga, canonical: "Yoga", aliases: ["Yogas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: running, canonical: "Running", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wilderness-survival, canonical: "Wilderness Survival", aliases: ["Wilderness Survivals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sailing, canonical: "Sailing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: outdoor-cooking, canonical: "Outdoor Cooking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: backcountry-exploration, canonical: "Backcountry Exploration", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moosilauke-ravine-lodge, canonical: "Moosilauke Ravine Lodge", aliases: ["Moosilauke Ravine Lodges"], sources: [adm-halsey-trips, dartmouth-outdoor-programs], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }

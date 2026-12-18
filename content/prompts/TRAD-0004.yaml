@@ -6,40 +6,126 @@ family: trad
 shape: recall
 slots: [1]
 status: draft
-lonePine: hammocking
-notAnswers: []
+lonePine: play-hacky-sack
+notAnswers: ["Swim", "Ski", "Go bowling", "Play basketball indoors"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["frisbee", "Homecoming bonfire", "snow sculpture", "Commencement", "sunbathing", "picnics", "studying", "spikeball", "Winter Carnival", "Green Key", "concerts", "the bonfire", "Class Day", "yoga", "reading", "napping", "snowball fights", "sledding", "hacky sack", "touch football", "Convocation", "slacklining", "kickball", "cornhole", "soccer", "hammocking"]
+seed:
+  - "frisbee"
+  - "Homecoming bonfire"
+  - "snow sculpture"
+  - "Commencement"
+  - "sunbathing | Sunbathe"
+  - "picnics | Picnic"
+  - "studying | Study"
+  - "spikeball"
+  - "Winter Carnival"
+  - "Green Key"
+  - "concerts"
+  - "the bonfire"
+  - "Class Day"
+  - "yoga"
+  - "reading | Read"
+  - "napping | Nap"
+  - "snowball fights"
+  - "sledding"
+  - "hacky sack"
+  - "touch football"
+  - "Convocation"
+  - "slacklining"
+  - "kickball"
+  - "cornhole"
+  - "soccer"
+  - "hammocking"
+  - "Play Frisbee"
+  - "Play Spikeball"
+  - "Play Catch"
+  - "Play Soccer"
+  - "Play Football"
+  - "Play Lawn Games"
+  - "Hang Out"
+  - "Walk"
+  - "Run"
+  - "Juggle"
+  - "Practice Yoga"
+  - "Play Music"
+  - "Perform"
+  - "Protest"
+  - "Attend Concerts"
+  - "Attend Convocation"
+  - "Watch the Homecoming Bonfire"
+  - "Celebrate Homecoming"
+  - "Take Graduation Photos"
+  - "Play Spikeball Tournaments"
+  - "Throw a Frisbee"
+  - "Play Cornhole"
+  - "Play Hacky Sack"
+  - "Toss a Football"
+  - "Have Snowball Fights"
+  - "Build Snowmen"
+  - "Attend Green Key Events"
+  - "Watch Outdoor Performances"
+  - "Participate in Club Fairs"
+  - "Table for Student Organizations"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Traditions", "Campus"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: hammocking, canonical: "Hammocking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hammocking is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: play-hacky-sack, canonical: "Play Hacky Sack", aliases: ["Play Hacky Sacks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Play Hacky Sack is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: frisbee, canonical: "Frisbee", aliases: ["Frisbees"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: homecoming-bonfire, canonical: "Homecoming bonfire", aliases: ["Homecoming bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: snow-sculpture, canonical: "Snow sculpture", aliases: ["Snow sculptures"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: commencement, canonical: "Commencement", aliases: ["Commencements"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sunbathing, canonical: "Sunbathing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: picnics, canonical: "Picnics", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: studying, canonical: "Studying", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: spikeball, canonical: "Spikeball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: green-key, canonical: "Green Key", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: concerts, canonical: "Concerts", aliases: ["Concert"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-bonfire, canonical: "The bonfire", aliases: ["The bonfires", "bonfires"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: sunbathing, canonical: "Sunbathing", aliases: ["Sunbathe"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: picnics, canonical: "Picnics", aliases: ["Picnic"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: studying, canonical: "Studying", aliases: ["Study"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spikeball, canonical: "Spikeball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: winter-carnival, canonical: "Winter Carnival", aliases: ["Winter Carnivals"], sources: [history-traditions, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: green-key, canonical: "Green Key", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: concerts, canonical: "Concerts", aliases: ["Concert"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-bonfire, canonical: "The bonfire", aliases: ["The bonfires", "bonfires"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: class-day, canonical: "Class Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: yoga, canonical: "Yoga", aliases: ["Yogas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: reading, canonical: "Reading", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: napping, canonical: "Napping", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: reading, canonical: "Reading", aliases: ["Read"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: napping, canonical: "Napping", aliases: ["Nap"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: snowball-fights, canonical: "Snowball fights", aliases: ["Snowball fight"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sledding, canonical: "Sledding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hacky-sack, canonical: "Hacky sack", aliases: ["Hacky sacks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: touch-football, canonical: "Touch football", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: convocation, canonical: "Convocation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: slacklining, canonical: "Slacklining", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kickball, canonical: "Kickball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cornhole, canonical: "Cornhole", aliases: ["Cornholes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: soccer, canonical: "Soccer", aliases: ["Soccers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: slacklining, canonical: "Slacklining", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kickball, canonical: "Kickball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cornhole, canonical: "Cornhole", aliases: ["Cornholes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: soccer, canonical: "Soccer", aliases: ["Soccers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hammocking, canonical: "Hammocking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-frisbee, canonical: "Play Frisbee", aliases: ["Play Frisbees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-spikeball, canonical: "Play Spikeball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-catch, canonical: "Play Catch", aliases: ["Play Catchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-soccer, canonical: "Play Soccer", aliases: ["Play Soccers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-football, canonical: "Play Football", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-lawn-games, canonical: "Play Lawn Games", aliases: ["Play Lawn Game"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hang-out, canonical: "Hang Out", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: walk, canonical: "Walk", aliases: ["Walks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: run, canonical: "Run", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: juggle, canonical: "Juggle", aliases: ["Juggles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: practice-yoga, canonical: "Practice Yoga", aliases: ["Practice Yogas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-music, canonical: "Play Music", aliases: ["Play Musics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: perform, canonical: "Perform", aliases: ["Performs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: protest, canonical: "Protest", aliases: ["Protests"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: attend-concerts, canonical: "Attend Concerts", aliases: ["Attend Concert"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: attend-convocation, canonical: "Attend Convocation", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: watch-the-homecoming-bonfire, canonical: "Watch the Homecoming Bonfire", aliases: ["Watch the Homecoming Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: celebrate-homecoming, canonical: "Celebrate Homecoming", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: take-graduation-photos, canonical: "Take Graduation Photos", aliases: ["Take Graduation Photo"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-spikeball-tournaments, canonical: "Play Spikeball Tournaments", aliases: ["Play Spikeball Tournament"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: throw-a-frisbee, canonical: "Throw a Frisbee", aliases: ["Throw a Frisbees"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: play-cornhole, canonical: "Play Cornhole", aliases: ["Play Cornholes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: toss-a-football, canonical: "Toss a Football", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: have-snowball-fights, canonical: "Have Snowball Fights", aliases: ["Have Snowball Fight"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: build-snowmen, canonical: "Build Snowmen", aliases: ["Build Snowmens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: attend-green-key-events, canonical: "Attend Green Key Events", aliases: ["Attend Green Key Event"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: watch-outdoor-performances, canonical: "Watch Outdoor Performances", aliases: ["Watch Outdoor Performance"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: participate-in-club-fairs, canonical: "Participate in Club Fairs", aliases: ["Participate in Club Fair"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: table-for-student-organizations, canonical: "Table for Student Organizations", aliases: ["Table for Student Organization"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

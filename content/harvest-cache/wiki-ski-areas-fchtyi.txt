@@ -1,0 +1,3447 @@
+{{Short description|US alpine ski areas}}
+{{Cleanup|reason=clean up of non-notable entries per [[WP:LISTCRITERIA]] and [[WP:NOTDIRECTORY]]|date=December 2024}}
+{{Use mdy dates|date=April 2025}}
+
+The number of snow [[ski area]]s and [[ski resort|resorts]] in the United States peaked in the late 1960s at around 1000 areas.<ref>Berry, I. William (1985). "[https://books.google.com/books?id=C9UUVLEEjV0C&pg=PT3 So you want to own a ski area?]" ''Ski'' Vol. 49, No. 6:86.</ref> Since then many small, rope-tow only areas have closed or consolidated.<ref>"[https://books.google.com/books?id=LYuknMeYs8gC&pg=PA40 Why small ski areas disappear]". ''Snow Country'' Vol. 7, No. 7:40, 1994.</ref> The following listing accounts for US ski areas that are currently operational. It is restricted to [[ski lift]]–served [[alpine skiing]] areas, both public and private.
+
+According to the National Ski Areas Association, 37 U.S. states have operating ski areas with a total 486 nationwide {{as of|2024|lc=y}}.<ref>{{cite web | title = Industry Stats | url = https://www.nsaa.org/NSAA/Media/Industry_Stats.aspx | year = 2024 | author = Riley, Tonya | publisher = National Ski Areas Association |access-date = July 23, 2025}}</ref>
+
+''The Storm Skiing Journal and Podcast'' news blog lists 503 separate,{{efn|"To summarize: shuttle (equals) separate ski areas; lift, trail, or short walk (equals) one ski area. There are only a handful of ski areas in America that required application of this calculus."<ref name="StormSkiingActiveList" />}} non-private,{{efn|"By 'private,' I mean, 'some dude put a ropetow in his backyard for his own personal use.' I do include private ski areas, such as Holimont in New York or Yellowstone Club in Montana, on this list, but both offer a means to join, even if those means are beyond the reach of the average human’s checkbook."<ref name="StormSkiingActiveList" />}} lift-served, "active ski areas" as of October 16, 2003.<ref name="StormSkiingOct162023">{{cite web |last1=Winchester |first1=Stuart |title=2023-24 Ski Season Preview, Part I: Itemizing all 303 Megapass Ski Areas |url=https://www.stormskiing.com/p/2023-24-ski-season-preview-part-i |website=www.stormskiing.com |access-date=16 October 2023 |language=en}}</ref> Of the 503 that are on Storm Skiing's list 102 have only [[surface lift]]s; 401 have one or more [[chairlift]]s; and 45 are private or semi-private, where there is some membership, enrollment, residency, or lodging requirement.<ref name="StormSkiingActiveList">{{cite web |last1=Winchester |first1=Stuart |title=There Are 505 Active Ski Areas in America – Here's a Complete List |url=https://www.stormskiing.com/p/there-are-505-active-ski-areas-in |website=www.stormskiing.com |access-date=16 October 2023 |language=en}}</ref> Of the 503 ski areas, 390 are "public U.S. ski areas that run chairlifts" and "113 either run only surface lifts, or are not open to the general public", says to Storm Skiing.<ref name="StormSkiingOct162023" /> Of the 390 public, chairlift areas, 233 or 60% have joined one or more United States–based, international [[multi-mountain ski pass]], according to Storm Skiing.<ref name="StormSkiingOct162023" />
+ 
+{{Horizontal TOC}}
+
+==New England==
+{{see also|List of New England ski areas by vertical drop}}
+
+===Connecticut===
+{{Location map+ | Connecticut
+| caption = Ski areas in [[Connecticut]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Connecticut
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mohawk Mountain
+    | position = bottom
+    | lat_deg = 41.837778
+    | lon_deg = -73.314540
+  }}
+  {{Location map~ | Connecticut
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mount Southington
+    | position = left
+    | lat_deg = 41.582309
+    | lon_deg = -72.925333
+  }}
+  {{Location map~ | Connecticut
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Powder Ridge
+    | position = right
+    | lat_deg = 41.501765
+    | lon_deg = -72.737073
+  }}
+  {{Location map~ | Connecticut
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Sundown
+    | position = right
+    | lat_deg = 41.884327
+    | lon_deg = -72.946367
+  }}
+  }}
+* [[Mohawk Mountain Ski Area]] – [[Cornwall, Connecticut|Cornwall]]
+* [[Mount Southington]] – [[Plantsville, Connecticut|Plantsville]]
+* [[Powder Ridge Ski Area]] – [[Middlefield, Connecticut|Middlefield]]
+* [[Ski Sundown]] – [[New Hartford, Connecticut|New Hartford]]
+
+===Maine===
+{{Location map+ | Maine
+| caption = Ski areas in [[Maine]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Baker Mountain}}
+    | position = right
+    | lat_deg = 45.084722
+    | lon_deg = -69.905556
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Bigrock}}
+    | position = right
+    | lat_deg = 46.522222
+    | lon_deg = -67.827778
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Big Squaw}}
+    | position = right
+    | lat_deg = 45.504167
+    | lon_deg = -69.705556
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Black Mountain of Maine}}
+    | position = right
+    | lat_deg = 44.58
+    | lon_deg = -70.6175
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Camden Snow Bowl}}
+    | position = right
+    | lat_deg = 44.217216
+    | lon_deg = -69.134667
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Eaton Mountain}}
+    | position = right
+    | lat_deg = 44.768056
+    | lon_deg = -69.619444
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Hermon Mountain}}
+    | position = right
+    | lat_deg = 44.7807854
+    | lon_deg = -68.9572709
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Lonesome Pine Trails}}
+    | position = right
+    | lat_deg = 47.232778
+    | lon_deg = -68.593056
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Lost Valley}}
+    | position = right
+    | lat_deg = 44.136
+    | lon_deg = -70.281
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Mount Abram}}
+    | position = right
+    | lat_deg = 44.379167
+    | lon_deg = -70.706944
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Mount Jefferson Ski Area}}
+    | position = right
+    | lat_deg = 45.3539848
+    | lon_deg = -68.2830345
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Powderhouse Hill}}
+    | position = right
+    | lat_deg = 43.236944
+    | lon_deg = -70.802222
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|Quoggy Jo}}
+    | position = left
+    | lat_deg = 46.722482918172
+    | lon_deg = -67.929158789423
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Saddleback Maine}}
+    | position = left
+    | lat_deg = 44.936667
+    | lon_deg = -70.503056
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|Shawnee Peak}}
+    | position = left
+    | lat_deg = 44.058333
+    | lon_deg = -70.815278
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|Sugarloaf}}
+    | position = top
+    | lat_deg = 45.031389
+    | lon_deg = -70.313056
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|17|Sunday River}}
+    | position = left
+    | lat_deg = 44.469444
+    | lon_deg = -70.861111
+  }}
+  {{Location map~ | Maine
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|18|Titcomb Mountain}}
+    | position = top
+    | lat_deg = 44.65
+    | lon_deg = -70.170833
+  }}
+  }}
+* [[Baker Mountain (ski area)|Baker Mountain]] – [[Bingham, Maine|Bingham]]
+* [[Big Rock (ski resort)|Big Rock]] – [[Mars Hill, Maine|Mars Hill]]
+* [[Big Moose Mountain|Big Moose]] – [[Greenville, Maine|Greenville]]
+* [[Black Mountain of Maine]] – [[Rumford, Maine|Rumford]]
+* [[Camden Snow Bowl]] – [[Camden, Maine|Camden]]
+* [[Eaton Mountain]] – [[Skowhegan, Maine|Skowhegan]]
+* [[Hermon Mountain (ski area)|Hermon Mountain]] – [[Hermon, Maine|Hermon]]
+* [[Lonesome Pine Trails]] – [[Fort Kent, Maine|Fort Kent]]
+* [[Lost Valley Ski Area|Lost Valley]] – [[Auburn, Maine|Auburn]]
+* [[Mount Abram (ski resort)|Mount Abram]] – [[Greenwood, Maine|Greenwood]]
+* [[Mount Jefferson Ski Area]] – [[Lee, Maine|Lee]]
+* Pinnacle Ski Club – Pittsfield
+* [[Pleasant Mountain Ski Area|Pleasant Mountain]] – [[Bridgton, Maine|Bridgton]]
+* [[Powderhouse Hill (ski area)|Powderhouse Hill]] – [[South Berwick, Maine|South Berwick]]
+* [[Quoggy Jo]] – [[Presque Isle, Maine|Presque Isle]]
+* [[Saddleback Maine (ski resort)|Saddleback Maine]] – [[Rangeley, Maine|Rangeley]]
+* [[Sugarloaf (ski resort)|Sugarloaf]] – [[Carrabassett Valley, Maine|Carrabassett Valley]]
+* [[Sunday River (Maine)|Sunday River]] – [[Newry, Maine|Newry]]
+* [[Titcomb Mountain]] – [[Farmington, Maine|Farmington]]
+{{clear}}
+
+===Massachusetts===
+{{Location map+ | Massachusetts
+| caption = Ski areas in [[Massachusetts]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Berkshire East Ski Resort}}
+    | position = right
+    | lat_deg = 42.620833
+    | lon_deg = -72.876944
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Blandford Ski Area}}
+    | position = right
+    | lat_deg = 42.188851
+    | lon_deg = -72.900768
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Blue Hills Ski Area}}
+    | position = right
+    | lat_deg = 42.215278
+    | lon_deg = -71.119167
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Bousquet Mountain}}
+    | position = right
+    | lat_deg = 42.4171
+    | lon_deg = -73.2788
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Butternut}}
+    | position = left
+    | lat_deg = 42.178056
+    | lon_deg = -73.316944
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Easton Ski Area}}
+    | position = right
+    | lat_deg = 42.5387
+    | lon_deg = -72.5938
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Jiminy Peak}}
+    | position = left
+    | lat_deg = 42.550833
+    | lon_deg = -73.290833
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Nashoba Valley Ski Area}}
+    | position = right
+    | lat_deg = 42.541975
+    | lon_deg = -71.444103
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Otis Ridge}}
+    | position = bottom
+    | lat_deg = 42.1964
+    | lon_deg = -73.0988
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Ski Bradford}}
+    | position = right
+    | lat_deg = 42.743611
+    | lon_deg = -71.058889
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Ski Ward Ski Area}}
+    | position = right
+    | lat_deg = 42.305556
+    | lon_deg = -71.675
+  }}
+  {{Location map~ | Massachusetts
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Wachusett Mountain}}
+    | position = right
+    | lat_deg = 42.499444
+    | lon_deg = -71.886389
+  }}
+  }}
+* [[Berkshire East Ski Resort]] – [[Charlemont, Massachusetts|Charlemont]]
+* [[Blue Hills Ski Area]] – [[Canton, Massachusetts|Canton]]
+* [[Bousquet Ski Area]] – [[Pittsfield, Massachusetts|Pittsfield]]
+* [[Ski Butternut|Butternut]] – [[Great Barrington, Massachusetts|Great Barrington]]
+* [[Easton Ski Area]] at [[Eaglebrook School]] (private) 
+* [[Jiminy Peak (ski area)|Jiminy Peak]] – [[Hancock, Massachusetts|Hancock]]
+* [[Mount Greylock Ski Club]] – [[Williamstown, Massachusetts|Williamstown]] (private)
+* [[Nashoba Valley Ski Area]] – [[Westford, Massachusetts|Westford]]
+* [[Otis Ridge]] – [[Otis, Massachusetts|Otis]]
+* [[Ski Bradford]] – [[Haverhill, Massachusetts|Haverhill]]
+* [[Ski Ward]] – [[Shrewsbury, Massachusetts|Shrewsbury]]
+* [[Wachusett Mountain (ski area)|Wachusett Mountain]] – [[Princeton, Massachusetts|Princeton]]
+{{clear}}
+
+===New Hampshire===
+{{Location map+ | New Hampshire
+| caption = Ski areas in [[New Hampshire]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Abenaki Ski Area}}
+    | position = right
+    | lat_deg = 43.6114667
+    | lon_deg = -71.2278462
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Arrowhead}}
+    | position = right
+    | lat_deg = 43.362778
+    | lon_deg = -72.333333
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Attitash}}
+    | position = left
+    | lat_deg = 44.082222
+    | lon_deg = -71.229722
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Black Mountain}}
+    | position = right
+    | lat_deg = 44.168333
+    | lon_deg = -71.164444
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Bretton Woods}}
+    | position = right
+    | lat_deg = 44.259722
+    | lon_deg = -71.462222
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Campton Mountain}}
+    | position = right
+    | lat_deg = 43.8472933
+    | lon_deg = -71.5806324
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Cannon Mountain}}
+    | position = right
+    | lat_deg = 44.157778
+    | lon_deg = -71.698889
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Cranmore Mountain Resort}}
+    | position = right
+    | lat_deg = 44.056389
+    | lon_deg = -71.11
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|[[Crotched Mountain Ski & Ride|Crotched Mountain]]}}
+    | position = right
+    | lat_deg = 42.998294
+    | lon_deg = -71.873712
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Dartmouth Skiway}}
+    | position = right
+    | lat_deg = 43.78694
+    | lon_deg = -72.10083
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Granite Gorge}}
+    | position = right
+    | lat_deg = 42.970833
+    | lon_deg = -72.212222
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Gunstock Mountain Resort}}
+    | position = bottom
+    | lat_deg = 43.541389
+    | lon_deg = -71.3675
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|King Pine Ski Area}}
+    | position = right
+    | lat_deg = 43.871389
+    | lon_deg = -71.089444
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Loon Mountain}}
+    | position = left
+    | lat_deg = 44.036111
+    | lon_deg = -71.621667
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|McIntyre Ski Area}}
+    | position = right
+    | lat_deg = 43.005
+    | lon_deg = -71.44
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|Mount Eustis}}
+    | position = right
+    | lat_deg = 44.2942
+    | lon_deg = -71.7784
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|17|Mount Prospect}}
+    | position = bottom
+    | lat_deg = 43.7775722
+    | lon_deg = -71.6153547
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|18|Mount Sunapee Resort}}
+    | position = right
+    | lat_deg = 43.330556
+    | lon_deg = -72.08
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|19|Pats Peak}}
+    | position = right
+    | lat_deg = 43.163333
+    | lon_deg = -71.795833
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|20|Ragged Mountain}}
+    | position = right
+    | lat_deg = 43.484444
+    | lon_deg = -71.842222
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|21|Storrs Hill}}
+    | position = left
+    | lat_deg = 43.6339602
+    | lon_deg = -72.2512014
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|22|Tenney Mountain Ski Resort}}
+    | position = top
+    | lat_deg = 43.737778
+    | lon_deg = -71.783611
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|23|The Balsams Wilderness}}
+    | position = right
+    | lat_deg = 44.8569923
+    | lon_deg = -71.3217473
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|24|Waterville Valley}}
+    | position = right
+    | lat_deg = 43.965278
+    | lon_deg = -71.527778
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|25|Whaleback}}
+    | position = right
+    | lat_deg = 43.601389
+    | lon_deg = -72.181389
+  }}
+  {{Location map~ | New Hampshire
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|26|Wildcat Mountain}}
+    | position = right
+    | lat_deg = 44.263056
+    | lon_deg = -71.238333
+  }}
+  }}
+* Abenaki Ski Area – Wolfeboro
+* [[Arrowhead Recreation Area|Arrowhead]] – [[Claremont, New Hampshire|Claremont]]
+* [[Attitash Mountain Resort|Attitash]] – [[Bartlett, New Hampshire|Bartlett]]
+* [[Black Mountain Ski Area|Black Mountain]] – [[Jackson, New Hampshire|Jackson]]
+* [[Bretton Woods Mountain Resort|Bretton Woods]] – [[Bretton Woods, New Hampshire|Bretton Woods]]
+* [[Cannon Mountain Ski Area|Cannon Mountain]] – [[Franconia Notch]]
+* Campton Mountain – Campton
+* [[Cranmore Mountain Resort]] – [[North Conway, New Hampshire|North Conway]]
+* [[Crotched Mountain]] – [[Bennington, New Hampshire|Bennington]]
+* [[Dartmouth Skiway]] – [[Lyme, New Hampshire|Lyme]]
+* Franklin Veterans Memorial Recreation Area – Franklin
+* [[Granite Gorge Ski Area|Granite Gorge]] – [[Keene, New Hampshire|Keene]]
+* [[Gunstock Mountain Resort]] – [[Gilford, New Hampshire|Gilford]]
+* Kanc Rec Area – Lincoln
+* [[King Pine]] – [[Madison, New Hampshire|East Madison]]
+* [[Loon Mountain Ski Resort|Loon Mountain]] – [[Lincoln, New Hampshire|Lincoln]]
+* [[McIntyre Ski Area]] – [[Manchester, New Hampshire|Manchester]]
+* Mount Eustis – Littleton
+* [[Mount Prospect Ski Tow|Mount Prospect]] – [[Lancaster, New Hampshire|Lancaster]]
+* [[Mount Sunapee Resort]] – [[Sunapee, New Hampshire|Sunapee]]
+* [[Pats Peak]] – [[Henniker, New Hampshire|Henniker]]
+* [[Ragged Mountain Resort|Ragged Mountain]] – [[Danbury, New Hampshire|Danbury]]
+* Red Hill Ski Club – Moultonborough
+* Storrs Hill – Lebanon
+* [[Tenney Mountain Ski and Snowboarding Area|Tenney Mountain Ski Resort]] – [[Plymouth, New Hampshire|Plymouth]]
+* [[The Balsams Grand Resort Hotel|The Balsams Wilderness]] – [[Dixville Notch, New Hampshire|Dixville Notch]] (temporarily closed)
+* [[Waterville Valley Resort]] – [[Waterville Valley, New Hampshire|Waterville Valley]]
+* [[Whaleback (ski area)|Whaleback]] – [[Enfield, New Hampshire|Enfield]]
+* [[Wildcat Mountain Ski Area|Wildcat Mountain]] – [[Pinkham Notch]]
+{{clear}}
+
+===Rhode Island===
+{{Location map+ | Rhode Island
+| caption = Ski areas in [[Rhode Island]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Rhode Island
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Yawgoo Valley
+    | position = left
+    | lat_deg = 41.517340
+    | lon_deg = -71.527723
+  }}
+  }}
+* [[Yawgoo Valley]] – [[Exeter, Rhode Island|Exeter]]
+
+===Vermont===
+{{Location map+ | Vermont
+| caption = Ski areas in [[Vermont]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Ascutney Outdoors}}
+    | position = right
+    | lat_deg = 43.444516
+    | lon_deg = -72.453702
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Bellows Falls Ski Tow}}
+    | position = right
+    | lat_deg = 43.1334111
+    | lon_deg = -72.4439772
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Bolton Valley}}
+    | position = right
+    | lat_deg = 44.415833
+    | lon_deg = -72.869722
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Bromley Mountain}}
+    | position = left
+    | lat_deg = 43.227778
+    | lon_deg = -72.938611
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Burke Mountain}}
+    | position = right
+    | lat_deg = 44.570833
+    | lon_deg = -71.893167
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Cochran's Ski Area}}
+    | position = left
+    | lat_deg = 44.396
+    | lon_deg = -72.982
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Harrington Hill}}
+    | position = right
+    | lat_deg = 44.906447
+    | lon_deg = -92.993310
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Hard 'Ack}}
+    | position = right
+    | lat_deg = 44.8175459
+    | lon_deg = -73.0662482
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Haystack Mountain}}
+    | position = right
+    | lat_deg = 42.922603
+    | lon_deg = -72.894569
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Jay Peak Resort}}
+    | position = right
+    | lat_deg = 44.929444
+    | lon_deg = -72.532222
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Killington Ski Resort}}
+    | position = right
+    | lat_deg = 43.626
+    | lon_deg = -72.798
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Living Memorial Park}}
+    | position = right
+    | lat_deg = 42.84514
+    | lon_deg = -72.58651
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|Lyndon Outing Club}}
+    | position = left
+    | lat_deg = 44.5332072
+    | lon_deg = -71.9870921
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Mad River Glen}}
+    | position = left
+    | lat_deg = 44.200833
+    | lon_deg = -72.924444
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|Magic Mountain}}
+    | position = right
+    | lat_deg = 43.192778
+    | lon_deg = -72.76
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|Middlebury College Snow Bowl}}
+    | position = right
+    | lat_deg = 43.939167
+    | lon_deg = -72.9575
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|17|Mount Snow}}
+    | position = left
+    | lat_deg = 42.959
+    | lon_deg = -72.922
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|18|Northeast Slopes}}
+    | position = right
+    | lat_deg = 44.0725
+    | lon_deg = -72.250278
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|19|Okemo Mountain}}
+    | position = right
+    | lat_deg = 43.401389
+    | lon_deg = -72.716667
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|20|Pico Mountain}}
+    | position = left
+    | lat_deg = 43.661667
+    | lon_deg = -72.8425
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|21|Plymouth Notch}}
+    | position = right
+    | lat_deg = 43.5339586
+    | lon_deg = -72.7487104
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|22|Quechee Ski Area}}
+    | position = right
+    | lat_deg = 43.6572
+    | lon_deg = -72.4431
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|23|Smugglers' Notch}}
+    | position = right
+    | lat_deg = 44.572778
+    | lon_deg = -72.776111
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|24|Stowe Mountain Resort}}
+    | position = left
+    | lat_deg = 44.531944
+    | lon_deg = -72.7875
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|25|Stratton Mountain Resort}}
+    | position = left
+    | lat_deg = 43.114167
+    | lon_deg = -72.906667
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|26|Sugarbush Resort}}
+    | position = right
+    | lat_deg = 44.137222
+    | lon_deg = -72.906667
+  }}
+  {{Location map~ | Vermont
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|27|Suicide Six}}
+    | position = top
+    | lat_deg = 43.663889
+    | lon_deg = -72.544444
+  }}
+  }}
+* Ascutney Outdoors – [[Brownsville, Vermont|Brownsville]]
+* Bellows Falls Ski Tow – [[Bellows Falls, Vermont|Bellows Falls]]
+* [[Bolton Valley Resort]] – [[Bolton, Vermont|Bolton Valley]]
+* [[Bromley Mountain]] – [[Peru, Vermont|Peru]]
+* [[Burke Mountain (Vermont)|Burke Mountain]] – [[Burke, Vermont|East Burke]]
+* [[Skiing Cochrans|Cochran's Ski Area]] – [[Richmond, Vermont|Richmond]]
+* Harrington Hill – [[Strafford, Vermont|Strafford]]
+* Hard 'Ack – [[St. Albans (town), Vermont|St. Albans]]
+* [[Haystack Mountain Ski Area|Haystack Mountain]] – [[Wilmington, Vermont|Wilmington]] (private)
+* [[Jay Peak Resort]] – [[Jay, Vermont|Jay]]
+* [[Killington Ski Resort]] – [[Killington, Vermont|Killington]]
+* Living Memorial Park – [[Brattleboro, Vermont|Brattleboro]]
+* Lyndon Outing Club – [[Lyndon, Vermont|Lyndon]]
+* [[Mad River Glen]] – [[Fayston, Vermont|Fayston]] (ski only)
+* [[Magic Mountain, Vermont|Magic Mountain]] – [[Londonderry, Vermont|Londonderry]]
+* [[Middlebury College Snow Bowl]] – [[Hancock, Vermont|Hancock]]
+* [[Mount Snow]] – [[Dover, Vermont|West Dover]]
+* [[Northeast Slopes]] – [[Corinth, Vermont|East Corinth]]
+* [[Okemo Mountain]] – [[Ludlow (town), Vermont|Ludlow]]
+* [[Pico Mountain]] – [[Killington, Vermont|Killington]]
+* [[Plymouth Notch]] – [[Plymouth, Vermont|Plymouth]] (private)
+* [[Quechee Lakes Ski Area]] – [[Quechee, Vermont|Quechee]] (private)
+* [[Saskadena Six]] – [[Pomfret, Vermont|South Pomfret]]
+* [[Smugglers' Notch]] – [[Jeffersonville, Vermont|Jeffersonville]]
+* [[Stowe Mountain Resort]] – [[Stowe, Vermont|Stowe]]
+* [[Stratton Mountain Resort]] – [[Stratton Mountain, Vermont|Stratton Mountain]]
+* [[Sugarbush Resort]] – [[Warren, Vermont|Warren]]
+
+==Mid-Atlantic==
+
+===Maryland===
+{{Location map+ | Maryland
+| caption = Ski areas in [[Maryland]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Maryland
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Wisp Resort
+    | position = right
+    | lat_deg = 39.556562
+    | lon_deg = -79.363886
+  }}
+  }}
+* [[Wisp Ski Resort]] – [[McHenry, Maryland|McHenry]]
+
+===New Jersey===
+{{Location map+ | New Jersey
+| caption = Ski areas in [[New Jersey]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | New Jersey
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Big Snow}}
+    | position = right
+    | lat_deg = 40.808945
+    | lon_deg = -74.071201
+  }}
+  {{Location map~ | New Jersey
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Campgaw Mountain}}
+    | position = right
+    | lat_deg = 41.059058
+    | lon_deg = -74.195391
+  }}
+  {{Location map~ | New Jersey
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Hidden Valley}}
+    | position = right
+    | lat_deg = 41.186659
+    | lon_deg = -74.481313
+  }}
+  {{Location map~ | New Jersey
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Mountain Creek}}
+    | position = left
+    | lat_deg = 41.191132
+    | lon_deg = -74.506448
+  }}
+  }}
+* [[Big Snow American Dream]] – [[East Rutherford, New Jersey|East Rutherford]] (indoor)
+* [[Campgaw Mountain]] – [[Mahwah, New Jersey|Mahwah]]
+* [[Hidden Valley (New Jersey)|Hidden Valley]] – [[Vernon, New Jersey|Vernon]]
+* [[Mountain Creek]] – [[Vernon, New Jersey|Vernon]]
+
+===New York===
+{{See also|Ski country}}
+* [[Beartown Ski Area]] – [[Plattsburgh (city), New York|Plattsburgh]]
+* [[Belleayre Ski Center]] – [[Highmount, New York|Highmount]]
+* [[Big Tupper Ski Area]] – [[Tupper Lake (town), New York|Tupper Lake]]
+* [[Brantling Ski Slopes]] – [[Sodus, New York|Sodus]]
+* [[Bristol Mountain Ski Resort]] – [[South Bristol, New York|South Bristol]]
+* [[Buffalo Ski Club]] – [[Colden, New York|Colden]]
+* [[Catamount Ski Area]] – [[Hillsdale, New York|Hillsdale]]
+* [[Dry Hill Ski Area]] – [[Watertown, New York|Watertown]]
+* [[Gore Mountain (ski resort)|Gore Mountain]] – [[North Creek, New York|North Creek]]
+* [[Greek Peak]] – [[Virgil, New York|Virgil]]
+* [[Hickory Ski Center]] – [[Warrensburg, New York|Warrensburg]]
+* [[Holiday Valley (ski resort)|Holiday Valley]] – [[Ellicottville, New York|Ellicottville]]
+* [[Holiday Mountain Ski & Fun]] – [[Monticello, New York|Monticello]]
+* [[Holimont]] – [[Ellicottville, New York|Ellicottville]]
+* [[Hunter Mountain (ski area)|Hunter Mountain]] – [[Hunter, New York|Hunter]]
+* [[Kissing Bridge]] – [[Colden, New York|Colden]]
+* [[Labrador Mountain]] – [[Truxton, New York|Truxton]]
+* [[Mount Peter Ski Area]] – [[Warwick, New York|Warwick]]
+* [[McCauley Mountain (New York)|McCauley Mountain]] – [[Old Forge, New York|Old Forge]]
+* [[Oak Mountain (Hamilton County, New York)|Oak Mountain]] – [[Speculator, New York|Speculator]]
+* [[Peek'n Peak]] – [[Clymer, New York|Clymer]]
+* [[Plattekill Mountain]] – [[Roxbury, New York|Roxbury]]
+* [[Royal Mountain]] – [[Caroga, New York|Caroga]]
+* [[Song Mountain Resort]] – [[Tully, New York|Tully]]
+* [[Snow Ridge Ski Resort]] – [[Turin, New York|Turin]]
+* [[Swain (Ski Area)|Swain]] – [[Swain, New York|Swain]]
+* [[Sugar Hill (Ski Area)|Sugar Hill]] – [[Sugar Hill, New York|Sugar Hill]]
+* [[Thunder Ridge Ski Area]] – [[Patterson, New York|Patterson]]
+* [[Titus Mountain]] – [[Malone (town), New York|Malone]]
+* [[Toggenburg Mountain]]  – [[Fabius, New York|Fabius]]
+* [[West Mountain (ski area)|West Mountain]] – [[Glens Falls, New York|Glens Falls]]
+* [[Willard Mountain]] – [[Easton, New York|Greenwich]]
+* [[Whiteface Mountain]] – [[Wilmington, New York|Wilmington]]
+* [[Windham Mountain]] – [[Windham, New York|Windham]]
+* [[Woods Valley Ski Resort]] – [[Westernville, New York|Westernville]]
+* [[Victor Constant Ski Area]] – [[West Point, New York|West Point]]
+
+===Pennsylvania===
+* [[Bear Creek Mountain Resort]] – [[Macungie, Pennsylvania|Macungie]]<ref name=phillymag2010>[http://www.phillymag.com/articles/top-10-places-to-ski-near-philly-12510/ “Top 10 Places to Ski Near Philly”] ‘’Philadelphia Magazine’’. 21 January 2010. Accessed 11 March 2016.</ref>
+* [[Blue Knob All Seasons Resort]] – [[Claysburg, Pennsylvania|Claysburg]]
+* [[Blue Mountain Resort]] – [[Palmerton, Pennsylvania|Palmerton]]<ref name=phillymag2010 />
+* [[Boyce Park]] – [[Plum, Pennsylvania|Plum]]
+* [[Camelback Mountain Resort]] – [[Tannersville, Pennsylvania|Tannersville]]<ref name=phillymag2010 />
+* [[Eagle Rock Resort]] – [[Hazleton, Pennsylvania|Hazleton]]
+* [[Elk Mountain Ski Area|Elk Mountain]] – [[Union Dale, Pennsylvania|Union Dale]]
+* [[Hidden Valley Four Seasons Resort]] – [[Hidden Valley, Pennsylvania|Hidden Valley]]
+* [[Jack Frost Ski Resort|Jack Frost Big Boulder]] – [[Blakeslee, Pennsylvania|Blakeslee]]<ref name=phillymag2010 />
+* [[Laurel Mountain Ski Resort]] – [[Ligonier, Pennsylvania|Ligonier]]
+* [[Liberty Mountain Resort]] – [[Carroll Valley, Pennsylvania|Carroll Valley]]
+* [[Montage Mountain Ski Resort]] – [[Scranton, Pennsylvania|Scranton]]
+* [[Mountain View at Edinboro]] – [[Edinboro, Pennsylvania|Edinboro]]
+* [[Seven Springs Mountain Resort]] – [[Seven Springs, Pennsylvania|Seven Springs]]
+* [[Shawnee Mountain Ski Area]] – [[East Stroudsburg, Pennsylvania|East Stroudsburg]]<ref name=phillymag2010 />
+* [[Ski Big Bear]] – [[Lackawaxen, Pennsylvania|Lackawaxen]]
+* [[Ski Denton]] – [[Coudersport, Pennsylvania|Coudersport]]
+* [[Ski Roundtop]] – [[Lewisberry, Pennsylvania|Lewisberry]]<ref name=phillymag2010 />
+* Spring Mountain – [[Schwenksville, Pennsylvania|Schwenksville]]
+* [[Ski Sawmill]] – [[Morris, Pennsylvania|Morris]]
+* [[Tussey Mountain Ski Area]] – [[State College, Pennsylvania|State College]]
+* [[Whitetail Ski Resort]] – [[Mercersburg, Pennsylvania|Mercersburg]]
+
+==Southeast==
+
+{{see also|Comparison of Southeastern United States ski resorts}}
+
+===Alabama===
+{{Location map+ | Alabama
+| caption = Ski areas in [[Alabama]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Alabama
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Cloudmont
+    | position = left
+    | lat_deg = 34.538064
+    | lon_deg = -85.603394
+  }}
+  }}
+* [[Cloudmont Ski & Golf Resort]] – [[Mentone, Alabama|Mentone]]
+
+===North Carolina===
+{{Location map+ | North Carolina
+| caption = Ski areas in [[North Carolina]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Appalachian Ski Mountain}}
+    | position = right
+    | lat_deg = 36.174040
+    | lon_deg = -81.662495
+  }}
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Beech Mountain}}
+    | position = top
+    | lat_deg = 36.193045
+    | lon_deg = -81.878019
+  }}
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Cataloochee}}
+    | position = right
+    | lat_deg = 35.562232
+    | lon_deg = -83.090498
+  }}
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Sapphire Valley}}
+    | position = right
+    | lat_deg = 35.123775
+    | lon_deg = -83.059264
+  }}
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Sugar Mountain}}
+    | position = bottom
+    | lat_deg = 36.129996
+    | lon_deg = -81.859796
+  }}
+  {{Location map~ | North Carolina
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Hatley Pointe}}
+    | position = left
+    | lat_deg = 35.953991
+    | lon_deg = -82.508428
+  }}
+  }}
+* [[Appalachian Ski Mountain]] – [[Blowing Rock, North Carolina|Blowing Rock]]
+* [[Cataloochee Ski Area]] – [[Maggie Valley, North Carolina|Maggie Valley]]
+* [[Sapphire Valley]] – [[Sapphire, North Carolina|Sapphire]]
+* [[Ski Beech]] – [[Beech Mountain, North Carolina|Beech Mountain]]
+* [[Sugar Mountain (ski area)|Sugar Mountain]] – [[Sugar Mountain, North Carolina|Sugar Mountain]]
+* [[Hatley Pointe]] – [[Mars Hill, North Carolina|Mars Hill]]
+
+===Tennessee===
+{{Location map+ | Tennessee
+| caption = Ski areas in [[Tennessee]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Tennessee
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Ober Gatlinburg
+    | position = left
+    | lat_deg = 35.702157
+    | lon_deg = -83.559232
+  }}
+  }}
+* [[Ober Gatlinburg]] – [[Gatlinburg, Tennessee|Gatlinburg]]
+
+===Texas===
+{{Location map+ | Texas
+| caption = Ski areas in [[Texas]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Texas
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mount Aggie
+    | position = left
+    | lat_deg = 30.601618
+    | lon_deg = -96.349644
+  }}
+  }}
+* [[Mount Aggie Ski Slope]] – [[College Station, Texas|College Station]] (private) (no lift access) (artificial turf) temporarily closed as of 2025<ref>{{cite web |last1=Wilson |first1=Brian |title=2025 Ski Mt Aggie in Texas |url=https://www.ski-epic.com/2025_ski_mt_aggie_in_texas/index.html}}</ref>
+
+===Virginia===
+{{Location map+ | Virginia
+| caption = Ski areas in [[Virginia]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Bryce Resort
+    | position = right
+    | lat_deg = 38.817040
+    | lon_deg = -78.765875
+  }}
+  {{Location map~ | Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Massanutten
+    | position = right
+    | lat_deg = 38.404313
+    | lon_deg = -78.753488
+  }}
+  {{Location map~ | Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = The Homestead
+    | position = bottom
+    | lat_deg = 37.997309
+    | lon_deg = -79.823934
+  }}
+  {{Location map~ | Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Wintergreen
+    | position = right
+    | lat_deg = 37.917318
+    | lon_deg = -78.940829
+  }}
+  }}
+* [[Bryce Resort]] – [[Basye-Bryce Mountain, Virginia|Basye-Bryce Mountain]]
+* [[Massanutten Mountain|Massanutten Ski Resort]] – [[Massanutten, Virginia|Massanutten]]
+* [[The Homestead (Hot Springs, Virginia)|The Homestead]] – [[Hot Springs, Virginia|Hot Springs]]
+* [[Wintergreen Resort]] – [[Wintergreen, Virginia|Wintergreen]]
+
+===West Virginia===
+{{Location map+ | West Virginia
+| caption = Ski areas in [[West Virginia]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | West Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Canaan Valley
+    | position = bottom
+    | lat_deg = 39.007582
+    | lon_deg = -79.437838
+  }}
+  {{Location map~ | West Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Oglebay
+    | position = bottom
+    | lat_deg = 40.099441
+    | lon_deg = -80.661788
+  }}
+  {{Location map~ | West Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Snowshoe Mountain
+    | position = left
+    | lat_deg = 38.412066
+    | lon_deg = -79.994837
+  }}
+  {{Location map~ | West Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Timberline
+    | position = top
+    | lat_deg = 39.042228
+    | lon_deg = -79.399234
+  }}
+  {{Location map~ | West Virginia
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Winterplace
+    | position = left
+    | lat_deg = 37.596895
+    | lon_deg = -81.120613
+  }}
+  }}
+* [[Canaan Valley Resort State Park|Canaan Valley Resort]] – [[Davis, West Virginia|Davis]]
+* [[Oglebay Resort and conference Center|Oglebay Resort]] – [[Wheeling, West Virginia|Wheeling]]
+* [[Snowshoe Mountain]] – [[Snowshoe, West Virginia|Snowshoe]]
+* [[Timberline Mountain]] – [[Davis, West Virginia|Davis]]
+* [[Winterplace]] – [[Ghent, West Virginia|Ghent]]
+
+==Midwest==
+===Illinois===
+{{Location map+ | Illinois
+| caption = Ski areas in [[Illinois]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Illinois
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Chestnut Mountain}}
+    | position = right
+    | lat_deg = 42.318430
+    | lon_deg = -90.394759
+  }}
+  {{Location map~ | Illinois
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Four Lakes}}
+    | position = right
+    | lat_deg = 41.780628
+    | lon_deg = -88.083857
+  }}
+  {{Location map~ | Illinois
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Raging Buffalo}}
+    | position = top
+    | lat_deg = 42.147234
+    | lon_deg = -88.293655
+  }}
+  {{Location map~ | Illinois
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Snowstar}}
+    | position = right
+    | lat_deg = 41.425137
+    | lon_deg = -90.746808
+  }}
+  {{Location map~ | Illinois
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Villa Olivia}}
+    | position = right
+    | lat_deg = 42.013000
+    | lon_deg = -88.220642
+  }}
+  }}
+* [[Chestnut Mountain|Chestnut Mountain Resort]] – [[Galena, Illinois|Galena]]
+* [[Ski Four Lakes]] – [[Lisle, Illinois|Lisle]]
+* [[Raging Buffalo Snowboard Park]] – [[Algonquin, Illinois|Algonquin]]
+* [[Ski Snowstar]] – [[Andalusia, Illinois|Andalusia]]
+* [[Villa Olivia]] – [[Bartlett, Illinois|Bartlett]]
+
+===Indiana===
+{{Location map+ | Indiana
+| caption = Ski areas in [[Indiana]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Indiana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Paoli Peaks
+    | position = top
+    | lat_deg = 38.555475
+    | lon_deg = -86.511649
+  }}
+  {{Location map~ | Indiana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Perfect North Slopes
+    | position = left
+    | lat_deg = 39.148444
+    | lon_deg = -84.887115
+  }}
+  }}
+* [[Paoli Peaks]] – [[Paoli, Indiana|Paoli]]
+* [[Perfect North Slopes]] – [[Lawrenceburg, Indiana|Lawrenceburg]]
+
+===Iowa===
+{{Location map+ | Iowa
+| caption = Ski areas in [[Iowa]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Iowa
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mt. Crescent
+    | position = right
+    | lat_deg = 41.394688
+    | lon_deg = -95.861322
+  }}
+  {{Location map~ | Iowa
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Seven Oaks
+    | position = top
+    | lat_deg = 42.030703
+    | lon_deg = -93.953869
+  }}
+  {{Location map~ | Iowa
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Sleepy Hollow
+    | position = right
+    | lat_deg = 41.589167
+    | lon_deg = -93.532871
+  }}
+  {{Location map~ | Iowa
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Sundown Mountain
+    | position = left
+    | lat_deg = 42.516749
+    | lon_deg = -90.820081
+  }}
+  }}
+* [[Mt. Crescent Ski Area]] – [[Crescent, Iowa|Crescent]]
+* [[Seven Oaks Snow Ski Area]] – [[Boone, Iowa|Boone]]
+* [[Sleepy Hollow Sports Park]] – [[Des Moines, Iowa|Des Moines]]
+* [[Sundown Mountain Resort]] – [[Dubuque, Iowa|Dubuque]]
+
+===Michigan===
+{{Location map+ | Michigan
+| caption = Ski areas in [[Michigan]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Big Powderhorn|Big Powderhorn Mountain}}
+    | position = bottom
+    | lat_deg = 46.504167
+    | lon_deg = -90.096111
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Snow River|Snow River Mountain Resort}}
+    | position = left
+    | lat_deg = 46.5
+    | lon_deg = -89.970833
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Boyne|Boyne Mountain Resort}}
+    | position = right
+    | lat_deg = 45.163889
+    | lon_deg = -84.932778
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Caberfae|Caberfae Peaks}}
+    | position = bottom
+    | lat_deg = 44.249722
+    | lon_deg = -85.725
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Crystal|Crystal Mountain}}
+    | position = top
+    | lat_deg = 44.52
+    | lon_deg = -85.992222
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|The Highlands|The Highlands at Harbor Springs}}
+    | position = top
+    | lat_deg = 45.470833
+    | lon_deg = -84.934722
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Marquette|Marquette Mountain}}
+    | position = right
+    | lat_deg = 46.508
+    | lon_deg = -87.42
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Ripley|Mont Ripley}}
+    | position = bottom
+    | lat_deg = 47.129167
+    | lon_deg = -88.559444
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Bohemia|Mount Bohemia}}
+    | position = top
+    | lat_deg = 47.391667
+    | lon_deg = -88.013611
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Brighton|Mount Brighton}}
+    | position = bottom
+    | lat_deg = 42.538056
+    | lon_deg = -83.806944
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Mulligan's Hollow|Mulligan's Hollow Ski Bowl}}
+    | position = left
+    | lat_deg = 43.0564
+    | lon_deg = -86.2393
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Nub's Nob|Nub's Nob}}
+    | position = left
+    | lat_deg = 45.47
+    | lon_deg = -84.903
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Pine Knob|Pine Knob}}
+    | position = top
+    | lat_deg = 42.742252
+    | lon_deg = -83.367163
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|The Porkies|Porcupine Mountains Ski Area}}
+    | position = top
+    | lat_deg = 46.8
+    | lon_deg = -89.67
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Ski Brule|Ski Brule}}
+    | position = right
+    | lat_deg = 46.028
+    | lon_deg = -88.701
+  }}
+  {{Location map~ | Michigan
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|Timber Ridge|Timber Ridge Ski Area}}
+    | position = bottom
+    | lat_deg = 42.391711 
+    | lon_deg = -85.779052
+  }}
+  }}
+* [[Alpine Valley (ski area)|Alpine Valley]] – [[White Lake, Michigan|White Lake]]
+* [[Big Powderhorn Mountain]] – [[Bessemer, Michigan|Bessemer]]
+* [[Bittersweet Ski Resort]] – [[Otsego, Michigan|Otsego]]
+* [[Boyne Mountain Resort]] – [[Boyne Falls, Michigan|Boyne Falls]]
+* [[Caberfae Peaks Ski & Golf Resort]] – [[Cadillac, Michigan|Cadillac]]
+* [[Cannonsburg Ski Area]] – [[Cannonsburg, Michigan|Cannonsburg]]
+* [[Challenge Mountain]] – [[Boyne City, Michigan|Boyne City]]
+* [[Crystal Mountain (Michigan)|Crystal Mountain Resort & Spa]] – [[Thompsonville, Michigan|Thompsonville]]
+* [[Hickory Hills Ski Area]] – [[Traverse City, Michigan|Traverse City]]
+* [[The Highlands at Harbor Springs]] – [[Harbor Springs, Michigan|Harbor Springs]]
+* [[The Homestead (resort)|The Homestead]] – [[Glen Arbor, Michigan|Glen Arbor]]
+* [[Marquette Mountain]] – [[Marquette, Michigan|Marquette]]
+* [[Mont Ripley|Mont Ripley Ski Resort]] – [[Houghton, Michigan|Houghton]]
+* [[Mount Bohemia]] – [[Lac La Belle, Michigan|Lac La Belle]]
+* [[Mt. Brighton|Mt. Brighton Ski Resort]] – [[Brighton, Michigan|Brighton]]
+* [[Mt. Holiday]] – [[Traverse City, Michigan|Traverse City]]
+* [[Mt. Holly Ski and Snowboard Resort]] – [[Holly, Michigan|Holly]]
+* [[Mt. McSauba Recreation Area]] – [[Charlevoix, Michigan|Charlevoix]]
+* [[Mt. Zion Ski Area]] – [[Ironwood, Michigan|Ironwood]]
+* [[Mulligan's Hollow Ski Bowl]] – [[Grand Haven, Michigan|Grand Haven]]
+* [[Norway Mountain Ski and Snowboard Resort]] – [[Norway, Michigan|Norway]]
+* [[Nub's Nob]] – [[Harbor Springs, Michigan|Harbor Springs]]
+* [[Otsego Club & Resort]] – [[Gaylord, Michigan|Gaylord]]
+* [[Petoskey Winter Sports Park]] – [[Petoskey, Michigan|Petoskey]]
+* [[Pine Knob|Pine Knob Ski Resort]] – [[Clarkston, Michigan|Clarkston]]
+* [[Pine Mountain Resort]] – [[Iron Mountain, Michigan|Iron Mountain]]
+* [[Porcupine Mountains Ski Area]] – [[Silver City, Michigan|Silver City]]
+* [[Shanty Creek Resorts]] – [[Bellaire, Michigan|Bellaire]]
+* [[Ski Brule]] – [[Iron River, Michigan|Iron River]]
+* [[Snow Snake Ski & Golf]] – [[Harrison, Michigan|Harrison]]
+* [[Snow River Mountain Resort]] – [[Bessemer, Michigan|Bessemer]]
+* [[Swiss Valley Ski and Snowboard Area]] – [[Jones, Michigan|Jones]]
+* [[Timber Ridge Ski Area]] – [[Gobles, Michigan|Gobles]]
+* [[Treetops Resort]] – [[Gaylord, Michigan|Gaylord]]
+
+===Minnesota===
+* [[Afton Alps]] – [[Afton, Minnesota|Afton]]
+* [[Andes Tower Hills]] – [[Kensington, Minnesota|Kensington]]
+* [[Buck Hill]] – [[Burnsville, Minnesota|Burnsville]]
+* [[Buena Vista Ski Area]] – [[Bemidji, Minnesota|Bemidji]]
+* [[Chester Bowl Park]] – [[Duluth, Minnesota|Duluth]]
+* [[Coffee Mill Ski Area]] – [[Wabasha, Minnesota|Wabasha]]
+* [[Detroit Mountain]] – [[Detroit Lakes, Minnesota|Detroit Lakes]]
+* [[Elm Creek Winter Recreation Area|Elm Creek]] - [[Maple Grove, Minnesota|Maple Grove]]
+* [[Giants Ridge]] – [[Biwabik, Minnesota|Biwabik]]
+* [[Hyland Ski and Snowboard Area]] – [[Bloomington, Minnesota|Bloomington]]
+* [[Lutsen Mountains]] – [[Lutsen Township, Minnesota|Lutsen]]
+* [[Mount Itasca]] – [[Coleraine, Minnesota|Coleraine]]
+* [[Mount Kato]] – [[Mankato, Minnesota|Mankato]]
+* [[Powder Ridge]] – [[Kimball, Minnesota|Kimball]]
+* [[Ski Gull]] – [[Nisswa, Minnesota|Nisswa]]
+* [[Spirit Mountain (ski area)|Spirit Mountain]] – [[Duluth, Minnesota|Duluth]]
+* [[Welch Village]] – [[Welch, Minnesota|Welch]]
+* [[Wild Mountain]] – [[Taylors Falls, Minnesota|Taylors Falls]]
+
+===Missouri===
+{{Location map+ | Missouri
+| caption = Ski areas in [[Missouri]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Missouri
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Hidden Valley
+    | position = left
+    | lat_deg = 38.536039
+    | lon_deg = -90.651144
+  }}
+  {{Location map~ | Missouri
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Snow Creek
+    | position = right
+    | lat_deg = 39.466944
+    | lon_deg = -94.970623
+  }}
+  }}
+* [[Hidden Valley Ski Area]] — [[Wildwood, Missouri|Wildwood]]
+* [[Snow Creek (ski resort)|Snow Creek]] — [[Weston, Missouri|Weston]]
+
+===North Dakota===
+{{Location map+ | North Dakota
+| caption = Ski areas in [[North Dakota]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | North Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Bottineau
+    | position = bottom
+    | lat_deg = 48.950767270277595 
+    | lon_deg = -100.47471187222695
+  }}
+  {{Location map~ | North Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Frost Fire
+    | position = bottom
+    | lat_deg = 48.912057
+    | lon_deg = -98.068420
+  }}
+  {{Location map~ | North Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Huff Hills
+    | position = bottom
+    | lat_deg = 46.626814
+    | lon_deg = -100.723444
+  }}
+  }}
+* [[Bottineau Winter Park]] – [[Bottineau, North Dakota|Bottineau]]
+* [[Frost Fire Ski and Snow Board Area|Frost Fire]] – [[Walhalla, North Dakota|Walhalla]]
+* [[Huff Hills]] – [[Huff, North Dakota|Huff]]
+
+===Ohio===
+{{Location map+ | Ohio
+| caption = Ski areas in [[Ohio]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Ohio
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Alpine Valley
+    | position = left
+    | lat_deg = 41.527159
+    | lon_deg = -81.260646
+  }}
+  {{Location map~ | Ohio
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Big Creek
+    | position = top
+    | lat_deg = 41.647546
+    | lon_deg = -81.185127
+  }}
+  {{Location map~ | Ohio
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Boston Mills Brandywine
+    | position = bottom
+    | lat_deg = 41.264405
+    | lon_deg = -81.564831
+  }}
+  {{Location map~ | Ohio
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mad River Mountain
+    | position = bottom
+    | lat_deg = 40.316583
+    | lon_deg = -83.678089
+  }}
+  {{Location map~ | Ohio
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Snow Trails
+    | position = bottom
+    | lat_deg = 40.672096
+    | lon_deg = -82.501256
+  }}
+  }}
+* [[Alpine Valley Ski Area]] – [[Chesterland, Ohio|Chesterland]]
+* [[Big Creek Ski Area]] – [[Concord Township, Lake County, Ohio|Concord]]
+* [[Boston Mills/Brandywine Ski Resort]] – [[Peninsula, Ohio|Peninsula]]
+* [[Mad River Mountain]] – [[Bellefontaine, Ohio|Bellefontaine]]
+* [[Snow Trails Ski Resort]] – [[Mansfield, Ohio|Mansfield]]
+
+===South Dakota===
+{{Location map+ | South Dakota
+| caption = Ski areas in [[South Dakota]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | South Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Mystic Miner}}
+    | position = bottom
+    | lat_deg = 44.308122
+    | lon_deg = -103.818616
+  }}
+  {{Location map~ | South Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Great Bear}}
+    | position = left
+    | lat_deg = 43.577750
+    | lon_deg = -96.664137
+  }}
+  {{Location map~ | South Dakota
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Terry Peak}}
+    | position = top
+    | lat_deg = 44.334948
+    | lon_deg = -103.840638
+  }}
+  }}
+* [[Mystic Miner Ski Resort]] – [[Lead, South Dakota|Lead]]
+* [[Great Bear Recreation Park]] – [[Sioux Falls, South Dakota|Sioux Falls]]
+* [[Terry Peak|Terry Peak Ski Area]] – [[Lead, South Dakota|Lead]]
+
+===Wisconsin===
+{{Location map+ | Wisconsin
+| caption = Ski areas in [[Wisconsin]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Alpine Valley Resort
+    | position = left
+    | lat_deg = 42.736
+    | lon_deg = -88.428
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Cascade Mountain
+    | position = top
+    | lat_deg = 43.503928
+    | lon_deg = -89.518017
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Granite Peak Ski Area
+    | position = left
+    | lat_deg = 44.928611
+    | lon_deg = -89.6825
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Kettlebowl
+    | position = top
+    | lat_deg = 45.271323
+    | lon_deg = -88.901979
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Telemark Lodge
+    | position = top
+    | lat_deg = 46.190056
+    | lon_deg = -91.247639
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Trollhaugen
+    | position = top
+    | lat_deg = 45.35125
+    | lon_deg = -92.61801
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Tyrol Basin
+    | position = right
+    | lat_deg = 43.042747
+    | lon_deg = -89.77772
+  }}
+  {{Location map~ | Wisconsin
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Wilmot Mountain
+    | position = right
+    | lat_deg = 42.5
+    | lon_deg = -88.188889
+  }}
+  }}
+* [[Alpine Valley Resort (Wisconsin)|Alpine Valley Resort]] – [[East Troy, Wisconsin|East Troy]]
+* [[Ausblick Ski Club]] – [[Sussex, Wisconsin|Sussex]] (private)
+* [[Badlands Sno-Park]] – [[Hudson, Wisconsin|Hudson]]
+* [[Book Across the Bay]] – [[Ashland, Wisconsin|Ashland]]
+* [[Blackhawk Ski Club]] – [[Middleton, Wisconsin|Middleton]] (private)
+* [[Bruce Mound Winter Sports Area]] – [[Merrillan, Wisconsin|Merrillan]]
+* [[Camp 10]] – [[Rhinelander, Wisconsin|Rhinelander]]
+* [[Cascade Mountain (ski area)|Cascade Mountain]] – [[Portage, Wisconsin|Portage]]
+* [[Christie Mountain]] – [[Bruce, Wisconsin|Bruce]]
+* [[Christmas Mountain Village]] – [[Wisconsin Dells, Wisconsin|Wisconsin Dells]]
+* [[Crystal Ridge]] – [[Franklin, Milwaukee County, Wisconsin|Franklin]]
+* [[Devils Head Resort]] – [[Baraboo, Wisconsin|Baraboo]]
+* [[Fox Hill Ski Area]] – [[West Bend, Wisconsin|West Bend]] (private)
+* [[Granite Peak Ski Area|Granite Peak]] – [[Wausau, Wisconsin|Wausau]]
+* [[Heiliger Huegel Ski Club]] – [[Hubertus, Wisconsin|Hubertus]] (private)
+* [[Kettlebowl]] – [[Bryant, Wisconsin|Bryant]]
+* [[Kewaunee County Winter Park Ski Hill]] – [[Kewaunee County, Wisconsin#Parks and other lands open to the public|Kewaunee County, Wisconsin § Parks and other lands open to the public]]
+* [[Keyes Peak]] – [[Florence (CDP), Wisconsin|Florence]]
+* [[Little Switzerland (Wisconsin)|Little Switzerland Ski Area]] – [[Slinger, Wisconsin|Slinger]]
+* [[Mont Du Lac]] – [[Superior, Wisconsin|Superior]]
+* [[The Mountain Top at Grand Geneva Resort]] – [[Lake Geneva, Wisconsin|Lake Geneva]]
+* [[Mt. Ashwabay]] – [[Bayfield, Wisconsin|Bayfield]]
+* [[Mt. LaCrosse]] – [[LaCrosse, Wisconsin|LaCrosse]]
+* [[Navarino Slopes]] – [[Navarino, Wisconsin|Navarino]]
+* [[Nordic Mountain]] – [[Mount Morris, Wisconsin|Mount Morris]]
+* [[Nutt Hill]] – [[Plymouth, Wisconsin|Plymouth]]
+* [[Powers Bluff]] – [[Arpin, Wisconsin|Arpin]]
+* [[Standing Rocks]] – [[Stevens Point, Wisconsin|Stevens Point]]
+* [[Sunburst Ski Area]] – [[Kewaskum, Wisconsin|Kewaskum]]
+* [[Telemark Lodge]] – [[Cable, Wisconsin|Cable]]
+* [[Triangle Sports Area]] – [[Green Bay, Wisconsin|Green Bay]]
+* [[Trollhaugen]] – [[Dresser, Wisconsin|Dresser]]
+* [[Tyrol Basin]] – [[Mount Horeb, Wisconsin|Mount Horeb]]
+* [[Whitecap Mountains]] – [[Montreal, Wisconsin|Montreal]]
+* [[Whitetail Ridge]] – [[Fort McCoy, Wisconsin|Fort McCoy]]
+* [[Wilmot Mountain]] – [[Wilmot, Wisconsin|Wilmot]]
+
+==Rocky Mountains==
+===Arizona===
+{{Location map+ | Arizona
+| caption = Ski areas in [[Arizona]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Arizona
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Arizona Snowbowl
+    | position = right
+    | lat_deg = 35.330423
+    | lon_deg = -111.709883
+  }}
+  {{Location map~ | Arizona
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Elk Ridge
+    | position = left
+    | lat_deg = 35.214751
+    | lon_deg = -112.192346
+  }}
+  {{Location map~ | Arizona
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Mount Lemmon
+    | position = right
+    | lat_deg = 32.447493
+    | lon_deg = -110.781150
+  }}
+  {{Location map~ | Arizona
+    | mark = Fire.svg
+    | marksize = 5
+    | label = Sunrise Park
+    | position = left
+    | lat_deg = 33.973203
+    | lon_deg = -109.564003
+  }}
+  }}
+* [[Arizona Snowbowl]] – [[Flagstaff, Arizona|Flagstaff]]
+* [[Elk Ridge Ski Area]] – [[Williams, Arizona|Williams]]
+* [[Mount Lemmon Ski Valley]] – [[Summerhaven, Arizona|Summerhaven]]
+* [[Sunrise Park Resort]] – [[Greer, Arizona|Greer]]
+
+===Colorado===
+{{See also|List of Colorado ski resorts|Comparison of Colorado ski resorts}}
+{{Location map+ | Colorado
+| caption = Ski areas in [[Colorado]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|1}}|Arapahoe Basin}} -->
+    | position = right
+    | lat_deg = 39.641667
+    | lon_deg = -105.871667
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|2}}|Aspen Highlands}} -->
+    | position = bottom
+    | lat_deg = 39.181111
+    | lon_deg = -106.856389
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|3}}|Aspen Mountain}} -->
+    | position = right
+    | lat_deg = 39.186389
+    | lon_deg = -106.818611
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|4}}|Buttermilk Ski Area}} --> {{abbr|{{small|b}}|2. Aspen Highlands; 3. Aspen Mountain; 4. Buttermilk Ski Area; 5. Snowmass}}
+    | position = left
+    | lat_deg = 39.205
+    | lon_deg = -106.860556
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|5}}|Snowmass}} -->
+    | position = left
+    | lat_deg = 39.1956
+    | lon_deg = -106.9513
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|6}}|Beaver Creek Resort}}
+    | position = left
+    | lat_deg = 39.631389
+    | lon_deg = -106.521667
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|7}}|Breckenridge Ski Resort}} --> {{abbr|{{small|c}}|7. Breckenridge Ski Resort; 9. Copper Mountain}}
+    | position = bottom
+    | lat_deg = 39.48
+    | lon_deg = -106.067
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|8}}|Chapman Hill Ski Area}}
+    | position = right
+    | lat_deg = 37.2830578
+    | lon_deg = -107.8695109
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|9}}|Copper Mountain}} -->
+    | position = left
+    | lat_deg = 39.501667
+    | lon_deg = -106.156389
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|10}}|Cranor Ski Area}}
+    | position = left
+    | lat_deg = 38.5494307
+    | lon_deg = -106.8870547
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|11}}|Crested Butte Mountain Resort}}
+    | position = left
+    | lat_deg = 38.899722
+    | lon_deg = -106.965
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|12}}|Echo Mountain}}
+    | position = right
+    | lat_deg = 39.685
+    | lon_deg = -105.519444
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|13}}|Eldora Mountain Resort}}
+    | position = right
+    | lat_deg = 39.9375
+    | lon_deg = -105.583611
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|14}}|Hesperus Ski Area}}
+    | position = left
+    | lat_deg = 37.297778
+    | lon_deg = -108.055
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|15}}|Howelsen Hill Ski Area}}
+    | position = left
+    | lat_deg = 40.483
+    | lon_deg = -106.839
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|16}}|Kendall Mountain}}
+    | position = right
+    | lat_deg = 37.81135
+    | lon_deg = -107.65652
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|17}}|Keystone Resort}} -->
+    | position = bottom
+    | lat_deg = 39.605
+    | lon_deg = -105.954167
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|18}}|Loveland Ski Area}} --> {{abbr|{{small|a}}|1. Arapahoe Basin; 17. Keystone Resort; 18. Loveland Ski Area}}
+    | position = left
+    | lat_deg = 39.68
+    | lon_deg = -105.897
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|19}}|Monarch Ski and Snowboard Area}}
+    | position = right
+    | lat_deg = 38.5125
+    | lon_deg = -106.3325
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|21}}|Powderhorn Mountain Resort}}
+    | position = bottom
+    | lat_deg = 39.063056
+    | lon_deg = -108.155556
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|22}}|Purgatory Resort}}
+    | position = left
+    | lat_deg = 37.629722
+    | lon_deg = -107.814444
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|23}}|Silverton Mountain}}
+    | position = top
+    | lat_deg = 37.8847
+    | lon_deg = -107.66529
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|24}}|Ski Cooper}}
+    | position = left
+    | lat_deg = 39.36
+    | lon_deg = -106.302
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|25}}|Ski Granby Ranch}}
+    | position = top
+    | lat_deg = 40.045221
+    | lon_deg = -105.906196
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|26}}|Steamboat Resort}}
+    | position = right
+    | lat_deg = 40.459
+    | lon_deg = -106.803
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|27}}|Sunlight Ski Area}}
+    | position = left
+    | lat_deg = 39.399806
+    | lon_deg = -107.339278
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|28}}|Telluride Ski Resort}}
+    | position = left
+    | lat_deg = 37.936389
+    | lon_deg = -107.820278
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|29}}|Vail Ski Resort}}
+    | position = top
+    | lat_deg = 39.639
+    | lon_deg = -106.374
+  }}
+  {{Location map~ | Colorado
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|30}}|Winter Park Resort}}
+    | position = left
+    | lat_deg = 39.886944
+    | lon_deg = -105.7625
+  }}
+  {{Location map~ | Colorado
+    | mark = fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|31}}|Wolf Creek ski area}}
+    | position = right
+    | lat_deg = 37.472222
+    | lon_deg = -106.793333
+  }}
+  }}
+* [[Arapahoe Basin]] – [[Keystone, Colorado|Keystone]]
+* [[Aspen/Snowmass]] – [[Aspen, Colorado|Aspen]] and [[Snowmass Village, Colorado|Snowmass Village]]<ref name=steiner2015>Steiner, Christopher. [https://www.forbes.com/sites/christophersteiner/2015/11/17/the-top-10-ski-resorts-in-north-america-for-2016/#4652d38b1bf0 “The Top 10 Ski Resorts In North America For 2016”] ‘’Forbes’’. 17 November 2015. Accessed 11 March 2016.</ref>
+** [[Aspen Highlands]]<ref name=steiner2015 />
+** [[Aspen Mountain (ski area)|Aspen Mountain]]<ref name=steiner2015 />
+** [[Buttermilk (ski area)|Buttermilk]]
+** [[Snowmass (ski area)|Snowmass]]<ref name=steiner2015 />
+* [[Beaver Creek Resort]] – [[Beaver Creek, Colorado|Beaver Creek]]
+* [[Breckenridge Ski Resort]] – [[Breckenridge, Colorado|Breckenridge]]
+* [[Chapman Hill Ski Area]] – [[Durango, Colorado|Durango]]
+* [[Copper Mountain (Colorado)|Copper Mountain Resort]] – [[Copper Mountain, Colorado|Copper Mountain]]
+* [[Cranor Ski Area]] – [[Gunnison, Colorado|Gunnison]]
+* [[Crested Butte Mountain Resort]] – [[Mount Crested Butte, Colorado|Mount Crested Butte]]
+* [[Echo Mountain Resort]] – [[Evergreen, Colorado|Evergreen]]
+* [[Eldora Mountain Resort]] – [[Eldora, Colorado|Eldora]]
+* [[Hesperus Ski Area]] – [[Hesperus, Colorado|Hesperus]]
+* [[Howelsen Hill Ski Area]] – [[Steamboat Springs, Colorado|Steamboat Springs]]
+* [[Kendall Mountain Ski Area]] – [[Silverton, Colorado|Silverton]]
+* [[Keystone Resort]] – [[Keystone, Colorado|Keystone]]
+* [[Lake City Ski Hill]] – [[Lake City, Colorado|Lake City]]
+* [[Loveland Ski Area]] – [[Georgetown, Colorado|Georgetown]]
+** [[Loveland Valley]]
+* [[Monarch Ski Area]] – [[Salida, Colorado|Salida]]
+* [[Powderhorn Resort]] – [[Mesa, Colorado|Mesa]]
+* [[Purgatory Resort]] – [[Durango, Colorado|Durango]]
+* [[Silverton Mountain]] – [[Silverton, Colorado|Silverton]]
+* [[Ski Cooper]] – [[Leadville, Colorado|Leadville]]
+* [[Ski Granby Ranch]] – [[Granby, Colorado|Granby]]
+* [[Steamboat Ski Resort]] – [[Steamboat Springs, Colorado|Steamboat Springs]]
+* [[Sunlight Ski Area]] – [[Glenwood Springs, Colorado|Glenwood Springs]]
+* [[Telluride Ski Resort]] – [[Telluride, Colorado|Telluride]]<ref name=steiner2015 />
+* [[Vail Ski Resort]] – [[Vail, Colorado|Vail]]<ref name=steiner2015 />
+* [[Winter Park Resort]] – [[Winter Park, Colorado|Winter Park]]
+* [[Wolf Creek ski area]] – [[Pagosa Springs, Colorado|Pagosa Springs]]
+
+===Idaho===
+{{Location map+ | Idaho
+| caption = Ski areas in [[Idaho]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Bald Mountain}}
+    | position = right
+    | lat_deg = 46.57
+    | lon_deg = -115.87
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Bogus Basin}}
+    | position = right
+    | lat_deg = 43.764
+    | lon_deg = -116.104
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Brundage Mountain}}
+    | position = top
+    | lat_deg = 45.005
+    | lon_deg = -116.155
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Cottonwood Butte}}
+    | position = left
+    | lat_deg = 46.0755
+    | lon_deg = -116.4528
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Kelly Canyon}}
+    | position = right
+    | lat_deg = 43.645833
+    | lon_deg = -111.63
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Little Ski Hill}}
+    | position = left
+    | lat_deg = 44.93
+    | lon_deg = -116.163056
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Lookout Pass}}
+    | position = right
+    | lat_deg = 47.453
+    | lon_deg = -115.707
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Lost Trail Powder Mountain}}
+    | position = right
+    | lat_deg = 45.692
+    | lon_deg = -113.952
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Magic Mountain}}
+    | position = left
+    | lat_deg = 42.188306
+    | lon_deg = -114.286111
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Pebble Creek}}
+    | position = right
+    | lat_deg = 42.778
+    | lon_deg = -112.16
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Pine Street Ski Area}}
+    | position = bottom
+    | lat_deg = 48.2835317
+    | lon_deg = -116.6257487
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Pomerelle Mountain}}
+    | position = right
+    | lat_deg = 42.318
+    | lon_deg = -113.608
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|Rotarun}}
+    | position = right
+    | lat_deg = 43.4975
+    | lon_deg = -114.366
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Schweitzer Mountain}}
+    | position = top
+    | lat_deg = 48.367
+    | lon_deg = -116.623
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|Silver Mountain}}
+    | position = left
+    | lat_deg = 47.495
+    | lon_deg = -116.135
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|Snowhaven}}
+    | position = right
+    | lat_deg = 45.869
+    | lon_deg = -116.09
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|17|Soldier Mountain}}
+    | position = left
+    | lat_deg = 43.485
+    | lon_deg = -114.83
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|18|Sun Valley}}
+    | position = top
+    | lat_deg = 43.655
+    | lon_deg = -114.409167
+  }}
+  {{Location map~ | Idaho
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|19|Tamarack Resort}}
+    | position = right
+    | lat_deg = 44.671
+    | lon_deg = -116.123
+  }}
+  }}
+* [[Bald Mountain Ski Area|Bald Mountain]] – [[Pierce, Idaho|Pierce]]
+* [[Bogus Basin]] – [[Boise, Idaho|Boise]]
+* [[Brundage Mountain]] – [[McCall, Idaho|McCall]]
+* [[Cottonwood Butte]] – [[Cottonwood, Idaho|Cottonwood]]
+* [[Kelly Canyon]] – [[Ririe, Idaho|Ririe]]
+* [[Little Ski Hill]] – [[McCall, Idaho|McCall]]
+* [[Lookout Pass Ski and Recreation Area|Lookout Pass]] – [[Mullan, Idaho|Mullan]]
+* [[Lost Trail Powder Mountain]] – [[North Fork, Idaho|North Fork]]
+* [[Magic Mountain Resort|Magic Mountain]] – [[Hansen, Idaho|Hansen]]
+* [[Pebble Creek, Idaho|Pebble Creek]] – [[Inkom, Idaho|Inkom]]
+* Pine Street Ski Area – [[Sandpoint, Idaho|Sandpoint]]
+* [[Pomerelle]] – [[Albion, Idaho|Albion]]
+* [[Rotarun Ski Area|Rotarun]] – [[Hailey, Idaho|Hailey]]
+* [[Schweitzer Mountain]] – [[Sandpoint, Idaho|Sandpoint]]
+* [[Silver Mountain (Idaho)|Silver Mountain]] – [[Kellogg, Idaho|Kellogg]]
+* [[Snowhaven]] – [[Grangeville, Idaho|Grangeville]]
+* [[Soldier Mountain]] – [[Fairfield, Idaho|Fairfield]]
+* [[Bald Mountain (Idaho)|Sun Valley]] – [[Ketchum, Idaho|Ketchum]]
+* [[Tamarack Resort|Tamarack]] – [[Donnelly, Idaho|Donnelly]]
+
+===Montana===
+{{Location map+ | Montana
+| caption = Ski areas in [[Montana]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Bear Paw Ski Bowl}}
+    | position = right
+    | lat_deg = 48.1644
+    | lon_deg = -109.670219
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Big Sky}}
+    | position = right
+    | lat_deg = 45.25
+    | lon_deg = -111.416667
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Blacktail Mountain}}
+    | position = left
+    | lat_deg = 48.013056
+    | lon_deg = -114.246944
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Bridger Bowl}}
+    | position = right
+    | lat_deg = 45.818
+    | lon_deg = -110.897
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Discovery}}
+    | position = right
+    | lat_deg = 46.256389
+    | lon_deg = -113.241944
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Great Divide}}
+    | position = right
+    | lat_deg = 46.7497
+    | lon_deg = -112.3043
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Lost Trail Powder Mountain}}
+    | position = left
+    | lat_deg = 45.692
+    | lon_deg = -113.952
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Maverick Mountain}}
+    | position = bottom
+    | lat_deg = 45.435
+    | lon_deg = -113.129444
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Montana Snowbowl}}
+    | position = right
+    | lat_deg = 47.02
+    | lon_deg = -114
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Moonlight Basin}}
+    | position = left
+    | lat_deg = 45.314167
+    | lon_deg = -111.450833
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Red Lodge Mountain}}
+    | position = right
+    | lat_deg = 45.191
+    | lon_deg = -109.335
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Showdown}}
+    | position = right
+    | lat_deg = 46.838611
+    | lon_deg = -110.708889
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|Teton Pass}}
+    | position = right
+    | lat_deg = 47.928056
+    | lon_deg = -112.815278
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Turner Mountain}}
+    | position = bottom
+    | lat_deg = 48.605
+    | lon_deg = -115.63
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|Whitefish Mountain Resort}}
+    | position = right
+    | lat_deg = 48.5
+    | lon_deg = -114.34
+  }}
+  {{Location map~ | Montana
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|Yellowstone Club}}
+    | position = bottom
+    | lat_deg = 45.231383
+    | lon_deg = -111.451256
+  }}
+  }}
+* [[Bear Paw Ski Bowl]] – [[Havre, Montana|Havre]]
+* [[Big Sky Resort|Big Sky]] – [[Big Sky, Montana|Big Sky]]
+* [[Blacktail Mountain Ski Area|Blacktail Mountain]] – [[Lakeside, Montana|Lakeside]]
+* [[Bridger Bowl Ski Area|Bridger Bowl]] – [[Bozeman, Montana|Bozeman]]
+* [[Discovery Ski Area|Discovery]] – [[Anaconda, Montana|Anaconda]]
+* [[Great Divide Montana|Great Divide]] – [[Marysville, Montana|Marysville]]
+* [[Lost Trail Powder Mountain]] – [[Conner, Montana|Conner]]
+* [[Maverick Mountain Ski Area|Maverick Mountain]] – [[Polaris, Montana|Polaris]]
+* [[Montana Snowbowl]] – [[Missoula, Montana|Missoula]]
+* [[Moonlight Basin]] – [[Big Sky, Montana|Big Sky]]
+* [[Red Lodge Mountain]] – [[Red Lodge, Montana|Red Lodge]]
+* [[Showdown Ski Area|Showdown]] – [[Neihart, Montana|Neihart]]
+* [[Teton Pass Ski Area|Teton Pass]] – [[Choteau, Montana|Choteau]]
+* [[Turner Mountain Ski Resort|Turner Mountain]] – [[Libby, Montana|Libby]]
+* [[Whitefish Mountain Resort]] – [[Whitefish, Montana|Whitefish]]
+* [[Yellowstone Club]] – [[Big Sky, Montana|Big Sky]] (private)
+
+===New Mexico===
+{{Location map+ | New Mexico
+| caption = Ski areas in [[New Mexico]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Angel Fire Resort}}
+    | position = right
+    | lat_deg = 36.3875
+    | lon_deg = -105.273333
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Pajarito Mountain Ski Area}}
+    | position = left
+    | lat_deg = 35.894167
+    | lon_deg = -106.390278
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Red River Ski Area}}
+    | position = right
+    | lat_deg = 36.6967808936
+    | lon_deg = -105.40880114494
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Sandia Peak Ski Area}}
+    | position = left
+    | lat_deg = 35.207006
+    | lon_deg = -106.413447
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Sipapu}}
+    | position = left
+    | lat_deg = 36.154211
+    | lon_deg = -105.548508
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Ski Apache}}
+    | position = right
+    | lat_deg = 33.397222
+    | lon_deg = -105.799167
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Ski Cloudcroft}}
+    | position = right
+    | lat_deg = 32.950708
+    | lon_deg = -105.707242
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Ski Santa Fe}}
+    | position = right
+    | lat_deg = 35.796325
+    | lon_deg = -105.801281
+  }}
+  {{Location map~ | New Mexico
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Taos Ski Valley}}
+    | position = left
+    | lat_deg = 36.597778
+    | lon_deg = -105.445
+  }}
+  }}
+* [[Angel Fire Resort]] – [[Angel Fire, New Mexico|Angel Fire]]
+* [[Pajarito Mountain Ski Area|Pajarito Mountain]] – [[Los Alamos, New Mexico|Los Alamos]]
+* [[Red River Ski Area]] – [[Red River, New Mexico|Red River]]
+* [[Sandia Peak Ski Area|Sandia Peak]] – [[Albuquerque, New Mexico|Albuquerque]]
+* [[Sipapu (ski area)|Sipapu]] – [[Vadito, New Mexico|Vadito]]
+* [[Ski Apache]] – [[Ruidoso, New Mexico|Ruidoso]]
+* [[Ski Cloudcroft]] – [[Cloudcroft, New Mexico|Cloudcroft]]
+* [[Ski Santa Fe]] – [[Santa Fe, New Mexico|Santa Fe]]
+* [[Taos Ski Valley, New Mexico|Taos Ski Valley]] – [[Taos, New Mexico|Taos]]
+
+===Utah===
+{{Location map+ | Utah
+| caption = Ski areas in [[Utah]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|1|Alta}} -->
+    | position = left
+    | lat_deg = 40.580833
+    | lon_deg = -111.637222
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Beaver Mountain}}
+    | position = right
+    | lat_deg = 41.968
+    | lon_deg = -111.541
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Brian Head}}
+    | position = left
+    | lat_deg = 37.683333
+    | lon_deg = -112.833333
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|4|Brighton}} -->
+    | position = left
+    | lat_deg = 40.6
+    | lon_deg = -111.583333
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Cherry Peak}}
+    | position = left
+    | lat_deg = 41.926389
+    | lon_deg = -111.756667
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|6|Deer Valley}} -->
+    | position = right
+    | lat_deg = 40.622778
+    | lon_deg = -111.489444
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Eagle Point Ski Resort}}
+    | position = right
+    | lat_deg = 38.320556
+    | lon_deg = -112.391667
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Nordic Valley}}
+    | position = left
+    | lat_deg = 41.3
+    | lon_deg = -111.858333
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|9|Park City Mountain Resort}} --> {{abbr|b|6. Deer Valley; 9. Park City Mountain Resort; 15. Woodward Park City}}
+    | position = right
+    | lat_deg = 40.650833
+    | lon_deg = -111.5075
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Powder Mountain}}
+    | position = right
+    | lat_deg = 41.38
+    | lon_deg = -111.780278
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Snowbasin}}
+    | position = bottom
+    | lat_deg = 41.216
+    | lon_deg = -111.857
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|12|Snowbird}} --> {{abbr|a|1. Alta; 4. Brighton; 12. Snowbird; 13. Solitude}}
+    | position = left
+    | lat_deg = 40.581111
+    | lon_deg = -111.656389
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|13|Solitude}} -->
+    | position = left
+    | lat_deg = 40.615139
+    | lon_deg = -111.588917
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Sundance}}
+    | position = bottom
+    | lat_deg = 40.392
+    | lon_deg = -111.579
+  }}
+  {{Location map~ | Utah
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|Woodward Park City}} --> {{abbr|b|6. Deer Valley; 9. Park City Mountain Resort; 15. Woodward Park City}}
+    | position = bottom
+    | lat_deg = 40.392
+    | lon_deg = -111.579
+  }}
+  }}
+* [[Alta Ski Area|Alta]] – [[Alta, Utah|Alta]]  (ski only)
+* [[Beaver Mountain]] – [[Logan Canyon]]
+* [[Brian Head Ski Resort|Brian Head]] – [[Brian Head, Utah|Brian Head]]
+* [[Brighton Ski Resort|Brighton]] – [[Big Cottonwood Canyon]]
+* [[Cherry Peak Resort]] – [[Richmond, Utah|Richmond]]
+* [[Deer Valley]] – [[Park City, Utah|Park City]] (ski only)
+* [[Eagle Point Ski Resort]] – [[Beaver, Utah|Beaver]]
+* [[Nordic Valley, Utah|Nordic Valley]] – [[Eden, Utah|Eden]]
+* [[Park City Mountain Resort]] – Park City
+* [[Powder Mountain]] – Eden
+* [[Snowbasin]] – [[Huntsville, Utah|Huntsville]]
+* [[Snowbird, Utah|Snowbird]] – [[Snowbird, Utah|Snowbird]]
+* [[Solitude Mountain Resort|Solitude]] – [[Big Cottonwood Canyon]]
+* [[Sundance Resort|Sundance]] – [[Provo, Utah|Provo]]
+* [[Woodward Park City]] – Park City
+
+===Wyoming===
+{{Location map+ | Wyoming
+| caption = Ski areas in [[Wyoming]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Antelope Butte}}
+    | position = right
+    | lat_deg = 44.611548
+    | lon_deg = -107.514529
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Beartooth Basin}}
+    | position = right
+    | lat_deg = 44.975086
+    | lon_deg = -109.434905
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Grand Targhee}}
+    | position = top
+    | lat_deg = 43.788781
+    | lon_deg = -110.957704
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Hogadon}}
+    | position = right
+    | lat_deg = 42.744962
+    | lon_deg = -106.338908
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Jackson Hole}}
+    | position = right
+    | lat_deg = 43.588241
+    | lon_deg = -110.827508
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Meadowlark}}
+    | position = right
+    | lat_deg = 44.163944
+    | lon_deg = -107.215525
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Pine Creek}}
+    | position = right
+    | lat_deg = 42.103091
+    | lon_deg = -110.828559
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Sleeping Giant}}
+    | position = right
+    | lat_deg = 44.492408
+    | lon_deg = -109.941109
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Snow King}}
+    | position = bottom
+    | lat_deg = 43.472686
+    | lon_deg = -110.756026
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Snowy Range}}
+    | position = right
+    | lat_deg = 41.340951
+    | lon_deg = -106.182572
+  }}
+  {{Location map~ | Wyoming
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|White Pine}}
+    | position = right
+    | lat_deg = 42.977575
+    | lon_deg = -109.757823
+  }}
+  }}
+* Antelope Butte Mountain Recreational Area – [[Shell, Wyoming|Shell]]
+* [[Beartooth Basin Summer Ski Area]] – via [[Red Lodge, Montana|Red Lodge]]
+* [[Grand Targhee Resort|Grand Targhee]] – [[Alta, Wyoming|Alta]]
+* [[Hogadon Ski Area|Hogadon]] – [[Casper, Wyoming|Casper]]
+* [[Jackson Hole Mountain Resort|Jackson Hole]] – [[Teton Village, Wyoming|Teton Village]]<ref name=steiner2015 />
+* Meadowlark Ski Lodge – [[Ten Sleep, Wyoming|Ten Sleep]]
+* Pine Creek – [[Cokeville, Wyoming|Cokeville]]
+* Sleeping Giant Ski Area & Zipline – [[Cody, Wyoming|Cody]]
+* [[Snow King Mountain]] – [[Jackson, Wyoming|Jackson]]
+* [[Snowy Range Ski Area|Snowy Range]] – [[Centennial, Wyoming|Centennial]]
+* [[White Pine Ski Resort|White Pine]] – [[Pinedale, Wyoming|Pinedale]]
+
+==West Coast==
+===Alaska===
+{{Location map+ | Alaska
+| caption = Ski areas in [[Alaska]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Arctic Valley}}
+    | position = top
+    | lat_deg = 61.246667
+    | lon_deg = -149.650556
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Alyeska}}
+    | position = bottom
+    | lat_deg = 60.9705
+    | lon_deg = -149.0982
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Eaglecrest}}
+    | position = right
+    | lat_deg = 58.276111
+    | lon_deg = -134.515278
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Hilltop}}
+    | position = left
+    | lat_deg = 61.140833
+    | lon_deg = -149.745
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Majestic Heli Ski}}
+    | position = top
+    | lat_deg = 61.8191
+    | lon_deg = -147.4587
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Moose Mountain}}
+    | position = left
+    | lat_deg = 64.940556
+    | lon_deg = -147.990556
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Mount Eyak}}
+    | position = right
+    | lat_deg = 60.55
+    | lon_deg = -145.75
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Ski Land}}
+    | position = right
+    | lat_deg = 65.048889
+    | lon_deg = -147.409167
+  }}
+  {{Location map~ | Alaska
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Skeetawk}}
+    | position = left
+    | lat_deg = 61.742667
+    | lon_deg = -149.230694
+  }}
+  }}
+* [[Arctic Valley Ski Area|Arctic Valley]] – [[Anchorage, Alaska|Anchorage]]
+* [[Alyeska Resort|Alyeska]] – [[Girdwood, Anchorage|Girdwood]]<ref name=steiner2015 />
+* [[Eaglecrest Ski Area|Eaglecrest]] – [[Juneau, Alaska|Juneau]]
+* [[Hilltop Ski Area|Hilltop]] – Anchorage
+* [[Majestic Heli Ski]] – [[Glacier View, Alaska|Glacier View]]
+* [[Moose Mountain (Alaska)|Moose Mountain]] – [[Fairbanks, Alaska|Fairbanks]]
+* [[Mount Eyak]] – [[Cordova, Alaska|Cordova]]
+* [[Skiland|Ski Land]] – Fairbanks
+* [[Skeetawk]] - [[Hatcher Pass]]
+
+===California===
+{{See also|List of California ski resorts}}
+{{See also|List of Lake Tahoe ski resorts}}
+{{Location map+ | California
+| caption = Ski areas in [[California]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|1}}|Alpine Meadows}} --> {{abbr|a|1. Alpine Meadows; 6. Boreal Mountain California; 10. Donner Ski Ranch; 11. Granlibakken; 13. Homewood Mountain; 21. Northstar California; 25. Squaw Valley; 26. Sugar Bowl; 27. Tahoe Donner Downhill}}
+    | position = right
+    | lat_deg = 39.164
+    | lon_deg = -120.239
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|2}}|Alta Sierra}}
+    | position = right
+    | lat_deg = 35.7112
+    | lon_deg = -118.5602
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|3}}|Badger Pass}}
+    | position = left
+    | lat_deg = 37.66194
+    | lon_deg = -119.6636
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|4}}|Bear Mountain}}
+    | position = top
+    | lat_deg = 34.2267
+    | lon_deg = -116.8602
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|5}}|Bear Valley}}
+    | position = right
+    | lat_deg = 38.492
+    | lon_deg = -120.044
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|6}}|Boreal Mountain California}} -->
+    | position = right
+    | lat_deg = 39.3317
+    | lon_deg = -120.3511
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|7}}|Buckhorn Ski and Snowboard Club}}
+    | position = top
+    | lat_deg = 34.34457
+    | lon_deg = -117.91437
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|8}}|China Peak}}
+    | position = left
+    | lat_deg = 37.2297
+    | lon_deg = -119.1583
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|9}}|Coppervale}}
+    | position = right
+    | lat_deg = 40.346
+    | lon_deg = -120.904
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|10}}|Dodge Ridge}}
+    | position = left
+    | lat_deg = 38.1896
+    | lon_deg = -119.9564
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|11}}|Donner Ski Ranch}} -->
+    | position = right
+    | lat_deg = 39.318314
+    | lon_deg = -120.330019
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|12}}|Granlibakken}} -->
+    | position = right
+    | lat_deg = 39.1556
+    | lon_deg = -120.1551
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|13}}|Heavenly Mountain}}
+    | position = right
+    | lat_deg = 38.9353
+    | lon_deg = -119.94
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|14}}|Homewood Mountain}} -->
+    | position = right
+    | lat_deg = 39.0827
+    | lon_deg = -120.1755
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|15}}|June Mountain}}
+    | position = top
+    | lat_deg = 37.7683
+    | lon_deg = -119.0906
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|16}}|Kirkwood Mountain}}
+    | position = right
+    | lat_deg = 38.684
+    | lon_deg = -120.068
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|17}}|Mammoth Mountain}}
+    | position = right
+    | lat_deg = 37.630556
+    | lon_deg = -119.0325
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|18}}|Mount Baldy Ski Lifts}}
+    | position = bottom
+    | lat_deg = 34.27
+    | lon_deg = -117.62
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|19}}|Mount Shasta Ski Park}}
+    | position = right
+    | lat_deg = 41.3211
+    | lon_deg = -122.2035
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|20}}|Mount Waterman}}
+    | position = left
+    | lat_deg = 34.349722
+    | lon_deg = -117.928611
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|21}}|Mountain High}}
+    | position = right
+    | lat_deg = 34.37472
+    | lon_deg = -117.69323
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|22}}|Northstar California}} -->
+    | position = right
+    | lat_deg = 39.264
+    | lon_deg = -120.125
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|23}}|Sierra-at-Tahoe}}
+    | position = left
+    | lat_deg = 38.8002
+    | lon_deg = -120.0806
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|24}}|Snow Summit}}
+    | position = right
+    | lat_deg = 34.2286
+    | lon_deg = -116.8911
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|{{small|25}}|Snow Valley}}
+    | position = bottom
+    | lat_deg = 34.223375
+    | lon_deg = -117.037423
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|26}}|Squaw Valley}} -->
+    | position = right
+    | lat_deg = 39.196
+    | lon_deg = -120.235
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|27}}|Sugar Bowl}} -->
+    | position = right
+    | lat_deg = 39.30444
+    | lon_deg = -120.33583
+  }}
+  {{Location map~ | California
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|{{small|28}}|Tahoe Donner Downhill}} -->
+    | position = right
+    | lat_deg = 39.3549
+    | lon_deg = -120.259
+  }}
+  }}
+* [[Alpine Meadows (ski resort)|Alpine Meadows]] – [[Alpine Meadows, California|Alpine Meadows]]
+* [[Alta Sierra Ski Resort|Alta Sierra]] – [[Wofford Heights, California|Wofford Heights]]
+* [[Badger Pass Ski Area|Badger Pass]] – [[Yosemite National Park]]
+* [[Bear Mountain (ski area)|Bear Mountain]] – [[Big Bear Lake, California|Big Bear Lake]]
+* [[Bear Valley (resort)|Bear Valley]] – [[Angels Camp, California|Angels Camp]]
+* [[Boreal Mountain Resort|Boreal Mountain]] – [[Soda Springs, Nevada County, California|Soda Springs]]
+* [[Buckhorn Ski Club]] – [[Three Points, California|Three Points]] (private)
+* [[China Peak]] – [[Lakeshore, Fresno County, California|Lakeshore]]
+* [[Coppervale Ski Area]] – [[Susanville, California|Susanville]] 
+* [[Dodge Ridge Ski Area|Dodge Ridge]] – [[Sonora, California|Sonora]]
+* [[Donner Ski Ranch]] – [[Norden, California|Norden]]
+* [[Granlibakken]] – Tahoe City
+* [[Heavenly Mountain Resort|Heavenly Mountain]] – [[South Lake Tahoe, California|South Lake Tahoe]]
+* [[Homewood Mountain Resort|Homewood Mountain]] – [[Homewood, California|Homewood]]
+* [[June Mountain ski area|June Mountain]] – [[June Lake, California|June Lake]]
+* [[Kirkwood Mountain Resort|Kirkwood Mountain]] – [[Kirkwood, California|Kirkwood]]
+* [[Mammoth Mountain Ski Area|Mammoth Mountain]] – [[Mammoth Lakes, California|Mammoth Lakes]]
+* [[Mount Baldy Ski Lifts]] – [[Mount Baldy, California|Mount Baldy]]
+* [[Mount Shasta Ski Park]] – [[Mount Shasta, California|Mount Shasta]]
+* [[Mount Waterman]] – Three Points
+* [[Mountain High]] – [[Wrightwood, California|Wrightwood]]
+* [[Northstar California]] – [[Truckee, California|Truckee]]
+* [[Palisades Tahoe]] – [[Olympic Valley, California|Olympic Valley]]
+* [[Sierra-at-Tahoe]] – [[Twin Bridges, California|Twin Bridges]]
+* [[Snow Summit]] – [[Big Bear Lake, California|Big Bear Lake]]
+* [[Snow Valley Mountain Resort|Snow Valley]] – [[Running Springs, California|Running Springs]]
+* [[Soda Springs Mountain Resort|Soda Springs]] – Soda Springs
+* [[Sugar Bowl Ski Resort|Sugar Bowl]] – Norden
+* [[Tahoe Donner Downhill]] – Truckee
+
+===Nevada===
+{{See also|List of Lake Tahoe ski resorts}}
+{{Location map+ | Nevada
+| caption = Ski areas in [[Nevada]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Nevada
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Diamond Peak}}
+    | position = bottom
+    | lat_deg = 39.254
+    | lon_deg = -119.924
+  }}
+  {{Location map~ | Nevada
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Elko Snobowl Ski and Bike Park}}
+    | position = right
+    | lat_deg = 40.9091
+    | lon_deg = -115.8524
+  }}
+  {{Location map~ | Nevada
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Las Vegas Ski and Snowboard Resort (Lee Canyon)}}
+    | position = right
+    | lat_deg = 36.301638
+    | lon_deg = -115.680759
+  }}
+  {{Location map~ | Nevada
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Mount Rose Ski Tahoe}}
+    | position = right
+    | lat_deg = 39.329167
+    | lon_deg = -119.885833
+  }}
+  {{Location map~ | Nevada
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Sky Tavern Ski Area}}
+    | position = top
+    | lat_deg = 39.3365761
+    | lon_deg = -119.8735225
+  }}
+  }}
+* [[Diamond Peak (ski area)|Diamond Peak]] – [[Incline Village, Nevada|Incline Village]]
+* [[Elko Snobowl Ski and Bike Park]] – [[Elko, Nevada|Elko]]
+* [[Lee Canyon (Ski and Snowboard Resort)|Las Vegas Ski and Snowboard Resort (Lee Canyon)]] – [[Las Vegas]]
+* [[Mount Rose Ski Tahoe|Mount Rose]] – [[Reno, Nevada|Reno]]
+* [[Sky Tavern Ski Area]] – [[Reno, Nevada|Reno]]
+
+===Oregon===
+{{Location map+ | Oregon
+| caption = Ski areas in [[Oregon]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|Anthony Lakes}}
+    | position = right
+    | lat_deg = 44.9637
+    | lon_deg = -118.2348
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Cooper Spur}}
+    | position = right
+    | lat_deg = 45.41228
+    | lon_deg = -121.60501
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Ferguson Ridge}}
+    | position = right
+    | lat_deg = 45.28209
+    | lon_deg = -117.11285
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Hoodoo}}
+    | position = right
+    | lat_deg = 44.409
+    | lon_deg = -121.872
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Mount Ashland}}
+    | position = right
+    | lat_deg = 42.083333
+    | lon_deg = -122.716667
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Mount Bachelor}}
+    | position = right
+    | lat_deg = 44.003
+    | lon_deg = -121.677
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = <!-- {{abbr|a|Mt. Hood}} --> {{abbr|a|7. Mount Hood Meadows; 8. Mount Hood Skibowl; 9. Summit Pass; 10. Timberline}}
+    | position = left
+    | lat_deg = 45.33
+    | lon_deg = -121.71
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Warner Canyon}}
+    | position = right
+    | lat_deg = 42.23749
+    | lon_deg = -120.29583
+  }}
+  {{Location map~ | Oregon
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Willamette Pass}}
+    | position = right
+    | lat_deg = 43.6
+    | lon_deg = -122.036
+  }}
+  }}
+* [[Anthony Lakes (ski area)|Anthony Lakes]] – [[North Powder, Oregon|North Powder]]
+* [[Cooper Spur ski area|Cooper Spur]] – [[Parkdale, Oregon|Parkdale]]
+* [[Ferguson Ridge Ski Area|Ferguson Ridge]] – [[Joseph, Oregon|Joseph]]
+* [[Hoodoo (ski area)|Hoodoo]] – [[Sisters, Oregon|Sisters]]
+* [[Mount Ashland Ski Area|Mount Ashland]] – [[Ashland, Oregon|Ashland]]
+* [[Mount Bachelor ski area|Mount Bachelor]] – [[Bend, Oregon|Bend]]
+* [[Mount Hood Meadows]] – [[Government Camp, Oregon|Government Camp]]
+* [[Mount Hood Skibowl]] – Government Camp
+* [[Timberline Lodge ski area|Timberline Lodge]] – Government Camp
+** [[Summit Pass (Oregon)|Summit Pass]]
+* [[Warner Canyon]] – [[Lakeview, Oregon|Lakeview]]
+* [[Willamette Pass Resort|Willamette Pass]] – [[Odell Lake (Oregon)|Odell Lake]]
+
+===Washington===
+{{Location map+ | Washington
+| caption = Ski areas in [[Washington (state)|Washington]]
+| relief = 1
+| width = upright
+| places =
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|1|49 Degrees North}}
+    | position = top
+    | lat_deg = 48.301
+    | lon_deg = -117.563
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|2|Badger Mountain}}
+    | position = right
+    | lat_deg = 47.61273
+    | lon_deg = -120.12978
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|3|Crystal Mountain}}
+    | position = left
+    | lat_deg = 46.93
+    | lon_deg = -121.48
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|4|Echo Valley}}
+    | position = right
+    | lat_deg = 47.935833
+    | lon_deg = -120.056111
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|5|Hurricane Ridge}}
+    | position = right
+    | lat_deg = 47.971
+    | lon_deg = -123.493
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|6|Leavenworth Ski Hill}}
+    | position = top
+    | lat_deg = 47.61437
+    | lon_deg = -120.66859
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|7|Loup Loup Ski Bowl}}
+    | position = right
+    | lat_deg = 48.394722
+    | lon_deg = -119.912778
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|8|Meany Lodge}}
+    | position = right
+    | lat_deg = 47.280278
+    | lon_deg = -121.320556
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|9|Mission Ridge}}
+    | position = bottom
+    | lat_deg = 47.292
+    | lon_deg = -120.399
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|10|Mt. Baker}}
+    | position = left
+    | lat_deg = 48.862
+    | lon_deg = -121.654
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|11|Mount Spokane}}
+    | position = bottom
+    | lat_deg = 47.922
+    | lon_deg = -117.097
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|12|Sitzmark}}
+    | position = right
+    | lat_deg = 48.863946153
+    | lon_deg = -119.164989413
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|13|Ski Bluewood}}
+    | position = right
+    | lat_deg = 46.082
+    | lon_deg = -117.851
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|14|Stevens Pass}}
+    | position = left
+    | lat_deg = 47.744722
+    | lon_deg = -121.088889
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|15|The Summit at Snoqualmie}}
+    | position = left
+    | lat_deg = 47.424
+    | lon_deg = -121.416
+  }}
+  {{Location map~ | Washington
+    | mark = Fire.svg
+    | marksize = 5
+    | label = {{abbr|16|White Pass}}
+    | position = right
+    | lat_deg = 46.638
+    | lon_deg = -121.391
+  }}
+  }}
+* [[49 Degrees North Ski Area|49 Degrees North]] – [[Chewelah, Washington|Chewelah]]
+* [[Badger Mountain Ski Area|Badger Mountain]] – [[Waterville, Washington|Waterville]]
+* [[Crystal Mountain (Washington)|Crystal Mountain]] – near [[Enumclaw, Washington|Enumclaw]]
+* [[Echo Valley Ski Area|Echo Valley]] – [[Chelan, Washington|Chelan]]
+* [[Hurricane Ridge Ski and Snowboard Area|Hurricane Ridge]] – near [[Port Angeles, Washington|Port Angeles]]
+* [[Leavenworth Ski Hill]] – [[Leavenworth, Washington|Leavenworth]]
+* [[Loup Loup Ski Bowl]] – near [[Twisp, Washington|Twisp]]
+* [[Meany Lodge]] – [[Stampede Pass]] (private)
+* [[Mission Ridge Ski Area|Mission Ridge]] – near [[Wenatchee, Washington|Wenatchee]]
+* [[Mt. Baker Ski Area|Mt. Baker]] – [[Glacier, Washington|Glacier]]
+* [[Mount Spokane Ski and Snowboard Park|Mount Spokane]] – near [[Spokane, Washington|Spokane]]
+* [[Sahalie Ski Club]] – [[Snoqualmie Pass, Washington|Snoqualmie Pass]] (private)
+* [[Sitzmark Ski Area]] – [[Tonasket, Washington|Tonasket]]
+* [[Ski Bluewood]] – near [[Dayton, Washington|Dayton]]
+* [[Stevens Pass Ski Area|Stevens Pass]] – [[Stevens Pass]]
+* [[The Summit at Snoqualmie]] – [[Snoqualmie Pass, Washington|Snoqualmie Pass]]
+** [[Alpental]]
+** Summit Central
+** Summit East
+** Summit West
+* [[White Pass Ski Area|White Pass]] – [[White Pass (Washington)|White Pass]]
+
+==See also==
+* [[Comparison of North American ski resorts]]
+* [[List of ski areas and resorts]]
+* [[List of ski areas and resorts in Canada]]
+* [[List of ski jumping venues in the United States]]
+* [[List of tourist attractions worldwide]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://web.archive.org/web/20131208074831/http://whitebookski.com/North_American._Ski_Resorts_Directory.htm White Book of ski areas directory]
+* Winchester, Stuart (2025). [https://www.stormskiing.com/p/the-mightiest-us-ski-states-in-3 U.S. Ski States]. stormskiing.com.
+
+[[Category:Ski areas and resorts in the United States| ]]
+[[Category:Lists of ski areas and resorts|United States]]
+[[Category:Lists of tourist attractions in the United States|Ski areas and resorts]]
+[[Category:United States sport-related lists|Ski areas]]

@@ -6,27 +6,72 @@ family: trad
 shape: recall
 slots: [3]
 status: draft
-lonePine: alma-mater
-notAnswers: []
+lonePine: alumni-procession
+notAnswers: ["Green Key", "Winter Carnival", "Spring Fling", "Commencement"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the bonfire", "running around the bonfire", "the football game", "touching the fire", "Worst Class Ever", "class numerals", "alumni reunions", "the first-year run", "tailgating", "Wah-Hoo-Wah", "Dartmouth Night", "marching band", "Alma Mater"]
+seed:
+  - "the bonfire"
+  - "running around the bonfire"
+  - "the football game | Dartmouth Football Game"
+  - "touching the fire"
+  - "Worst Class Ever"
+  - "class numerals"
+  - "alumni reunions"
+  - "the first-year run"
+  - "tailgating"
+  - "Wah-Hoo-Wah"
+  - "Dartmouth Night"
+  - "marching band"
+  - "Alma Mater"
+  - "Homecoming Bonfire"
+  - "Freshmen Running the Bonfire"
+  - "Freshman Class Lap Around the Bonfire"
+  - "Homecoming Parade"
+  - "Homecoming Weekend"
+  - "Homecoming Pep Rally"
+  - "Homecoming Royalty"
+  - "Homecoming Dance"
+  - "Homecoming Concert"
+  - "Class Gatherings"
+  - "Alumni Procession"
+  - "Homecoming Tailgate"
+  - "Marching Band Performance"
+  - "Dartmouth Fight Song"
+  - "Homecoming Fireworks"
+  - "Freshman Class Photo"
+  - "Homecoming Parade of Classes"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
-harvest:
-  - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
-  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Homecoming", "Traditions"], pick: "links" }
+harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: alma-mater, canonical: "Alma Mater", aliases: ["Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Alma Mater is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: the-bonfire, canonical: "The bonfire", aliases: ["The bonfires", "bonfires"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: alumni-procession, canonical: "Alumni Procession", aliases: ["Alumni Processions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Alumni Procession is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: the-bonfire, canonical: "The bonfire", aliases: ["The bonfires", "bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: running-around-the-bonfire, canonical: "Running around the bonfire", aliases: ["Running around the bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-football-game, canonical: "The football game", aliases: ["The football games", "football games"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: touching-the-fire, canonical: "Touching the fire", aliases: ["Touching the fires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: worst-class-ever, canonical: "Worst Class Ever", aliases: ["Worst Class Evers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: class-numerals, canonical: "Class numerals", aliases: ["Class numeral"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-football-game, canonical: "The football game", aliases: ["Dartmouth Football Game", "The football games", "football games"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: touching-the-fire, canonical: "Touching the fire", aliases: ["Touching the fires"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: worst-class-ever, canonical: "Worst Class Ever", aliases: ["Worst Class Evers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-numerals, canonical: "Class numerals", aliases: ["Class numeral"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: alumni-reunions, canonical: "Alumni reunions", aliases: ["Alumni reunion"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-first-year-run, canonical: "The first-year run", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tailgating, canonical: "Tailgating", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wah-hoo-wah, canonical: "Wah-Hoo-Wah", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-night, canonical: "Dartmouth Night", aliases: ["Dartmouth Nights"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: marching-band, canonical: "Marching band", aliases: ["Marching bands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marching-band, canonical: "Marching band", aliases: ["Marching bands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alma-mater, canonical: "Alma Mater", aliases: ["Alma Maters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-bonfire, canonical: "Homecoming Bonfire", aliases: ["Homecoming Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshmen-running-the-bonfire, canonical: "Freshmen Running the Bonfire", aliases: ["Freshmen Running the Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-class-lap-around-the-bonfire, canonical: "Freshman Class Lap Around the Bonfire", aliases: ["Freshman Class Lap Around the Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-parade, canonical: "Homecoming Parade", aliases: ["Homecoming Parades"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-weekend, canonical: "Homecoming Weekend", aliases: ["Homecoming Weekends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-pep-rally, canonical: "Homecoming Pep Rally", aliases: ["Homecoming Pep Rallies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-royalty, canonical: "Homecoming Royalty", aliases: ["Homecoming Royalties"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-dance, canonical: "Homecoming Dance", aliases: ["Homecoming Dances"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-concert, canonical: "Homecoming Concert", aliases: ["Homecoming Concerts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-gatherings, canonical: "Class Gatherings", aliases: ["Class Gathering"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-tailgate, canonical: "Homecoming Tailgate", aliases: ["Homecoming Tailgates"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marching-band-performance, canonical: "Marching Band Performance", aliases: ["Marching Band Performances"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-fight-song, canonical: "Dartmouth Fight Song", aliases: ["Dartmouth Fight Songs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-fireworks, canonical: "Homecoming Fireworks", aliases: ["Homecoming Firework"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: freshman-class-photo, canonical: "Freshman Class Photo", aliases: ["Freshman Class Photos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: homecoming-parade-of-classes, canonical: "Homecoming Parade of Classes", aliases: ["Homecoming Parade of Classe"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

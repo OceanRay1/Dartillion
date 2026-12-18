@@ -22,7 +22,7 @@ import { CONTENT_DIR } from './_shared';
 import { coverage } from './harvest/coverage';
 import { filterPrompts, scheduledDates, scheduleNote } from './list-filter';
 import { GAME_CONFIG } from '../src/engine/config';
-import { dateKeyFor, isDateKey } from '../src/schedule/dateKey';
+import { climbNumber, dateKeyFor, isDateKey } from '../src/schedule/dateKey';
 
 const withIdeas = process.argv.includes('--ideas');
 const flagValue = (n: string) => {
@@ -60,7 +60,11 @@ const { shown, hiddenPlayed } = filterPrompts(entries, content.schedule, today, 
 const shownNote = [flags.all ? 'everything' : 'not yet played', flags.upcoming ? 'scheduled for today or later' : '', flags.drafts ? 'drafts only' : ''].filter(Boolean).join(', ');
 
 const out: string[] = [];
+const climb = climbNumber(today, content.schedule.launch);
+const day = climb >= 1 ? `Climb #${climb}` : `before launch (Climb #1 is ${content.schedule.launch})`;
+const played = entries.filter((e) => scheduleNote(dates.get(e.id), today)?.startsWith('played')).length;
 out.push('Dartillion prompts, by category');
+out.push(`Today: ${today} · ${day} · ${played} played, ${entries.length - played} still to come`);
 out.push(`Generated ${new Date().toISOString().slice(0, 10)} (today: ${today}). Showing ${shown.length} of ${entries.length}: ${shownNote}.`);
 if (hiddenPlayed) out.push(`${hiddenPlayed} played prompt${hiddenPlayed === 1 ? ' is' : 's are'} hidden (scheduled only before ${today}). Add --all to show them.`);
 out.push('');
@@ -71,8 +75,8 @@ for (const fam of [...new Set(familyOrder)]) {
   if (!group.length) continue;
   out.push(`== ${fam.charAt(0).toUpperCase() + fam.slice(1)} (${group.length}) ==`);
   for (const e of group) {
-    out.push(`${e.id}  [${e.status}]  ${e.text}`);
     const when = scheduleNote(dates.get(e.id), today);
+    out.push(`${when?.startsWith('played') ? 'PLAYED  ' : ''}${e.id}  [${e.status}]  ${e.text}`);
     out.push(`    Lone Pine: ${e.lonePine}   Answers: ${e.count}${e.flags?.length ? `   [${e.flags.join('; ')}]` : ''}${when ? `   (${when})` : ''}`);
     if (e.coverage) out.push(`    ${e.coverage}`);
   }

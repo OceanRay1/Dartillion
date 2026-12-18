@@ -6,18 +6,93 @@ family: history
 shape: recall
 slots: [5]
 status: draft
-lonePine: twin-covered-bridges
-notAnswers: []
+lonePine: blow-me-down-bridge
+notAnswers: ["Quechee Gorge Bridge", "Mount Washington Bridge", "Connecticut River Bridge"]
 aliasRules: { stripSuffixes: [" Covered Bridge", " Bridge"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Cornish–Windsor Covered Bridge", "Quechee Covered Bridge", "Taftsville Covered Bridge", "Middle Covered Bridge", "Lincoln Covered Bridge", "Blair Bridge", "Flume Covered Bridge", "Bath Covered Bridge", "Haverhill–Bath Covered Bridge", "Swiftwater Covered Bridge", "Blow-Me-Down Covered Bridge", "Dingleton Hill Covered Bridge", "Mill Brook Covered Bridge", "Thetford Center Covered Bridge", "Union Village Covered Bridge", "Sayres Covered Bridge", "Edgell Covered Bridge", "Sentinel Pine Bridge", "Albany Covered Bridge", "Saco River Covered Bridge", "Bartlett Covered Bridge", "Contoocook Railroad Bridge", "Smith Millennium Bridge", "Clark’s Trading Post Bridge", "Stark Covered Bridge", "Columbia Bridge", "Mount Orne Covered Bridge", "Groveton Covered Bridge", "Bement Covered Bridge", "Corbin Covered Bridge", "Dalton Covered Bridge", "Hall Covered Bridge", "Brown Covered Bridge", "Pulp Mill Bridge", "Scott Covered Bridge", "Creamery Covered Bridge", "Bennington Covered Bridge", "Gold Brook Covered Bridge", "West Arlington Covered Bridge", "Bowers Covered Bridge", "Upper Falls Covered Bridge", "Salmond Covered Bridge", "Twin Covered Bridges"]
+seed:
+  - "Cornish–Windsor Covered Bridge"
+  - "Quechee Covered Bridge"
+  - "Taftsville Covered Bridge"
+  - "Middle Covered Bridge"
+  - "Lincoln Covered Bridge"
+  - "Blair Bridge"
+  - "Flume Covered Bridge"
+  - "Bath Covered Bridge"
+  - "Haverhill–Bath Covered Bridge | Bath-Haverhill Covered Bridge"
+  - "Swiftwater Covered Bridge"
+  - "Blow-Me-Down Covered Bridge"
+  - "Dingleton Hill Covered Bridge"
+  - "Mill Brook Covered Bridge"
+  - "Thetford Center Covered Bridge"
+  - "Union Village Covered Bridge"
+  - "Sayres Covered Bridge"
+  - "Edgell Covered Bridge"
+  - "Sentinel Pine Bridge"
+  - "Albany Covered Bridge"
+  - "Saco River Covered Bridge"
+  - "Bartlett Covered Bridge"
+  - "Contoocook Railroad Bridge"
+  - "Smith Millennium Bridge"
+  - "Clark’s Trading Post Bridge"
+  - "Stark Covered Bridge"
+  - "Columbia Bridge"
+  - "Mount Orne Covered Bridge"
+  - "Groveton Covered Bridge"
+  - "Bement Covered Bridge"
+  - "Corbin Covered Bridge"
+  - "Dalton Covered Bridge"
+  - "Hall Covered Bridge"
+  - "Brown Covered Bridge"
+  - "Pulp Mill Bridge"
+  - "Scott Covered Bridge"
+  - "Creamery Covered Bridge"
+  - "Bennington Covered Bridge"
+  - "Gold Brook Covered Bridge"
+  - "West Arlington Covered Bridge"
+  - "Bowers Covered Bridge"
+  - "Upper Falls Covered Bridge"
+  - "Salmond Covered Bridge"
+  - "Twin Covered Bridges"
+  - "Pulp Mill Covered Bridge"
+  - "Woodstock Middle Covered Bridge"
+  - "Hammond Covered Bridge"
+  - "Blow-Me-Down Bridge"
+  - "Meriden Bridge | Mill Bridge"
+  - "Pier Bridge"
+  - "Bement Bridge"
+  - "Dingleton Bridge"
+  - "Wright's Bridge | Wright Bridge"
+  - "Bartonsville Covered Bridge"
+  - "Silk Covered Bridge"
+  - "Grist Mill Covered Bridge"
+  - "Gorham Covered Bridge"
+  - "Bridge 6"
+  - "Bridge 31"
+  - "Bridge 35"
+  - "Bridge 28"
+  - "Kingsbury Covered Bridge"
+  - "Dummerston Covered Bridge"
+  - "West Dummerston Covered Bridge"
+  - "Weston Covered Bridge"
+  - "Guilford Covered Bridge"
+  - "Cilley Covered Bridge"
+  - "Bath Village Covered Bridge"
+  - "Blair Covered Bridge"
+  - "Sentinel Pine Covered Bridge"
+  - "Clark's Bridge"
+  - "Honeymoon Bridge"
+  - "Pierce Bridge"
+  - "Packard Hill Covered Bridge"
+  - "Henniker Covered Bridge"
+  - "Bump Bridge"
+  - "Hurricane Bridge"
+  - "Burgess Bridge"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
-harvest:
-  - { source: "wiki-bridges-nh", kind: "wikipedia", page: "List of covered bridges in New Hampshire", pick: "cells", maxWords: 7 }
-  - { source: "wiki-bridges-vt", kind: "wikipedia", page: "List of covered bridges in Vermont", pick: "cells", maxWords: 7 }
+harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: twin-covered-bridges, canonical: "Twin Covered Bridges", aliases: ["Twin Covered Bridge"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Twin Covered Bridges is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: blow-me-down-bridge, canonical: "Blow-Me-Down Bridge", aliases: ["Blow-Me-Down Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Blow-Me-Down Bridge is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: cornish-windsor-covered-bridge, canonical: "Cornish–Windsor Covered Bridge", aliases: ["Cornish–Windsor Covered Bridges", "Cornish–Windsor", "Cornish–Windsor Covered", "Cornish–Windsor Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: quechee-covered-bridge, canonical: "Quechee Covered Bridge", aliases: ["Quechee Covered Bridges", "Quechee", "Quechees", "Quechee Covered", "Quechee Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: taftsville-covered-bridge, canonical: "Taftsville Covered Bridge", aliases: ["Taftsville Covered Bridges", "Taftsville", "Taftsvilles", "Taftsville Covered", "Taftsville Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -26,14 +101,14 @@ answers:
   - { id: blair-bridge, canonical: "Blair Bridge", aliases: ["Blair Bridges", "Blair", "Blairs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: flume-covered-bridge, canonical: "Flume Covered Bridge", aliases: ["Flume Covered Bridges", "Flume", "Flumes", "Flume Covered", "Flume Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bath-covered-bridge, canonical: "Bath Covered Bridge", aliases: ["Bath Covered Bridges", "Bath", "Baths", "Bath Covered", "Bath Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: haverhill-bath-covered-bridge, canonical: "Haverhill–Bath Covered Bridge", aliases: ["Haverhill–Bath Covered Bridges", "Haverhill–Bath", "Haverhill–Bath Covered", "Haverhill–Bath Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: swiftwater-covered-bridge, canonical: "Swiftwater Covered Bridge", aliases: ["Swiftwater Covered Bridges", "Swiftwater", "Swiftwaters", "Swiftwater Covered", "Swiftwater Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: blow-me-down-covered-bridge, canonical: "Blow-Me-Down Covered Bridge", aliases: ["Blow-Me-Down Covered Bridges", "Blow-Me-Down", "Blow-Me-Down Covered", "Blow-Me-Down Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dingleton-hill-covered-bridge, canonical: "Dingleton Hill Covered Bridge", aliases: ["Dingleton Hill Covered Bridges", "Dingleton Hill", "Dingleton Hills", "Dingleton Hill Covered", "Dingleton Hill Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mill-brook-covered-bridge, canonical: "Mill Brook Covered Bridge", aliases: ["Mill Brook Covered Bridges", "Mill Brook", "Mill Brooks", "Mill Brook Covered", "Mill Brook Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: thetford-center-covered-bridge, canonical: "Thetford Center Covered Bridge", aliases: ["Thetford Centre Covered Bridge", "Thetford Center Covered Bridges", "Thetford Center", "Thetford Centre", "Thetford Centers", "Thetford Center Covered", "Thetford Centre Covered", "Thetford Center Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: union-village-covered-bridge, canonical: "Union Village Covered Bridge", aliases: ["Union Village Covered Bridges", "Union Village", "Union Villages", "Union Village Covered", "Union Village Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sayres-covered-bridge, canonical: "Sayres Covered Bridge", aliases: ["Sayres Covered Bridges", "Sayres", "Sayre", "Sayres Covered", "Sayres Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: haverhill-bath-covered-bridge, canonical: "Haverhill–Bath Covered Bridge", aliases: ["Bath-Haverhill Covered Bridge", "Haverhill–Bath Covered Bridges", "Haverhill–Bath", "Haverhill–Bath Covered", "Haverhill–Bath Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: swiftwater-covered-bridge, canonical: "Swiftwater Covered Bridge", aliases: ["Swiftwater Covered Bridges", "Swiftwater", "Swiftwaters", "Swiftwater Covered", "Swiftwater Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: blow-me-down-covered-bridge, canonical: "Blow-Me-Down Covered Bridge", aliases: ["Blow-Me-Down Covered Bridges", "Blow-Me-Down", "Blow-Me-Down Covered", "Blow-Me-Down Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dingleton-hill-covered-bridge, canonical: "Dingleton Hill Covered Bridge", aliases: ["Dingleton Hill Covered Bridges", "Dingleton Hill", "Dingleton Hills", "Dingleton Hill Covered", "Dingleton Hill Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mill-brook-covered-bridge, canonical: "Mill Brook Covered Bridge", aliases: ["Mill Brook Covered Bridges", "Mill Brook", "Mill Brooks", "Mill Brook Covered", "Mill Brook Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thetford-center-covered-bridge, canonical: "Thetford Center Covered Bridge", aliases: ["Thetford Centre Covered Bridge", "Thetford Center Covered Bridges", "Thetford Center", "Thetford Centre", "Thetford Centers", "Thetford Center Covered", "Thetford Centre Covered", "Thetford Center Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: union-village-covered-bridge, canonical: "Union Village Covered Bridge", aliases: ["Union Village Covered Bridges", "Union Village", "Union Villages", "Union Village Covered", "Union Village Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sayres-covered-bridge, canonical: "Sayres Covered Bridge", aliases: ["Sayres Covered Bridges", "Sayres", "Sayre", "Sayres Covered", "Sayres Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: edgell-covered-bridge, canonical: "Edgell Covered Bridge", aliases: ["Edgell Covered Bridges", "Edgell", "Edgells", "Edgell Covered", "Edgell Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sentinel-pine-bridge, canonical: "Sentinel Pine Bridge", aliases: ["Sentinel Pine Bridges", "Sentinel Pine", "Sentinel Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: albany-covered-bridge, canonical: "Albany Covered Bridge", aliases: ["Albany Covered Bridges", "Albany", "Albanies", "Albany Covered", "Albany Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -53,10 +128,44 @@ answers:
   - { id: brown-covered-bridge, canonical: "Brown Covered Bridge", aliases: ["Brown Covered Bridges", "Brown", "Browns", "Brown Covered", "Brown Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pulp-mill-bridge, canonical: "Pulp Mill Bridge", aliases: ["Pulp Mill Bridges", "Pulp Mill", "Pulp Mills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: scott-covered-bridge, canonical: "Scott Covered Bridge", aliases: ["Scott Covered Bridges", "Scott", "Scotts", "Scott Covered", "Scott Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: creamery-covered-bridge, canonical: "Creamery Covered Bridge", aliases: ["Creamery Covered Bridges", "Creamery", "Creameries", "Creamery Covered", "Creamery Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bennington-covered-bridge, canonical: "Bennington Covered Bridge", aliases: ["Bennington Covered Bridges", "Bennington", "Benningtons", "Bennington Covered", "Bennington Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: gold-brook-covered-bridge, canonical: "Gold Brook Covered Bridge", aliases: ["Gold Brook Covered Bridges", "Gold Brook", "Gold Brooks", "Gold Brook Covered", "Gold Brook Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: west-arlington-covered-bridge, canonical: "West Arlington Covered Bridge", aliases: ["West Arlington Covered Bridges", "West Arlington", "West Arlingtons", "West Arlington Covered", "West Arlington Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bowers-covered-bridge, canonical: "Bowers Covered Bridge", aliases: ["Bowers Covered Bridges", "Bowers", "Bower", "Bowers Covered", "Bowers Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: upper-falls-covered-bridge, canonical: "Upper Falls Covered Bridge", aliases: ["Upper Falls Covered Bridges", "Upper Falls", "Upper Fall", "Upper Falls Covered", "Upper Falls Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: salmond-covered-bridge, canonical: "Salmond Covered Bridge", aliases: ["Salmond Covered Bridges", "Salmond", "Salmonds", "Salmond Covered", "Salmond Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: creamery-covered-bridge, canonical: "Creamery Covered Bridge", aliases: ["Creamery Covered Bridges", "Creamery", "Creameries", "Creamery Covered", "Creamery Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bennington-covered-bridge, canonical: "Bennington Covered Bridge", aliases: ["Bennington Covered Bridges", "Bennington", "Benningtons", "Bennington Covered", "Bennington Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gold-brook-covered-bridge, canonical: "Gold Brook Covered Bridge", aliases: ["Gold Brook Covered Bridges", "Gold Brook", "Gold Brooks", "Gold Brook Covered", "Gold Brook Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-arlington-covered-bridge, canonical: "West Arlington Covered Bridge", aliases: ["West Arlington Covered Bridges", "West Arlington", "West Arlingtons", "West Arlington Covered", "West Arlington Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bowers-covered-bridge, canonical: "Bowers Covered Bridge", aliases: ["Bowers Covered Bridges", "Bowers", "Bower", "Bowers Covered", "Bowers Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: upper-falls-covered-bridge, canonical: "Upper Falls Covered Bridge", aliases: ["Upper Falls Covered Bridges", "Upper Falls", "Upper Fall", "Upper Falls Covered", "Upper Falls Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salmond-covered-bridge, canonical: "Salmond Covered Bridge", aliases: ["Salmond Covered Bridges", "Salmond", "Salmonds", "Salmond Covered", "Salmond Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: twin-covered-bridges, canonical: "Twin Covered Bridges", aliases: ["Twin Covered Bridge"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pulp-mill-covered-bridge, canonical: "Pulp Mill Covered Bridge", aliases: ["Pulp Mill Covered Bridges", "Pulp Mill Covered", "Pulp Mill Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodstock-middle-covered-bridge, canonical: "Woodstock Middle Covered Bridge", aliases: ["Woodstock Middle Covered Bridges", "Woodstock Middle", "Woodstock Middles", "Woodstock Middle Covered", "Woodstock Middle Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hammond-covered-bridge, canonical: "Hammond Covered Bridge", aliases: ["Hammond Covered Bridges", "Hammond", "Hammonds", "Hammond Covered", "Hammond Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: meriden-bridge, canonical: "Meriden Bridge", aliases: ["Mill Bridge", "Meriden Bridges", "Meriden", "Meridens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pier-bridge, canonical: "Pier Bridge", aliases: ["Pier Bridges", "Pier", "Piers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bement-bridge, canonical: "Bement Bridge", aliases: ["Bement Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dingleton-bridge, canonical: "Dingleton Bridge", aliases: ["Dingleton Bridges", "Dingleton", "Dingletons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wrights-bridge, canonical: "Wright's Bridge", aliases: ["Wright Bridge", "Wright's Bridges", "Wright's"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bartonsville-covered-bridge, canonical: "Bartonsville Covered Bridge", aliases: ["Bartonsville Covered Bridges", "Bartonsville", "Bartonsvilles", "Bartonsville Covered", "Bartonsville Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: silk-covered-bridge, canonical: "Silk Covered Bridge", aliases: ["Silk Covered Bridges", "Silk", "Silks", "Silk Covered", "Silk Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grist-mill-covered-bridge, canonical: "Grist Mill Covered Bridge", aliases: ["Grist Mill Covered Bridges", "Grist Mill", "Grist Mills", "Grist Mill Covered", "Grist Mill Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gorham-covered-bridge, canonical: "Gorham Covered Bridge", aliases: ["Gorham Covered Bridges", "Gorham", "Gorhams", "Gorham Covered", "Gorham Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bridge-6, canonical: "Bridge 6", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bridge-31, canonical: "Bridge 31", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bridge-35, canonical: "Bridge 35", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bridge-28, canonical: "Bridge 28", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kingsbury-covered-bridge, canonical: "Kingsbury Covered Bridge", aliases: ["Kingsbury Covered Bridges", "Kingsbury", "Kingsburies", "Kingsbury Covered", "Kingsbury Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dummerston-covered-bridge, canonical: "Dummerston Covered Bridge", aliases: ["Dummerston Covered Bridges", "Dummerston", "Dummerstons", "Dummerston Covered", "Dummerston Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-dummerston-covered-bridge, canonical: "West Dummerston Covered Bridge", aliases: ["West Dummerston Covered Bridges", "West Dummerston", "West Dummerstons", "West Dummerston Covered", "West Dummerston Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: weston-covered-bridge, canonical: "Weston Covered Bridge", aliases: ["Weston Covered Bridges", "Weston", "Westons", "Weston Covered", "Weston Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: guilford-covered-bridge, canonical: "Guilford Covered Bridge", aliases: ["Guilford Covered Bridges", "Guilford", "Guilfords", "Guilford Covered", "Guilford Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cilley-covered-bridge, canonical: "Cilley Covered Bridge", aliases: ["Cilley Covered Bridges", "Cilley", "Cilley Covered", "Cilley Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bath-village-covered-bridge, canonical: "Bath Village Covered Bridge", aliases: ["Bath Village Covered Bridges", "Bath Village", "Bath Villages", "Bath Village Covered", "Bath Village Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: blair-covered-bridge, canonical: "Blair Covered Bridge", aliases: ["Blair Covered Bridges", "Blair Covered", "Blair Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sentinel-pine-covered-bridge, canonical: "Sentinel Pine Covered Bridge", aliases: ["Sentinel Pine Covered Bridges", "Sentinel Pine Covered", "Sentinel Pine Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: clarks-bridge, canonical: "Clark's Bridge", aliases: ["Clark's Bridges", "Clark's"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: honeymoon-bridge, canonical: "Honeymoon Bridge", aliases: ["Honeymoon Bridges", "Honeymoon", "Honeymoons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pierce-bridge, canonical: "Pierce Bridge", aliases: ["Pierce Bridges", "Pierce", "Pierces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: packard-hill-covered-bridge, canonical: "Packard Hill Covered Bridge", aliases: ["Packard Hill Covered Bridges", "Packard Hill", "Packard Hills", "Packard Hill Covered", "Packard Hill Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: henniker-covered-bridge, canonical: "Henniker Covered Bridge", aliases: ["Henniker Covered Bridges", "Henniker", "Hennikers", "Henniker Covered", "Henniker Covereds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bump-bridge, canonical: "Bump Bridge", aliases: ["Bump Bridges", "Bump", "Bumps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hurricane-bridge, canonical: "Hurricane Bridge", aliases: ["Hurricane Bridges", "Hurricane", "Hurricanes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burgess-bridge, canonical: "Burgess Bridge", aliases: ["Burgess Bridges", "Burgess"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

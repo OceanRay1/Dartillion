@@ -1,0 +1,60 @@
+{{Use mdy dates|date=February 2025}}
+{{Use American English|date=January 2025}}
+{{Infobox museum
+| name            = Hood Museum of Art
+| logo            = 
+| image           = 
+| caption         = 
+| alt             = Hood Museum of Art
+| pushpin_map     = 
+| coordinates     = {{coord|43|42|08|N|72|17|17|W|type:landmark|display=inline,title}}
+| former_name     = 
+| established     = {{Start date|1985}}
+| location        = [[Hanover, New Hampshire]], U.S.
+| type            = [[Art museum]]
+| accreditation   = [[American Alliance of Museums]]
+| key_holdings    = 
+| collections     = 
+| collection_size = 65,000
+| visitors        = 
+| founder         = 
+| director        = John Stomberg
+| owner           = [[Dartmouth College]]
+| network         = 
+| website         = {{URL|https://hoodmuseum.dartmouth.edu}}
+}}
+[[File:FINAL Hood Museum Facade April 2019 Photo by Alison Palizzolo 300ppi.jpg|alt=The Hood Museum of Art's north facade designed by Tod Williams and Billie Tsien Architects. Photo by Alison Palizzolo.|thumb|The north facade of Hood Museum of Art at [[Dartmouth College]], designed by Tod Williams and Billie Tsien Architects]]The '''Hood Museum of Art''' is the [[art museum]] of [[Dartmouth College]], located in [[Hanover, New Hampshire]]. The first reference to the development of an art collection at Dartmouth was in 1772,<ref name="hoodmuseum_dartmouth_edu">{{Cite web|title=The Collection {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> making the collection among the oldest and largest, at about 65,000 objects, of any college or university museum in the United States. The Hood Museum of Art officially opened in the fall of 1985. The original building was designed by [[Charles Moore (architect)|Charles Willard Moore]] and [[Chad Floyd]].<ref>{{Cite web|title=The Museum {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/museum|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref>
+
+In March 2016, the museum closed for a major expansion and renovation designed by Tod Williams Billie Tsien Architects.<ref>{{Cite web|title=Building & Expansion {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/museum/building-expansion|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> The museum reopened to the public on January 26, 2019, with more gallery and office spaces as well as a welcoming new atrium.<ref>{{Cite web|title=Dartmouth's Hood Museum of Art Reopens Following Expansion|url=https://www.artforum.com/news/dartmouth-s-hood-museum-of-art-reopens-following-expansion-78493|access-date=2020-06-15|website=www.artforum.com|language=en-US}}</ref> It also added the Bernstein Center for Object Study, which houses three smart object-study rooms, an object-staging room, and curatorial and security offices, all accessible to Dartmouth faculty and students via an entrance set parallel to the doors to the galleries themselves.<ref>{{Cite web|title=Bernstein Center for Object Study {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/learn/center-for-object-study|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref>
+
+As a teaching museum,<ref>{{Cite web|title=The 50 Best College Art Museums|url=https://www.collegerank.net/best-art-museums/|access-date=2020-06-15|website=College Rank|language=en-US}}</ref> the Hood Museum of Art's mission is to "enable and cultivate transformative encounters with works of artistic and cultural significance to advance critical thinking and enrich people's lives."<ref>{{Cite web|title=Explore {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> It offers support to the Dartmouth curriculum across many disciplines and majors while encouraging co-curricular engagement through workshops such as Museum Collecting 101<ref>{{Cite web|title=Museum Collecting 101 {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/learn/college-students/museum-collecting-101|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> and the undergraduate-driven Museum Club.<ref>{{Cite web|title=The Museum Club {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/learn/college-students/museum-club|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> The museum is free and open to all.<ref>{{Cite web|title=Visit Now {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/visit|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref>
+
+The Hood Museum's collection is drawn from a wide range of cultures and historical periods. The 65,000 objects in the museum's care represent the diverse artistic traditions of six continents, including, broadly, Native American,<ref>{{Cite web|title=Native America {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/native-america|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> European<ref>{{Cite web|title=Europe {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/europe|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> and American,<ref>{{Cite web|title=United States & Canada {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/united-states-canada|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> Asian,<ref>{{Cite web|title=Asia {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/asia|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> Indigenous Australian,<ref>{{Cite web|title=Australia {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/oceania/australia|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> African,<ref>{{Cite web|title=Africa {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/africa|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> and Melanesian art.<ref>{{Cite web|title=Melanesia, Polynesia, & Micronesia {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/oceania/melanesia-polynesia-micronesia|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> The museum hosts both collection-driven and loan-based traveling exhibitions.<ref name="hoodmuseum_dartmouth_edu" />
+
+Among the museum's most important holdings are six [[Assyria]]n stone reliefs from the palace of [[Ashurnasirpal II]] (about 900 BCE),<ref>{{Cite web|title=Near East {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/ancient-art/near-east|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> the complete archive of photojournalist [[James Nachtwey]],<ref>{{Cite web|date=2016-09-08|title=Dartmouth museum acquires war photographer's archive|url=https://www.wmur.com/article/dartmouth-museum-acquires-war-photographer-s-archive/5214841|access-date=2020-06-15|website=WMUR|language=en}}</ref> and the fresco by [[José Clemente Orozco]] titled ''[[The Epic of American Civilization]]'' (1932–34), which was designated a [[National Historic Landmark]] in 2013,<ref>{{Cite web|title=Orozco's Epic of American Civilization Now a National Historic Landmark {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/news/2013/06/orozcos-epic-american-civilization-now-national-historic-landmark|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref> located nearby in Dartmouth's [[Baker-Berry Library]].<ref>{{Cite web|title=Orozco's Epic {{!}} Hood Museum|url=https://hoodmuseum.dartmouth.edu/explore/collection/featured-collections/orozcos-epic|access-date=2020-06-15|website=hoodmuseum.dartmouth.edu}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://hoodmuseum.dartmouth.edu Official website]
+{{commons category|Hood Museum of Art}}
+
+{{Dartmouth College}}
+{{authority control}}
+
+[[Category:Dartmouth College buildings and structures]]
+[[Category:Experimental film festivals]]
+[[Category:University museums in New Hampshire]]
+[[Category:Art museums and galleries in New Hampshire]]
+[[Category:Museums of the ancient Near East in the United States]]
+[[Category:Museums in Grafton County, New Hampshire]]
+[[Category:Hanover, New Hampshire]]
+[[Category:Postmodern architecture in the United States]]
+[[Category:Art museums and galleries established in 1985]]
+[[Category:1985 establishments in New Hampshire]]
+[[Category:African art museums in the United States]]
+
+
+{{US-art-display-stub}}
+{{NewHampshire-museum-stub}}

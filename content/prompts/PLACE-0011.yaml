@@ -6,18 +6,79 @@ family: place
 shape: recall
 slots: [5]
 status: draft
-lonePine: faulkner-recital-hall
-notAnswers: []
+lonePine: hallgarten-hall
+notAnswers: ["Baker Library", "Berry Library", "Collis Center", "Hanover Inn", "Leverone Field House"]
 aliasRules: { stripSuffixes: [" Hall"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Dartmouth Hall", "Kemeny Hall", "Wilder Hall", "Silsby Hall", "Carson Hall", "Moore Hall", "Reed Hall", "Thornton Hall", "Wentworth Hall", "Parkhurst Hall", "McNutt Hall", "Wilson Hall", "Webster Hall", "Sanborn Hall", "Bartlett Hall", "Thayer Hall", "Steele Hall", "Wheeler Hall", "Robinson Hall", "Cummings Hall", "Anonymous Hall", "Russell Sage Hall", "Butterfield Hall", "Topliff Hall", "Fayerweather Hall", "Richardson Hall", "Hitchcock Hall", "Smith Hall", "Woodward Hall", "Ripley Hall", "Lord Hall", "Gile Hall", "Streeter Hall", "Cohen Hall", "Bissell Hall", "New Hampshire Hall", "Massachusetts Hall", "Brown Hall", "Little Hall", "Bildner Hall", "Andres Hall", "Zimmerman Hall", "Morton Hall", "Judge Hall", "French Hall", "Byrne Hall", "Alumni Hall", "Faulkner Recital Hall"]
+seed:
+  - "Dartmouth Hall"
+  - "Kemeny Hall"
+  - "Wilder Hall"
+  - "Silsby Hall"
+  - "Carson Hall"
+  - "Moore Hall"
+  - "Reed Hall"
+  - "Thornton Hall"
+  - "Wentworth Hall"
+  - "Parkhurst Hall"
+  - "McNutt Hall"
+  - "Wilson Hall"
+  - "Webster Hall"
+  - "Sanborn Hall"
+  - "Bartlett Hall"
+  - "Thayer Hall"
+  - "Steele Hall"
+  - "Wheeler Hall"
+  - "Robinson Hall"
+  - "Cummings Hall"
+  - "Anonymous Hall"
+  - "Russell Sage Hall"
+  - "Butterfield Hall"
+  - "Topliff Hall"
+  - "Fayerweather Hall"
+  - "Richardson Hall"
+  - "Hitchcock Hall"
+  - "Smith Hall"
+  - "Woodward Hall"
+  - "Ripley Hall"
+  - "Lord Hall"
+  - "Gile Hall"
+  - "Streeter Hall"
+  - "Cohen Hall"
+  - "Bissell Hall"
+  - "New Hampshire Hall"
+  - "Massachusetts Hall"
+  - "Brown Hall"
+  - "Little Hall"
+  - "Bildner Hall"
+  - "Andres Hall"
+  - "Zimmerman Hall"
+  - "Morton Hall"
+  - "Judge Hall"
+  - "French Hall"
+  - "Byrne Hall"
+  - "Alumni Hall"
+  - "Faulkner Recital Hall"
+  - "Fairchild Hall"
+  - "Choate Hall"
+  - "North Hall"
+  - "Hallgarten Hall"
+  - "Bradley Hall"
+  - "Burke Hall"
+  - "Channing Cox Hall"
+  - "Maxwell Hall"
+  - "Fahey Hall"
+  - "McCulloch Hall"
+  - "North Massachusetts Hall"
+  - "Mid Massachusetts Hall"
+  - "South Massachusetts Hall"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-cat-dartmouth-buildings", kind: "category", category: "Dartmouth College buildings", depth: 1, keep: "Hall" }
   - { source: "campus-map", kind: "page", pick: "links", maxWords: 5, keep: "Hall", url: "https://home.dartmouth.edu/about/campus-map" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: faulkner-recital-hall, canonical: "Faulkner Recital Hall", aliases: ["Faulkner Recital Halls", "Faulkner Recital", "Faulkner Recitals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Faulkner Recital Hall is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: hallgarten-hall, canonical: "Hallgarten Hall", aliases: ["Hallgarten Halls", "Hallgarten", "Hallgartens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hallgarten is a surname.", sources: [wiki-hallgarten] } }
   - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls", "Dartmouth", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kemeny-hall, canonical: "Kemeny Hall", aliases: ["Kemeny Halls", "Kemeny", "Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wilder-hall, canonical: "Wilder Hall", aliases: ["Wilder Halls", "Wilder", "Wilders"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -28,9 +89,9 @@ answers:
   - { id: thornton-hall, canonical: "Thornton Hall", aliases: ["Thornton Halls", "Thornton", "Thorntons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wentworth-hall, canonical: "Wentworth Hall", aliases: ["Wentworth Halls", "Wentworth", "Wentworths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: parkhurst-hall, canonical: "Parkhurst Hall", aliases: ["Parkhurst Halls", "Parkhurst", "Parkhursts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mcnutt-hall, canonical: "McNutt Hall", aliases: ["McNutt Halls", "McNutt", "McNutts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wilson-hall, canonical: "Wilson Hall", aliases: ["Wilson Halls", "Wilson", "Wilsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: webster-hall, canonical: "Webster Hall", aliases: ["Webster Halls", "Webster", "Websters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mcnutt-hall, canonical: "McNutt Hall", aliases: ["McNutt Halls", "McNutt", "McNutts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wilson-hall, canonical: "Wilson Hall", aliases: ["Wilson Halls", "Wilson", "Wilsons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: webster-hall, canonical: "Webster Hall", aliases: ["Webster Halls", "Webster", "Websters"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sanborn-hall, canonical: "Sanborn Hall", aliases: ["Sanborn Halls", "Sanborn", "Sanborns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bartlett-hall, canonical: "Bartlett Hall", aliases: ["Bartlett Halls", "Bartlett", "Bartletts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: thayer-hall, canonical: "Thayer Hall", aliases: ["Thayer Halls", "Thayer", "Thayers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -57,11 +118,24 @@ answers:
   - { id: massachusetts-hall, canonical: "Massachusetts Hall", aliases: ["Massachusetts Halls", "Massachusetts", "Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: brown-hall, canonical: "Brown Hall", aliases: ["Brown Halls", "Brown", "Browns"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: little-hall, canonical: "Little Hall", aliases: ["Little Halls", "Little", "Littles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bildner-hall, canonical: "Bildner Hall", aliases: ["Bildner Halls", "Bildner", "Bildners"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: andres-hall, canonical: "Andres Hall", aliases: ["Andres Halls", "Andres", "Andre"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: zimmerman-hall, canonical: "Zimmerman Hall", aliases: ["Zimmerman Halls", "Zimmerman", "Zimmermans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: morton-hall, canonical: "Morton Hall", aliases: ["Morton Halls", "Morton", "Mortons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: judge-hall, canonical: "Judge Hall", aliases: ["Judge Halls", "Judge", "Judges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: french-hall, canonical: "French Hall", aliases: ["French Halls", "French", "Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: byrne-hall, canonical: "Byrne Hall", aliases: ["Byrne Halls", "Byrne", "Byrnes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bildner-hall, canonical: "Bildner Hall", aliases: ["Bildner Halls", "Bildner", "Bildners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: andres-hall, canonical: "Andres Hall", aliases: ["Andres Halls", "Andres", "Andre"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: zimmerman-hall, canonical: "Zimmerman Hall", aliases: ["Zimmerman Halls", "Zimmerman", "Zimmermans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morton-hall, canonical: "Morton Hall", aliases: ["Morton Halls", "Morton", "Mortons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: judge-hall, canonical: "Judge Hall", aliases: ["Judge Halls", "Judge", "Judges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french-hall, canonical: "French Hall", aliases: ["French Halls", "French", "Frenchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: byrne-hall, canonical: "Byrne Hall", aliases: ["Byrne Halls", "Byrne", "Byrnes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: faulkner-recital-hall, canonical: "Faulkner Recital Hall", aliases: ["Faulkner Recital Halls", "Faulkner Recital", "Faulkner Recitals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fairchild-hall, canonical: "Fairchild Hall", aliases: ["Fairchild Halls", "Fairchild", "Fairchilds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: choate-hall, canonical: "Choate Hall", aliases: ["Choate Halls", "Choate", "Choates"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-hall, canonical: "North Hall", aliases: ["North Halls", "North", "Norths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bradley-hall, canonical: "Bradley Hall", aliases: ["Bradley Halls", "Bradley"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burke-hall, canonical: "Burke Hall", aliases: ["Burke Halls", "Burke", "Burkes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: channing-cox-hall, canonical: "Channing Cox Hall", aliases: ["Channing Cox Halls", "Channing Cox"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maxwell-hall, canonical: "Maxwell Hall", aliases: ["Maxwell Halls", "Maxwell", "Maxwells"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fahey-hall, canonical: "Fahey Hall", aliases: ["Fahey Halls", "Fahey"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mcculloch-hall, canonical: "McCulloch Hall", aliases: ["McCulloch Halls", "McCulloch", "McCullochs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: north-massachusetts-hall, canonical: "North Massachusetts Hall", aliases: ["North Massachusetts Halls", "North Massachusetts", "North Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mid-massachusetts-hall, canonical: "Mid Massachusetts Hall", aliases: ["Mid Massachusetts Halls", "Mid Massachusetts", "Mid Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-massachusetts-hall, canonical: "South Massachusetts Hall", aliases: ["South Massachusetts Halls", "South Massachusetts", "South Massachusett"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

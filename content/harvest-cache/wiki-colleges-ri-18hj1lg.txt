@@ -1,0 +1,190 @@
+{{Short description|none}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+[[File:Colleges_and_universities_in_Rhode_Island.svg|thumb|Map of colleges and universities in Rhode Island]]
+This is a list of colleges and universities in the U.S. state of [[Rhode Island]]. There are currently 13 accredited, degree-granting institutions operating in the state, including two [[Research university|research universities]], a [[community college]], and a [[art school|school of art]].
+
+Two of the state's public institutions are administered by the Rhode Island Board of Education.<ref>{{cite web |title=RIOPC Mission & Responsibilities |url=https://www.riopc.edu/page/OPC%20mission/ |website=Rhode Island Office of Postsecondary Commissioner |access-date=11 February 2021}}</ref> The other, the University of Rhode Island, is overseen by its own board of trustees.<ref>{{cite news |last1=Parker |first1=Paul |title=Raimondo announces nominees for new URI board of trustees |url=https://www.providencejournal.com/news/20200124/raimondo-announces-nominees-for-new-uri-board-of-trustees |access-date=11 February 2021 |work=The Providence Journal |date=24 January 2020}}</ref><ref>{{cite news |last1=Phillips |first1=Jason |title=New board of trustees to govern URI |url=https://rhodycigar.com/2020/02/06/new-board-of-trustees-to-govern-uri/ |access-date=11 February 2021 |work=The Good Five Cent Cigar |date=6 February 2020}}</ref><ref>{{cite web |title=Board of Trustees |url=https://web.uri.edu/trustees/ |website=University of Rhode Island |access-date=11 February 2021}}</ref> The state operates two public universities, the [[University of Rhode Island]] and [[Rhode Island College]], as well as the [[Community College of Rhode Island]], which offers degrees at six locations. The [[Naval War College]], operated by the federal [[United States Navy]], is located in [[Newport, Rhode Island|Newport]]. The oldest school in the state is [[Brown University]], a member of the [[Ivy League]] and the only Rhode Island institution founded before the [[American Revolution]]. The newest college is [[College Unbound]], a [[degree completion program|degree completion school]] in [[Providence, Rhode Island|Providence]].<ref>{{cite news |last1=St. Amour |first1=Madeline |title=College Unbound Receives Accreditation |url=https://www.insidehighered.com/quicktakes/2020/12/02/college-unbound-receives-accreditation |access-date=11 February 2021 |work=Inside Higher Ed |date=2 December 2020}}</ref> Enrollment sizes range from College Unbound at 494 students to the University of Rhode Island, the state's flagship public university, with 17,210 students.
+
+The institutions included on this list are all [[Regional accreditation|regionally accredited]] by the [[New England Commission of Higher Education]].<ref>{{cite web |title=Rhode Island Institutions |url=https://www.neche.org/institutions/ri/ |website=NECHE |access-date=2021-02-11}}</ref>
+
+== Institutions ==
+{| class="wikitable sortable"
+|-
+! School
+! Location(s)<ref name="ipeds">{{cite web | url = https://nces.ed.gov/ipeds/use-the-data | title = The Integrated Postsecondary Education Data System (IPEDS) | publisher = U.S. Department of Education National Center for Education Statistics | accessdate=2023-01-21 }}</ref>
+! Control<ref name="ipeds"/>
+! Type<ref name="ipeds"/>{{efn|The types listed here are as categorized in the [[Carnegie Classification of Institutions of Higher Education]].}}
+! data-sort-type="number" | Enrollment{{efn|Enrollment is the total 12-month unduplicated headcount listed by IPEDS for 2024-2025.}}<br /><small>(Fall 2024)</small>
+! Founded
+|-
+| align="left"|[[Brown University]]
+| [[Providence, Rhode Island|Providence]]
+| align="left"  | Private
+| [[Doctoral university]]
+| align="center" | 11,956
+| align="center" | 1764<ref>{{cite web | url = https://www.brown.edu/web/about/history | title = History of Brown | publisher = Brown University | accessdate = 2007-12-17 | archive-url = https://web.archive.org/web/20071204174554/http://www.brown.edu/web/about/history | archive-date = 2007-12-04 | url-status = dead }}</ref><ref>{{cite web|url=https://250.brown.edu/browns-history.html#:~:text=An%20Overview%20of%20Brown%20History,that%20still%20typifies%20Brown%20today.|website=brown.edu|publisher=Brown University|access-date=May 14, 2024|title=An Overview of Brown History}}</ref>
+|-
+| align="left"|[[Bryant University]]
+| [[Smithfield, Rhode Island|Smithfield]]
+| align="left"  | Private
+| [[Master's university]]
+| align="center" | 3,636
+| align="center" | 1863<ref>{{cite web|url=http://www.bryant.edu/wps/wcm/connect/Bryant/About%20Bryant/Quick%20Facts |title=Quick Facts About Bryant |publisher=Bryant University |accessdate=2007-12-17 |url-status=dead |archiveurl=https://web.archive.org/web/20071223022950/http://www.bryant.edu/wps/wcm/connect/Bryant/About%20Bryant/Quick%20Facts |archivedate=2007-12-23 }}</ref>
+|-
+| align="left"|[[College Unbound]]
+| [[Providence, Rhode Island|Providence]]
+| align="left" | Private
+| [[Special-focus institution]]
+| align="center" | 494
+| align="center" | 2009<ref>{{Cite web |date=2020-01-16 |title=Colleges Struggle to Serve Millions of Dropouts. Have These Men Cracked the Code? |url=https://www.chronicle.com/article/colleges-struggle-to-serve-millions-of-dropouts-have-these-men-cracked-the-code/ |access-date=2023-01-18 |website=The Chronicle of Higher Education |language=en}}</ref>
+|-
+| align="left"|[[Community College of Rhode Island]]
+| 6 locations{{efn|Four campuses [[Warwick, Rhode Island|Warwick]] (Knight), [[Lincoln, Rhode Island|Lincoln]] (Flanagan), [[Providence, Rhode Island|Providence]] (Liston), and [[Newport, Rhode Island|Newport]], and two satellite facilities used in local partnerships located in [[Westerly, Rhode Island|Westerly]] and [[Woonsocket, Rhode Island|Woonsocket]].}}
+| align="left" | Public
+| [[Junior college|Associate's college]]
+| align="center" | 12,275
+| align="center" | 1964<ref>{{cite web |title=Our History |url=https://www.ccri.edu/about/history.html |archiveurl= |archivedate= |accessdate=2024-04-26 |website=Our History |publisher=Community College of Rhode Island}}</ref>
+|-
+| align="left"|[[Johnson & Wales University]]
+| [[Providence, Rhode Island|Providence]]
+| align="left"  | Private
+| [[Master's university]]
+| align="center" | 7,152
+| align="center" | 1914<ref>{{cite web|url=http://www.jwu.edu/about_facts_hist.htm |title=The History of Johnson & Wales |publisher=Johnson & Wales University |accessdate=2007-12-17 |archiveurl=https://web.archive.org/web/20070822171153/http://www.jwu.edu/about_facts_hist.htm |archivedate=2007-08-22 |url-status=dead }}</ref>
+|-
+| align="left"|[[Naval War College]]
+| [[Newport, Rhode Island|Newport]]
+| align="left"  | Public<br /><small>([[Staff college#United States staff colleges|Federal]])</small>
+| [[Master's university]]{{efn|The Naval War College is not categorized by the Carnegie Classification. However, it is comparable to the [[Naval Postgraduate School]], which is categorized as a masters university.}}
+| align="center" | 2,259<ref>{{cite web |title=Self-Study 22 September 2024 |url=https://usnwc.edu/_images/portals/0/Documents/Accreditation-Files/NECHE-self-study-edit-21-SEP-24-Finaleac8.pdf |publisher=United States Naval War College |access-date=7 June 2026}}</ref>
+| align="center" | 1884<ref>{{cite web | author = Naval War College | title = NWC History | url = http://www.nwc.navy.mil/about/history.aspx | accessdate = 2007-10-06 | archive-url = https://web.archive.org/web/20071018032005/http://www.nwc.navy.mil/about/history.aspx | archive-date = 2007-10-18 | url-status = dead }}</ref>
+|-
+| align="left"|[[New England Institute of Technology]]
+| [[East Greenwich, Rhode Island|East Greenwich]]
+| align="left" | Private
+| [[Doctoral university]]
+| align="center" | 1,922
+| align="center" | 1940<ref>{{cite news | first = Peter | last = Eltsworth | title = NEIT trains tomorrow's auto pros | url = http://www.projo.com/education/content/projo_20060510_autotech.16135777.html | work = [[The Providence Journal]] | date = 2006-05-10 | accessdate = 2007-10-05 }}</ref>
+|-
+| align="left"|[[Providence College]]
+| [[Providence, Rhode Island|Providence]]
+| align="left" | Private<br /><small>([[Roman Catholic|Catholic]])</small>
+| [[Master's university]]
+| align="center" | 4,666
+| align="center" | 1917<ref>{{cite web | url = http://www.providence.edu/About+PC/College+History/ | title = College History | publisher = Providence College | accessdate = 2007-12-17 | archive-url = https://web.archive.org/web/20031009150253/http://www.providence.edu/About+PC/College+History/ | archive-date = 2003-10-09 | url-status = dead }}</ref>
+|-
+| align="left"|[[Rhode Island College]]
+| [[Providence, Rhode Island|Providence]]
+| align="left"  | Public
+| [[Master's university]]
+| align="center" | 6,155
+| align="center" | 1854<ref>{{cite web | url = http://www.ric.edu/aboutric/Pages/History.aspx | title = About RIC - History | publisher = Rhode Island College | accessdate = 2007-12-17 }}</ref>
+|-
+| align="left"|[[Rhode Island School of Design]]
+| [[Providence, Rhode Island|Providence]]
+| align="left"  | Private
+| [[Art school|School of art]]
+| align="center" | 2,520
+| align="center" | 1877<ref>{{cite web | url = http://www.risd.edu/aboutrisd.cfm | title = RISD: About RISD | publisher = Rhode Island School of Design | accessdate = 2007-12-17 | url-status = dead | archiveurl = https://web.archive.org/web/20070608115004/http://www2.ric.edu/aboutRIC/ | archivedate = 2007-06-08 }}</ref>
+|-
+| align="left"|[[Roger Williams University]]
+| [[Bristol, Rhode Island|Bristol]]
+| align="left"  | Private
+| [[Master's university]]
+| align="center" | 4,834{{efn|The enrollment count for [[Roger Williams University]] includes 484 students at the [[Roger Williams University School of Law|School of Law]], which is listed as a separate school in IPEDS.}}
+| align="center" | 1956<ref>{{cite web | url = http://www.rwu.edu/about/history/ | title = History & Traditions | publisher = Roger Williams University | accessdate = 2007-12-17 | url-status = dead | archiveurl = https://web.archive.org/web/20071227181730/http://www.rwu.edu/about/history/ | archivedate = 2007-12-27 }}</ref>
+|-
+| align="left"|[[Salve Regina University]]
+| [[Newport, Rhode Island|Newport]]
+| align="left" | Private<br /><small>([[Roman Catholic|Catholic]])</small>
+| [[Master's university]]
+| align="center" | 2,791
+| align="center" | 1934<ref>{{cite web | url = https://salve.edu/university-facts | title = University Facts | publisher = Salve Regina University | accessdate = 2020-12-05 }}</ref>
+|-
+| align="left"|[[University of Rhode Island]]
+| [[Kingston, Rhode Island|Kingston]]
+| align="left" | Public
+| [[Doctoral university]]
+| align="center" | 17,210
+| align="center" | 1892<ref>{{cite web | url = https://www.uri.edu/about/history/ | title = History - University of Rhode Island | publisher = University of Rhode Island | accessdate = 2007-12-05 }}</ref>
+|}
+
+<gallery widths="150" heights="150">
+File:Brown's University Hall in 2007.jpg|[[University Hall (Brown University)|University Hall]] at [[Brown University]]
+File:Academic Innovation Center, Bryant University.jpg|The Academic Innovation Center at [[Bryant University]]
+File:Community College of Rhode Island Knight Campus.jpg|[[Community College of Rhode Island]], Knight Campus
+File:Snowden Hall, Johnson & Wales University Providence.jpg|Snowden Hall at [[Johnson & Wales University]]
+File:Luce Hall, NWC (cropped).jpg|[[Luce Hall]] at [[Naval War College]]
+File:Providence College Ruane Center for the Humanities.jpg|The Ruane Center at [[Providence College]]
+File:Rhode Island College Student Union.jpg|The Student Union at [[Rhode Island College]]
+File:RISD Waterman Building.jpg|The Waterman Building at the [[Rhode Island School of Design]]
+File:RWU Commons.jpg|The Commons at [[Roger Williams University]]
+File:Salve Regina University gates.jpg|The gates of [[Salve Regina University]]
+File:URI East Hall and Washburn Hall.jpg|East Hall and Washburn Hall at the [[University of Rhode Island]]
+File:New England Institute of Technology, East Greenwich, Rhode Island.jpg|The entrance to the [[New England Institute of Technology]] 
+</gallery>
+
+== Defunct institutions ==
+{| class="wikitable sortable" style="text-align:left;"
+|-
+! School
+! Location(s)
+! Founded
+! Closed
+|-
+| [[Barrington College]]
+| [[Barrington, Rhode Island|Barrington]]
+| align="center" | 1900
+| align="center" | 1985<ref>{{Cite news|url=https://cihe.neasc.org/information-public/merged-closed-or-previously-accredited-institutions|title=Closed School List|date=2012-10-03|work=Colleges & Universities (CIHE) / Commission on Institutions of Higher Education|access-date=2017-04-15|language=en}}</ref>
+|-
+|[[Gibbs College]]
+|[[Cranston, Rhode Island|Cranston]]
+| align="center" | 1911
+| align="center" | 2009
+|-Hill College Woonsocket, Rhode Island
+| [[Mount Saint Joseph College (Rhode Island)|Mount Saint Joseph College]]
+| [[Wakefield, Rhode Island|Wakefield]]
+| align="center" |
+| align="center" | 1975
+|-
+|[[Rhode Island College of Pharmacy and Allied Sciences]]
+|[[Providence, Rhode Island|Providence]]
+| align="center" | 1902<ref>Page 123, Rhode Island: A Guide to the Smallest State (Federal Writers' Program, 1937)</ref>
+| align="center" | 1957<ref>Page 244, The Civic and Architectural Development of Providence, 1636-1950 ([[John Hutchins Cady]], 1957)</ref>
+|-
+|[[Scholfield's Commercial College]]
+|[[Providence, Rhode Island|Providence]]
+| align="center" | 1846<ref name=PP250>{{cite book|last1=Greene|first1=Welcome Arnold|title=The Providence Plantations for Two Hundred and Fifty Years|date=1886|publisher=J. A. & R. A. Reid|location=Providence, RI|page=174|url=https://books.google.com/books?id=rL0QAQAAMAAJ&dq=Scholfield++College&pg=PA174|accessdate=15 January 2016}}</ref>
+| align="center" | ?
+|-
+| [[Seminary of Our Lady of Providence]]
+| [[Warwick, Rhode Island|Warwick]]
+| align="center" | 1939<ref name="soolop">{{cite web | url = http://www.dioceseofprovidence.org/?id=19 | title = History: The Beginnings of Catholicism in Rhode Island | publisher = Roman Catholic Diocense of Providence | accessdate = 2007-12-19 }}</ref>
+| align="center" | 1975<ref name="soolop"/>
+
+|}
+
+==See also==
+{{Portal|Rhode Island}}
+* [[Higher education in the United States]]
+* [[List of college athletic programs in Rhode Island]]
+* [[List of American institutions of higher education]]
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist|2}}
+
+==External links==
+*[http://nces.ed.gov/collegenavigator/?s=RI Department of Education listing of accredited institutions in Rhode Island]
+*[https://riopc.edu/ Rhode Island Office of Postsecondary Commissioner]
+*[[New England Commission of Higher Education]]
+
+{{Colleges and universities in Rhode Island}}
+{{Lists of colleges and universities in the United States}}
+
+[[Category:Universities and colleges in Rhode Island| ]]
+[[Category:Lists of universities and colleges in the United States by state or territory|Rhode Island]]
+[[Category:Rhode Island education-related lists|Universities and colleges]]

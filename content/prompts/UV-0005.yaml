@@ -6,18 +6,84 @@ family: hanover
 shape: recall
 slots: [3]
 status: draft
-lonePine: squam-lake
-notAnswers: []
+lonePine: saint-gaudens-national-historical-park
+notAnswers: ["Fenway Park", "Freedom Trail", "Acadia National Park", "Old North Church"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["Mount ", "The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Mount Washington", "Old Man of the Mountain", "Franconia Notch", "Kancamagus Highway", "Flume Gorge", "Quechee Gorge", "Lake Winnipesaukee", "Ben & Jerry’s factory", "Lake Champlain", "Mount Monadnock", "White Mountains", "Green Mountains", "Mount Washington Hotel", "Cog Railway", "Polar Caves", "Lost River Gorge", "Hampton Beach", "Portsmouth Harbor", "Strawbery Banke", "Canterbury Shaker Village", "Saint-Gaudens", "Cornish–Windsor Covered Bridge", "Rock of Ages", "Hildene", "Shelburne Farms", "Smugglers’ Notch", "Mount Mansfield", "Camel’s Hump", "Bennington Battle Monument", "Vermont State House", "New Hampshire State House", "Robert Frost Farm", "Appalachian Trail", "Mount Moosilauke", "Cathedral of the Pines", "America’s Stonehenge", "Castle in the Clouds", "Squam Lake"]
+seed:
+  - "Mount Washington"
+  - "Old Man of the Mountain"
+  - "Franconia Notch"
+  - "Kancamagus Highway"
+  - "Flume Gorge"
+  - "Quechee Gorge"
+  - "Lake Winnipesaukee"
+  - "Ben & Jerry’s factory"
+  - "Lake Champlain"
+  - "Mount Monadnock"
+  - "White Mountains"
+  - "Green Mountains"
+  - "Mount Washington Hotel"
+  - "Cog Railway"
+  - "Polar Caves"
+  - "Lost River Gorge"
+  - "Hampton Beach"
+  - "Portsmouth Harbor"
+  - "Strawbery Banke"
+  - "Canterbury Shaker Village"
+  - "Saint-Gaudens"
+  - "Cornish–Windsor Covered Bridge | Windsor-Cornish Covered Bridge"
+  - "Rock of Ages"
+  - "Hildene"
+  - "Shelburne Farms"
+  - "Smugglers’ Notch"
+  - "Mount Mansfield"
+  - "Camel’s Hump"
+  - "Bennington Battle Monument"
+  - "Vermont State House"
+  - "New Hampshire State House"
+  - "Robert Frost Farm"
+  - "Appalachian Trail"
+  - "Mount Moosilauke"
+  - "Cathedral of the Pines"
+  - "America’s Stonehenge"
+  - "Castle in the Clouds"
+  - "Squam Lake"
+  - "The Basin"
+  - "White Mountain National Forest"
+  - "Crawford Notch"
+  - "Lake Sunapee"
+  - "Dartmouth Skiway"
+  - "Shelburne Museum"
+  - "Church Street Marketplace"
+  - "Mount Philo"
+  - "Quechee State Park"
+  - "VINS Nature Center"
+  - "Montshire Museum of Science"
+  - "Calvin Coolidge Homestead"
+  - "Billings Farm & Museum"
+  - "Marsh-Billings-Rockefeller National Historical Park"
+  - "Stowe Mountain Resort"
+  - "Stratton Mountain"
+  - "Sugarbush Resort"
+  - "Fort Ticonderoga"
+  - "Fort at No. 4"
+  - "Saint-Gaudens National Historical Park"
+  - "Mount Ascutney"
+  - "Bretton Woods"
+  - "Mount Sunapee"
+  - "Flume Covered Bridge"
+  - "Hubbardton Battlefield"
+  - "Quechee Bridge"
+  - "Brattleboro Retreat Tower"
+  - "Rock of Ages Granite Quarry"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-nhl-nh", kind: "wikipedia", page: "List of National Historic Landmarks in New Hampshire", pick: "cells", maxWords: 7 }
   - { source: "wiki-nhl-vt", kind: "wikipedia", page: "List of National Historic Landmarks in Vermont", pick: "cells", maxWords: 7 }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: squam-lake, canonical: "Squam Lake", aliases: ["Squam Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Squam Lake is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: saint-gaudens-national-historical-park, canonical: "Saint-Gaudens National Historical Park", aliases: ["St-Gaudens National Historical Park", "Saint-Gaudens National Historical Parks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Saint-Gaudens National Historical Park in Cornish, New Hampshire, preserves the home, gardens, and studios of Augustus Saint-Gaudens, one of the United States' foremost sculptors.", sources: [wiki-saint-gaudens-national-historical-park] } }
   - { id: mount-washington, canonical: "Mount Washington", aliases: ["Mt Washington", "Mount Washingtons", "Washington", "Washingtons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: old-man-of-the-mountain, canonical: "Old Man of the Mountain", aliases: ["Old Man of the Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: franconia-notch, canonical: "Franconia Notch", aliases: ["Franconia Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -26,12 +92,12 @@ answers:
   - { id: quechee-gorge, canonical: "Quechee Gorge", aliases: ["Quechee Gorges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lake-winnipesaukee, canonical: "Lake Winnipesaukee", aliases: ["Lake Winnipesaukees"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ben-jerrys-factory, canonical: "Ben & Jerry’s factory", aliases: ["Ben & Jerry’s factories"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lake-champlain, canonical: "Lake Champlain", aliases: ["Lake Champlains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-monadnock, canonical: "Mount Monadnock", aliases: ["Mt Monadnock", "Mount Monadnocks", "Monadnock", "Monadnocks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: green-mountains, canonical: "Green Mountains", aliases: ["Green Mountain"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-washington-hotel, canonical: "Mount Washington Hotel", aliases: ["Mt Washington Hotel", "Mount Washington Hotels", "Washington Hotel", "Washington Hotels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cog-railway, canonical: "Cog Railway", aliases: ["Cog Railways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-champlain, canonical: "Lake Champlain", aliases: ["Lake Champlains"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-monadnock, canonical: "Mount Monadnock", aliases: ["Mt Monadnock", "Mount Monadnocks", "Monadnock", "Monadnocks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-mountains, canonical: "White Mountains", aliases: ["White Mountain"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-mountains, canonical: "Green Mountains", aliases: ["Green Mountain"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-washington-hotel, canonical: "Mount Washington Hotel", aliases: ["Mt Washington Hotel", "Mount Washington Hotels", "Washington Hotel", "Washington Hotels"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cog-railway, canonical: "Cog Railway", aliases: ["Cog Railways"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: polar-caves, canonical: "Polar Caves", aliases: ["Polar Cave"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: lost-river-gorge, canonical: "Lost River Gorge", aliases: ["Lost River Gorges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hampton-beach, canonical: "Hampton Beach", aliases: ["Hampton Beachs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -39,7 +105,7 @@ answers:
   - { id: strawbery-banke, canonical: "Strawbery Banke", aliases: ["Strawbery Bankes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: canterbury-shaker-village, canonical: "Canterbury Shaker Village", aliases: ["Canterbury Shaker Villages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: saint-gaudens, canonical: "Saint-Gaudens", aliases: ["St-Gaudens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cornish-windsor-covered-bridge, canonical: "Cornish–Windsor Covered Bridge", aliases: ["Cornish–Windsor Covered Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cornish-windsor-covered-bridge, canonical: "Cornish–Windsor Covered Bridge", aliases: ["Windsor-Cornish Covered Bridge", "Cornish–Windsor Covered Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rock-of-ages, canonical: "Rock of Ages", aliases: ["Rock of Age"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hildene, canonical: "Hildene", aliases: ["Hildenes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: shelburne-farms, canonical: "Shelburne Farms", aliases: ["Shelburne Farm"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -49,9 +115,41 @@ answers:
   - { id: bennington-battle-monument, canonical: "Bennington Battle Monument", aliases: ["Bennington Battle Monuments"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: vermont-state-house, canonical: "Vermont State House", aliases: ["Vermont State Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: new-hampshire-state-house, canonical: "New Hampshire State House", aliases: ["New Hampshire State Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: robert-frost-farm, canonical: "Robert Frost Farm", aliases: ["Robert Frost Farms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: appalachian-trail, canonical: "Appalachian Trail", aliases: ["Appalachian Trails"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mount-moosilauke, canonical: "Mount Moosilauke", aliases: ["Mt Moosilauke", "Mount Moosilaukes", "Moosilauke", "Moosilaukes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cathedral-of-the-pines, canonical: "Cathedral of the Pines", aliases: ["Cathedral of the Pine"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: americas-stonehenge, canonical: "America’s Stonehenge", aliases: ["America’s Stonehenges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: castle-in-the-clouds, canonical: "Castle in the Clouds", aliases: ["Castle in the Cloud"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: robert-frost-farm, canonical: "Robert Frost Farm", aliases: ["Robert Frost Farms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: appalachian-trail, canonical: "Appalachian Trail", aliases: ["Appalachian Trails"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-moosilauke, canonical: "Mount Moosilauke", aliases: ["Mt Moosilauke", "Mount Moosilaukes", "Moosilauke", "Moosilaukes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cathedral-of-the-pines, canonical: "Cathedral of the Pines", aliases: ["Cathedral of the Pine"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: americas-stonehenge, canonical: "America’s Stonehenge", aliases: ["America’s Stonehenges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: castle-in-the-clouds, canonical: "Castle in the Clouds", aliases: ["Castle in the Cloud"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: squam-lake, canonical: "Squam Lake", aliases: ["Squam Lakes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-basin, canonical: "The Basin", aliases: ["The Basins", "Basins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: white-mountain-national-forest, canonical: "White Mountain National Forest", aliases: ["White Mountain National Forests"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: crawford-notch, canonical: "Crawford Notch", aliases: ["Crawford Notchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-sunapee, canonical: "Lake Sunapee", aliases: ["Lake Sunapees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-skiway, canonical: "Dartmouth Skiway", aliases: ["Dartmouth Skiways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: shelburne-museum, canonical: "Shelburne Museum", aliases: ["Shelburne Museums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: church-street-marketplace, canonical: "Church Street Marketplace", aliases: ["Church Street Marketplaces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-philo, canonical: "Mount Philo", aliases: ["Mt Philo", "Mount Philos", "Philo", "Philos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quechee-state-park, canonical: "Quechee State Park", aliases: ["Quechee State Parks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vins-nature-center, canonical: "VINS Nature Center", aliases: ["VINS Nature Centre", "VINS Nature Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: montshire-museum-of-science, canonical: "Montshire Museum of Science", aliases: ["Montshire Museum of Sciences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: calvin-coolidge-homestead, canonical: "Calvin Coolidge Homestead", aliases: ["Calvin Coolidge Homesteads"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: billings-farm-museum, canonical: "Billings Farm & Museum", aliases: ["Billings Farm & Museums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: marsh-billings-rockefeller-national-historical-p, canonical: "Marsh-Billings-Rockefeller National Historical Park", aliases: ["Marsh-Billings-Rockefeller National Historical Parks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stowe-mountain-resort, canonical: "Stowe Mountain Resort", aliases: ["Stowe Mountain Resorts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stratton-mountain, canonical: "Stratton Mountain", aliases: ["Stratton Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sugarbush-resort, canonical: "Sugarbush Resort", aliases: ["Sugarbush Resorts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fort-ticonderoga, canonical: "Fort Ticonderoga", aliases: ["Ft Ticonderoga", "Fort Ticonderogas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fort-at-no-4, canonical: "Fort at No. 4", aliases: ["Ft at No. 4"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-ascutney, canonical: "Mount Ascutney", aliases: ["Mt Ascutney", "Ascutney"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bretton-woods, canonical: "Bretton Woods", aliases: ["Bretton Wood"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mount-sunapee, canonical: "Mount Sunapee", aliases: ["Mt Sunapee", "Mount Sunapees", "Sunapee", "Sunapees"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: flume-covered-bridge, canonical: "Flume Covered Bridge", aliases: ["Flume Covered Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hubbardton-battlefield, canonical: "Hubbardton Battlefield", aliases: ["Hubbardton Battlefields"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quechee-bridge, canonical: "Quechee Bridge", aliases: ["Quechee Bridges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brattleboro-retreat-tower, canonical: "Brattleboro Retreat Tower", aliases: ["Brattleboro Retreat Towers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rock-of-ages-granite-quarry, canonical: "Rock of Ages Granite Quarry", aliases: ["Rock of Ages Granite Quarries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: delisted-landmark, canonical: "Delisted Landmark", aliases: ["Delisted Landmarks"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: national-historic-landmark, canonical: "National Historic Landmark", aliases: ["National Historic Landmarks"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: national-historic-landmark-district, canonical: "National Historic Landmark District", aliases: ["National Historic Landmark Districts"], sources: [wiki-nhl-nh, wiki-nhl-vt], verification: needs_check, signals: [media_staple], note: "Listed by 2 harvested sources." }
+  - { id: robert-frost-farm-the-gully, canonical: "Robert Frost Farm, The Gully", aliases: ["Robert Frost Farm, The Gullies"], sources: [wiki-nhl-vt], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

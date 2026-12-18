@@ -9,7 +9,7 @@ status: sourced            # every answer sourced; needs a human review to becom
 rarityBasis: estimated
 lonePine: shmenu
 reviewers: []
-notAnswers: [narp, novack, hanover, college, freshman, darty]
+notAnswers: ["novack", "hanover", "college", "freshman", "darty", "Professor"]
 typoTests:
   blitzz: blitz
   food court: foco
@@ -19,7 +19,56 @@ typoTests:
   shmen: shmen
   sklodge: sklodj
   late night collis: lnc
-seed: ["Woccom", "sunsike", "winterim", "BVAC", "boot", "tool", "tooling", "self-call", "rage", "FoCo cookie", "the River", "UGA", "FSP", "LSA", "Dartmouth Seven", "Topside", "Eccy", "Thayer layer", "frying", "Hums", "the Choates", "Gold Coast", "Mass Row", "X-hour", "NRO", "Collis pasta", "Sklodj", "Hinman box", "Robo", "Blobby", "KAF"]
+seed:
+  - "Woccom | Walk around Occom Pond"
+  - "sunsike"
+  - "winterim"
+  - "BVAC"
+  - "boot"
+  - "tool"
+  - "tooling"
+  - "self-call"
+  - "rage"
+  - "FoCo cookie"
+  - "the River"
+  - "UGA"
+  - "FSP | Foreign Study Program"
+  - "LSA | Language Study Abroad"
+  - "Dartmouth Seven"
+  - "Topside"
+  - "Eccy"
+  - "Thayer layer"
+  - "frying"
+  - "Hums"
+  - "the Choates"
+  - "Gold Coast"
+  - "Mass Row"
+  - "X-hour"
+  - "NRO"
+  - "Collis pasta"
+  - "Sklodj"
+  - "Hinman box"
+  - "Robo | Robinson Hall"
+  - "Blobby | Baker Lobby"
+  - "KAF | King Arthur Flour"
+  - "2FB | Second Floor Berry"
+  - "3FB | Third Floor Berry"
+  - "4FB | Fourth Floor Berry"
+  - "Tripee"
+  - "NARP | Non-Athletic Regular Person"
+  - "Fookie"
+  - "The Green | Dartmouth Green"
+  - "The Cube | School House Common Room"
+  - "The Onion | South House Common Room"
+  - "Croom | Common Room"
+  - "Drill | Language Drill"
+  - "DSP | Domestic Study Program"
+  - "DDS | Dartmouth Dining Services"
+  - "S&S | Safety and Security"
+  - "H-PO | Hanover Police"
+  - "Lou's Challenge"
+  - "@now"
+  - "The FBs | Berry Library Floors"
 # Where npm run content:populate looks: every slang glossary we cite. Bold terms are the glossary entries.
 harvest:
   - { "source":  "adm-ballard-terminology", "kind":  "page", "url":  "https://admissions.dartmouth.edu/follow/blog/cooper-ballard/all-about-dartmouth-terminology", "pick":  "bold", "maxWords":  4, "between":  ["Dartmouth has a lot of", "As you can see"]}
@@ -344,20 +393,20 @@ answers:
     signals: [glossary, off_prompt]
     note: The amphitheater in College Park; listed as campus slang in the folklore archive.
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: woccom, canonical: "Woccom", aliases: ["Woccoms"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: woccom, canonical: "Woccom", aliases: ["Walk around Occom Pond", "Woccoms"], sources: [adm-ballard-terminology, dartillion-starter], verification: verified, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: sunsike, canonical: "Sunsike", aliases: ["Sunsikes"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: winterim, canonical: "Winterim", aliases: ["Winterims"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bvac, canonical: "BVAC", aliases: ["BVACs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: boot, canonical: "Boot", aliases: ["Boots"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tool, canonical: "Tool", aliases: ["Tools"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tooling, canonical: "Tooling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: self-call, canonical: "Self-call", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rage, canonical: "Rage", aliases: ["Rages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: foco-cookie, canonical: "FoCo cookie", aliases: ["FoCo cookies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: self-call, canonical: "Self-call", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rage, canonical: "Rage", aliases: ["Rages"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foco-cookie, canonical: "FoCo cookie", aliases: ["FoCo cookies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-river, canonical: "the River", aliases: ["the Rivers", "Rivers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: fsp, canonical: "FSP", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lsa, canonical: "LSA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fsp, canonical: "FSP", aliases: ["Foreign Study Program"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lsa, canonical: "LSA", aliases: ["Language Study Abroad"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-seven, canonical: "Dartmouth Seven", aliases: ["Dartmouth Sevens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: topside, canonical: "Topside", aliases: ["Topsides"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: eccy, canonical: "Eccy", aliases: ["Eccies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -369,4 +418,22 @@ answers:
   - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: x-hour, canonical: "X-hour", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: nro, canonical: "NRO", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hinman-box, canonical: "Hinman box", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hinman-box, canonical: "Hinman box", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 2fb, canonical: "2FB", aliases: ["Second Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 3fb, canonical: "3FB", aliases: ["Third Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: 4fb, canonical: "4FB", aliases: ["Fourth Floor Berry"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tripee, canonical: "Tripee", aliases: ["Tripees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: narp, canonical: "NARP", aliases: ["Non-Athletic Regular Person", "NARPs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fookie, canonical: "Fookie", aliases: ["Fookies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-green, canonical: "The Green", aliases: ["Dartmouth Green", "The Greens", "Greens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-cube, canonical: "The Cube", aliases: ["School House Common Room", "The Cubes", "Cubes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-onion, canonical: "The Onion", aliases: ["South House Common Room", "The Onions", "Onions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: croom, canonical: "Croom", aliases: ["Common Room", "Crooms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: drill, canonical: "Drill", aliases: ["Language Drill", "Drills"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dsp, canonical: "DSP", aliases: ["Domestic Study Program"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dds, canonical: "DDS", aliases: ["Dartmouth Dining Services"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: s-s, canonical: "S&S", aliases: ["Safety and Security"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: h-po, canonical: "H-PO", aliases: ["Hanover Police"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lous-challenge, canonical: "Lou's Challenge", aliases: ["Lou's Challenges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: now, canonical: "@now", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-fbs, canonical: "The FBs", aliases: ["Berry Library Floors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

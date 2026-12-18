@@ -6,28 +6,74 @@ family: place
 shape: recall
 slots: [2]
 status: draft
-lonePine: robo
-notAnswers: ["bed", "room"]
+lonePine: paddock-music-library
+notAnswers: ["bed", "room", "Hanover Inn", "Dartmouth Skiway", "Occom Pond"]
 aliasRules: { stripSuffixes: [" Library", " Room", " Hall"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Baker-Berry Library", "FFB", "Blobby", "Sanborn Library", "Rauner Special Collections Library", "Tower Room", "Feldberg Library", "Kresge Library", "Dana Biomedical Library", "Paddock Music Library", "Sherman Art Library", "Matthews-Fuller Health Sciences Library", "Reserve Corner", "Stacks", "Jones Media Center", "Class of 1902 Room", "Orozco Room", "Kemeny Hall", "ECSC", "Life Sciences Center", "Carson Hall", "Robo"]
+seed:
+  - "Baker-Berry Library | Baker | Berry Library | Baker Library"
+  - "FFB"
+  - "Blobby"
+  - "Sanborn Library"
+  - "Rauner Special Collections Library"
+  - "Tower Room | Tower Room Café"
+  - "Feldberg Library"
+  - "Kresge Library"
+  - "Dana Biomedical Library"
+  - "Paddock Music Library"
+  - "Sherman Art Library"
+  - "Matthews-Fuller Health Sciences Library"
+  - "Reserve Corner"
+  - "Stacks"
+  - "Jones Media Center"
+  - "Class of 1902 Room"
+  - "Orozco Room"
+  - "Kemeny Hall"
+  - "ECSC"
+  - "Life Sciences Center"
+  - "Carson Hall"
+  - "Robo"
+  - "Kresge Physical Sciences Library"
+  - "Class of 1978 Life Sciences Center"
+  - "Haldeman Center"
+  - "Collis Center"
+  - "Novack Café"
+  - "Berry Reading Room"
+  - "Baker Reading Room"
+  - "Fisher Ames Baker Memorial Library"
+  - "Sherman House"
+  - "Rockefeller Center"
+  - "Hopkins Center for the Arts"
+  - "Moore Hall"
+  - "Thayer School of Engineering"
+  - "Anonymous Hall"
+  - "Sudikoff Laboratory"
+  - "MacLean Engineering Sciences Center"
+  - "Foley House"
+  - "McNutt Hall"
+  - "Tuck Library"
+  - "Tuck School of Business"
+  - "Dartmouth Hall"
+  - "Hinman Forum"
+  - "Haldeman Forum"
+  - "The Cube"
+  - "The Green"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "dartmouth-libraries", kind: "page", pick: "links", maxWords: 6, keep: "Library|Room|Center|Rauner|Sanborn|Feldberg|Kresge|Paddock|Sherman|Dana", url: "https://www.library.dartmouth.edu/" }
   - { source: "wiki-baker-berry", kind: "wikipedia", page: "Baker-Berry Library", pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: robo, canonical: "Robo", aliases: ["Robos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Robo is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker-Berry Libraries", "Baker-Berry"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paddock-music-library, canonical: "Paddock Music Library", aliases: ["Paddock Music Libraries", "Paddock Music", "Paddock Musics"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Paddock Music Library is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker", "Berry Library", "Baker Library", "Baker-Berry Libraries", "Baker-Berry"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ffb, canonical: "FFB", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: blobby, canonical: "Blobby", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sanborn-library, canonical: "Sanborn Library", aliases: ["Sanborn Libraries", "Sanborn", "Sanborns"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rauner-special-collections-library, canonical: "Rauner Special Collections Library", aliases: ["Rauner Special Collections Libraries", "Rauner Special Collections", "Rauner Special Collection"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tower-room, canonical: "Tower Room", aliases: ["Tower Rooms", "Tower", "Towers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: feldberg-library, canonical: "Feldberg Library", aliases: ["Feldberg Libraries", "Feldberg", "Feldbergs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: kresge-library, canonical: "Kresge Library", aliases: ["Kresge Libraries", "Kresge", "Kresges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dana-biomedical-library, canonical: "Dana Biomedical Library", aliases: ["Dana Biomedical Libraries", "Dana Biomedical", "Dana Biomedicals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: paddock-music-library, canonical: "Paddock Music Library", aliases: ["Paddock Music Libraries", "Paddock Music", "Paddock Musics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tower-room, canonical: "Tower Room", aliases: ["Tower Room Café", "Tower Rooms", "Tower", "Towers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: feldberg-library, canonical: "Feldberg Library", aliases: ["Feldberg Libraries", "Feldberg", "Feldbergs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kresge-library, canonical: "Kresge Library", aliases: ["Kresge Libraries", "Kresge", "Kresges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dana-biomedical-library, canonical: "Dana Biomedical Library", aliases: ["Dana Biomedical Libraries", "Dana Biomedical", "Dana Biomedicals"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sherman-art-library, canonical: "Sherman Art Library", aliases: ["Sherman Art Libraries", "Sherman Art"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: matthews-fuller-health-sciences-library, canonical: "Matthews-Fuller Health Sciences Library", aliases: ["Matthews-Fuller Health Sciences Libraries", "Matthews-Fuller Health Sciences", "Matthews-Fuller Health Science"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: reserve-corner, canonical: "Reserve Corner", aliases: ["Reserve Corners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -36,6 +82,32 @@ answers:
   - { id: class-of-1902-room, canonical: "Class of 1902 Room", aliases: ["Class of 1902 Rooms", "Class of 1902"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: orozco-room, canonical: "Orozco Room", aliases: ["Orozco Rooms", "Orozco", "Orozcos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kemeny-hall, canonical: "Kemeny Hall", aliases: ["Kemeny Halls", "Kemeny", "Kemenies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: life-sciences-center, canonical: "Life Sciences Center", aliases: ["Life Sciences Centre", "Life Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: carson-hall, canonical: "Carson Hall", aliases: ["Carson Halls", "Carson", "Carsons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: life-sciences-center, canonical: "Life Sciences Center", aliases: ["Life Sciences Centre", "Life Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: carson-hall, canonical: "Carson Hall", aliases: ["Carson Halls", "Carson", "Carsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: robo, canonical: "Robo", aliases: ["Robos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: kresge-physical-sciences-library, canonical: "Kresge Physical Sciences Library", aliases: ["Kresge Physical Sciences Libraries", "Kresge Physical Sciences", "Kresge Physical Science"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: class-of-1978-life-sciences-center, canonical: "Class of 1978 Life Sciences Center", aliases: ["Class of 1978 Life Sciences Centre", "Class of 1978 Life Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: haldeman-center, canonical: "Haldeman Center", aliases: ["Haldeman Centre", "Haldeman Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis-center, canonical: "Collis Center", aliases: ["Collis Centre", "Collis Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: novack-cafe, canonical: "Novack Café", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: berry-reading-room, canonical: "Berry Reading Room", aliases: ["Berry Reading Rooms", "Berry Reading"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baker-reading-room, canonical: "Baker Reading Room", aliases: ["Baker Reading Rooms", "Baker Reading"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fisher-ames-baker-memorial-library, canonical: "Fisher Ames Baker Memorial Library", aliases: ["Fisher Ames Baker Memorial Libraries", "Fisher Ames Baker Memorial", "Fisher Ames Baker Memorials"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sherman-house, canonical: "Sherman House", aliases: ["Sherman Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rockefeller-center, canonical: "Rockefeller Center", aliases: ["Rockefeller Centre", "Rockefeller Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hopkins-center-for-the-arts, canonical: "Hopkins Center for the Arts", aliases: ["Hopkins Centre for the Arts", "Hopkins Center for the Art"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moore-hall, canonical: "Moore Hall", aliases: ["Moore Halls", "Moore", "Moores"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thayer-school-of-engineering, canonical: "Thayer School of Engineering", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: anonymous-hall, canonical: "Anonymous Hall", aliases: ["Anonymous Halls", "Anonymous"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sudikoff-laboratory, canonical: "Sudikoff Laboratory", aliases: ["Sudikoff Laboratories"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maclean-engineering-sciences-center, canonical: "MacLean Engineering Sciences Center", aliases: ["MacLean Engineering Sciences Centre", "MacLean Engineering Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foley-house, canonical: "Foley House", aliases: ["Foley Houses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mcnutt-hall, canonical: "McNutt Hall", aliases: ["McNutt Halls", "McNutt", "McNutts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tuck-library, canonical: "Tuck Library", aliases: ["Tuck Libraries", "Tuck", "Tucks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tuck-school-of-business, canonical: "Tuck School of Business", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls", "Dartmouth", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hinman-forum, canonical: "Hinman Forum", aliases: ["Hinman Forums"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: haldeman-forum, canonical: "Haldeman Forum", aliases: ["Haldeman Forums"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-cube, canonical: "The Cube", aliases: ["The Cubes", "Cubes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-green, canonical: "The Green", aliases: ["The Greens", "Greens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

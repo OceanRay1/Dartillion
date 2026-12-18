@@ -6,21 +6,60 @@ family: place
 shape: recall
 slots: [3]
 status: draft
-lonePine: the-lone-pine
-notAnswers: []
+lonePine: alien-twister
+notAnswers: ["Baker Tower", "The Green", "Rollins Chapel", "The Dartmouth Hall columns"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the Orozco murals", "The Epic of American Civilization", "Hovey Murals", "Allen Fountain", "Lone Pine stump", "the Bema", "The Lone Pine"]
+seed:
+  - "the Orozco murals"
+  - "The Epic of American Civilization"
+  - "Hovey Murals"
+  - "Allen Fountain"
+  - "Lone Pine stump"
+  - "the Bema"
+  - "The Lone Pine"
+  - "Refuge | Kiki Smith's Refuge"
+  - "Dartmouth Panels | Ellsworth Kelly's Dartmouth Panels"
+  - "Perdido"
+  - "Thel"
+  - "Sphere | D2D"
+  - "Wide Bąbelki Bowl | Wide Babelki Bowl"
+  - "Alien Twister"
+  - "Fountain Figure"
+  - "Inuksuk"
+  - "Peaceful Serenity"
+  - "X-Delta"
+  - "D,D"
+  - "Robert Frost"
+  - "Untitled (Hood Museum of Art)"
+  - "The Hiker"
+  - "The Eleazar Wheelock Statue"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "hood-museum", kind: "page", pick: "links", maxWords: 6, keep: "[A-Z]", url: "https://hoodmuseum.dartmouth.edu/" }
   - { source: "wiki-hood", kind: "wikipedia", page: "Hood Museum of Art", pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: the-lone-pine, canonical: "The Lone Pine", aliases: ["The Lone Pines", "Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Lone Pine is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: alien-twister, canonical: "Alien Twister", aliases: ["Alien Twisters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Alien Twister is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: the-orozco-murals, canonical: "the Orozco murals", aliases: ["the Orozco mural", "Orozco mural"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-epic-of-american-civilization, canonical: "The Epic of American Civilization", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hovey-murals, canonical: "Hovey Murals", aliases: ["Hovey Mural"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: allen-fountain, canonical: "Allen Fountain", aliases: ["Allen Fountains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lone-pine-stump, canonical: "Lone Pine stump", aliases: ["Lone Pine stumps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-epic-of-american-civilization, canonical: "The Epic of American Civilization", aliases: [], sources: [wiki-hood, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hovey-murals, canonical: "Hovey Murals", aliases: ["Hovey Mural"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: allen-fountain, canonical: "Allen Fountain", aliases: ["Allen Fountains"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lone-pine-stump, canonical: "Lone Pine stump", aliases: ["Lone Pine stumps"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-bema, canonical: "the Bema", aliases: ["the Bemas", "Bemas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-lone-pine, canonical: "The Lone Pine", aliases: ["The Lone Pines", "Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: refuge, canonical: "Refuge", aliases: ["Kiki Smith's Refuge", "Refuges"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-panels, canonical: "Dartmouth Panels", aliases: ["Ellsworth Kelly's Dartmouth Panels", "Dartmouth Panel"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: perdido, canonical: "Perdido", aliases: ["Perdidos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thel, canonical: "Thel", aliases: ["Thels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sphere, canonical: "Sphere", aliases: ["D2D", "Spheres"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wide-babelki-bowl, canonical: "Wide Bąbelki Bowl", aliases: ["Wide Bąbelki Bowls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fountain-figure, canonical: "Fountain Figure", aliases: ["Fountain Figures"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: inuksuk, canonical: "Inuksuk", aliases: ["Inuksuks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peaceful-serenity, canonical: "Peaceful Serenity", aliases: ["Peaceful Serenities"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: x-delta, canonical: "X-Delta", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: d-d, canonical: "D,D", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: robert-frost, canonical: "Robert Frost", aliases: ["Robert Frosts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: untitled-hood-museum-of-art, canonical: "Untitled (Hood Museum of Art)", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hiker, canonical: "The Hiker", aliases: ["The Hikers", "Hikers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-eleazar-wheelock-statue, canonical: "The Eleazar Wheelock Statue", aliases: ["The Eleazar Wheelock Statues", "Eleazar Wheelock Statues"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

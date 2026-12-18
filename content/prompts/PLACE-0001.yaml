@@ -23,11 +23,58 @@ family: place
 shape: recall
 slots: [1]
 status: draft
-lonePine: the-pavilion
-notAnswers: []
+lonePine: cafe-momo
+notAnswers: ["The Dartmouth Green", "Baker-Berry Library", "Hopkins Center for the Arts", "Hanover Farmers Market"]
 aliasRules: { stripSuffixes: [" Café", " Restaurant", " Market"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["FoCo | Class of 1953 Commons | 53 Commons | food court", "Collis Café | Collis", "Lou’s Restaurant | Lou’s | Lous", "Novack Café | Novack", "Courtyard Café | Courtyard | the Hop café | Hop snack bar", "Molly’s | Mollys", "Murphy’s on the Green | Murphy’s | Murphys", "Ramunto’s | Ramuntos", "Boloco", "Starbucks", "Collis Market", "Dirt Cowboy Café", "Umpleby’s", "EBA’s", "Tuk Tuk Thai", "Pine", "King Arthur Flour Café | KAF", "Han Fusion", "Jewel of India", "Base Camp Café", "Still North Books & Bar | Still North", "Morano Gelato", "The Pavilion"]
+seed:
+  - "FoCo | Class of 1953 Commons | 53 Commons | food court"
+  - "Collis Café | Collis"
+  - "Lou’s Restaurant | Lou’s | Lous | Lou's Restaurant & Bakery"
+  - "Novack Café | Novack"
+  - "Courtyard Café | Courtyard | the Hop café | Hop snack bar"
+  - "Molly’s | Mollys | Molly's Restaurant & Bar"
+  - "Murphy’s on the Green | Murphy’s | Murphys"
+  - "Ramunto’s | Ramuntos"
+  - "Boloco"
+  - "Starbucks"
+  - "Collis Market"
+  - "Dirt Cowboy Café"
+  - "Umpleby’s"
+  - "EBA’s"
+  - "Tuk Tuk Thai"
+  - "Pine | Pine Restaurant"
+  - "King Arthur Flour Café | KAF"
+  - "Han Fusion"
+  - "Jewel of India"
+  - "Base Camp Café"
+  - "Still North Books & Bar | Still North"
+  - "Morano Gelato"
+  - "The Pavilion"
+  - "King Arthur Café"
+  - "The Fern Coffee & Tea"
+  - "Jesse's Steakhouse"
+  - "Molly's Balloon"
+  - "Tuk Tuk Thai Cuisine"
+  - "Lui Lui"
+  - "Canoe Club"
+  - "Three Tomatoes Trattoria"
+  - "Hanover Inn Dining"
+  - "Panda House"
+  - "The Works Café"
+  - "The Nest Kitchen + Café"
+  - "Tacos y Tequila"
+  - "Ramunto's Brick & Brew Pizzeria"
+  - "Margaritas Mexican Restaurant"
+  - "Salt Hill Pub"
+  - "The Orient"
+  - "Thai Orchid"
+  - "Café Momo"
+  - "Jesse's"
+  - "The Coop Food Store"
+  - "Hanover Co-op Food Store Café"
+  - "Dartmouth Dining Services"
+  - "Topside Café"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "dartmouth-dining", kind: "page", pick: "links", maxWords: 5, url: "https://dining.dartmouth.edu/" }
@@ -35,26 +82,50 @@ harvest:
   - { source: "wiki-hanover-nh", kind: "wikipedia", page: "Hanover, New Hampshire", sections: ["Economy", "Culture"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: the-pavilion, canonical: "The Pavilion", aliases: ["The Pavilions", "Pavilions"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Pavilion is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: cafe-momo, canonical: "Café Momo", aliases: ["Café Momos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Café Momo is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: foco, canonical: "FoCo", aliases: ["Class of 1953 Commons", "53 Commons", "food court", "FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: collis-cafe, canonical: "Collis Café", aliases: ["Collis"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lous-restaurant, canonical: "Lou’s Restaurant", aliases: ["Lou’s", "Lous", "Lou’s Restaurants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lous-restaurant, canonical: "Lou’s Restaurant", aliases: ["Lou’s", "Lous", "Lou's Restaurant & Bakery", "Lou’s Restaurants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: novack-cafe, canonical: "Novack Café", aliases: ["Novack", "Novacks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: courtyard-cafe, canonical: "Courtyard Café", aliases: ["Courtyard", "the Hop café", "Hop snack bar", "Courtyards"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mollys, canonical: "Molly’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: murphys-on-the-green, canonical: "Murphy’s on the Green", aliases: ["Murphy’s", "Murphys", "Murphy’s on the Greens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ramuntos, canonical: "Ramunto’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: boloco, canonical: "Boloco", aliases: ["Bolocos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: starbucks, canonical: "Starbucks", aliases: ["Starbuck"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mollys, canonical: "Molly’s", aliases: ["Molly's Restaurant & Bar"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: murphys-on-the-green, canonical: "Murphy’s on the Green", aliases: ["Murphy’s", "Murphys", "Murphy’s on the Greens"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ramuntos, canonical: "Ramunto’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: boloco, canonical: "Boloco", aliases: ["Bolocos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: starbucks, canonical: "Starbucks", aliases: ["Starbuck"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: collis-market, canonical: "Collis Market", aliases: ["Collis Markets"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dirt-cowboy-cafe, canonical: "Dirt Cowboy Café", aliases: ["Dirt Cowboy", "Dirt Cowboys"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: umplebys, canonical: "Umpleby’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ebas, canonical: "EBA’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tuk-tuk-thai, canonical: "Tuk Tuk Thai", aliases: ["Tuk Tuk Thais"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pine, canonical: "Pine", aliases: ["Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pine, canonical: "Pine", aliases: ["Pine Restaurant", "Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: king-arthur-flour-cafe, canonical: "King Arthur Flour Café", aliases: ["KAF", "King Arthur Flour", "King Arthur Flours"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: han-fusion, canonical: "Han Fusion", aliases: ["Han Fusions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: jewel-of-india, canonical: "Jewel of India", aliases: ["Jewel of Indias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: base-camp-cafe, canonical: "Base Camp Café", aliases: ["Base Camp", "Base Camps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: still-north-books-bar, canonical: "Still North Books & Bar", aliases: ["Still North"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: morano-gelato, canonical: "Morano Gelato", aliases: ["Morano Gelatos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: base-camp-cafe, canonical: "Base Camp Café", aliases: ["Base Camp", "Base Camps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: still-north-books-bar, canonical: "Still North Books & Bar", aliases: ["Still North"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morano-gelato, canonical: "Morano Gelato", aliases: ["Morano Gelatos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-pavilion, canonical: "The Pavilion", aliases: ["The Pavilions", "Pavilions"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: king-arthur-cafe, canonical: "King Arthur Café", aliases: ["King Arthur", "King Arthurs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-fern-coffee-tea, canonical: "The Fern Coffee & Tea", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jesses-steakhouse, canonical: "Jesse's Steakhouse", aliases: ["Jesse's Steakhouses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mollys-balloon, canonical: "Molly's Balloon", aliases: ["Molly's Balloons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tuk-tuk-thai-cuisine, canonical: "Tuk Tuk Thai Cuisine", aliases: ["Tuk Tuk Thai Cuisines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lui-lui, canonical: "Lui Lui", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: canoe-club, canonical: "Canoe Club", aliases: ["Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: three-tomatoes-trattoria, canonical: "Three Tomatoes Trattoria", aliases: ["Three Tomatoes Trattorias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-inn-dining, canonical: "Hanover Inn Dining", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: panda-house, canonical: "Panda House", aliases: ["Panda Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-works-cafe, canonical: "The Works Café", aliases: ["The Works", "The Work"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-nest-kitchen-cafe, canonical: "The Nest Kitchen + Café", aliases: ["The Nest Kitchen +"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tacos-y-tequila, canonical: "Tacos y Tequila", aliases: ["Tacos y Tequilas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ramuntos-brick-brew-pizzeria, canonical: "Ramunto's Brick & Brew Pizzeria", aliases: ["Ramunto's Brick & Brew Pizzerias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: margaritas-mexican-restaurant, canonical: "Margaritas Mexican Restaurant", aliases: ["Margaritas Mexican Restaurants", "Margaritas Mexican", "Margaritas Mexicans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salt-hill-pub, canonical: "Salt Hill Pub", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-orient, canonical: "The Orient", aliases: ["The Orients", "Orients"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thai-orchid, canonical: "Thai Orchid", aliases: ["Thai Orchids"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jesses, canonical: "Jesse's", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-coop-food-store, canonical: "The Coop Food Store", aliases: ["The Coop Food Stores", "Coop Food Stores"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-co-op-food-store-cafe, canonical: "Hanover Co-op Food Store Café", aliases: ["Hanover Co-op Food Store", "Hanover Co-op Food Stores"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-dining-services, canonical: "Dartmouth Dining Services", aliases: ["Dartmouth Dining Service"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: topside-cafe, canonical: "Topside Café", aliases: ["Topside", "Topsides"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

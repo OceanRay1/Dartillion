@@ -6,11 +6,66 @@ family: place
 shape: recall
 slots: [1]
 status: draft
-lonePine: wilson-hall
-notAnswers: []
+lonePine: the-bema
+notAnswers: ["West Lebanon", "Dartmouth-Hitchcock Medical Center", "Hanover High School", "Target"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the Green", "Baker Library", "Baker Tower", "Dartmouth Hall", "the Orozco murals", "Rauner Library", "the Hop", "Collis", "FoCo", "the Hood Museum", "the Hanover Inn", "Sanborn Library", "Rollins Chapel", "Occom Pond", "the Lone Pine", "Memorial Field", "Thayer School", "Tuck", "the BEMA", "Robo", "Kemeny Hall", "ECSC", "the Gutenberg Bible", "Tower Room", "Mass Row", "Webster Hall", "Wilson Hall"]
+seed:
+  - "the Green | Dartmouth Green"
+  - "Baker Library"
+  - "Baker Tower"
+  - "Dartmouth Hall"
+  - "the Orozco murals"
+  - "Rauner Library"
+  - "the Hop"
+  - "Collis | Collis Center"
+  - "FoCo | Class of 1953 Commons"
+  - "the Hood Museum"
+  - "the Hanover Inn"
+  - "Sanborn Library | Sanborn House"
+  - "Rollins Chapel"
+  - "Occom Pond"
+  - "the Lone Pine"
+  - "Memorial Field"
+  - "Thayer School"
+  - "Tuck"
+  - "the BEMA"
+  - "Robo"
+  - "Kemeny Hall"
+  - "ECSC"
+  - "the Gutenberg Bible"
+  - "Tower Room"
+  - "Mass Row"
+  - "Webster Hall"
+  - "Wilson Hall"
+  - "Baker-Berry Library | Baker Berry"
+  - "Hopkins Center for the Arts"
+  - "Hood Museum of Art"
+  - "Robinson Hall"
+  - "Rauner Special Collections Library | Rauner"
+  - "Rockefeller Center | Rocky"
+  - "Alumni Gym"
+  - "Leverone Field House | Lev"
+  - "Thompson Arena"
+  - "Anonymous Hall"
+  - "Life Sciences Center | LSC"
+  - "Irving Institute for Energy and Society"
+  - "Engineering and Computer Science Center"
+  - "Black Family Visual Arts Center | BVAC"
+  - "Dartmouth Outing Club | The Dartmouth Outing Club House"
+  - "Webster Avenue | Frat Row"
+  - "The Choates"
+  - "Massachusetts Row"
+  - "East Wheelock"
+  - "The River Cluster"
+  - "The Connecticut River"
+  - "Ledyard Canoe Club"
+  - "Parkhurst Hall"
+  - "The Dartmouth Skiway"
+  - "The Hiker Statue"
+  - "The Dartmouth Panels"
+  - "Refuge"
+  - "Perdido"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-campus", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/campus" }
@@ -18,30 +73,58 @@ harvest:
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Campus"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: wilson-hall, canonical: "Wilson Hall", aliases: ["Wilson Halls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Wilson Hall is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: the-green, canonical: "the Green", aliases: ["the Greens", "Greens"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-bema, canonical: "the BEMA", aliases: ["the BEMAs", "BEMAs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "the BEMA is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: the-green, canonical: "the Green", aliases: ["Dartmouth Green", "the Greens", "Greens"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: baker-library, canonical: "Baker Library", aliases: ["Baker Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: baker-tower, canonical: "Baker Tower", aliases: ["Baker Towers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-hall, canonical: "Dartmouth Hall", aliases: ["Dartmouth Halls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-orozco-murals, canonical: "the Orozco murals", aliases: ["the Orozco mural", "Orozco mural"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rauner-library, canonical: "Rauner Library", aliases: ["Rauner Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-hop, canonical: "the Hop", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: collis, canonical: "Collis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: foco, canonical: "FoCo", aliases: ["FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-hood-museum, canonical: "the Hood Museum", aliases: ["the Hood Museums", "Hood Museums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-hanover-inn, canonical: "the Hanover Inn", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sanborn-library, canonical: "Sanborn Library", aliases: ["Sanborn Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hop, canonical: "the Hop", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis, canonical: "Collis", aliases: ["Collis Center"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foco, canonical: "FoCo", aliases: ["Class of 1953 Commons", "FoCos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hood-museum, canonical: "the Hood Museum", aliases: ["the Hood Museums", "Hood Museums"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-hanover-inn, canonical: "the Hanover Inn", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sanborn-library, canonical: "Sanborn Library", aliases: ["Sanborn House", "Sanborn Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rollins-chapel, canonical: "Rollins Chapel", aliases: ["Rollins Chapels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: occom-pond, canonical: "Occom Pond", aliases: ["Occom Ponds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-lone-pine, canonical: "the Lone Pine", aliases: ["the Lone Pines", "Lone Pines"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: memorial-field, canonical: "Memorial Field", aliases: ["Memorial Fields"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: memorial-field, canonical: "Memorial Field", aliases: ["Memorial Fields"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: thayer-school, canonical: "Thayer School", aliases: ["Thayer Schools"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tuck, canonical: "Tuck", aliases: ["Tucks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-bema, canonical: "the BEMA", aliases: ["the BEMAs", "BEMAs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: robo, canonical: "Robo", aliases: ["Robos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kemeny-hall, canonical: "Kemeny Hall", aliases: ["Kemeny Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ecsc, canonical: "ECSC", aliases: ["ECSCs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-gutenberg-bible, canonical: "the Gutenberg Bible", aliases: ["the Gutenberg Bibles", "Gutenberg Bibles"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tower-room, canonical: "Tower Room", aliases: ["Tower Rooms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: webster-hall, canonical: "Webster Hall", aliases: ["Webster Halls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-gutenberg-bible, canonical: "the Gutenberg Bible", aliases: ["the Gutenberg Bibles", "Gutenberg Bibles"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tower-room, canonical: "Tower Room", aliases: ["Tower Rooms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mass-row, canonical: "Mass Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: webster-hall, canonical: "Webster Hall", aliases: ["Webster Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wilson-hall, canonical: "Wilson Hall", aliases: ["Wilson Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baker-berry-library, canonical: "Baker-Berry Library", aliases: ["Baker Berry", "Baker-Berry Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hopkins-center-for-the-arts, canonical: "Hopkins Center for the Arts", aliases: ["Hopkins Centre for the Arts", "Hopkins Center for the Art"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: hood-museum-of-art, canonical: "Hood Museum of Art", aliases: [], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: robinson-hall, canonical: "Robinson Hall", aliases: ["Robinson Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rauner-special-collections-library, canonical: "Rauner Special Collections Library", aliases: ["Rauner", "Rauner Special Collections Libraries"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: rockefeller-center, canonical: "Rockefeller Center", aliases: ["Rocky", "Rockefeller Centre", "Rockefeller Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alumni-gym, canonical: "Alumni Gym", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: leverone-field-house, canonical: "Leverone Field House", aliases: ["Lev", "Leverone Field Houses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thompson-arena, canonical: "Thompson Arena", aliases: ["Thompson Arenas"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: anonymous-hall, canonical: "Anonymous Hall", aliases: ["Anonymous Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: life-sciences-center, canonical: "Life Sciences Center", aliases: ["LSC", "Life Sciences Centre", "Life Sciences Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: irving-institute-for-energy-and-society, canonical: "Irving Institute for Energy and Society", aliases: ["Irving Institute for Energy and Societies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: engineering-and-computer-science-center, canonical: "Engineering and Computer Science Center", aliases: ["Engineering and Computer Science Centre", "Engineering and Computer Science Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: black-family-visual-arts-center, canonical: "Black Family Visual Arts Center", aliases: ["BVAC", "Black Family Visual Arts Centre", "Black Family Visual Arts Centers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["The Dartmouth Outing Club House", "Dartmouth Outing Clubs"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: webster-avenue, canonical: "Webster Avenue", aliases: ["Frat Row", "Webster Avenues"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-choates, canonical: "The Choates", aliases: ["The Choate", "Choate"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: massachusetts-row, canonical: "Massachusetts Row", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: east-wheelock, canonical: "East Wheelock", aliases: ["East Wheelocks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-river-cluster, canonical: "The River Cluster", aliases: ["The River Clusters", "River Clusters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-connecticut-river, canonical: "The Connecticut River", aliases: ["The Connecticut Rivers", "Connecticut Rivers"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: parkhurst-hall, canonical: "Parkhurst Hall", aliases: ["Parkhurst Halls"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-skiway, canonical: "The Dartmouth Skiway", aliases: ["The Dartmouth Skiways", "Dartmouth Skiways"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-hiker-statue, canonical: "The Hiker Statue", aliases: ["The Hiker Statues", "Hiker Statues"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-panels, canonical: "The Dartmouth Panels", aliases: ["The Dartmouth Panel", "Dartmouth Panel"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: refuge, canonical: "Refuge", aliases: ["Refuges"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: perdido, canonical: "Perdido", aliases: ["Perdidos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

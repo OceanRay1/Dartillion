@@ -6,36 +6,83 @@ family: out
 shape: recall
 slots: [4]
 status: draft
-lonePine: reservoir-pond
-notAnswers: []
+lonePine: marshbill-brook
+notAnswers: ["Lake Winnipesaukee", "Newfound Lake", "Squam Lake"]
 aliasRules: { stripSuffixes: [" River", " Pond", " Lake", " Brook"], stripPrefixes: ["Lake "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Connecticut River | the Connecticut | the river", "Occom Pond | Occom", "Mascoma Lake | Mascoma", "Storrs Pond", "Lake Fairlee", "Post Pond", "Mink Brook", "Ottauquechee River", "White River", "Mascoma River", "Lake Morey", "Goose Pond", "Crystal Lake", "Kolelemook Lake", "Grafton Pond", "Lake Sunapee", "Pleasant Lake", "Ompompanoosuc River", "Reservoir Pond"]
+seed:
+  - "Connecticut River | the Connecticut | the river"
+  - "Occom Pond | Occom"
+  - "Mascoma Lake | Mascoma"
+  - "Storrs Pond"
+  - "Lake Fairlee"
+  - "Post Pond"
+  - "Mink Brook"
+  - "Ottauquechee River"
+  - "White River"
+  - "Mascoma River"
+  - "Lake Morey"
+  - "Goose Pond"
+  - "Crystal Lake"
+  - "Kolelemook Lake"
+  - "Grafton Pond"
+  - "Lake Sunapee"
+  - "Pleasant Lake"
+  - "Ompompanoosuc River"
+  - "Reservoir Pond"
+  - "Little Goose Pond"
+  - "Bear Pond"
+  - "Enfield Reservoir"
+  - "Goose Pond Brook"
+  - "Slade Brook"
+  - "Gil Brook"
+  - "Coleman Brook"
+  - "Pingree Brook"
+  - "Pesses Brook"
+  - "Marshbill Brook"
+  - "Tunis Brook"
+  - "Stunt Brook"
+  - "Moose Mountain Brook"
+  - "Quechee River"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wikidata-uv-waters", kind: "sparql", query: "SELECT DISTINCT ?item ?label WHERE { SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center \"Point(-72.2896 43.7022)\"^^geo:wktLiteral ; wikibase:radius \"40\" . } VALUES ?type { wd:Q23397 wd:Q4022 wd:Q131681 wd:Q47521 wd:Q3253281 } ?item wdt:P31 ?type ; rdfs:label ?label . FILTER(LANG(?label) = \"en\") }" }
   - { source: "wiki-upper-valley", kind: "wikipedia", page: "Upper Valley", pick: "links", keep: "River|Brook|Lake|Pond|Reservoir" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: reservoir-pond, canonical: "Reservoir Pond", aliases: ["Reservoir Ponds", "Reservoir", "Reservoirs"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source.", fact: { text: "Reservoir Pond is listed in Wikidata: lakes, ponds and rivers within 40 km of Hanover.", sources: [wikidata-uv-waters] } }
+  - { id: marshbill-brook, canonical: "Marshbill Brook", aliases: ["Marshbill Brooks", "Marshbill", "Marshbills"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Marshbill Brook is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: connecticut-river, canonical: "Connecticut River", aliases: ["river", "the Connecticut", "the river", "Connecticut Rivers", "Connecticut", "Connecticuts"], sources: [wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: occom-pond, canonical: "Occom Pond", aliases: ["Occom", "Occom Ponds", "Occoms"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: mascoma-lake, canonical: "Mascoma Lake", aliases: ["Mascoma", "Mascoma Lakes", "Mascomas"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: storrs-pond, canonical: "Storrs Pond", aliases: ["Storrs Ponds", "Storrs", "Storr"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lake-fairlee, canonical: "Lake Fairlee", aliases: ["Lake Fairlees", "Fairlee", "Fairlees"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: post-pond, canonical: "Post Pond", aliases: ["Post Ponds", "Post", "Posts"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lake-fairlee, canonical: "Lake Fairlee", aliases: ["Lake Fairlees", "Fairlee", "Fairlees"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: post-pond, canonical: "Post Pond", aliases: ["Post Ponds", "Post", "Posts"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
   - { id: mink-brook, canonical: "Mink Brook", aliases: ["Mink Brooks", "Mink", "Minks"], sources: [wikidata-uv-waters, wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: ottauquechee-river, canonical: "Ottauquechee River", aliases: ["Ottauquechee Rivers", "Ottauquechee", "Ottauquechees"], sources: [wikidata-uv-waters, wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
   - { id: white-river, canonical: "White River", aliases: ["White Rivers", "White", "Whites"], sources: [wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: mascoma-river, canonical: "Mascoma River", aliases: ["Mascoma Rivers"], sources: [wikidata-uv-waters, wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 2 harvested sources." }
-  - { id: lake-morey, canonical: "Lake Morey", aliases: ["Morey"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: goose-pond, canonical: "Goose Pond", aliases: ["Goose Ponds", "Goose", "Gooses"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: crystal-lake, canonical: "Crystal Lake", aliases: ["Crystal Lakes", "Crystal", "Crystals"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: kolelemook-lake, canonical: "Kolelemook Lake", aliases: ["Kolelemook Lakes", "Kolelemook", "Kolelemooks"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: grafton-pond, canonical: "Grafton Pond", aliases: ["Grafton Ponds", "Grafton", "Graftons"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: lake-morey, canonical: "Lake Morey", aliases: ["Morey"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: goose-pond, canonical: "Goose Pond", aliases: ["Goose Ponds", "Goose", "Gooses"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: crystal-lake, canonical: "Crystal Lake", aliases: ["Crystal Lakes", "Crystal", "Crystals"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: kolelemook-lake, canonical: "Kolelemook Lake", aliases: ["Kolelemook Lakes", "Kolelemook", "Kolelemooks"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: grafton-pond, canonical: "Grafton Pond", aliases: ["Grafton Ponds", "Grafton", "Graftons"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: lake-sunapee, canonical: "Lake Sunapee", aliases: ["Lake Sunapees", "Sunapee", "Sunapees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pleasant-lake, canonical: "Pleasant Lake", aliases: ["Pleasant Lakes", "Pleasant", "Pleasants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pleasant-lake, canonical: "Pleasant Lake", aliases: ["Pleasant Lakes", "Pleasant", "Pleasants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ompompanoosuc-river, canonical: "Ompompanoosuc River", aliases: ["Ompompanoosuc Rivers", "Ompompanoosuc", "Ompompanoosucs"], sources: [wiki-upper-valley, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: reservoir-pond, canonical: "Reservoir Pond", aliases: ["Reservoir Ponds", "Reservoir", "Reservoirs"], sources: [wikidata-uv-waters, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: little-goose-pond, canonical: "Little Goose Pond", aliases: ["Little Goose Ponds", "Little Goose", "Little Gooses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bear-pond, canonical: "Bear Pond", aliases: ["Bear Ponds", "Bear", "Bears"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: enfield-reservoir, canonical: "Enfield Reservoir", aliases: ["Enfield Reservoirs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: goose-pond-brook, canonical: "Goose Pond Brook", aliases: ["Goose Pond Brooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: slade-brook, canonical: "Slade Brook", aliases: ["Slade Brooks", "Slade", "Slades"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gil-brook, canonical: "Gil Brook", aliases: ["Gil Brooks", "Gil"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: coleman-brook, canonical: "Coleman Brook", aliases: ["Coleman Brooks", "Coleman", "Colemans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pingree-brook, canonical: "Pingree Brook", aliases: ["Pingree Brooks", "Pingree", "Pingrees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pesses-brook, canonical: "Pesses Brook", aliases: ["Pesses Brooks", "Pesses", "Pesse"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tunis-brook, canonical: "Tunis Brook", aliases: ["Tunis Brooks", "Tunis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stunt-brook, canonical: "Stunt Brook", aliases: ["Stunt Brooks", "Stunt", "Stunts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: moose-mountain-brook, canonical: "Moose Mountain Brook", aliases: ["Moose Mountain Brooks", "Moose Mountain", "Moose Mountains"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quechee-river, canonical: "Quechee River", aliases: ["Quechee Rivers", "Quechee", "Quechees"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: abbott-brook, canonical: "Abbott Brook", aliases: ["Abbott Brooks", "Abbott", "Abbotts"], sources: [wikidata-uv-waters], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: adams-brook, canonical: "Adams Brook", aliases: ["Adams Brooks", "Adams", "Adam"], sources: [wikidata-uv-waters], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }
   - { id: alder-meadow-brook, canonical: "Alder Meadow Brook", aliases: ["Alder Meadow Brooks", "Alder Meadow", "Alder Meadows"], sources: [wikidata-uv-waters], verification: needs_check, signals: [niche], note: "Listed by 1 harvested source." }

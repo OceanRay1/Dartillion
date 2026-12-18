@@ -6,11 +6,40 @@ family: history
 shape: recall
 slots: [4]
 status: draft
-lonePine: first-graduate-school-of-business
-notAnswers: []
+lonePine: the-rassias-method
+notAnswers: ["The Internet", "The World Wide Web", "The iPhone", "The Ivy League"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the ", "first "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["BASIC", "time-sharing", "artificial intelligence", "the Dartmouth workshop", "DTSS", "first college outing club", "the first X-ray in America", "the Dartmouth College case", "the term “AI”", "Kemeny-Kurtz BASIC", "the D-Plan", "first Native American graduate", "the first Black college graduate", "first graduate school of business"]
+seed:
+  - "BASIC"
+  - "time-sharing"
+  - "artificial intelligence | AI"
+  - "the Dartmouth workshop"
+  - "DTSS"
+  - "first college outing club"
+  - "the first X-ray in America"
+  - "the Dartmouth College case"
+  - "the term “AI”"
+  - "Kemeny-Kurtz BASIC"
+  - "the D-Plan"
+  - "first Native American graduate"
+  - "the first Black college graduate"
+  - "first graduate school of business"
+  - "BASIC Programming Language"
+  - "Dartmouth Time-Sharing System"
+  - "Dartmouth Summer Research Project on Artificial Intelligence | Dartmouth AI Conference"
+  - "The Synclavier | Dartmouth Digital Synthesizer"
+  - "The Rassias Method | Rassias Method of Language Immersion"
+  - "Pilobolus"
+  - "First Clinical X-Ray in America"
+  - "First General-Purpose Time-Sharing Computer System"
+  - "Dartmouth Outing Club | DOC"
+  - "First Graduate School of Management | Tuck School"
+  - "First Master's Degree in Business Administration"
+  - "First Identification of Acid Rain in North America | Hubbard Brook Ecosystem Study"
+  - "Dartmouth's Early Campus Computer Network"
+  - "The Indian Head Graduation Cane"
+  - "The Dartmouth Plan"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
@@ -18,17 +47,33 @@ harvest:
   - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["History"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: first-graduate-school-of-business, canonical: "First graduate school of business", aliases: ["graduate school of business"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "First graduate school of business is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: the-rassias-method, canonical: "The Rassias Method", aliases: ["Rassias Method of Language Immersion", "The Rassias Methods", "Rassias Methods"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Rassias Method is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: basic, canonical: "BASIC", aliases: ["BASICs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: time-sharing, canonical: "Time-sharing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: artificial-intelligence, canonical: "Artificial intelligence", aliases: ["Artificial intelligences"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: the-dartmouth-workshop, canonical: "the Dartmouth workshop", aliases: ["the Dartmouth workshops", "Dartmouth workshops"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
-  - { id: dtss, canonical: "DTSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: first-college-outing-club, canonical: "First college outing club", aliases: ["First college outing clubs", "college outing club", "college outing clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: artificial-intelligence, canonical: "Artificial intelligence", aliases: ["AI", "Artificial intelligences"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-dartmouth-workshop, canonical: "the Dartmouth workshop", aliases: ["the Dartmouth workshops", "Dartmouth workshops"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [signature, campus_famous], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: dtss, canonical: "DTSS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-college-outing-club, canonical: "First college outing club", aliases: ["First college outing clubs", "college outing club", "college outing clubs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-first-x-ray-in-america, canonical: "the first X-ray in America", aliases: ["the first X-ray in Americas", "first X-ray in Americas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-dartmouth-college-case, canonical: "the Dartmouth College case", aliases: ["the Dartmouth College cases", "Dartmouth College cases"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 1 harvested source." }
+  - { id: the-dartmouth-college-case, canonical: "the Dartmouth College case", aliases: ["the Dartmouth College cases", "Dartmouth College cases"], sources: [wiki-dartmouth-college, dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 1 harvested source." }
   - { id: the-term-ai, canonical: "the term “AI”", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kemeny-kurtz-basic, canonical: "Kemeny-Kurtz BASIC", aliases: ["Kemeny-Kurtz BASICs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-d-plan, canonical: "the D-Plan", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: first-native-american-graduate, canonical: "first Native American graduate", aliases: ["first Native American graduates", "Native American graduate", "Native American graduates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-first-black-college-graduate, canonical: "the first Black college graduate", aliases: ["the first Black college graduates", "first Black college graduates"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-first-black-college-graduate, canonical: "the first Black college graduate", aliases: ["the first Black college graduates", "first Black college graduates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-graduate-school-of-business, canonical: "First graduate school of business", aliases: ["graduate school of business"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: basic-programming-language, canonical: "BASIC Programming Language", aliases: ["BASIC Programming Languages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-time-sharing-system, canonical: "Dartmouth Time-Sharing System", aliases: ["Dartmouth Time-Sharing Systems"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-summer-research-project-on-artificial-, canonical: "Dartmouth Summer Research Project on Artificial Intelligence", aliases: ["Dartmouth AI Conference", "Dartmouth Summer Research Project on Artificial Intelligences"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-synclavier, canonical: "The Synclavier", aliases: ["Dartmouth Digital Synthesizer", "The Synclaviers", "Synclaviers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pilobolus, canonical: "Pilobolus", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-clinical-x-ray-in-america, canonical: "First Clinical X-Ray in America", aliases: ["First Clinical X-Ray in Americas", "Clinical X-Ray in America", "Clinical X-Ray in Americas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-general-purpose-time-sharing-computer-syst, canonical: "First General-Purpose Time-Sharing Computer System", aliases: ["First General-Purpose Time-Sharing Computer Systems", "General-Purpose Time-Sharing Computer System", "General-Purpose Time-Sharing Computer Systems"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["DOC", "Dartmouth Outing Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-graduate-school-of-management, canonical: "First Graduate School of Management", aliases: ["Tuck School", "First Graduate School of Managements", "Graduate School of Management", "Graduate School of Managements"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-masters-degree-in-business-administration, canonical: "First Master's Degree in Business Administration", aliases: ["Master's Degree in Business Administration"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-identification-of-acid-rain-in-north-ameri, canonical: "First Identification of Acid Rain in North America", aliases: ["Hubbard Brook Ecosystem Study", "First Identification of Acid Rain in North Americas", "Identification of Acid Rain in North America", "Identification of Acid Rain in North Americas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouths-early-campus-computer-network, canonical: "Dartmouth's Early Campus Computer Network", aliases: ["Dartmouth's Early Campus Computer Networks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-indian-head-graduation-cane, canonical: "The Indian Head Graduation Cane", aliases: ["The Indian Head Graduation Canes", "Indian Head Graduation Canes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth-plan, canonical: "The Dartmouth Plan", aliases: ["The Dartmouth Plans", "Dartmouth Plans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartmouth-college-history, wiki-dartmouth-college], verification: verified, signals: [media_staple], note: "Listed by 2 harvested sources." }

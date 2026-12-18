@@ -6,18 +6,73 @@ family: athletics
 shape: recall
 slots: [3]
 status: draft
-lonePine: cpr
-notAnswers: []
+lonePine: racquetball
+notAnswers: ["Varsity Baseball", "Academic Decathlon", "Computer Science"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["yoga", "swimming", "skiing", "ice skating", "rock climbing", "spin", "Zumba", "pilates", "weight training", "tennis", "squash", "golf", "fencing", "kayaking", "rowing", "running", "boxing", "martial arts", "tai chi", "dance", "ballroom dance", "snowboarding", "Nordic skiing", "broomball", "basketball", "flag football", "soccer", "volleyball", "softball", "ultimate", "badminton", "table tennis", "curling", "kickboxing", "barre", "HIIT", "canoeing", "hiking", "climbing", "self-defense", "cycling", "lifeguarding", "first aid", "CPR"]
+seed:
+  - "yoga"
+  - "swimming"
+  - "skiing"
+  - "ice skating"
+  - "rock climbing"
+  - "spin"
+  - "Zumba"
+  - "pilates"
+  - "weight training"
+  - "tennis"
+  - "squash"
+  - "golf"
+  - "fencing"
+  - "kayaking"
+  - "rowing"
+  - "running"
+  - "boxing"
+  - "martial arts"
+  - "tai chi"
+  - "dance"
+  - "ballroom dance"
+  - "snowboarding"
+  - "Nordic skiing"
+  - "broomball"
+  - "basketball"
+  - "flag football"
+  - "soccer"
+  - "volleyball"
+  - "softball"
+  - "ultimate"
+  - "badminton"
+  - "table tennis"
+  - "curling"
+  - "kickboxing"
+  - "barre"
+  - "HIIT"
+  - "canoeing"
+  - "hiking"
+  - "climbing"
+  - "self-defense"
+  - "cycling"
+  - "lifeguarding"
+  - "first aid"
+  - "CPR"
+  - "Ultimate Frisbee"
+  - "Dodgeball"
+  - "Strength Training"
+  - "Aerobics"
+  - "Racquetball"
+  - "Figure Skating"
+  - "Equestrian"
+  - "Water Polo"
+  - "Lacrosse"
+  - "Ice Hockey"
+  - "Bowling"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "adm-wellness-pe", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/follow/blog/lauren-groulx/my-favorite-requirement-wellness-education-dartmouth" }
   - { source: "athletics-main", kind: "page", pick: "links", maxWords: 4, keep: "Intramural|Rec|Club|PE|Physical", url: "https://dartmouthsports.com/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: cpr, canonical: "CPR", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "CPR is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: racquetball, canonical: "Racquetball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Racquetball is a racquet sport and a team sport played with a hollow rubber ball on an indoor or outdoor court.", sources: [wiki-racquetball] } }
   - { id: yoga, canonical: "Yoga", aliases: ["Yogas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: swimming, canonical: "Swimming", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: skiing, canonical: "Skiing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -27,8 +82,8 @@ answers:
   - { id: zumba, canonical: "Zumba", aliases: ["Zumbas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pilates, canonical: "Pilates", aliases: ["Pilate"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: weight-training, canonical: "Weight training", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tennis, canonical: "Tennis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: squash, canonical: "Squash", aliases: ["Squashs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tennis, canonical: "Tennis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: squash, canonical: "Squash", aliases: ["Squashs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: golf, canonical: "Golf", aliases: ["Golfs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fencing, canonical: "Fencing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: kayaking, canonical: "Kayaking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -54,10 +109,21 @@ answers:
   - { id: kickboxing, canonical: "Kickboxing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: barre, canonical: "Barre", aliases: ["Barres"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hiit, canonical: "HIIT", aliases: ["HIITs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: canoeing, canonical: "Canoeing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hiking, canonical: "Hiking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: climbing, canonical: "Climbing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: self-defense, canonical: "Self-defense", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cycling, canonical: "Cycling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lifeguarding, canonical: "Lifeguarding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: first-aid, canonical: "First aid", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: canoeing, canonical: "Canoeing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hiking, canonical: "Hiking", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: climbing, canonical: "Climbing", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: self-defense, canonical: "Self-defense", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cycling, canonical: "Cycling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lifeguarding, canonical: "Lifeguarding", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-aid, canonical: "First aid", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cpr, canonical: "CPR", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ultimate-frisbee, canonical: "Ultimate Frisbee", aliases: ["Ultimate Frisbees"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dodgeball, canonical: "Dodgeball", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: strength-training, canonical: "Strength Training", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aerobics, canonical: "Aerobics", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: figure-skating, canonical: "Figure Skating", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: equestrian, canonical: "Equestrian", aliases: ["Equestrians"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: water-polo, canonical: "Water Polo", aliases: ["Water Polos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lacrosse, canonical: "Lacrosse", aliases: ["Lacrosses"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ice-hockey, canonical: "Ice Hockey", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bowling, canonical: "Bowling", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

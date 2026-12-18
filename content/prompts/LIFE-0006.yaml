@@ -6,36 +6,131 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: theme-dinner
-notAnswers: ["food", "water"]
+lonePine: poke-bowls
+notAnswers: ["food", "water", "Textbooks", "Laundry Detergent", "School Supplies", "Athletic Equipment"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["FoCo cookies", "chicken tenders", "Collis stir fry", "smoothie", "pizza", "burrito bowl", "salad bar", "pasta", "omelet", "bagel", "cereal", "soft serve", "Collis pasta", "grilled cheese", "chicken tikka masala", "pancakes", "waffles", "french fries", "sweet potato fries", "veggie burger", "cheeseburger", "chicken parm", "tofu", "sushi", "ramen", "pho", "quesadilla", "mac and cheese", "breakfast sandwich", "hash browns", "coffee", "chai", "milkshake", "acai bowl", "hummus", "falafel", "soup", "sandwich", "wrap", "oatmeal", "yogurt parfait", "muffin", "scone", "brownie", "Sunday brunch", "theme dinner"]
+seed:
+  - "FoCo cookies"
+  - "chicken tenders"
+  - "Collis stir fry"
+  - "smoothie | Smoothies"
+  - "pizza"
+  - "burrito bowl"
+  - "salad bar | Salad"
+  - "pasta"
+  - "omelet"
+  - "bagel | Bagels"
+  - "cereal"
+  - "soft serve"
+  - "Collis pasta"
+  - "grilled cheese"
+  - "chicken tikka masala"
+  - "pancakes"
+  - "waffles"
+  - "french fries"
+  - "sweet potato fries"
+  - "veggie burger"
+  - "cheeseburger"
+  - "chicken parm"
+  - "tofu"
+  - "sushi"
+  - "ramen"
+  - "pho"
+  - "quesadilla | Quesadillas"
+  - "mac and cheese"
+  - "breakfast sandwich | Breakfast Sandwiches"
+  - "hash browns"
+  - "coffee"
+  - "chai"
+  - "milkshake"
+  - "acai bowl"
+  - "hummus"
+  - "falafel"
+  - "soup"
+  - "sandwich | Sandwiches"
+  - "wrap"
+  - "oatmeal"
+  - "yogurt parfait"
+  - "muffin | Muffins"
+  - "scone"
+  - "brownie | Brownies"
+  - "Sunday brunch"
+  - "theme dinner"
+  - "Burgers"
+  - "Sushi Rolls"
+  - "Tacos"
+  - "Burritos"
+  - "Nachos"
+  - "Chicken Wings"
+  - "Chicken Nuggets"
+  - "Hot Dogs"
+  - "Eggs"
+  - "French Toast"
+  - "Bacon"
+  - "Sausage"
+  - "Yogurt"
+  - "Granola"
+  - "Fresh Fruit"
+  - "Ice Cream"
+  - "Cookies"
+  - "Donuts"
+  - "Pastries"
+  - "Chocolate Chip Cookies"
+  - "Iced Coffee"
+  - "Espresso"
+  - "Latte"
+  - "Cappuccino"
+  - "Hot Chocolate"
+  - "Tea"
+  - "Lemonade"
+  - "Iced Tea"
+  - "Milk"
+  - "Chocolate Milk"
+  - "Orange Juice"
+  - "Apple Juice"
+  - "Chicken Parmesan"
+  - "Stir Fry"
+  - "Rice Bowls"
+  - "Baked Potatoes"
+  - "Vegetable Curry"
+  - "Grilled Chicken"
+  - "Steak"
+  - "Fish Tacos"
+  - "Popcorn"
+  - "Pretzels"
+  - "Chips and Salsa"
+  - "Poke Bowls"
+  - "Dumplings"
+  - "Spring Rolls"
+  - "Cheese Pizza"
+  - "Vegan Burgers"
+  - "Vegetarian Chili"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "dartmouth-dining", kind: "page", pick: "lines", maxWords: 5, url: "https://dining.dartmouth.edu/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: theme-dinner, canonical: "Theme dinner", aliases: ["Theme dinners"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Theme dinner is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: poke-bowls, canonical: "Poke Bowls", aliases: ["Poke Bowl"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Poke Bowls is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: foco-cookies, canonical: "FoCo cookies", aliases: ["FoCo cooky", "FoCo cookie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chicken-tenders, canonical: "Chicken tenders", aliases: ["Chicken tender"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: collis-stir-fry, canonical: "Collis stir fry", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: smoothie, canonical: "Smoothie", aliases: ["Smoothies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pizza, canonical: "Pizza", aliases: ["Pizzas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: burrito-bowl, canonical: "Burrito bowl", aliases: ["Burrito bowls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: salad-bar, canonical: "Salad bar", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: salad-bar, canonical: "Salad bar", aliases: ["Salad"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: pasta, canonical: "Pasta", aliases: ["Pastas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: omelet, canonical: "Omelet", aliases: ["Omelets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bagel, canonical: "Bagel", aliases: ["Bagels"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cereal, canonical: "Cereal", aliases: ["Cereals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: soft-serve, canonical: "Soft serve", aliases: ["Soft serves"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: collis-pasta, canonical: "Collis pasta", aliases: ["Collis pastas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: grilled-cheese, canonical: "Grilled cheese", aliases: ["Grilled cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: chicken-tikka-masala, canonical: "Chicken tikka masala", aliases: ["Chicken tikka masalas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: pancakes, canonical: "Pancakes", aliases: ["Pancake"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: waffles, canonical: "Waffles", aliases: ["Waffle"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: french-fries, canonical: "French fries", aliases: ["French fry", "French frie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sweet-potato-fries, canonical: "Sweet potato fries", aliases: ["Sweet potato fry", "Sweet potato frie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cereal, canonical: "Cereal", aliases: ["Cereals"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: soft-serve, canonical: "Soft serve", aliases: ["Soft serves"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: collis-pasta, canonical: "Collis pasta", aliases: ["Collis pastas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grilled-cheese, canonical: "Grilled cheese", aliases: ["Grilled cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-tikka-masala, canonical: "Chicken tikka masala", aliases: ["Chicken tikka masalas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pancakes, canonical: "Pancakes", aliases: ["Pancake"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: waffles, canonical: "Waffles", aliases: ["Waffle"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french-fries, canonical: "French fries", aliases: ["French fry", "French frie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sweet-potato-fries, canonical: "Sweet potato fries", aliases: ["Sweet potato fry", "Sweet potato frie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: veggie-burger, canonical: "Veggie burger", aliases: ["Veggie burgers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cheeseburger, canonical: "Cheeseburger", aliases: ["Cheeseburgers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chicken-parm, canonical: "Chicken parm", aliases: ["Chicken parms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -45,7 +140,7 @@ answers:
   - { id: pho, canonical: "Pho", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: quesadilla, canonical: "Quesadilla", aliases: ["Quesadillas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: mac-and-cheese, canonical: "Mac and cheese", aliases: ["Mac and cheeses"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: breakfast-sandwich, canonical: "Breakfast sandwich", aliases: ["Breakfast sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: breakfast-sandwich, canonical: "Breakfast sandwich", aliases: ["Breakfast Sandwiches", "Breakfast sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hash-browns, canonical: "Hash browns", aliases: ["Hash brown"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: coffee, canonical: "Coffee", aliases: ["Coffees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chai, canonical: "Chai", aliases: ["Chais"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -54,11 +149,60 @@ answers:
   - { id: hummus, canonical: "Hummus", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: falafel, canonical: "Falafel", aliases: ["Falafels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: soup, canonical: "Soup", aliases: ["Soups"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sandwich, canonical: "Sandwich", aliases: ["Sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wrap, canonical: "Wrap", aliases: ["Wraps"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: oatmeal, canonical: "Oatmeal", aliases: ["Oatmeals"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: yogurt-parfait, canonical: "Yogurt parfait", aliases: ["Yogurt parfaits"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: muffin, canonical: "Muffin", aliases: ["Muffins"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: scone, canonical: "Scone", aliases: ["Scones"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: brownie, canonical: "Brownie", aliases: ["Brownies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sunday-brunch, canonical: "Sunday brunch", aliases: ["Sunday brunchs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sandwich, canonical: "Sandwich", aliases: ["Sandwiches", "Sandwichs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wrap, canonical: "Wrap", aliases: ["Wraps"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: oatmeal, canonical: "Oatmeal", aliases: ["Oatmeals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yogurt-parfait, canonical: "Yogurt parfait", aliases: ["Yogurt parfaits"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: muffin, canonical: "Muffin", aliases: ["Muffins"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: scone, canonical: "Scone", aliases: ["Scones"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: brownie, canonical: "Brownie", aliases: ["Brownies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunday-brunch, canonical: "Sunday brunch", aliases: ["Sunday brunchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: theme-dinner, canonical: "Theme dinner", aliases: ["Theme dinners"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burgers, canonical: "Burgers", aliases: ["Burger"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sushi-rolls, canonical: "Sushi Rolls", aliases: ["Sushi Roll"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tacos, canonical: "Tacos", aliases: ["Taco"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: burritos, canonical: "Burritos", aliases: ["Burrito"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nachos, canonical: "Nachos", aliases: ["Nacho"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-wings, canonical: "Chicken Wings", aliases: ["Chicken Wing"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-nuggets, canonical: "Chicken Nuggets", aliases: ["Chicken Nugget"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hot-dogs, canonical: "Hot Dogs", aliases: ["Hot Dog"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: eggs, canonical: "Eggs", aliases: ["Egg"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: french-toast, canonical: "French Toast", aliases: ["French Toasts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bacon, canonical: "Bacon", aliases: ["Bacons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sausage, canonical: "Sausage", aliases: ["Sausages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: yogurt, canonical: "Yogurt", aliases: ["Yogurts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: granola, canonical: "Granola", aliases: ["Granolas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fresh-fruit, canonical: "Fresh Fruit", aliases: ["Fresh Fruits"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ice-cream, canonical: "Ice Cream", aliases: ["Ice Creams"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cookies, canonical: "Cookies", aliases: ["Cooky", "Cookie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: donuts, canonical: "Donuts", aliases: ["Donut"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pastries, canonical: "Pastries", aliases: ["Pastry", "Pastrie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chocolate-chip-cookies, canonical: "Chocolate Chip Cookies", aliases: ["Chocolate Chip Cooky", "Chocolate Chip Cookie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: iced-coffee, canonical: "Iced Coffee", aliases: ["Iced Coffees"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: espresso, canonical: "Espresso", aliases: ["Espressos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: latte, canonical: "Latte", aliases: ["Lattes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cappuccino, canonical: "Cappuccino", aliases: ["Cappuccinos"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hot-chocolate, canonical: "Hot Chocolate", aliases: ["Hot Chocolates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tea, canonical: "Tea", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lemonade, canonical: "Lemonade", aliases: ["Lemonades"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: iced-tea, canonical: "Iced Tea", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: milk, canonical: "Milk", aliases: ["Milks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chocolate-milk, canonical: "Chocolate Milk", aliases: ["Chocolate Milks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orange-juice, canonical: "Orange Juice", aliases: ["Orange Juices"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: apple-juice, canonical: "Apple Juice", aliases: ["Apple Juices"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chicken-parmesan, canonical: "Chicken Parmesan", aliases: ["Chicken Parmesans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stir-fry, canonical: "Stir Fry", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rice-bowls, canonical: "Rice Bowls", aliases: ["Rice Bowl"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: baked-potatoes, canonical: "Baked Potatoes", aliases: ["Baked Potatoe"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vegetable-curry, canonical: "Vegetable Curry", aliases: ["Vegetable Curries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grilled-chicken, canonical: "Grilled Chicken", aliases: ["Grilled Chickens"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: steak, canonical: "Steak", aliases: ["Steaks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fish-tacos, canonical: "Fish Tacos", aliases: ["Fish Taco"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: popcorn, canonical: "Popcorn", aliases: ["Popcorns"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pretzels, canonical: "Pretzels", aliases: ["Pretzel"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chips-and-salsa, canonical: "Chips and Salsa", aliases: ["Chips and Salsas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dumplings, canonical: "Dumplings", aliases: ["Dumpling"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spring-rolls, canonical: "Spring Rolls", aliases: ["Spring Roll"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cheese-pizza, canonical: "Cheese Pizza", aliases: ["Cheese Pizzas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vegan-burgers, canonical: "Vegan Burgers", aliases: ["Vegan Burger"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vegetarian-chili, canonical: "Vegetarian Chili", aliases: ["Vegetarian Chilis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

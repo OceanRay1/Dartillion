@@ -47,7 +47,7 @@ Node 20.11+. Browser tests need `npx playwright install chromium`.
 | Command | What it does |
 |---|---|
 | `content:lint [-- --production --allow-drafts]` | Full content lint (errors fail; warnings are review flags). |
-| `content:list [-- --all \| --upcoming \| --drafts \| --ideas \| --today D]` | Writes `content/prompts-list.txt`. Hides played prompts by default. |
+| `content:list [-- --all \| --upcoming \| --drafts \| --ideas \| --today D]` | Writes `content/prompts-list.txt`: today's climb number, then prompts (played ones hidden, or marked `PLAYED` with `--all`). |
 | `content:golden -- ID [--offline]` | Compare a prompt's answers with your own list in `tests/golden/ID.txt`. |
 | `content:report` | Writes `reports/tier-report.md` (why each answer has its tier). |
 | `content:misses [-- --days 14 --prompt ID]` | Most-rejected live guesses (needs Upstash). |
@@ -56,9 +56,10 @@ Node 20.11+. Browser tests need `npx playwright install chromium`.
 
 Pick the path that fits the topic, then review.
 
-1. **Hyper-local (clubs, classes, traditions):** ask an AI for a YAML list (the prompt to use is in `docs/ADDING-PROMPTS.md`), paste it into `content/inbox.yaml` (format: `content/inbox.example.yaml`), then `npm run content:import -- --dry`, then again without `--dry`.
+1. **Hyper-local (clubs, a cappella, classes, traditions):** ask an AI for a YAML list (the prompt to use is in `docs/ADDING-PROMPTS.md`), paste it into `content/inbox.yaml` (format: `content/inbox.example.yaml`), then `npm run content:import -- --dry`, then again without `--dry`.
 2. **Topics Wikipedia, Wikidata or OpenStreetMap can list:** `npm run content:new -- --family life --text "Name a …"`, then `npm run content:populate -- <ID>`. Sources are found from the text; each is written into the file with a `found:` note.
 3. **By hand:** write `content/prompts/<ID>.yaml` (cheat sheet below).
+4. **More answers for an existing prompt:** the same import, with the prompt's `id:` on the item. `docs/AI-REFRESH.md` has every existing prompt in ready-to-send batches.
 
 Then: read `reports/review/<ID>.md` (names found on one site that weren't accepted; `content:add` the real ones), check `npm run content:list`, run `npm run content:lint`, and put the prompt on `content/schedule.yaml`.
 
@@ -141,7 +142,7 @@ An AI answer judge (`server/ai/`, `ANTHROPIC_API_KEY`) and a nightly autopilot (
 
 ## Nightly workflow
 
-`.github/workflows/daily.yml` runs at 09:00 UTC, when `content/prompts/**`, `sources.yaml`, `blocklist.txt` or `schedule.yaml` change on `main`, and by hand (Actions → Daily content → Run workflow, optionally with prompt IDs). It populates (changed prompts, or all), writes the tier report, runs production lint, strict lint, unit tests, build and browser tests, then commits `content/` and `reports/` only if everything passed. Needs Actions "Read and write" permission.
+`.github/workflows/daily.yml` runs at 09:00 UTC, when `content/prompts/**`, `sources.yaml`, `blocklist.txt` or `schedule.yaml` change on `main`, and by hand (Actions → Daily content → Run workflow, optionally with prompt IDs). It populates (changed prompts, or all), writes `content/prompts-list.txt` (today's climb number, played prompts marked `PLAYED`; also at the top of the run summary), writes the tier report, runs production lint, strict lint, unit tests, build and browser tests, then commits `content/` and `reports/` only if everything passed. Needs Actions "Read and write" permission.
 
 ## Deploying
 

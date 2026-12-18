@@ -6,34 +6,111 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: radio-dj
-notAnswers: []
+lonePine: greenhouse-assistant
+notAnswers: ["Professor", "Dean", "College President", "Full-Time Faculty"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["UGA", "tour guide", "TA", "Croo", "trip leader", "DDS worker", "library assistant", "research assistant", "tutor", "peer advisor", "barista", "lifeguard", "Rauner worker", "Skiway lift operator", "Hop usher", "office assistant", "IT help desk", "writing assistant", "admissions ambassador", "senior interviewer", "mail room worker", "Hood docent", "equipment room attendant", "gym attendant", "grader", "lab assistant", "peer mentor", "First-Year Fellow", "Presidential Scholar", "radio DJ"]
+seed:
+  - "UGA"
+  - "tour guide"
+  - "TA"
+  - "Croo"
+  - "trip leader"
+  - "DDS worker"
+  - "library assistant"
+  - "research assistant | RA"
+  - "tutor"
+  - "peer advisor"
+  - "barista"
+  - "lifeguard"
+  - "Rauner worker"
+  - "Skiway lift operator"
+  - "Hop usher"
+  - "office assistant"
+  - "IT help desk"
+  - "writing assistant"
+  - "admissions ambassador"
+  - "senior interviewer"
+  - "mail room worker"
+  - "Hood docent"
+  - "equipment room attendant"
+  - "gym attendant"
+  - "grader"
+  - "lab assistant"
+  - "peer mentor"
+  - "First-Year Fellow"
+  - "Presidential Scholar"
+  - "radio DJ"
+  - "Teaching Assistant"
+  - "Dining Hall Worker"
+  - "Cashier"
+  - "Dishwasher"
+  - "Cook"
+  - "Food Service Associate"
+  - "Resident Assistant"
+  - "Writing Tutor"
+  - "Math Tutor"
+  - "Computer Science Tutor"
+  - "Research Fellow"
+  - "Administrative Assistant"
+  - "Receptionist"
+  - "Fitness Center Attendant"
+  - "Swim Instructor"
+  - "Athletic Team Manager"
+  - "Sports Official | Intramural Referee"
+  - "Campus Safety Escort"
+  - "Event Staff"
+  - "Stagehand"
+  - "Sound Technician"
+  - "Lighting Technician"
+  - "Dartmouth Coach"
+  - "Student Newspaper Reporter"
+  - "Copy Editor"
+  - "Photographer"
+  - "Videographer"
+  - "Podcast Producer"
+  - "Social Media Manager"
+  - "IT Help Desk Technician"
+  - "Web Developer"
+  - "Program Coordinator"
+  - "Orientation Leader"
+  - "First-Year Trips Leader"
+  - "Outdoor Programs Leader"
+  - "Career Peer Advisor"
+  - "Greenhouse Assistant"
+  - "Museum Assistant"
+  - "Art Gallery Attendant"
+  - "Recycling Coordinator"
+  - "Sustainability Intern"
+  - "Student Researcher"
+  - "DALI Developer"
+  - "DALI Designer"
+  - "Campus Dining Caterer"
+  - "Storeroom Helper"
+  - "Dish Room Worker"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "student-life", kind: "page", pick: "links", maxWords: 5, url: "https://student-affairs.dartmouth.edu/departments-programs/units-student-affairs/student-life" }
   - { source: "adm-glossary", kind: "page", pick: "bold", maxWords: 4, url: "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: radio-dj, canonical: "radio DJ", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "radio DJ is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: greenhouse-assistant, canonical: "Greenhouse Assistant", aliases: ["Greenhouse Assistants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Greenhouse Assistant is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: uga, canonical: "UGA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: tour-guide, canonical: "Tour guide", aliases: ["Tour guides"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ta, canonical: "TA", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: croo, canonical: "Croo", aliases: ["Croos"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: trip-leader, canonical: "Trip leader", aliases: ["Trip leaders"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dds-worker, canonical: "DDS worker", aliases: ["DDS workers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: library-assistant, canonical: "Library assistant", aliases: ["Library assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: research-assistant, canonical: "Research assistant", aliases: ["Research assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tutor, canonical: "Tutor", aliases: ["Tutors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: peer-advisor, canonical: "Peer advisor", aliases: ["Peer advisors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: barista, canonical: "Barista", aliases: ["Baristas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lifeguard, canonical: "Lifeguard", aliases: ["Lifeguards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: rauner-worker, canonical: "Rauner worker", aliases: ["Rauner workers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: skiway-lift-operator, canonical: "Skiway lift operator", aliases: ["Skiway lift operators"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hop-usher, canonical: "Hop usher", aliases: ["Hop ushers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: office-assistant, canonical: "Office assistant", aliases: ["Office assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: library-assistant, canonical: "Library assistant", aliases: ["Library assistants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: research-assistant, canonical: "Research assistant", aliases: ["RA", "Research assistants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tutor, canonical: "Tutor", aliases: ["Tutors"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peer-advisor, canonical: "Peer advisor", aliases: ["Peer advisors"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barista, canonical: "Barista", aliases: ["Baristas"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lifeguard, canonical: "Lifeguard", aliases: ["Lifeguards"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: rauner-worker, canonical: "Rauner worker", aliases: ["Rauner workers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: skiway-lift-operator, canonical: "Skiway lift operator", aliases: ["Skiway lift operators"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hop-usher, canonical: "Hop usher", aliases: ["Hop ushers"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: office-assistant, canonical: "Office assistant", aliases: ["Office assistants"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: it-help-desk, canonical: "IT help desk", aliases: ["IT help desks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: writing-assistant, canonical: "Writing assistant", aliases: ["Writing assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: admissions-ambassador, canonical: "Admissions ambassador", aliases: ["Admissions ambassadors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -42,8 +119,55 @@ answers:
   - { id: hood-docent, canonical: "Hood docent", aliases: ["Hood docents"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: equipment-room-attendant, canonical: "Equipment room attendant", aliases: ["Equipment room attendants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gym-attendant, canonical: "Gym attendant", aliases: ["Gym attendants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: grader, canonical: "Grader", aliases: ["Graders"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lab-assistant, canonical: "Lab assistant", aliases: ["Lab assistants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: peer-mentor, canonical: "Peer mentor", aliases: ["Peer mentors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: first-year-fellow, canonical: "First-Year Fellow", aliases: ["First-Year Fellows"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: presidential-scholar, canonical: "Presidential Scholar", aliases: ["Presidential Scholars"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grader, canonical: "Grader", aliases: ["Graders"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lab-assistant, canonical: "Lab assistant", aliases: ["Lab assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: peer-mentor, canonical: "Peer mentor", aliases: ["Peer mentors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-year-fellow, canonical: "First-Year Fellow", aliases: ["First-Year Fellows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: presidential-scholar, canonical: "Presidential Scholar", aliases: ["Presidential Scholars"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: radio-dj, canonical: "radio DJ", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: teaching-assistant, canonical: "Teaching Assistant", aliases: ["Teaching Assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dining-hall-worker, canonical: "Dining Hall Worker", aliases: ["Dining Hall Workers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cashier, canonical: "Cashier", aliases: ["Cashiers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dishwasher, canonical: "Dishwasher", aliases: ["Dishwashers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cook, canonical: "Cook", aliases: ["Cooks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: food-service-associate, canonical: "Food Service Associate", aliases: ["Food Service Associates"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: resident-assistant, canonical: "Resident Assistant", aliases: ["Resident Assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: writing-tutor, canonical: "Writing Tutor", aliases: ["Writing Tutors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: math-tutor, canonical: "Math Tutor", aliases: ["Math Tutors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: computer-science-tutor, canonical: "Computer Science Tutor", aliases: ["Computer Science Tutors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: research-fellow, canonical: "Research Fellow", aliases: ["Research Fellows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: administrative-assistant, canonical: "Administrative Assistant", aliases: ["Administrative Assistants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: receptionist, canonical: "Receptionist", aliases: ["Receptionists"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fitness-center-attendant, canonical: "Fitness Center Attendant", aliases: ["Fitness Centre Attendant", "Fitness Center Attendants"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: swim-instructor, canonical: "Swim Instructor", aliases: ["Swim Instructors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: athletic-team-manager, canonical: "Athletic Team Manager", aliases: ["Athletic Team Managers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sports-official, canonical: "Sports Official", aliases: ["Intramural Referee", "Sports Officials"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: campus-safety-escort, canonical: "Campus Safety Escort", aliases: ["Campus Safety Escorts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: event-staff, canonical: "Event Staff", aliases: ["Event Staffs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: stagehand, canonical: "Stagehand", aliases: ["Stagehands"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sound-technician, canonical: "Sound Technician", aliases: ["Sound Technicians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lighting-technician, canonical: "Lighting Technician", aliases: ["Lighting Technicians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-coach, canonical: "Dartmouth Coach", aliases: ["Dartmouth Coachs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: student-newspaper-reporter, canonical: "Student Newspaper Reporter", aliases: ["Student Newspaper Reporters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: copy-editor, canonical: "Copy Editor", aliases: ["Copy Editors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: photographer, canonical: "Photographer", aliases: ["Photographers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: videographer, canonical: "Videographer", aliases: ["Videographers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: podcast-producer, canonical: "Podcast Producer", aliases: ["Podcast Producers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: social-media-manager, canonical: "Social Media Manager", aliases: ["Social Media Managers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: it-help-desk-technician, canonical: "IT Help Desk Technician", aliases: ["IT Help Desk Technicians"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: web-developer, canonical: "Web Developer", aliases: ["Web Developers"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: program-coordinator, canonical: "Program Coordinator", aliases: ["Program Coordinators"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orientation-leader, canonical: "Orientation Leader", aliases: ["Orientation Leaders"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: first-year-trips-leader, canonical: "First-Year Trips Leader", aliases: ["First-Year Trips Leaders"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: outdoor-programs-leader, canonical: "Outdoor Programs Leader", aliases: ["Outdoor Programs Leaders"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: career-peer-advisor, canonical: "Career Peer Advisor", aliases: ["Career Peer Advisors"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: museum-assistant, canonical: "Museum Assistant", aliases: ["Museum Assistants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: art-gallery-attendant, canonical: "Art Gallery Attendant", aliases: ["Art Gallery Attendants"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: recycling-coordinator, canonical: "Recycling Coordinator", aliases: ["Recycling Coordinators"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sustainability-intern, canonical: "Sustainability Intern", aliases: ["Sustainability Interns"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: student-researcher, canonical: "Student Researcher", aliases: ["Student Researchers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali-developer, canonical: "DALI Developer", aliases: ["DALI Developers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali-designer, canonical: "DALI Designer", aliases: ["DALI Designers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: campus-dining-caterer, canonical: "Campus Dining Caterer", aliases: ["Campus Dining Caterers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: storeroom-helper, canonical: "Storeroom Helper", aliases: ["Storeroom Helpers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dish-room-worker, canonical: "Dish Room Worker", aliases: ["Dish Room Workers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

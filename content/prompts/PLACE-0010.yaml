@@ -6,11 +6,41 @@ family: place
 shape: recall
 slots: [2]
 status: draft
-lonePine: alumni-hall
-notAnswers: []
+lonePine: faulkner-recital-hall
+notAnswers: ["Baker Library", "Rauner Library", "Collis Common Ground", "Ramekin Cafe"]
 aliasRules: { stripSuffixes: [" Theater", " Auditorium", " Gallery", " Hall"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Spaulding Auditorium", "Moore Theater", "Bentley Theater", "Warner Bentley Theater", "Top of the Hop", "Courtyard Café", "Faulkner Recital Hall", "Jaffe-Friede Gallery", "Strauss Gallery", "Woodworking Shop", "Jewelry Studio", "Ceramics Studio", "Loew Auditorium", "Alumni Hall"]
+seed:
+  - "Spaulding Auditorium"
+  - "Moore Theater"
+  - "Bentley Theater"
+  - "Warner Bentley Theater"
+  - "Top of the Hop"
+  - "Courtyard Café"
+  - "Faulkner Recital Hall"
+  - "Jaffe-Friede Gallery"
+  - "Strauss Gallery"
+  - "Woodworking Shop"
+  - "Jewelry Studio"
+  - "Ceramics Studio"
+  - "Loew Auditorium"
+  - "Alumni Hall"
+  - "Daryl Roth Studio Theater"
+  - "Jack 1953 & Mac 2011 Morris Recital Hall"
+  - "Hodgson Family Dance Studio"
+  - "David A. Graves Stage"
+  - "Hinman Gallery"
+  - "Hood Museum Galleries"
+  - "Maffei Arts Plaza"
+  - "Hood Auditorium"
+  - "Hood Museum Atrium"
+  - "Hop Courtyard"
+  - "Performance Lab"
+  - "Jewelry Workshop"
+  - "Ceramics Workshop"
+  - "Woodworking Workshop"
+  - "Scene Shop"
+  - "Dance Studio"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-hop", kind: "wikipedia", page: "Hopkins Center for the Arts", pick: "links" }
@@ -18,17 +48,33 @@ harvest:
   - { source: "hopkins-center", kind: "page", pick: "links", maxWords: 5, keep: "Theater|Theatre|Auditorium|Hall|Gallery|Studio|Garage|Room", url: "https://hop.dartmouth.edu/" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Alumni Hall is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: faulkner-recital-hall, canonical: "Faulkner Recital Hall", aliases: ["Faulkner Recital Halls", "Faulkner Recital", "Faulkner Recitals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Faulkner Recital Hall is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: spaulding-auditorium, canonical: "Spaulding Auditorium", aliases: ["Spaulding Auditoriums", "Spaulding"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: moore-theater, canonical: "Moore Theater", aliases: ["Moore Theaters", "Moore", "Moores"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: bentley-theater, canonical: "Bentley Theater", aliases: ["Bentley Theaters", "Bentley"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: warner-bentley-theater, canonical: "Warner Bentley Theater", aliases: ["Warner Bentley Theaters", "Warner Bentley"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: top-of-the-hop, canonical: "Top of the Hop", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: courtyard-cafe, canonical: "Courtyard Café", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: faulkner-recital-hall, canonical: "Faulkner Recital Hall", aliases: ["Faulkner Recital Halls", "Faulkner Recital", "Faulkner Recitals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: warner-bentley-theater, canonical: "Warner Bentley Theater", aliases: ["Warner Bentley Theaters", "Warner Bentley"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: top-of-the-hop, canonical: "Top of the Hop", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: courtyard-cafe, canonical: "Courtyard Café", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: jaffe-friede-gallery, canonical: "Jaffe-Friede Gallery", aliases: ["Jaffe-Friede Galleries", "Jaffe-Friede"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: strauss-gallery, canonical: "Strauss Gallery", aliases: ["Strauss Galleries", "Strauss"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: woodworking-shop, canonical: "Woodworking Shop", aliases: ["Woodworking Shops"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: jewelry-studio, canonical: "Jewelry Studio", aliases: ["Jewelry Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ceramics-studio, canonical: "Ceramics Studio", aliases: ["Ceramics Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: loew-auditorium, canonical: "Loew Auditorium", aliases: ["Loew Auditoriums", "Loew", "Loews"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: loew-auditorium, canonical: "Loew Auditorium", aliases: ["Loew Auditoriums", "Loew", "Loews"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: alumni-hall, canonical: "Alumni Hall", aliases: ["Alumni Halls", "Alumni", "Alumnis"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: daryl-roth-studio-theater, canonical: "Daryl Roth Studio Theater", aliases: ["Daryl Roth Studio Theaters", "Daryl Roth Studio", "Daryl Roth Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jack-1953-mac-2011-morris-recital-hall, canonical: "Jack 1953 & Mac 2011 Morris Recital Hall", aliases: ["Jack 1953 & Mac 2011 Morris Recital Halls", "Jack 1953 & Mac 2011 Morris Recital", "Jack 1953 and Mac 2011 Morris Recital", "Jack 1953 & Mac 2011 Morris Recitals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hodgson-family-dance-studio, canonical: "Hodgson Family Dance Studio", aliases: ["Hodgson Family Dance Studios"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: david-a-graves-stage, canonical: "David A. Graves Stage", aliases: ["David A. Graves Stages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hinman-gallery, canonical: "Hinman Gallery", aliases: ["Hinman Galleries", "Hinman", "Hinmans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hood-museum-galleries, canonical: "Hood Museum Galleries", aliases: ["Hood Museum Gallery", "Hood Museum Gallerie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maffei-arts-plaza, canonical: "Maffei Arts Plaza", aliases: ["Maffei Arts Plazas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hood-auditorium, canonical: "Hood Auditorium", aliases: ["Hood Auditoriums", "Hood", "Hoods"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hood-museum-atrium, canonical: "Hood Museum Atrium", aliases: ["Hood Museum Atriums"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hop-courtyard, canonical: "Hop Courtyard", aliases: ["Hop Courtyards"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: performance-lab, canonical: "Performance Lab", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jewelry-workshop, canonical: "Jewelry Workshop", aliases: ["Jewelry Workshops"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ceramics-workshop, canonical: "Ceramics Workshop", aliases: ["Ceramics Workshops"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: woodworking-workshop, canonical: "Woodworking Workshop", aliases: ["Woodworking Workshops"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: scene-shop, canonical: "Scene Shop", aliases: ["Scene Shops"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dance-studio, canonical: "Dance Studio", aliases: ["Dance Studios"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

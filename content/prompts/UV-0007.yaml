@@ -6,34 +6,119 @@ family: hanover
 shape: recall
 slots: [4]
 status: draft
-lonePine: hanover-consumer-cooperative
-notAnswers: []
+lonePine: toy-trains-unlimited
+notAnswers: ["Lou's Restaurant & Bakery", "Murphy's on the Green", "Base Camp Cafe", "Tuk Tuk Thai", "Ramunto's"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["The "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Dartmouth Co-op", "Dartmouth Bookstore", "Left Bank Books", "Still North Books & Bar", "Hanover Food Co-op", "Tanzi’s", "CVS", "Ledyard National Bank", "Mascoma Bank", "Nugget Theaters", "Hanover Inn", "Rosey Jekes", "Long Ago & Far Away", "Howe Library", "Hanover Post Office", "Hanover Town Hall", "Dartmouth Coach", "Bank of America", "TD Bank", "Citizens Bank", "Hanover Consumer Cooperative"]
+seed:
+  - "Dartmouth Co-op"
+  - "Dartmouth Bookstore"
+  - "Left Bank Books"
+  - "Still North Books & Bar | Still North"
+  - "Hanover Food Co-op | Co-op Food Stores | Hanover Co-op"
+  - "Tanzi’s"
+  - "CVS"
+  - "Ledyard National Bank"
+  - "Mascoma Bank"
+  - "Nugget Theaters | The Nugget Theater | Nugget"
+  - "Hanover Inn"
+  - "Rosey Jekes"
+  - "Long Ago & Far Away"
+  - "Howe Library"
+  - "Hanover Post Office"
+  - "Hanover Town Hall"
+  - "Dartmouth Coach"
+  - "Bank of America"
+  - "TD Bank"
+  - "Citizens Bank"
+  - "Hanover Consumer Cooperative"
+  - "Lemon Tree Gifts"
+  - "Bean's Art Store"
+  - "Simon Pearce"
+  - "Pompanoosuc Mills"
+  - "Roberts Flowers"
+  - "Gnomon Copy"
+  - "Bar Harbor Bank & Trust"
+  - "Six South Street Hotel"
+  - "Verizon"
+  - "Hill Opticians"
+  - "The People's Barbershop"
+  - "Walt & Ernie's Barbershop"
+  - "Maven"
+  - "Revolution"
+  - "Red Kite Candy"
+  - "My Brigadeiro"
+  - "A2Z Toys"
+  - "Fourcorners Comics & Games"
+  - "Let's Play: Games and Hobbies"
+  - "Link's Music"
+  - "Whirled Records"
+  - "Toy Trains Unlimited"
+  - "Vault Video Games"
+  - "The Sea Gypsy"
+  - "Wren & Bluebird Boutique"
+  - "Crystal Cove at Pearl Island"
+  - "Furs by Susan"
+  - "Clarks Bostonian Outlet"
+  - "Coco's Bridal Boutique"
+  - "Dartmouth-Hitchcock Clinic"
+  - "Nugget Theater Gallery"
+  - "Dartmouth Athletics Store"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "wiki-hanover-nh", kind: "wikipedia", page: "Hanover, New Hampshire", sections: ["Economy", "Culture", "Arts"], pick: "links" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: hanover-consumer-cooperative, canonical: "Hanover Consumer Cooperative", aliases: ["Hanover Consumer Cooperatives"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hanover Consumer Cooperative is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: toy-trains-unlimited, canonical: "Toy Trains Unlimited", aliases: ["Toy Trains Unlimiteds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Toy Trains Unlimited is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: dartmouth-co-op, canonical: "Dartmouth Co-op", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-bookstore, canonical: "Dartmouth Bookstore", aliases: ["Dartmouth Bookstores"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: left-bank-books, canonical: "Left Bank Books", aliases: ["Left Bank Book"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: still-north-books-bar, canonical: "Still North Books & Bar", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hanover-food-co-op, canonical: "Hanover Food Co-op", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: tanzis, canonical: "Tanzi’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: cvs, canonical: "CVS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ledyard-national-bank, canonical: "Ledyard National Bank", aliases: ["Ledyard National Banks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mascoma-bank, canonical: "Mascoma Bank", aliases: ["Mascoma Banks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: nugget-theaters, canonical: "Nugget Theaters", aliases: ["Nugget Theater"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hanover-inn, canonical: "Hanover Inn", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: still-north-books-bar, canonical: "Still North Books & Bar", aliases: ["Still North"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-food-co-op, canonical: "Hanover Food Co-op", aliases: ["Co-op Food Stores", "Hanover Co-op"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tanzis, canonical: "Tanzi’s", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cvs, canonical: "CVS", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ledyard-national-bank, canonical: "Ledyard National Bank", aliases: ["Ledyard National Banks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mascoma-bank, canonical: "Mascoma Bank", aliases: ["Mascoma Banks"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nugget-theaters, canonical: "Nugget Theaters", aliases: ["The Nugget Theater", "Nugget", "Nugget Theater"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-inn, canonical: "Hanover Inn", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rosey-jekes, canonical: "Rosey Jekes", aliases: ["Rosey Jeke"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: long-ago-far-away, canonical: "Long Ago & Far Away", aliases: ["Long Ago & Far Aways"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: howe-library, canonical: "Howe Library", aliases: ["Howe Libraries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hanover-post-office, canonical: "Hanover Post Office", aliases: ["Hanover Post Offices"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: hanover-town-hall, canonical: "Hanover Town Hall", aliases: ["Hanover Town Halls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-coach, canonical: "Dartmouth Coach", aliases: ["Dartmouth Coachs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: bank-of-america, canonical: "Bank of America", aliases: ["Bank of Americas"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: td-bank, canonical: "TD Bank", aliases: ["TD Banks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: citizens-bank, canonical: "Citizens Bank", aliases: ["Citizens Banks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bank-of-america, canonical: "Bank of America", aliases: ["Bank of Americas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: td-bank, canonical: "TD Bank", aliases: ["TD Banks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: citizens-bank, canonical: "Citizens Bank", aliases: ["Citizens Banks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-consumer-cooperative, canonical: "Hanover Consumer Cooperative", aliases: ["Hanover Consumer Cooperatives"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lemon-tree-gifts, canonical: "Lemon Tree Gifts", aliases: ["Lemon Tree Gift"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beans-art-store, canonical: "Bean's Art Store", aliases: ["Bean's Art Stores"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: simon-pearce, canonical: "Simon Pearce", aliases: ["Simon Pearces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pompanoosuc-mills, canonical: "Pompanoosuc Mills", aliases: ["Pompanoosuc Mill"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: roberts-flowers, canonical: "Roberts Flowers", aliases: ["Roberts Flower"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gnomon-copy, canonical: "Gnomon Copy", aliases: ["Gnomon Copies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bar-harbor-bank-trust, canonical: "Bar Harbor Bank & Trust", aliases: ["Bar Harbor Bank & Trusts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: six-south-street-hotel, canonical: "Six South Street Hotel", aliases: ["Six South Street Hotels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: verizon, canonical: "Verizon", aliases: ["Verizons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hill-opticians, canonical: "Hill Opticians", aliases: ["Hill Optician"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-peoples-barbershop, canonical: "The People's Barbershop", aliases: ["The People's Barbershops", "People's Barbershops"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: walt-ernies-barbershop, canonical: "Walt & Ernie's Barbershop", aliases: ["Walt & Ernie's Barbershops"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maven, canonical: "Maven", aliases: ["Mavens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: revolution, canonical: "Revolution", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: red-kite-candy, canonical: "Red Kite Candy", aliases: ["Red Kite Candies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: my-brigadeiro, canonical: "My Brigadeiro", aliases: ["My Brigadeiros"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: a2z-toys, canonical: "A2Z Toys", aliases: ["A2Z Toy"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fourcorners-comics-games, canonical: "Fourcorners Comics & Games", aliases: ["Fourcorners Comics & Game"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lets-play-games-and-hobbies, canonical: "Let's Play: Games and Hobbies", aliases: ["Let's Play: Games and Hobby", "Let's Play: Games and Hobbie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: links-music, canonical: "Link's Music", aliases: ["Link's Musics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: whirled-records, canonical: "Whirled Records", aliases: ["Whirled Record"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vault-video-games, canonical: "Vault Video Games", aliases: ["Vault Video Game"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-sea-gypsy, canonical: "The Sea Gypsy", aliases: ["The Sea Gypsies", "Sea Gypsies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wren-bluebird-boutique, canonical: "Wren & Bluebird Boutique", aliases: ["Wren & Bluebird Boutiques"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: crystal-cove-at-pearl-island, canonical: "Crystal Cove at Pearl Island", aliases: ["Crystal Cove at Pearl Islands"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: furs-by-susan, canonical: "Furs by Susan", aliases: ["Furs by Susans"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: clarks-bostonian-outlet, canonical: "Clarks Bostonian Outlet", aliases: ["Clarks Bostonian Outlets"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cocos-bridal-boutique, canonical: "Coco's Bridal Boutique", aliases: ["Coco's Bridal Boutiques"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-hitchcock-clinic, canonical: "Dartmouth-Hitchcock Clinic", aliases: ["Dartmouth-Hitchcock Clinics"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: nugget-theater-gallery, canonical: "Nugget Theater Gallery", aliases: ["Nugget Theater Galleries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-athletics-store, canonical: "Dartmouth Athletics Store", aliases: ["Dartmouth Athletics Stores"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

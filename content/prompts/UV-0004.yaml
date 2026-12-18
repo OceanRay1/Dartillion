@@ -6,26 +6,74 @@ family: hanover
 shape: recall
 slots: [5]
 status: draft
-lonePine: thunderstorm
-notAnswers: ["rain", "weather"]
+lonePine: frost-heave
+notAnswers: ["rain", "weather", "Monsoon", "Hurricane Season", "Desert Heat", "Tropical Storm"]
 aliasRules: { stripSuffixes: [], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["mud season", "black ice", "nor’easter", "snow day", "freezing rain", "frost heave", "wind chill", "sleet", "slush", "leaf peeping", "peak foliage", "first snow", "stick season", "polar vortex", "whiteout", "flurries", "thaw", "January thaw", "Indian summer", "cold snap", "ice storm", "blizzard", "squall", "hoarfrost", "graupel", "rime ice", "sugaring season", "black fly season", "frostbite", "wintry mix", "snowbank", "icicles", "frozen pond", "lake effect", "heat wave", "thunderstorm"]
+seed:
+  - "mud season"
+  - "black ice"
+  - "nor’easter"
+  - "snow day"
+  - "freezing rain"
+  - "frost heave"
+  - "wind chill"
+  - "sleet"
+  - "slush"
+  - "leaf peeping"
+  - "peak foliage"
+  - "first snow"
+  - "stick season"
+  - "polar vortex"
+  - "whiteout"
+  - "flurries"
+  - "thaw"
+  - "January thaw"
+  - "Indian summer"
+  - "cold snap"
+  - "ice storm"
+  - "blizzard"
+  - "squall"
+  - "hoarfrost"
+  - "graupel"
+  - "rime ice"
+  - "sugaring season"
+  - "black fly season"
+  - "frostbite"
+  - "wintry mix"
+  - "snowbank"
+  - "icicles"
+  - "frozen pond"
+  - "lake effect"
+  - "heat wave"
+  - "thunderstorm"
+  - "Foliage"
+  - "Snowmelt"
+  - "Maple Sugaring"
+  - "Lake Effect Snow"
+  - "Powder Day"
+  - "Frost"
+  - "Deep Freeze"
+  - "Spring Thaw"
+  - "Fall Foliage"
+  - "Leaf Season"
+  - "Mud"
+  - "Pothole Season"
+  - "Cabin Fever"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: thunderstorm, canonical: "Thunderstorm", aliases: ["Thunderstorms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Thunderstorm is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: frost-heave, canonical: "Frost heave", aliases: ["Frost heaves"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Frost heave is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: mud-season, canonical: "Mud season", aliases: ["Mud seasons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: black-ice, canonical: "Black ice", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: noreaster, canonical: "Nor’easter", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: snow-day, canonical: "Snow day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: freezing-rain, canonical: "Freezing rain", aliases: ["Freezing rains"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: frost-heave, canonical: "Frost heave", aliases: ["Frost heaves"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: wind-chill, canonical: "Wind chill", aliases: ["Wind chills"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: sleet, canonical: "Sleet", aliases: ["Sleets"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: slush, canonical: "Slush", aliases: ["Slushs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: leaf-peeping, canonical: "Leaf peeping", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: slush, canonical: "Slush", aliases: ["Slushs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: leaf-peeping, canonical: "Leaf peeping", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: peak-foliage, canonical: "Peak foliage", aliases: ["Peak foliages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: first-snow, canonical: "First snow", aliases: ["First snows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: stick-season, canonical: "Stick season", aliases: ["Stick seasons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -45,9 +93,23 @@ answers:
   - { id: sugaring-season, canonical: "Sugaring season", aliases: ["Sugaring seasons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: black-fly-season, canonical: "Black fly season", aliases: ["Black fly seasons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: frostbite, canonical: "Frostbite", aliases: ["Frostbites"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wintry-mix, canonical: "Wintry mix", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: snowbank, canonical: "Snowbank", aliases: ["Snowbanks"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: icicles, canonical: "Icicles", aliases: ["Icicle"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: frozen-pond, canonical: "Frozen pond", aliases: ["Frozen ponds"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: lake-effect, canonical: "Lake effect", aliases: ["Lake effects"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: heat-wave, canonical: "Heat wave", aliases: ["Heat waves"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wintry-mix, canonical: "Wintry mix", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snowbank, canonical: "Snowbank", aliases: ["Snowbanks"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: icicles, canonical: "Icicles", aliases: ["Icicle"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frozen-pond, canonical: "Frozen pond", aliases: ["Frozen ponds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-effect, canonical: "Lake effect", aliases: ["Lake effects"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: heat-wave, canonical: "Heat wave", aliases: ["Heat waves"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thunderstorm, canonical: "Thunderstorm", aliases: ["Thunderstorms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: foliage, canonical: "Foliage", aliases: ["Foliages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: snowmelt, canonical: "Snowmelt", aliases: ["Snowmelts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: maple-sugaring, canonical: "Maple Sugaring", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lake-effect-snow, canonical: "Lake Effect Snow", aliases: ["Lake Effect Snows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: powder-day, canonical: "Powder Day", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: frost, canonical: "Frost", aliases: ["Frosts"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: deep-freeze, canonical: "Deep Freeze", aliases: ["Deep Freezes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: spring-thaw, canonical: "Spring Thaw", aliases: ["Spring Thaws"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fall-foliage, canonical: "Fall Foliage", aliases: ["Fall Foliages"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: leaf-season, canonical: "Leaf Season", aliases: ["Leaf Seasons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mud, canonical: "Mud", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pothole-season, canonical: "Pothole Season", aliases: ["Pothole Seasons"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cabin-fever, canonical: "Cabin Fever", aliases: ["Cabin Fevers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

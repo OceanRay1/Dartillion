@@ -1,0 +1,461 @@
+{{Short description|none}}
+{{more citations needed|date=December 2025}}
+{{Use American English|date=July 2025}}
+This is a '''list of rivers and significant streams in the [[U.S. state]] of [[New Hampshire]]'''.
+
+All watercourses named "River" (freshwater or tidal) are listed here, as well as other streams which are either subject to the [http://www.gencourt.state.nh.us/rsa/html/nhtoc/nhtoc-l-483-b.htm New Hampshire Comprehensive Shoreland Protection Act] or are more than {{convert|10|mi|km}} long.  New Hampshire rivers and streams qualify for state shoreland protection (and are listed here in '''bold''') if they are ''fourth-order'' or larger water bodies, based on the [[Strahler Stream Order|Strahler]] method of stream order classification.<ref>Strahler, A. N. (1952). "Dynamic basis of geomorphology". ''Geological Society of America Bulletin'', 63, 923–938.</ref>
+
+==By drainage basin==
+All New Hampshire rivers ultimately flow to the [[Atlantic Ocean]].  The list is sorted by major [[drainage basin]], running from north to south along the Atlantic coast, with respective tributaries arranged based on their entry into the main stream from mouth to source. Where several tributaries enter a single lake, they are listed running clockwise from the lake outlet.
+
+===Androscoggin River===
+[[Image:Androscoggin watershed.png|thumb|Androscoggin River watershed]]
+{{Tree list}}
+*'''[[Androscoggin River]]'''
+**'''[[Wild River (Androscoggin River tributary)|Wild River]]'''
+**[[Rattle River]]
+**'''[[Peabody River]]'''
+***[[West Branch Peabody River]]
+**[[Moose River (New Hampshire)|Moose River]]
+**'''[[Moose Brook (New Hampshire)|Moose Brook]]'''
+**[[Dead River (New Hampshire)|Dead River]]
+**[[Chickwolnepy Stream]]
+**[[Mollidgewock Brook]]
+**[[Clear Stream]]
+**'''[[Magalloway River]]'''
+***'''[[Dead Diamond River]]'''
+****'''[[Swift Diamond River]]'''
+****[[Little Dead Diamond River]]
+*****[[South Branch Little Dead Diamond River]]
+*****[[West Branch Little Dead Diamond River]]
+****'''[[West Branch Dead Diamond River]]'''
+****[[Middle Branch Dead Diamond River]]
+*****'''[[East Branch Dead Diamond River]]'''
+***[[Little Magalloway River]]
+****[[Middle Branch Little Magalloway River]]
+*****[[West Branch Little Magalloway River]]
+***[[West Branch Magalloway River]]
+{{Tree list/end}}
+
+===Saco River===
+[[Image:Sacorivermap.png|thumb|Saco River watershed]]
+{{Tree list}}
+*'''[[Saco River]]'''
+**'''[[Ossipee River]]'''
+***[[South River (Ossipee River tributary)|South River]]
+***''[[Ossipee Lake]]''
+****'''[[Pine River (New Hampshire)|Pine River]]'''
+*****[[Beech River (New Hampshire)|Beech River]]
+******[[Dan Hole River]]
+****[[Lovell River]]
+****'''[[Bearcamp River]]'''
+*****[[Chocorua River]]
+*****[[Swift River (Bearcamp River tributary)]]
+******[[Mill Brook (Swift River tributary)|Mill Brook]]
+******[[Wonalancet River]]
+*****[[Cold River (Bearcamp River tributary)]]
+******[[Whiteface River (New Hampshire)|Whiteface River]]
+*******[[East Branch Whiteface River]]
+****[[West Branch (New Hampshire)|West Branch]]
+*****[[Deer River (New Hampshire)|Deer River]]
+**[[Shepards River]]
+**[[Cold River (Maine – New Hampshire)]]
+***[[Little Cold River]]
+***[[Mad River (Cold River tributary)|Mad River]]
+****[[South Branch Mad River]]
+****[[Middle Branch Mad River]]
+**'''[[Swift River (Saco River tributary)]]'''
+***'''[[Pequawket Brook]]'''
+**[[East Branch Saco River]]
+***[[East Fork East Branch Saco River]]
+**[[Ellis River (New Hampshire)|Ellis River]]
+***[[Wildcat Brook]]
+***[[New River (New Hampshire)|New River]]
+***[[Cutler River (New Hampshire)|Cutler River]]
+**[[Rocky Branch (New Hampshire)|Rocky Branch]]
+**[[Sawyer River]]
+**[[Dry River (New Hampshire)|Dry River]]
+{{Tree list/end}}
+
+===Piscataqua River and New Hampshire Atlantic coast===
+{{Tree list}}
+*[[Piscataqua River]] (tidal)
+**''[[Great Bay (New Hampshire)|Great Bay]]'' (tidal)
+***'''[[Bellamy River]]'''
+***[[Oyster River (New Hampshire)|Oyster River]]
+****[[Bunker Creek (New Hampshire)|Bunker Creek]]
+***[[Winnicut River]]
+***[[Squamscott River]] (tidal)
+****'''[[Exeter River]]'''
+*****[[Little River (Exeter, New Hampshire)]]
+*****[[Little River (Brentwood, New Hampshire)]]
+***'''[[Lamprey River]]'''
+****[[Piscassic River]]
+*****[[Fresh River (New Hampshire)|Fresh River]]
+****[[Little River (Lamprey River tributary)]]
+****'''[[North River (New Hampshire)|North River]]'''
+*****'''[[Bean River]]'''
+****[[Pawtuckaway River]]
+****[[North Branch River]]
+**'''[[Cocheco River]]'''
+***'''[[Isinglass River]]'''
+****[[Berrys River]]
+***[[Rattlesnake River]]
+***[[Mad River (Cocheco River tributary)|Mad River]]
+***[[Ela River]]
+**'''[[Salmon Falls River]]'''
+***[[Branch River (New Hampshire)|Branch River]]
+****[[Jones Brook]]
+{{Tree list/end}}
+*[[Little River (New Hampshire Atlantic coast)|Little River]]
+{{Tree list}}
+*[[Hampton River (New Hampshire)|Hampton River]] (tidal)
+**[[Blackwater River (Massachusetts-New Hampshire)|Blackwater River]] (tidal)
+**[[Browns River (New Hampshire)|Browns River]]
+**[[Hampton Falls River]]
+**[[Taylor River (New Hampshire)|Taylor River]]
+***[[Drakes River]]
+***[[Old River (New Hampshire)|Old River]]
+{{Tree list/end}}
+
+===Merrimack River===
+[[Image:Merrimackrivermap.png|thumb|Merrimack River watershed]]
+{{Tree list}}
+*'''[[Merrimack River]]'''
+**[[Powwow River]]
+***[[Back River (Powwow River tributary)|Back River]]
+**[[Little River (Merrimack River tributary)|Little River]]
+**'''[[Spicket River]]'''
+**'''[[Beaver Brook (Merrimack River tributary)|Beaver Brook]]'''
+**[[Salmon Brook (Merrimack River tributary)|Salmon Brook]]
+**'''[[Nashua River]]'''
+***'''[[Nissitissit River]]'''
+**'''[[Souhegan River]]'''
+***'''[[Baboosic Brook]]'''
+***[[Purgatory Brook]]
+***'''[[Stony Brook (Souhegan River tributary)|Stony Brook]]'''
+***[[South Branch Souhegan River]]
+***[[West Branch Souhegan River]]
+**'''[[Cohas Brook]]'''
+***'''[[Little Massabesic Brook-Sucker Brook|Sucker Brook]]'''
+****'''[[Little Massabesic Brook-Sucker Brook|Little Massabesic Brook]]'''
+**'''[[Piscataquog River]]'''
+***'''[[South Branch Piscataquog River]]'''
+****[[Middle Branch Piscataquog River]]
+**[[Black Brook (Merrimack River tributary)|Black Brook]]
+**'''[[Suncook River]]'''
+***[[Bear Brook (Suncook River tributary)|Bear Brook]]
+***[[Little Suncook River]]
+***[[Big River (New Hampshire)|Big River]]
+****[[Little River (Big River tributary)|Little River]]
+**'''[[Soucook River]]'''
+**'''[[Turkey River (New Hampshire)|Turkey River]]'''
+**'''[[Contoocook River]]'''
+***'''[[Blackwater River (Contoocook River tributary)|Blackwater River]]'''
+****'''[[Frazier Brook]]'''
+***'''[[Warner River]]'''
+****[[Lane River]]
+****[[West Branch Warner River]]
+***'''[[North Branch Contoocook River]]'''
+****[[Beards Brook]]
+*****[[Shedd Brook]]
+***'''[[Nubanusit Brook]]'''
+***[[Gridley River]]
+**'''[[Pemigewasset River]]'''
+***'''[[Smith River (Pemigewasset River tributary)|Smith River]]'''
+***'''[[Newfound River (New Hampshire)|Newfound River]]'''
+****''[[Newfound Lake]]''
+*****'''[[Fowler River]]'''
+*****[[Cockermouth River]]
+***[[Squam River]]
+***'''[[Baker River (New Hampshire)|Baker River]]'''
+****'''[[South Branch Baker River]]'''
+****[[East Branch Baker River]]
+***[[Beebe River]]
+***[[Mad River (Pemigewasset River tributary)|Mad River]]
+****[[West Branch Mad River]]
+***'''[[Moosilauke Brook]]'''
+****[[Lost River (New Hampshire)|Lost River]]
+***'''[[East Branch Pemigewasset River]]'''
+****[[North Fork East Branch Pemigewasset River]]
+**'''[[Winnipesaukee River]]'''
+***[[Tioga River (New Hampshire)|Tioga River]]
+***''[[Lake Winnipesaukee]]''
+****[[Red Hill River]]
+****[[Melvin River]]
+****[[Merrymeeting River]]
+****[[Gunstock River]]
+{{Tree list/end}}
+
+===Connecticut River===
+[[Image:Connecticut_River_Map.png|thumb|Connecticut River watershed]]
+{{Tree list}}
+*'''[[Connecticut River]]'''
+**''[[Millers River]]''
+***[[Tarbell Brook]]
+***[[North Branch Millers River]]
+**'''[[Ashuelot River]]'''
+***'''[[Mirey Brook]]'''
+***'''[[South Branch Ashuelot River]]'''
+***'''[[The Branch]]'''
+****[[Otter Brook (Ashuelot River tributary)|Otter Brook]]
+**'''[[Partridge Brook]]'''
+**'''[[Cold River (Connecticut River tributary)|Cold River]]'''
+***[[Great Brook (Cold River tributary)|Great Brook]]
+**[[Little Sugar River (New Hampshire)|Little Sugar River]]
+**'''[[Sugar River (New Hampshire)|Sugar River]]'''
+***'''[[North Branch Sugar River]]'''
+****'''[[Stocker Brook]]'''
+***[[South Branch Sugar River]]
+**[[Blow-me-down Brook]]
+**'''[[Mascoma River]]'''
+***[[Knox River]]
+***[[Indian River (New Hampshire)|Indian River]]
+**'''[[Mink Brook]]'''
+**[[Oliverian Brook]]
+**'''[[Ammonoosuc River]]'''
+***[[Wild Ammonoosuc River]]
+***'''[[Gale River]]'''
+****[[Ham Branch]]
+****[[North Branch Gale River]]
+****[[South Branch Gale River]]
+***[[Little River (Ammonoosuc River tributary)|Little River]]
+***[[Zealand River]]
+**[[Johns River (New Hampshire)|Johns River]]
+**'''[[Israel River]]'''
+***[[South Branch Israel River]]
+**'''[[Upper Ammonoosuc River]]'''
+***[[Nash Stream]]
+***[[Phillips Brook]]
+***[[North Branch Upper Ammonoosuc River]]
+***[[West Branch Upper Ammonoosuc River]]
+**[[Simms Stream]]
+**'''[[Mohawk River (New Hampshire)|Mohawk River]]'''
+***[[East Branch Mohawk River (New Hampshire)|East Branch Mohawk River]]
+***[[West Branch Mohawk River (New Hampshire)|West Branch Mohawk River]]
+**[[Halls Stream]]
+**[[Indian Stream]]
+**[[Perry Stream]]
+{{Tree list/end}}
+
+==Alphabetically==
+{{Div col|colwidth=20em}}
+*'''[[Ammonoosuc River]]'''
+*'''[[Androscoggin River]]'''
+*'''[[Ashuelot River]]'''
+*'''[[Baboosic Brook]]'''
+*[[Back River (Powwow River tributary)|Back River]]
+*'''[[Baker River (New Hampshire)|Baker River]]'''
+*'''[[Bean River]]'''
+*[[Bear Brook (Suncook River tributary)|Bear Brook]]
+*'''[[Bearcamp River]]'''
+*[[Beards Brook]]
+*'''[[Beaver Brook (Merrimack River tributary)|Beaver Brook]]'''
+*[[Beebe River]]
+*[[Beech River (New Hampshire)|Beech River]]
+*'''[[Bellamy River]]'''
+*[[Berrys River]]
+*[[Big River (New Hampshire)|Big River]]
+*[[Black Brook (Merrimack River tributary)|Black Brook]]
+*'''[[Blackwater River (Contoocook River tributary)]]'''
+*[[Blackwater River (Massachusetts-New Hampshire)]]
+*[[Blow-me-down Brook]]
+*[[Branch River (New Hampshire)|Branch River]]
+*[[Browns River (New Hampshire)|Browns River]]
+*[[Bunker Creek (New Hampshire)|Bunker Creek]]
+*[[Chickwolnepy Stream]]
+*[[Clear Stream]]
+*[[Chocorua River]]
+*'''[[Cocheco River]]'''
+*[[Cockermouth River]]
+*'''[[Cohas Brook]]'''
+*[[Cold River (Bearcamp River tributary)]]
+*'''[[Cold River (Connecticut River tributary)]]'''
+*[[Cold River (Maine – New Hampshire)]]
+*'''[[Connecticut River]]'''
+*'''[[Contoocook River]]'''
+*[[Cutler River (New Hampshire)|Cutler River]]
+*[[Dan Hole River]]
+*[[Dead River (New Hampshire)|Dead River]]
+*'''[[Dead Diamond River]]'''
+*[[Deer River (New Hampshire)|Deer River]]
+*[[Drakes River]]
+*[[Dry River (New Hampshire)|Dry River]]
+*[[East Branch Baker River]]
+*'''[[East Branch Dead Diamond River]]'''
+*[[East Branch Mohawk River (New Hampshire)|East Branch Mohawk River]]
+*'''[[East Branch Pemigewasset River]]'''
+*[[East Branch Saco River]]
+*[[East Branch Whiteface River]]
+*[[East Fork East Branch Saco River]]
+*[[Ela River]]
+*[[Ellis River (New Hampshire)|Ellis River]]
+*'''[[Exeter River]]'''
+*'''[[Fowler River]]'''
+*'''[[Frazier Brook]]'''
+*[[Fresh River (New Hampshire)|Fresh River]]
+*'''[[Gale River]]'''
+*[[Great Brook (Cold River tributary)|Great Brook]]
+*[[Gridley River]]
+*[[Gunstock River]]
+*[[Halls Stream]]
+*[[Ham Branch]]
+*[[Hampton River (New Hampshire)|Hampton River]]
+*[[Hampton Falls River]]
+*[[Indian River (New Hampshire)|Indian River]]
+*[[Indian Stream]]
+*'''[[Isinglass River]]'''
+*'''[[Israel River]]'''
+*[[Johns River (New Hampshire)|Johns River]]
+*[[Jones Brook]]
+*[[Knox River]]
+*'''[[Lamprey River]]'''
+*[[Lane River]]
+*[[Little River (Ammonoosuc River tributary)]]
+*[[Little River (Big River tributary)]]
+*[[Little River (Brentwood, New Hampshire)]]
+*[[Little River (Exeter, New Hampshire)]]
+*[[Little River (Lamprey River tributary)]]
+*[[Little River (Merrimack River tributary)]]
+*[[Little River (New Hampshire Atlantic coast)]]
+*[[Little Cold River]]
+*[[Little Dead Diamond River]]
+*[[Little Magalloway River]]
+*'''[[Little Massabesic Brook-Sucker Brook|Little Massabesic Brook]]'''
+*[[Little Sugar River (New Hampshire)|Little Sugar River]]
+*[[Little Suncook River]]
+*[[Lost River (New Hampshire)|Lost River]]
+*[[Lovell River]]
+*[[Mad River (Cocheco River tributary)]]
+*[[Mad River (Cold River tributary)]]
+*[[Mad River (Pemigewasset River tributary)]]
+*'''[[Magalloway River]]'''
+*'''[[Mascoma River]]'''
+*[[Melvin River]]
+*'''[[Merrimack River]]'''
+*[[Merrymeeting River]]
+*[[Middle Branch Dead Diamond River]]
+*[[Middle Branch Little Magalloway River]]
+*[[Middle Branch Mad River]]
+*[[Middle Branch Piscataquog River]]
+*[[Mill Brook (Swift River tributary)|Mill Brook]]
+*'''[[Mink Brook]]'''
+*'''[[Mirey Brook]]'''
+*'''[[Mohawk River (New Hampshire)|Mohawk River]]'''
+*[[Mollidgewock Brook]]
+*'''[[Moose Brook (New Hampshire)|Moose Brook]]'''
+*[[Moose River (New Hampshire)|Moose River]]
+*'''[[Moosilauke Brook]]'''
+*[[Nash Stream]]
+*'''[[Nashua River]]'''
+*[[New River (New Hampshire)|New River]]
+*'''[[Newfound River (New Hampshire)|Newfound River]]'''
+*'''[[Nissitissit River]]'''
+*'''[[North River (New Hampshire)|North River]]'''
+*[[North Branch River]]
+*'''[[North Branch Contoocook River]]'''
+*[[North Branch Gale River]]
+*[[North Branch Millers River]]
+*'''[[North Branch Sugar River]]'''
+*[[North Branch Upper Ammonoosuc River]]
+*[[North Fork East Branch Pemigewasset River]]
+*'''[[Nubanusit Brook]]'''
+*[[Old River (New Hampshire)|Old River]]
+*[[Oliverian Brook]]
+*'''[[Ossipee River]]'''
+*[[Otter Brook (Ashuelot River tributary)|Otter Brook]]
+*[[Oyster River (New Hampshire)|Oyster River]]
+*'''[[Partridge Brook]]'''
+*[[Pawtuckaway River]]
+*'''[[Peabody River]]'''
+*'''[[Pemigewasset River]]'''
+*'''[[Pequawket Brook]]'''
+*[[Perry Stream]]
+*[[Phillips Brook]]
+*'''[[Pine River (New Hampshire)|Pine River]]'''
+*[[Piscassic River]]
+*[[Piscataqua River]]
+*'''[[Piscataquog River]]'''
+*[[Powwow River]]
+*[[Purgatory Brook]]
+*[[Rattle River]]
+*[[Rattlesnake River]]
+*[[Red Hill River]]
+*[[Rocky Branch (New Hampshire)|Rocky Branch]]
+*'''[[Saco River]]'''
+*[[Salmon Brook (Merrimack River tributary)|Salmon Brook]]
+*'''[[Salmon Falls River]]'''
+*[[Sawyer River]]
+*[[Shedd Brook]]
+*[[Shepards River]]
+*[[Simms Stream]]
+*'''[[Smith River (Pemigewasset River tributary)|Smith River]]'''
+*'''[[Soucook River]]'''
+*'''[[Souhegan River]]'''
+*[[South River (Ossipee River tributary)|South River]]
+*'''[[South Branch Ashuelot River]]'''
+*'''[[South Branch Baker River]]'''
+*[[South Branch Gale River]]
+*[[South Branch Israel River]]
+*[[South Branch Little Dead Diamond River]]
+*[[South Branch Mad River]]
+*'''[[South Branch Piscataquog River]]'''
+*[[South Branch Souhegan River]]
+*[[South Branch Sugar River]]
+*'''[[Spicket River]]'''
+*[[Squam River]]
+*[[Squamscott River]]
+*'''[[Stocker Brook]]'''
+*'''[[Stony Brook (Souhegan River tributary)|Stony Brook]]'''
+*'''[[Little Massabesic Brook-Sucker Brook|Sucker Brook]]'''
+*'''[[Sugar River (New Hampshire)|Sugar River]]'''
+*'''[[Suncook River]]'''
+*[[Swift River (Bearcamp River tributary)]]
+*'''[[Swift River (Saco River tributary)]]'''
+*'''[[Swift Diamond River]]'''
+*[[Tarbell Brook]]
+*[[Taylor River (New Hampshire)|Taylor River]]
+*'''[[The Branch]]'''
+*[[Tioga River (New Hampshire)|Tioga River]]
+*'''[[Turkey River (New Hampshire)|Turkey River]]'''
+*'''[[Upper Ammonoosuc River]]'''
+*'''[[Warner River]]'''
+*[[West Branch (New Hampshire)]]
+*'''[[West Branch Dead Diamond River]]'''
+*[[West Branch Little Dead Diamond River]]
+*[[West Branch Little Magalloway River]]
+*[[West Branch Mad River]]
+*[[West Branch Magalloway River]]
+*[[West Branch Mohawk River (New Hampshire)|West Branch Mohawk River]]
+*[[West Branch Peabody River]]
+*[[West Branch Souhegan River]]
+*[[West Branch Upper Ammonoosuc River]]
+*[[West Branch Warner River]]
+*[[Whiteface River (New Hampshire)|Whiteface River]]
+*'''[[Wild River (Androscoggin River tributary)|Wild River]]'''
+*[[Wild Ammonoosuc River]]
+*[[Wildcat Brook]]
+*[[Winnicut River]]
+*'''[[Winnipesaukee River]]'''
+*[[Wonalancet River]]
+*[[Zealand River]]
+{{Div col end}}
+
+==See also==
+*[[Outline of New Hampshire]]
+*[[List of National Wild and Scenic Rivers#New Hampshire|List of National Wild and Scenic Rivers]] in New Hampshire
+*[[List of rivers of the United States]]
+
+==References==
+<references/>
+
+==External links==
+* [https://waterdata.usgs.gov/nh/nwis/current/?type=flow New Hampshire streamflow data from the USGS]
+* {{web archive|url=https://web.archive.org/web/20120112131855/http://cfpub.epa.gov/surf/state.cfm?statepostal=NH|title=New Hampshire watersheds from the EPA}}
+
+{{Rivers in the United States}}
+{{Rivers of New Hampshire}}
+
+[[Category:Rivers of New Hampshire| ]]
+[[Category:Lists of landforms of New Hampshire|Rivers]]
+[[Category:Lists of rivers of the United States by state|New Hampshire]]

@@ -1,0 +1,1288 @@
+{{Short description|None}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+[[Image:Harvard University Massachusetts Hall.jpg|thumb|right|Massachusetts Hall at [[Harvard University]]|alt=A red brick building at Harvard University]]
+[[File:Old Chapel.jpg|thumb|right|[[Old Chapel (Amherst, Massachusetts)|Old Chapel]] at the [[University of Massachusetts Amherst]] with the [[W. E. B. Du Bois Library]] in the background|alt=A building with a steeple in the foreground with a brick-clad structure in the brackground]]
+
+There are 100 colleges and universities in the Commonwealth of [[Massachusetts]] that are listed under the [[Carnegie Classification of Institutions of Higher Education]].<ref name="Carnegie1">{{cite web|url=http://carnegieclassifications.iu.edu/lookup/lookup.php|title=Institution Lookup|publisher=[[Carnegie Classification of Institutions of Higher Education]]|access-date=5 January 2016|archive-date=12 July 2016|archive-url=https://web.archive.org/web/20160712132737/http://carnegieclassifications.iu.edu/lookup/lookup.php|url-status=live}}</ref> Of Massachusetts post-secondary institutions, 93 are officially recognized by the [[New England Commission of Higher Education]] (NECHE), while most are accredited by [[List of recognized higher education accreditation organizations|multiple higher education accreditation agencies]].
+
+These institutions include fourteen [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|research universities]], twenty-one [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|master's universities]], and thirty-four [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|special-focus institutions]]. Eighty-five of Massachusetts' post-secondary institutions are private, of which five are [[For-profit higher education in the United States|for-profit]]. Thirty of the state's post-secondary institutions are public, a number which excludes the [[Massachusetts Institute of Technology]], which was founded by the [[Morrill Land-Grant Acts]], but later became a private institution.<ref name="Kneeland">{{cite web |last=Kneeland |first=Samuel |url=http://libraries.mit.edu/archives/mithistory/pdf/house260.pdf |title=Committee Report:Conservatory of Art and Science |publisher=Massachusetts House of Representatives, House No. 260 |date=March 1859 |access-date=29 September 2014 |archive-url=https://web.archive.org/web/20100612090711/http://libraries.mit.edu/archives/mithistory/pdf/house260.pdf |archive-date=12 June 2010 |url-status=dead }}</ref><ref>{{cite book|last1=Stratton|first1=Julius Adams|last2=Mannix|first2=Loretta H.|title=Mind and Hand: The Birth of MIT|pages=251–276|chapter=The Land-Grant Act of 1862|isbn=978-0-262-19524-9|publisher=[[MIT Press]]|year=2005}}</ref><ref name="LoC">{{cite news|title=Morrill Act:Primary Documents of American History|url=https://www.loc.gov/rr/program/bib/ourdocs/Morrill.html|access-date=10 February 2016|work=[[Library of Congress]]|date=2016|archive-date=16 February 2016|archive-url=https://web.archive.org/web/20160216184229/https://www.loc.gov/rr/program/bib/ourdocs/Morrill.html|url-status=live}}</ref>
+
+[[Harvard University]] is the state's oldest post-secondary institution, having been founded in 1636.<ref name=AH>{{cite web|title=About Harvard|url=http://www.harvard.edu/about-harvard|publisher=[[Harvard University]]|access-date=20 August 2014|archive-date=20 August 2014|archive-url=https://web.archive.org/web/20140820173841/http://www.harvard.edu/about-harvard|url-status=live}}</ref> [[Boston University]] is the state's largest institution of higher learning in terms of enrollment, having 36,624 students in the fall of 2023 while [[Conway School of Landscape Design]] is the state's smallest college with an enrollment of 18.<ref>{{Cite web |title=College Navigator - Boston University |url=https://nces.ed.gov/collegenavigator/?q=boston+university&s=all&id=164988#enrolmt |access-date=2025-06-19 |website=nces.ed.gov}}</ref><ref name="NCES-CSLD">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=166124|title=College Navigator - Conway School of Landscape Design|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2014-05-18|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002526/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=166124|url-status=live}}</ref> The [[University of Massachusetts Amherst]] is the state's largest public university, with an enrollment of 28,518 students.<ref name="NCES-UMA">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166629|title=College Navigator - University of Massachusetts-Amherst|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2014-08-20|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820230620/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166629|url-status=live}}</ref> Massachusetts is also home to a number of internationally recognized universities, including Harvard and the Massachusetts Institute of Technology, which are ranked among the top ten universities in the world.<ref name=USNews>{{cite news|title=Best Global Universities Rankings |url=https://www.usnews.com/education/best-global-universities/rankings |access-date=29 December 2015 |publisher=[[US News]] |date=29 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20161022072047/http://www.usnews.com/education/best-global-universities/rankings |archive-date=22 October 2016 }}</ref><ref name=THE>{{cite web|title=World University Rankings|date=30 September 2015|url=https://www.timeshighereducation.com/world-university-rankings/2016/world-ranking#!/page/0/length/25|publisher=[[Times Higher Education]]|access-date=8 January 2016|archive-date=31 October 2016 |archive-url=https://web.archive.org/web/20161031030023/https://www.timeshighereducation.com/world-university-rankings/2016/world-ranking#!/page/0/length/25|url-status=live}}</ref><ref>{{Cite web |date=2025-06-18 |title=QS World University Rankings 2026: Top global universities |url=https://www.topuniversities.com/world-university-rankings |access-date=2025-06-19 |website=Top Universities |language=en}}</ref>
+
+The University of Massachusetts Amherst is the state's sole public [[land-grant university]], and is the flagship institution of the [[University of Massachusetts]] system.<ref name="LGU1">{{Cite web |url=http://www.csrees.usda.gov/qlinks/partners/partners_map.pdf |title=Map of Land-Grant Colleges and Universities |publisher=[[United States Department of Agriculture]], Cooperative State Research, Education, and Extension Service |url-status=dead |access-date=December 9, 2016 |archive-url=https://web.archive.org/web/20140824010105/http://www.csrees.usda.gov/qlinks/partners/partners_map.pdf|archive-date=24 August 2014}}</ref> There are also eleven Catholic post-secondary institutions, including [[Boston College]], the [[College of the Holy Cross]], [[Merrimack College]] and [[Stonehill College]]. There are also two [[Judaism|Judaic]] post-secondary institutions in Massachusetts, [[Brandeis University]] and [[Hebrew College]]. The state has four medical schools: [[Boston University School of Medicine]], [[Harvard Medical School]], the [[University of Massachusetts Medical School]], and [[Tufts University School of Medicine]]. There are eight law schools which are [[Educational accreditation|accredited]] by the [[American Bar Association]] and one, [[Massachusetts School of Law]], which is not ABA accredited but instead [[Higher education accreditation in the United States|accredited]] by the New England Commission of Higher Education.<ref name="ABA1">{{Cite web |url=http://www.americanbar.org/groups/legal_education/resources/aba_approved_law_schools/by_year_approved.html|title=ABA-Approved Law Schools by Year|publisher=[[American Bar Association]]|access-date=August 20, 2014|archive-date=October 20, 2021|archive-url=https://web.archive.org/web/20211020180951/http://www.americanbar.org/groups/legal_education/resources/aba_approved_law_schools/by_year_approved.html|url-status=live}}</ref>
+
+==Current institutions==
+{| class="wikitable sortable" style="text-align:left;"
+! scope="col" | School
+! scope="col" | Location{{#tag:ref|Based on the [[Carnegie Classification of Institutions of Higher Education]].|group="note"}}
+! scope="col" | Control<ref name="Carnegie1"/>
+! scope="col" | Type<ref name="Carnegie1"/>
+! scope="col" data-sort-type="number"| Enrollment (fall 2024)<ref>Unless otherwise noted.</ref><ref>{{cite web |title=College Navigator - Massachusetts |url=https://nces.ed.gov/collegenavigator/?s=MA&pg=1 |publisher=National Center for Education Statistics}}</ref>
+! scope="col" | Founded
+! scope="col" class="unsortable" | Accreditation<ref name="Navigator">{{cite web |url=http://nces.ed.gov/collegenavigator/?s=MA |title=College Navigator |publisher=[[United States Department of Education]] [[Institute of Education Sciences]] |access-date=26 May 2014 |archive-date=7 April 2014 |archive-url=https://web.archive.org/web/20140407084734/http://nces.ed.gov/collegenavigator/?s=MA |url-status=live }}</ref>
+|-
+!scope="row" | [[American International College]]
+| [[Springfield, Massachusetts|Springfield]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |2,037
+| align="center" |1885<ref name="NCES-AIC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&id=164447|title=College Navigator - American International College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-04-19|archive-url=https://web.archive.org/web/20140419044225/http://nces.ed.gov/collegenavigator/?s=MA&id=164447|url-status=live}}</ref>
+| align="center" |[[American Occupational Therapy Association|AOTA]], [[American Physical Therapy Association|APTA]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-AIC />
+|-
+!scope="row" | [[Amherst College]]
+| [[Amherst, Massachusetts|Amherst]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |1,914
+| align="center" |1821<ref name="NCES-AC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&id=164447|title=College Navigator - Amherst College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-04-19|archive-url=https://web.archive.org/web/20140419044225/http://nces.ed.gov/collegenavigator/?s=MA&id=164447|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-AC />
+|-
+!scope="row" | [[Assumption University (Worcester)|Assumption University]]
+| [[Worcester, Massachusetts|Worcester]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |2,037
+| align="center" |1904<ref name="NCES-Assumption">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&id=164562|title=College Navigator - Assumption College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-04-19|archive-url=https://web.archive.org/web/20140419044502/http://nces.ed.gov/collegenavigator/?s=MA&id=164562|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]], [[Commission on Collegiate Nursing Education|CCNE]]<ref name=NCES-Assumption />
+|-
+!scope="row" | [[Babson College]]
+| [[Wellesley, Massachusetts|Wellesley]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |3,932
+| align="center" |1919<ref name="NCES-Babson">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&id=164580|title=College Navigator - Babson College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2016-03-04|archive-url=https://web.archive.org/web/20160304210159/http://nces.ed.gov/collegenavigator/?s=MA&id=164580|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-Babson />
+|-
+!scope="row" | [[Bay Path University]]
+| [[Longmeadow, Massachusetts|Longmeadow]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |2,605
+| align="center" |1897<ref name="NCES-BayPath">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&id=164632|title=College Navigator - Bay Path University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819090259/http://nces.ed.gov/collegenavigator/?s=MA&id=164632|url-status=live}}</ref>
+| align="center" |[[American Occupational Therapy Association|AOTA]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BayPath />
+|-
+!scope="row" | [[Benjamin Franklin Cummings Institute of Technology]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate/associate's college]]
+| align="center" |744
+| align="center" |1908<ref name="NCES-BFIT">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165884|title=College Navigator - Benjamin Franklin Institute of Technology|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2016-03-04|archive-url=https://web.archive.org/web/20160304070303/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165884|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BFIT />
+|-
+!scope="row" | [[Bentley University]]
+| [[Waltham, Massachusetts|Waltham]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |5,333
+| align="center" |1917<ref name="NCES-BENT">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164739|title=College Navigator - Bentley University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512225148/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164739|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BENT />
+|-
+!scope="row" | [[Berklee College of Music]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |8,369
+| align="center" |1945<ref name="NCES-BERK">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164748|title=College Navigator - Berklee College of Music|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512215513/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164748|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BERK />
+|-
+!scope="row" | [[Berkshire Community College]]
+| [[Pittsfield, Massachusetts|Pittsfield]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" |1,694
+| align="center" |1960<ref name="NCES-BERKCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164775|title=College Navigator - Berkshire Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512223701/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164775|url-status=live}}</ref>
+| align="center" |[[American Physical Therapy Association|APTA]], [[Accreditation Commission for Education in Nursing|ACEN]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BERKCC />
+|-
+!scope="row" | [[Boston Architectural College]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |853
+| align="center" |1889<ref name="NCES-BAC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164872|title=College Navigator - Boston Architectural College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512230914/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164872|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BAC />
+|-
+!scope="row" | [[Boston Baptist College]]
+| [[Milton, Massachusetts|Milton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |43
+| align="center" |1976<ref name="NCES-BBC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164924|title=College Navigator - Boston Architectural College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512215053/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164924|url-status=live}}</ref>
+| align="center" |[[Transnational Association of Christian Colleges and Schools|TRACS]]
+|-
+!scope="row" | [[Boston College]]
+| [[Chestnut Hill, Massachusetts|Chestnut Hill]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]
+| align="center" |15,234<ref>{{cite web |title=Common Data Set Fall 2025 |url=https://www.bc.edu/bc-web/sites/common-data-set.html |publisher=Boston College}}</ref>
+| align="center" |1863<ref name="NCES-BC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164924|title=College Navigator - Boston College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512215053/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164924|url-status=live}}</ref>
+| align="center" | [[American Association of Nurse Anesthesiology|AANA]], [[American Bar Association|ABA]], [[American Psychological Association|APA]], [[Association of Theological Schools|ATS]], [[Commission on Collegiate Nursing Education|CNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BC />
+|-
+!scope="row" | [[Boston Graduate School of Psychoanalysis]]
+| [[Brookline, Massachusetts|Brookline]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |169
+| align="center" |1973<ref name="NCES-BGSP">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164915|title=College Navigator - Boston Graduate School of Psychoanalysis Inc|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2016-03-04|archive-url=https://web.archive.org/web/20160304045837/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164915|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BGSP />
+|-
+!scope="row" | [[Boston University]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]
+| align="center" |37,737
+| align="center" |1839<ref name="NCES-BU">{{cite web |title=College Navigator - Boston University |url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164988 |url-status=live |archive-url=https://web.archive.org/web/20140512221310/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=164988 |archive-date=2014-05-12 |access-date=2014-05-12 |publisher=U.S. Department of Education National Center for Education Statistics}}</ref><ref name="quartercentennial">{{cite book|url=https://books.google.com/books?id=rJlPAAAAYAAJ|title=First quarter centennial of Boston university: Programs and Addresses|publisher=The Riverdale Press|year=1898|location=Boston|pages=iii|last=Boston University|access-date=2019-07-01|archive-date=2023-02-15|archive-url=https://web.archive.org/web/20230215141509/https://books.google.com/books?id=rJlPAAAAYAAJ|url-status=live}}</ref>
+| align="center" |[[American Bar Association|ABA]], [[American Dental Association|ADA]], [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[American Occupational Therapy Association|AOTA]], [[American Physical Therapy Association|APTA]], [[American Psychological Association|APA]], [[American Speech–Language–Hearing Association|ASHA]], [[Association of Theological Schools|ATS]], [[Commission on English Language Program Accreditation|CEA]], [[Council on Education for Public Health|CEPH]], [[Liaison Committee on Medical Education|LCME]], [[National Association of Schools of Music|NASM]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BU />
+|-
+!scope="row" | [[Brandeis University]]
+| [[Waltham, Massachusetts|Waltham]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]
+| align="center" |4,696<ref>{{cite web |title=Fast Facts |url=https://www.brandeis.edu/about/facts/index.html |publisher=Brandeis University}}</ref>
+| align="center" |1948<ref name="NCES-BRANU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165015|title=College Navigator - Brandeis University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512215509/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165015|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-BRANU />
+|-
+!scope="row" | [[Bridgewater State University]]
+| [[Bridgewater, Massachusetts|Bridgewater]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |9,492<ref>{{cite web |title=BSU Facts |url=https://www.bridgew.edu/about-us/bsu-facts |publisher=Bridgewater State University}}</ref>
+| align="center" |1840<ref name="NCES-BSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165024|title=College Navigator - Bridgewater State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512215945/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=165024|url-status=live}}</ref>
+| align="center" |[[American Speech–Language–Hearing Association|ASHA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BSU />
+|-
+!scope="row" | [[Bristol Community College]]
+| [[Fall River, Massachusetts|Fall River]], [[New Bedford, Massachusetts|New Bedford]], [[Taunton, Massachusetts|Taunton]], [[Attleboro, Massachusetts|Attleboro]] 
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" |6,950
+| align="center" |1965<ref name="NCES-BCC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165033|title=College Navigator - Bristol Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002836/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165033|url-status=live}}</ref>
+| align="center" |[[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[American Occupational Therapy Association|AOTA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|COMTA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BCC />
+|-
+!scope="row" | [[Bunker Hill Community College]]
+| [[Boston]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" |9,876
+| align="center" |1973<ref name="NCES-BHCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165112|title=College Navigator - Bunker Hill Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004114/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165112|url-status=live}}</ref>
+| align="center" |[[Accreditation Commission for Education in Nursing|ACEN]], [[Commission on English Language Program Accreditation|CEA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-BHCC />
+|-
+!scope="row" | [[Cambridge College]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1,835
+| align="center" |1971<ref name="NCES-CC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165167|title=College Navigator - Cambridge College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004335/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165167|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-CC />
+|-
+!scope="row" | [[Cape Cod Community College]]
+| [[West Barnstable, Massachusetts|West Barnstable]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" |3,260
+| align="center" |1961<ref name="NCES-CCCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165194|title=College Navigator - Cape Cod Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002612/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165194|url-status=live}}</ref>
+| align="center" |[[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-CCCC />
+|-
+!scope="row" | [[Clark University]]
+| [[Worcester, Massachusetts|Worcester]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]
+| align="center" |3,275<ref>{{cite web |title=Facts and rankings |url=https://www.clarku.edu/about/facts/ |website=About |publisher=Clark University}}</ref>
+| align="center" |1887<ref name="NCES-CU">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165334|title=College Navigator - Clark University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004036/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165334|url-status=live}}</ref>
+| align="center" |[[American Psychological Association|APA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-CU />
+|-
+!scope="row" | [[Elms College|College of Our Lady of the Elms]]
+| [[Chicopee, Massachusetts|Chicopee]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1,268
+| align="center" |1928<ref name="NCES-OCOLE">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=167394|title=College Navigator - Our College of the Lady of the Elms|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004000/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=167394|url-status=live}}</ref>
+| align="center" |[[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-OCOLE />
+|-
+!scope="row" | [[College of the Holy Cross]]
+| [[Worcester, Massachusetts|Worcester]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |3,256<ref>{{cite web |title=Holy Cross at a Glance |url=https://www.holycross.edu/about-holy-cross/at-a-glance |website=About Holy Cross |publisher=College of the Holy Cross}}</ref>
+| align="center" |1843<ref name="NCES-CHC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=166124|title=College Navigator - College of the Holy Cross|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002526/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=166124|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-CHC />
+|-
+!scope="row" | [[Conway School of Landscape Design]]
+| [[Conway, Massachusetts|Northampton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |17
+| align="center" |1972<ref name=NCES-CSLD />
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-CSLD />
+|-
+!scope="row" | [[Curry College]]
+| [[Milton, Massachusetts|Milton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1,994
+| align="center" |1879<ref name="NCES-CuC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165529|title=College Navigator - Curry College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004519/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165529|url-status=live}}</ref>
+| align="center" |[[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-CuC />
+|-
+!scope="row" | [[Dean College]]
+| [[Franklin, Massachusetts|Franklin]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |1,092
+| align="center" |1865<ref name="NCES-DC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165574|title=College Navigator - Dean College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519003053/http://nces.ed.gov/collegenavigator/?s=MA&pg=3&id=165574|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-DC />
+|-
+!scope="row" | [[Emerson College]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |5,263
+| align="center" |1880<ref name="NCES-EC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165662|title=College Navigator - Emerson College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519004544/http://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165662|url-status=live}}</ref>
+| align="center" |[[American Speech–Language–Hearing Association|ASHA]], [[New England Commission of Higher Education|NECHE]],<ref name=NCES-EC />
+|-
+!scope="row" | [[Emmanuel College (Massachusetts)|Emmanuel College]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |1,954<ref>{{cite web |title=Student Enrollment Data |url=https://www.emmanuel.edu/about/where-we-are/offices-resources/institutional-effectiveness/institutional-research/reports-data/student-enrollment-data |publisher=Emmanuel College}}</ref>
+| align="center" |1919<ref name="NCES-EmC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165671|title=College Navigator - Emmanuel College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002700/http://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165671|url-status=live}}</ref>
+| align="center" |[[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-EmC />
+|-
+!scope="row" | [[Endicott College]]
+| [[Beverly, Massachusetts|Beverly]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |4,394
+| align="center" |1939<ref name="NCES-EnC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165699|title=College Navigator - Endicott College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-19|archive-url=https://web.archive.org/web/20140519002703/http://nces.ed.gov/collegenavigator/?s=MA&pg=4&id=165699|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-EnC />
+|-
+!!scope="row" | FINE Mortuary College
+| [[Norwood, Massachusetts|Norwood]]
+| Private for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 185
+| align="center" | 1996<ref name="NCES-FMC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=all&id=436599|title=College Navigator - FINE Mortuary College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=February 6, 2026|archive-date=February 6, 2026|archive-url=https://web.archive.org/web/20260206171326/https://nces.ed.gov/collegenavigator/?s=all&id=436599|url-status=live}}</ref>
+| align="center" | [[List_of_recognized_higher_education_accreditation_organizations#United_States|American Board of Funeral Service Education]]<ref name=NCES-FMC />
+|-
+!!scope="row" | [[Fisher College]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 1,652
+| align="center" | 1903<ref name="NCES-FC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165802|title=College Navigator - Fisher College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220355/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165802|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-FC />
+|-
+!scope="row" | [[Fitchburg State University]]
+| [[Fitchburg, Massachusetts|Fitchburg]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 5,892
+| align="center" | 1894<ref name="NCES-FSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165820|title=College Navigator - Fitchburg State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220544/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165820|url-status=live}}</ref>
+| align="center" | [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-FSU />
+|-
+!scope="row" | [[Framingham State University]]
+| [[Framingham, Massachusetts|Framingham]]
+| Public
+|| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 3,529<ref>{{cite web |title=Facts & Figures |url=https://www.framingham.edu/about-fsu/facts-figures#enrollment |website=About FSU |publisher=Framingham State University}}</ref>
+| align="center" |1839<ref name="NCES-FrSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165866|title=College Navigator - Framingham State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-21|archive-url=https://web.archive.org/web/20140521031502/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165866|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]], [[National League for Nursing Accrediting Commission|NLNAC]]<ref name=NCES-FrSU />
+|-
+!scope="row" | [[Olin College|Franklin W Olin College of Engineering]]
+| [[Needham, Massachusetts|Needham]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 405
+| align="center" | 1997<ref name="NCES-FOCE">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=441982|title=College Navigator - Franklin W. Olin College of Engineering|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-21|archive-url=https://web.archive.org/web/20140521031458/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=441982|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-FOCE />
+|-
+!scope="row" | [[Gordon College (Massachusetts)|Gordon College]]
+| [[Wenham, Massachusetts|Wenham]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 1,595
+| align="center" |1889<ref name="NCES-GC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165936|title=College Navigator - Gordon College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220708/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165936|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-GC />
+|-
+!scope="row" | [[Gordon–Conwell Theological Seminary]]
+| [[South Hamilton, Massachusetts|South Hamilton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 1,352
+| align="center" | 1969<ref name="NCES-GCTE">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165945|title=College Navigator - Gordon-Conwell Theological Seminary|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520215916/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165945|url-status=live}}</ref>
+| align="center" | [[Association of Theological Schools|ATS]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-GCTE />
+|-
+!scope="row" | [[Greenfield Community College (Massachusetts)|Greenfield Community College]]
+| [[Greenfield, Massachusetts|Greenfield]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 1,689
+| align="center" |1962<ref name="NCES-GCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165981|title=College Navigator - Greenfield Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220030/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165981|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|COMTA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-GCC />
+|-
+!scope="row" | [[Hampshire College]]
+| [[Amherst, Massachusetts|Amherst]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |844
+| align="center" |1965<ref name="NCES-HC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166018|title=College Navigator - Hampshire College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220156/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166018|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-HC />
+|-
+!scope="row" | [[Harvard University]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" | 30,259
+| align="center" | 1636<ref name="NCES-HU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166027|title=College Navigator - Harvard University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220710/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166027|url-status=live}}</ref>
+| align="center" | [[American Bar Association|ABA]], [[American Dental Association|ADA]], [[American Psychological Association|APA]], [[Association of Theological Schools|ATS]], [[Council on Education for Public Health|CEPH]], [[Liaison Committee on Medical Education|LCME]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-HU />
+|-
+!scope="row" | [[Hebrew College]]
+| [[Newton, Massachusetts|Newton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 163
+| align="center" | 1921<ref name="NCES-HeC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166045|title=College Navigator - Hebrew College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520220542/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=166045|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-HeC />
+|-
+!scope="row" | [[Hellenic College Holy Cross Greek Orthodox School of Theology]]
+| [[Brookline, Massachusetts|Brookline]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" |274
+| align="center" |1937<ref name="NCES-HCHC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165945|title=College Navigator - Hellenic College Holy Cross Greek Orthodox School of Theology|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-20|archive-url=https://web.archive.org/web/20140520215916/http://nces.ed.gov/collegenavigator/?s=MA&pg=5&id=165945|url-status=live}}</ref>
+| align="center" | [[Association of Theological Schools|ATS]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-HCHC />
+|-
+!scope="row" | [[Holyoke Community College]]
+| [[Holyoke, Massachusetts|Holyoke]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 4,200
+| align="center" |1946<ref name="NCES-HCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166133|title=College Navigator - Holyoke Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-27|archive-url=https://web.archive.org/web/20140527220700/http://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166133|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-HCC />
+|-
+!scope="row" | [[Hult International Business School]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |2,008
+| align="center" |1964<ref name="NCES-HIBS">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=164368|title=College Navigator - Hult International Business School|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-27|archive-url=https://web.archive.org/web/20140527215902/http://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=164368|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-HIBS />
+|-
+!scope="row" | [[Lasell University]]
+| [[Newton, Massachusetts|Newton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1,454<ref>{{cite web |title=Our Students |url=https://www.lasell.edu/discover-lasell/facts-figures-and-faces/our-students.html |website=Facts, Figures, and Faces |publisher=Lasell University}}</ref>
+| align="center" |1851<ref name="NCES-LaC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166391|title=College Navigator - Lassell College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-27|archive-url=https://web.archive.org/web/20140527215744/http://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166391|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-LaC />
+|-
+!scope="row" | [[Lesley University]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Doctorate-granting university]]
+| align="center" | 2,557
+| align="center" |1909<ref name="NCES-LU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166452|title=College Navigator - Lesley University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-27|archive-url=https://web.archive.org/web/20140527220647/http://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=166452|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-LU />
+|-
+!scope="row" | [[Longy School of Music of Bard College]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 317
+| align="center" |1915<ref name="NCES-LSMBC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166489|title=College Navigator - Longy School of Music of Bard College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714223051/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166489|url-status=live}}</ref>
+| align="center" |[[National Association of Schools of Music|NASM]]
+|-
+!scope="row" | [[Massachusetts Bay Community College]]
+| [[Wellesley, Massachusetts|Wellesley]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 4,578
+| align="center" |1961<ref name="NCES-MBCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166647|title=College Navigator - Massachusetts Bay Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714222306/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166647|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-MBCC />
+|-
+!scope="row" | [[Massachusetts College of Art and Design]]
+| [[Boston]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 1,989
+| align="center" |1873<ref name="NCES-MCAD">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166674|title=College Navigator - Massachusetts College of Art and Design|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714194215/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166674|url-status=live}}</ref>
+| align="center" |[[National Association of Schools of Art and Design|NASAD]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MCAD />
+|-
+!scope="row" | [[Massachusetts College of Liberal Arts]]
+| [[North Adams, Massachusetts|North Adams]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 896
+| align="center" |1894<ref name="NCES-MCLA">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=167288|title=College Navigator - Massachusetts College of Liberal Arts|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714150016/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=167288|url-status=live}}</ref>
+| align="center" | [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MCLA />
+|-
+!scope="row" | [[Massachusetts College of Pharmacy and Health Sciences]]
+| [[Boston]], [[Worcester, Massachusetts|Worcester]], [[Manchester, New Hampshire|Manchester]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" |5,945
+| align="center" |1823<ref name="NCES-MCPHS">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166656|title=College Navigator - MCPHS University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714160234/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166656|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Acupuncture and Herbal Medicine|ACAHM]], [[Accreditation Council for Pharmacy Education|ACPE]], [[American Dental Association|ADA]], [[Commission on Collegiate Nursing Education|CCNE]], [[Council on Education for Public Health|CEPH]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MCPHS />
+|-
+!scope="row" | [[Massachusetts Institute of Technology]]
+| [[Cambridge, Massachusetts|Cambridge]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" |11,886
+| align="center" |1861<ref name="NCES-MIT">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166683|title=College Navigator - Massachusetts Institute of Technology|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714213657/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166683|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-MIT />
+|-
+!scope="row" | [[Massachusetts Maritime Academy]]
+| [[Bourne, Massachusetts|Bourne]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" |1,488
+| align="center" |1891<ref name="NCES-MMA">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166692|title=College Navigator - Massachusetts Maritime Academy|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714180337/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=166692|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-MMA />
+|-
+!scope="row" | [[Massachusetts School of Law]]
+| [[Andover, Massachusetts|Andover]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 273
+| align="center" |1988<ref name="NCES-MSL">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=369002|title=College Navigator - Massachusetts School of Law|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714192822/http://nces.ed.gov/collegenavigator/?s=MA&pg=7&id=369002|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-MSL />
+|-
+!scope="row" | [[Massasoit Community College]]
+| [[Brockton, Massachusetts|Brockton]], [[Middleboro, Massachusetts|Middleboro]], [[Canton, Massachusetts|Canton]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 5,574
+| align="center" |1966<ref name="NCES-MassCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166823|title=College Navigator - Massasoit Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714184753/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166823|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MassCC />
+|-
+!scope="row" | [[Merrimack College]]
+| [[North Andover, Massachusetts|North Andover]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 5,862
+| align="center" |1947<ref name="NCES-MC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166850|title=College Navigator - Merrimack College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714140215/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166850|url-status=live}}</ref>
+| align="center" | [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MC />
+|-
+!scope="row" | [[MGH Institute of Health Professions]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 1,672
+| align="center" |1977<ref name="NCES-MGHIHP">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166869|title=College Navigator - MGH Institute of Health Professions|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714163100/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166869|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Occupational Therapy Association|AOTA]], [[American Physical Therapy Association|APTA]], [[American Speech–Language–Hearing Association|ASHA]], [[Commission on Collegiate Nursing Education|CCNE]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MGHIHP />
+|-
+!scope="row" | [[Middlesex Community College (Massachusetts)|Middlesex Community College]]
+| [[Lowell, Massachusetts|Lowell]], [[Bedford, Massachusetts|Bedford]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 9,374
+| align="center" |1970<ref name="NCES-MiCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166887|title=College Navigator - Middlesex Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714212228/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166887|url-status=live}}</ref>
+| align="center" | [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MiCC />
+|-
+!scope="row" | [[Montserrat College of Art]]
+| [[Beverly, Massachusetts|Beverly]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 227
+| align="center" |1970<ref name="NCES-MCA">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166911|title=College Navigator - Montserrat College of Art|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714220713/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166911|url-status=live}}</ref>
+| align="center" | [[National Association of Schools of Art and Design|NASAD]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MCA />
+|-
+!scope="row" | [[Mount Holyoke College]]
+| [[South Hadley, Massachusetts|South Hadley]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 2,275
+| align="center" |1837<ref name="NCES-MHC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166939|title=College Navigator - Mount Holyoke College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714132253/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166939|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-MHC />
+|-
+!scope="row" | [[Mount Wachusett Community College]]
+| [[Gardner, Massachusetts|Gardner]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 3,694
+| align="center" |1963<ref name="NCES-MWCC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166957|title=College Navigator - Mount Wachusett Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714193902/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166957|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|COMTA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-MWCC />
+|-
+!scope="row" | [[New England College of Optometry]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 515
+| align="center" |1894<ref name="NCES-NECO">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167093|title=College Navigator - New England College of Optometry|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819085622/http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167093|url-status=live}}</ref>
+| align="center" | [[American Optometric Association|AOA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-NECO />
+|-
+!scope="row" | [[New England Conservatory of Music]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 853
+| align="center" |1867<ref name="NCES-NECM">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167057|title=College Navigator - The New England Conservatory of Music|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819082729/http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167057|url-status=live}}</ref>
+| align="center" |[[National Association of Schools of Music|NASM]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-NECO />
+|-
+!scope="row" | [[New England Law Boston]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 1,131
+| align="center" | 1938<ref name="NCES-NESL">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167215|title=College Navigator - New England School of Law|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819083824/http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167215|url-status=live}}</ref>
+| align="center" |[[American Bar Association|ABA]]<ref name=NCES-NESL />
+|-
+!scope="row" | [[Nichols College]]
+| [[Dudley, Massachusetts|Dudley]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 1,392
+| align="center" | 1931<ref name="NCES-NIC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167260|title=College Navigator - Nichols College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819083145/http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167260|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-NIC />
+|-
+!scope="row" | [[North Shore Community College]]
+| [[Danvers, Massachusetts|Danvers]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 5,743
+| align="center" | 1965<ref name="NCES-NSCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167312|title=College Navigator - North Shore Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2016-03-04|archive-url=https://web.archive.org/web/20160304112123/http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167312|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Occupational Therapy Association|AOTA]], [[American Physical Therapy Association|APTA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-NSCC />
+|-
+!scope="row" | [[Northeastern University]]
+| [[Boston]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" | 39,964
+| align="center" | 1898<ref name="NCES-NU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167358|title=College Navigator - Northeastern University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819084611/http://nces.ed.gov/collegenavigator/?s=MA&pg=9&id=167358|url-status=live}}</ref>
+| align="center" |[[American Bar Association|ABA]], [[Accreditation Council for Pharmacy Education|ACPE]], [[American Physical Therapy Association|APTA]], [[American Psychological Association|APA]], [[American Speech–Language–Hearing Association|ASHA]], [[Commission on Collegiate Nursing Education|CCNE]], [[List of healthcare accreditation organizations in the United States#Nursing|CANAEP]], [[Council on Education for Public Health|CEPH]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-NU />
+|-
+!scope="row" | [[Northern Essex Community College]]
+| [[Haverhill, Massachusetts|Haverhill]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 4,721
+| align="center" | 1972<ref name="NCES-NECC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167376|title=College Navigator - Northern Essex Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819130000/http://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167376|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-NECC />
+|-
+!scope="row" | [[Pope St. John XXIII National Seminary]]
+| [[Weston, Massachusetts|Weston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 33<ref>{{cite web |title=Our Seminarians |url=https://psjs.edu/seminarians |publisher=Pope St. John XXIII National Seminary}}</ref>
+| align="center" |1964<ref name="NCES-BJNS">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=167464|title=College Navigator - Blessed John XXIII National Seminary|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-12|archive-url=https://web.archive.org/web/20140512220338/http://nces.ed.gov/collegenavigator/?s=MA&pg=2&id=167464|url-status=live}}</ref>
+| align="center" |[[Association of Theological Schools|ATS]]<ref name=NCES-BJNS />
+|-
+!scope="row" | [[Quincy College]]
+| [[Quincy, Massachusetts|Quincy]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 3,022
+| align="center" |1958<ref name="NCES-QC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167525|title=College Navigator - Quincy College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819085720/http://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167525|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-QC />
+|-
+!scope="row" | [[Quinsigamond Community College]]
+| [[Worcester, Massachusetts|Worcester]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 7,811
+| align="center" |1963<ref name="NCES-QCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167534|title=College Navigator - Quinsigamond Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2016-03-04|archive-url=https://web.archive.org/web/20160304061843/http://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167534|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[American Occupational Therapy Association|AOTA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-QCC />
+|-
+!scope="row" | [[Regis College (Massachusetts)|Regis College]]
+| [[Weston, Massachusetts|Weston]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 2,517
+| align="center" |1927<ref name="NCES-RC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167598|title=College Navigator - Regis College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-19|archive-url=https://web.archive.org/web/20140819083148/http://nces.ed.gov/collegenavigator/?s=MA&pg=10&id=167598|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[American Occupational Therapy Association|AOTA]], [[American Speech–Language–Hearing Association|ASHA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-RC />
+|-
+!scope="row" | [[Roxbury Community College]]
+| [[Roxbury, Boston|Roxbury]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 2,044
+| align="center" | 1973<ref name="NCES-RCC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167631|title=College Navigator - Roxbury Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820231815/http://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167631|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-RCC />
+|-
+!scope="row" | [[Saint John's Seminary (Massachusetts)|Saint John's Seminary]]
+| [[Brighton, Boston|Brighton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 86
+| align="center" |1884<ref name="NCES-SJS">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167677|title=College Navigator - Saint John's Seminary|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820225749/http://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167677|url-status=live}}</ref>
+| align="center" | [[Association of Theological Schools|ATS]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-SJS />
+|-
+!scope="row" | [[Sattler College]]
+| [[Boston, Massachusetts|Boston]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Not classified|Not classified]]
+| align="center" | 57
+| align="center" | 2016<ref name="sattler_approval">{{cite web|url=https://www.mass.edu/bhe/lib/documents/AAC/AAC%2017-07%20Sattler%20College_as%20amended%20by%20AAC.pdf|title=BOARD OF HIGHER EDUCATION REQUEST FOR COMMITTEE AND BOARD ACTION|publisher=Massachusetts Board of Higher Education|access-date=February 6, 2026}}</ref>
+| align="center" | [[Transnational Association of Christian Colleges and Schools|TRACS]]<ref name="tracs_sattler">{{cite web|title=October 2025 Accreditation Commission Actions |publisher=Transnational Association of Christian Colleges and Schools |access-date=February 6, 2026 |url=https://www.tracs.org/post/october-2025-accreditation-commission-actions}}</ref>
+|-
+!scope="row" | [[Salem State University]]
+| [[Salem, Massachusetts|Salem]]
+| Public
+|| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 6,230
+| align="center" | 1854<ref name="NCES-SSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167729|title=College Navigator - Salem State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820215934/http://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167729|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Occupational Therapy Association|AOTA]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-SSU />
+|-
+!scope="row" | [[Simmons University]]
+| [[Boston]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Doctorate-granting university]]
+| align="center" | 4,666
+| align="center" |1899<ref name="NCES-SimmC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167783|title=College Navigator - Simmons College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820225746/http://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167783|url-status=live}}</ref>
+| align="center" | [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[American Physical Therapy Association|APTA]], [[Commission on Collegiate Nursing Education|CCNE]], [[Council on Education for Public Health|CEPH]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-SimmC />
+|-
+!scope="row" | [[Smith College]]
+| [[Northampton, Massachusetts|Northampton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 2,915<ref>{{cite web |title=Data About Smith |url=https://www.smith.edu/your-campus/offices-services/institutional-research/data-about-smith |publisher=Smith College}}</ref>
+| align="center" | 1875<ref name="NCES-SmiC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167835|title=College Navigator - Smith College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820231503/http://nces.ed.gov/collegenavigator/?s=MA&pg=11&id=167835|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-SmiC />
+|-
+!scope="row" | [[Springfield College (Massachusetts)|Springfield College]]
+| [[Springfield, Massachusetts|Springfield]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Doctorate-granting university]]
+| align="center" | 2,979
+| align="center" | 1885<ref name="NCES-SprC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167899|title=College Navigator - Springfield College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820225744/http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167899|url-status=live}}</ref>
+| align="center" |[[American Occupational Therapy Association|AOTA]], [[American Psychological Association|APA]], [[American Physical Therapy Association|APTA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-SprC />
+|-
+!scope="row" | [[Springfield Technical Community College]]
+| [[Springfield, Massachusetts|Springfield]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 5,447
+| align="center" |1967<ref name="NCES-STCC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167905|title=College Navigator - Springfield Technical Community College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820230208/http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167905|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Dental Association|ADA]], [[American Occupational Therapy Association|AOTA]], [[American Physical Therapy Association|APTA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|COMTA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-STCC />
+|-
+!scope="row" | [[Stonehill College]]
+| [[Easton, Massachusetts|Easton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 2,674
+| align="center" |1948<ref name="NCES-StC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167996|title=College Navigator - Stonehill College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820223639/http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=167996|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-StC />
+|-
+!scope="row" | [[Suffolk University]]
+| [[Boston]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" | 6,403<ref>{{cite web |title=Suffolk at a Glance |url=https://www.suffolk.edu/about/suffolk-at-a-glance |publisher=Suffolk University}}</ref>
+| align="center" | 1906<ref name="NCES-SU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=168005|title=College Navigator - Suffolk University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820225501/http://nces.ed.gov/collegenavigator/?s=MA&pg=12&id=168005|url-status=live}}</ref>
+| align="center" |[[American Bar Association|ABA]], [[American Psychological Association|APA]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-SU />
+|-
+!scope="row" | [[Tufts University]]
+| [[Medford, Massachusetts|Medford]], [[Somerville, Massachusetts|Somerville]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" | 13,599
+| align="center" |1852<ref name="NCES-TU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168148|title=College Navigator - Tufts University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820231809/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168148|url-status=live}}</ref>
+| align="center" |[[American Occupational Therapy Association|AOTA]], [[American Veterinary Medical Association|AVMA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-TU />
+|-
+!scope="row" | [[University of Massachusetts Amherst]]
+| [[Amherst, Massachusetts|Amherst]]
+| Public
+| [[Research university]]
+| align="center" | 31,318<ref>{{cite web |title=Common Data Set 2025-26 |url=https://www.umass.edu/uair/media/1062/download |publisher=University of Massachusetts Amherst}}</ref>
+| align="center" |1863<ref name="NCES-UMA" />
+| align="center" | [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[American Psychological Association|APA]], [[American Speech–Language–Hearing Association|ASHA]], [[Commission on Collegiate Nursing Education|CCNE]], [[Council on Education for Public Health|CEPH]], [[New England Commission of Higher Education|NECHE]]<ref name="NCES-UMA" />
+|-
+!scope="row" | [[University of Massachusetts Boston]]
+| [[Boston]]
+| Public
+| [[Research university]]
+| align="center" | 15,428<ref>{{cite web |title=Enrollment Data |url=https://public.tableau.com/app/profile/annie.lin/viz/EnrollmentDataI/HeadcountDashboard |publisher=University of Massachusetts Boston}}</ref>
+| align="center" | 1964<ref name="NCES-UMB">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166638|title=College Navigator - University of Massachusetts-Boston|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820223642/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166638|url-status=live}}</ref>
+| align="center" | [[American Psychological Association|APA]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-UMB />
+|-
+!scope="row" | [[UMass Chan Medical School|University of Massachusetts Chan Medical School]]
+| [[Worcester, Massachusetts|Worcester]]
+| Public
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 1,489
+| align="center" | 1962<ref name="NCES-UMMS">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166708|title=College Navigator - University of Massachusetts Medical School Worcester|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820222343/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166708|url-status=live}}</ref>
+| align="center" | [[Commission on Collegiate Nursing Education|CCNE]], [[List of recognized higher education accreditation organizations#Programmatic accreditation|JRCERT]], [[Liaison Committee on Medical Education|LCME]], [[New England Commission of Higher Education|NECHE]]<ref name="NCES-LC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=165264|title=College Navigator - Laboure College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-05-27|archive-url=https://web.archive.org/web/20140527215747/http://nces.ed.gov/collegenavigator/?s=MA&pg=6&id=165264|url-status=live}}</ref><ref name=NCES-UMMS />
+|-
+!scope="row" | [[University of Massachusetts Dartmouth]]
+| [[Dartmouth, Massachusetts|Dartmouth]]
+| Public
+|| [[Research university]]
+| align="center" | 7,968
+| align="center" |1895<ref name="NCES-UMD">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=167987|title=College Navigator - University of Massachusetts-Dartmouth|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820231908/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=167987|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-UMD />
+|-
+!scope="row" | [[University of Massachusetts Lowell]]
+| [[Lowell, Massachusetts|Lowell]]
+| Public
+| [[Research university]]
+| align="center" | 16,598
+| align="center" |1894<ref name=NCES-UML />
+| align="center" | [[Academy of Nutrition and Dietetics#Certifications|ACEND]], [[American Physical Therapy Association|APTA]], [[Commission on Collegiate Nursing Education|CCNE]], [[Council on Education for Public Health|CEPH]], [[New England Commission of Higher Education|NECHE]]<ref name="NCES-UML">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166513|title=College Navigator - University of Massachusetts-Lowell|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820230845/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=166513|url-status=live}}</ref>
+|-
+!scope="row" | [[Urban College of Boston]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associate's college]]
+| align="center" | 868
+| align="center" |1993<ref name="NCES-UCB">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=429128|title=College Navigator - Urban College of Boston|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820220601/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=429128|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-UCB />
+|-
+!scope="row" | [[Wellesley College]]
+| [[Wellesley, Massachusetts|Wellesley]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 2,285<ref>{{cite web |title=Wellesley College Factbook Fall Snapshot |url=https://sites.google.com/wellesley.edu/factbook/fall-snapshot |publisher=Wellesley College}}</ref>
+| align="center" |1875<ref name="NCES-WC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168218|title=College Navigator - Wellesley College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820224623/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168218|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-WC />
+|-
+!scope="row" | [[Wentworth Institute of Technology]]
+| [[Boston]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 4,191
+| align="center" | 1904<ref name="NCES-WIT">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168227|title=College Navigator - Wentworth Institute of Technology|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820223345/http://nces.ed.gov/collegenavigator/?s=MA&pg=13&id=168227|url-status=live}}</ref>
+| align="center" |[[New England Commission of Higher Education|NECHE]]<ref name=NCES-WIT />
+|-
+!scope="row" | [[Western New England University]]
+| [[Springfield, Massachusetts|Springfield]]
+| Private not-for-profit
+|| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Doctorate-granting university]]
+| align="center" | 3,674
+| align="center" | 1919<ref name="NCES-WNEU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168254|title=College Navigator - Western New England University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820215809/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168254|url-status=live}}</ref>
+| align="center" |[[American Bar Association|ABA]], [[Accreditation Council for Pharmacy Education|ACPE]], [[American Occupational Therapy Association|AOTA]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WNEU />
+|-
+!scope="row" | [[Westfield State University]]
+| [[Westfield, Massachusetts|Westfield]]
+| Public
+|| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 4,588
+| align="center" | 1839<ref name="NCES-WSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168263|title=College Navigator - Westfield State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820224848/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168263|url-status=live}}</ref>
+| align="center" | [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WSU />
+|-
+!scope="row" | [[Wheaton College (Massachusetts)|Wheaton College]]
+| [[Norton, Massachusetts|Norton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 1,785
+| align="center" | 1834<ref name="NCES-WhC">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168281|title=College Navigator - Wheaton College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820225219/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168281|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WhC />
+|-
+! scope="row" | [[William James College]]
+| [[Newton, Massachusetts|Newton]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Special-focus institution]]
+| align="center" | 967
+| align="center" |1974<ref name="NCES-MSPP">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166717|title=College Navigator - Massachusetts School of Professional Psychology|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-07-14|archive-url=https://web.archive.org/web/20140714200230/http://nces.ed.gov/collegenavigator/?s=MA&pg=8&id=166717|url-status=live}}</ref>
+| align="center" |[[American Psychological Association|APA]], [[New England Commission of Higher Education|NECHE]]<ref name="NCES-MSPP" />
+|-
+!scope="row" | [[Williams College]]
+| [[Williamstown, Massachusetts|Williamstown]]
+| Private not-for-profit
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]
+| align="center" | 2,150<ref>{{cite web |title=Fast Facts About Williams |url=https://communications.williams.edu/media-relations/fast-facts/ |publisher=Williams College}}</ref>
+| align="center" | 1793<ref name="NCES-WiC">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168342|title=College Navigator - Williams College|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820215804/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168342|url-status=live}}</ref> 
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WiC />
+|-
+!scope="row" | [[Worcester Polytechnic Institute]]
+| [[Worcester, Massachusetts|Worcester]]
+| Private not-for-profit
+| [[Research university]]
+| align="center" | 7,388<ref>{{cite web |title=University Analytics |url=https://www.wpi.edu/offices/strategic-initiatives-university-analytics/university-analytics |publisher=Worcester Polytechnic Institute}}</ref>
+| align="center" | 1865<ref name="NCES-WPI">{{cite web|url=http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168421|title=College Navigator - Worcester Polytechnic Institute|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820222738/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168421|url-status=live}}</ref>
+| align="center" | [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WPI />
+|-
+!scope="row" | [[Worcester State University]]
+| [[Worcester, Massachusetts|Worcester]]
+| Public
+|| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]
+| align="center" | 5,745
+| align="center" | 1874<ref name="NCES-WoSU">{{cite web|url=https://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168430|title=College Navigator - Worcester State University|publisher=U.S. Department of Education National Center for Education Statistics|access-date=2024-11-12|archive-date=2014-08-20|archive-url=https://web.archive.org/web/20140820231812/http://nces.ed.gov/collegenavigator/?s=MA&pg=14&id=168430|url-status=live}}</ref>
+| align="center" | [[Accreditation Commission for Education in Nursing|ACEN]], [[American Occupational Therapy Association|AOTA]], [[American Speech–Language–Hearing Association|ASHA]], [[Commission on Collegiate Nursing Education|CCNE]], [[New England Commission of Higher Education|NECHE]]<ref name=NCES-WoSU />
+|}
+
+{| class="wikitable sortable" style="text-align:left;"
+|+ Key
+|-
+! scope="col" class="unsortable" | Abbreviation
+! scope="col" class="unsortable" | Accrediting agency
+|-
+!scope="row"|AAMFT
+|[[American Association for Marriage and Family Therapy]]
+|-
+!scope="row"|AANA
+|[[American Association of Nurse Anesthesiology]]
+|-
+!scope="row"|ACPE
+|[[Accreditation Council for Pharmacy Education]]
+|-
+!scope="row"|ACAHM
+|[[Accreditation Commission for Acupuncture and Herbal Medicine]]
+|-
+!scope="row"|ABA
+|[[American Bar Association]]
+|-
+!scope="row"|ABHE
+|[[Association for Biblical Higher Education]]
+|-
+!scope="row"|ACEN
+|[[Accreditation Commission for Education in Nursing]]
+|-
+!scope="row"|ACEND
+|[[Academy of Nutrition and Dietetics#Certifications|Accreditation Council for Education in Nutrition and Dietetics]]
+|-
+!scope="row"|ACPE
+|[[Clinical pastoral education|Association for Clinical Pastoral Education]]
+|-
+!scope="row"|ADA
+|[[American Dental Association]]
+|-
+!scope="row"|AOTA
+|[[American Occupational Therapy Association]]
+|-
+!scope="row"|AOA
+|[[American Optometric Association]]
+|-
+!scope="row"|APTA
+|[[American Physical Therapy Association]]
+|-
+!scope="row"|APA
+|[[American Psychological Association]]
+|-
+!scope="row"|ASHA
+|[[American Speech–Language–Hearing Association]]
+|-
+!scope="row"|ATS 
+|[[Association of Theological Schools in the United States and Canada]]
+|-
+!scope="row"|AVMA
+|[[American Veterinary Medical Association]]
+|- 
+!scope="row"|CAHME
+|[[Commission on the Accreditation of Healthcare Management Education]]
+|- 
+!scope="row"|CCNE
+|[[Commission on Collegiate Nursing Education]]
+|- 
+!scope="row"|CEA
+|[[Commission on English Language Program Accreditation]]
+|-
+!scope="row"|CEPH
+|[[Council on Education for Public Health]]
+|-
+!scope="row"|COMTA
+|[[List of recognized higher education accreditation organizations#Programmatic accreditation|Commission on Massage Therapy Accreditation]]
+|-
+!scope="row"|JRCERT
+|[[List of recognized higher education accreditation organizations#Programmatic accreditation|Joint Review Committee on Education in Radiologic Technology]]
+|-
+!scope="row"|LCME
+|[[Liaison Committee on Medical Education]]
+|-
+!scope="row"|NASAD
+|[[National Association of Schools of Art and Design]] 
+|-
+!scope="row"|NASM
+|[[National Association of Schools of Music]]
+|-
+!scope="row"|NECHE
+|[[New England Commission of Higher Education]]
+|-
+!scope="row"|NLNAC
+|[[National League for Nursing Accrediting Commission]] 
+|-
+|}
+
+==Unaccredited institutions==
+Two schools are recognized by the state as a degree-granting institution, but have not been accredited by a [[Higher education accreditation in the United States|recognized accrediting body]]:<ref>{{cite web|title=Independent Institutions in Massachusetts Under Purview|publisher=Massachusetts Board of Higher Education|url=https://www.mass.edu/foradmin/academic/independentpurview.asp|access-date=February 6, 2026}}</ref>
+* [[Boston Islamic Seminary]] — [[Boston]]
+* [[Knowles Johnson Institute of Graduate Studies]] - [[Rockport, Massachusetts|Rockport]]
+
+==Defunct institutions==
+[[File:Bradford College in Haverhill, Massachusetts.jpg|thumb|right|Campus of [[Bradford College (United States)|Bradford Academy]], ca. 1905|alt=A colored postcard of a red brick building]]
+
+At least eighty-two colleges and universities have closed in Massachusetts, beginning with [[Worcester Medical Institute]] in 1859. Defunct institutes include multiple private institutions, and the public [[Hyannis State Teachers College]]. Many schools were also merged into modern public universities, which form the origins of the [[University of Massachusetts Boston|Boston]], [[University of Massachusetts Dartmouth|Dartmouth]], and [[University of Massachusetts Lowell|Lowell]] campuses of the [[University of Massachusetts]] system. Many of these were private institutions, which either merged with private institutions and ceased to grant degrees, or institutions like the [[Center for Swedenborgian Studies|Swedenborg School of Religion]], which merged with the [[Pacific School of Religion]] upon its relocation to California. The [[Bible Normal School]] was founded in Massachusetts but moved to [[Connecticut]] before it was merged into the [[Hartford Seminary]]. However, this excludes institutions which operated as part of for-profit corporations incorporated in other states, such as [[Empire Beauty Schools]] and the [[University of Phoenix]], as they were not operated as separate college campuses and operated more as corporate entities.
+
+{| class="wikitable sortable" style="text-align:left; font-size:90%;"
+|-
+|+ List of defunct institutions in Massachusetts
+|-
+! scope="col" style="width:300px;"| School
+|-
+!scope="row" | [[Andover Theological Seminary]]
+|-
+!scope="row" | Andover Junior College
+|-
+!scope="row" | Andover Institute of Business
+|-
+!scope="row" | [[Andover Newton Theological School|Andover Newton Theological Seminary]]
+|-
+!scope="row" | [[Anna Maria College]]
+|-
+!scope="row" | [[Aquinas College (Massachusetts)|Aquinas College]]
+|-
+!scope="row" | [[ArsDigita University]]
+|-
+!scope="row" | [[Lesley University#1909–1998: Lesley School/College and the School of Practical Art/Art Institute of Boston|Art Institute of Boston]]
+|-
+!scope="row" | [[Atlantic Union College]]
+|-
+![[Bard College at Simon's Rock]] 
+(moved to [[Barrytown, New York]] in Fall 2025)
+|-
+!scope="row" | [[Bay State College]]
+|-
+!scope="row" | [[Becker College]]
+|-
+!scope="row" | Berkshire Christian College
+|-
+!scope="row" | [[Berkshire Medical College]]
+|-
+!scope="row" | [[Boston Business School]]
+|-
+!scope="row" | Boston Female Medical School
+|-
+!scope="row" | [[Boston State College]]
+|-
+!scope="row" | [[Bouvé College of Health Sciences|Bouvé College]]
+|-
+!scope="row" | [[Bradford College (United States)|Bradford College]]
+|-
+!scope="row" | [[Bradford Durfee College of Technology]]
+|-
+!scope="row" | [[Bryant & Stratton College|Bryant & Stratton Business Institute]]
+|-
+!scope="row" | Bryant McIntosh College
+|-
+!scope="row" | [[Burdett College]]
+|-
+!scope="row" | [[Bussey Institution]]
+|-
+!scope="row" | Calvin Coolidge College
+|-
+!scope="row" | Cambridge Junior College
+|-
+!scope="row" | Campbell School
+|-
+!scope="row" | [[Cardinal Cushing College]]
+|-
+!scope="row" | [[Cardinal O'Connell Seminary]]
+|-
+!scope="row" | [[Cape Cod Hospital School of Nursing]]
+|-
+!scope="row" | Central New England College
+|-
+!scope="row" | [[Mount Ida College#History|Chamberlayne Junior College]]
+|-
+!scope="row" | Chandler School for Women
+|-
+!scope="row" | College of Physicians and Surgeons
+|-
+!scope="row" | College of Saint Joseph
+|-
+!scope="row" | Comers Commercial College
+|-
+!scope="row" | Coyne School of Technical Electricity
+|-
+!scope="row" | [[Crane Theological School]]
+|-
+!scope="row" | Divine Providence Institute
+|-
+!scope="row" | [[Eastern Nazarene College]]
+|-
+!scope="row" | [[Episcopal Divinity School]]
+|-
+!scope="row" | [[Garland Junior College]]
+|-
+!scope="row" | [[Grahm Junior College]]
+|-
+!scope="row" | [[Hallmark Institute of Photography]]
+|-
+!scope="row" | Hampden College of Pharmacy
+|-
+!scope="row" | Holliston Junior College
+|-
+!scope="row" | [[Hyannis State Teachers College]]
+|-
+!scope="row" | [[Ipswich Female Seminary]]
+|-
+!scope="row" | Kinyon-Campbell Business School
+|-
+!scope="row" | Kinyon School
+|-
+!scope="row" | [[Labouré College]]
+|-
+!scope="row" | LaFosse Teacher Training College
+|-
+!scope="row" | Lay College
+|-
+!scope="row" | Leicester Junior College
+|-
+!scope="row" | [[Lowell State College]]
+|-
+!scope="row" | [[Lowell Technological Institute]]
+|-
+!scope="row" | [[Marian Court College]]
+|-
+!scope="row" | Marist College and Seminary
+|-
+!scope="row" | [[Massachusetts College of Osteopathy]]
+|-
+!scope="row" | [[Middlesex University (Massachusetts)|Middlesex University]]
+|-
+!scope="row" | Monroe College of Oratory
+|-
+!scope="row" | Mount Alvernia College
+|-
+!scope="row" | [[Mount Ida College]]
+|-
+!scope="row" | [[New Bedford Institute of Technology]]
+|-
+!scope="row" | [[New England Female Medical College]]
+|-
+!scope="row" | New England Institute of Applied Funeral Arts and Sciences
+|-
+!scope="row" | [[New England Institute of Art]]
+|-
+!scope="row" | [[New England School of Photography]]<ref name="closed">{{cite web |last=Brown |first=Ray C. |date=December 2, 2014 |title=Massachusetts Colleges that have Closed, Merged, Changed Names |url=http://collegehistorygarden.blogspot.com/2014/12/massachusetts-colleges-that-have-closed.html |url-status=live |archive-url=https://web.archive.org/web/20141228005418/http://collegehistorygarden.blogspot.com/2014/12/massachusetts-colleges-that-have-closed.html |archive-date=2014-12-28 |access-date=2016-01-04 |publisher=Westminster College}}</ref>
+|-
+!scope="row" | [[Newbury College (United States)|Newbury College]]
+|-
+!scope="row" | [[Newton College of the Sacred Heart]]
+|-
+!scope="row" | Newton Junior College
+|-
+!scope="row" | [[Newton Theological Institution]]
+|-
+!scope="row" | Northampton Junior College
+|-
+!scope="row" | [[Northpoint Bible College]]
+|-
+!scope="row" | Oblate College & Seminary
+|-
+!scope="row" | [[Oread Institute]]
+|-
+!scope="row" | Our Lady of Sorrows
+|-
+!scope="row" | Perry Normal School
+|-
+!scope="row" | [[Pine Manor College]]
+|-
+!scope="row" | [[Queen of Apostles Seminary]]
+|-
+!scope="row" | [[Radcliffe College]]
+|-
+!scope="row" | Regina Coeli College
+|-
+!scope="row" | Revere Lay College
+|-
+!scope="row" | Sacred Heart College for Teachers
+|-
+!scope="row" | Saint Gabriel's Institute
+|-
+!scope="row" | Saint Hyacinth College & Seminary
+|-
+!scope="row" | Saint Joseph Teacher Training Institute
+|-
+!scope="row" | Saint Paul's House of Studies
+|-
+!scope="row" | Saint Stephen's College
+|-
+!scope="row" | [[School for Christian Workers]]
+|-
+![[School of the Museum of Fine Arts, Boston]]
+|-
+!scope="row" | [[Southern New England School of Law]]
+|-
+!scope="row" | [[Staley School of the Spoken Word]]
+|-
+!scope="row" | Stanley College
+|-
+!scope="row" | Stevens College
+|-
+!scope="row" | [[Swain School of Design]]
+|-
+!scope="row" | [[Center for Swedenborgian Studies|Swedenborg School of Religion]]
+|-
+!scope="row" | [[Vesper George School of Art]]
+|-
+!scope="row" | [[Wang Institute of Graduate Studies]]
+|-
+!scope="row" | [[Wheelock College]]
+|-
+!scope="row" | [[Fisher College|Winter Hill Business College]]
+|-
+!scope="row" | [[Worcester Junior College]]
+|-
+!scope="row" | Worcester Medical Institute
+|-
+!scope="row" | Worcester Technical Institute
+|}
+
+==Forbes National Rankings==
+{{Main|Forbes Magazine's List of America's Best Colleges}}
+
+The ''[[Forbes]]'' National Colleges Ranking is a ranking system for the best [[University|four-year colleges]] in the [[United States]].<ref>{{cite web |title=America's Top Colleges 2027 |url=https://www.forbes.com/top-colleges/ |publisher=Forbes |access-date=21 February 2026}}</ref> These colleges are ranked for their [[Alumnus|alumni]] [[salary]], [[debt]], [[return on investment]], [[Graduation|graduation rate]], membership in Forbes honors lists such as [[Forbes 30 Under 30]], [[University student retention|student retention]], and [[academic achievement]].<ref>{{cite web |title=How We Rank America's Top Colleges |url=https://www.forbes.com/sites/christiankreznar/2021/09/08/how-we-rank-americas-top-colleges/?sh=30f20d1143e0 |work=[[Forbes]] |access-date=28 December 2021 |archive-date=28 December 2021 |archive-url=https://web.archive.org/web/20211228190826/https://www.forbes.com/sites/christiankreznar/2021/09/08/how-we-rank-americas-top-colleges/?sh=30f20d1143e0 |url-status=live }}</ref> As of 2026, ''Forbes'' recognizes the [[University of Massachusetts Amherst]] as the [[Flagship#Colleges and universities in the United States|flagship]] [[public university]] and [[Massachusetts Institute of Technology]] as the flagship [[private university]] in [[Massachusetts]].
+
+{{col-begin}}
+{{col-break}}
+{| class="wikitable"
+|+ ''Forbes'' Massachusetts Public Rankings<ref name="Forbes">{{cite web |title=Forbes America's Top Colleges 2027 |url=https://www.forbes.com/top-colleges/ |work=[[Forbes]] |access-date=5 October 2026 |archive-date=11 May 2012 |archive-url=https://web.archive.org/web/20120511093932/http://www.forbes.com/top-colleges/list/ |url-status=live }}</ref>
+|-
+! MA*
+! Forbes
+! Institution
+|-
+| 1
+| 135
+| [[University of Massachusetts Amherst|UMass Amherst]]
+|-
+| 2
+| 329
+| [[University of Massachusetts Lowell|UMass Lowell]]
+|-
+| 3
+| 397
+| [[University of Massachusetts Boston|UMass Boston]]
+|-
+| 4
+| 402
+| [[Massachusetts Maritime Academy|Mass Maritime]]
+|-
+|colspan="3"| *State rankings based on ''Forbes'' ranking
+|}
+{{col-break}}
+{| class="wikitable"
+|+ ''Forbes'' Massachusetts Private Rankings<ref name="Forbes"/>
+|-
+! MA*
+! Forbes
+! Institution
+|-
+| 1
+| 1
+| [[Massachusetts Institute of Technology|MIT]]
+|-
+| 2
+| 3
+| [[Harvard University|Harvard]]
+|-
+| 3
+| 19
+| [[Williams College|Williams]]
+|-
+| 4
+| 30
+| [[Amherst College|Amherst]]
+|-
+| 5
+| 38
+| [[Boston University]]
+|-
+| 6
+| 40
+| [[Wellesley College|Wellesley]]
+|-
+| 7
+| 51
+| [[Boston College]]
+|-
+| 8
+| 54
+| [[Tufts University|Tufts]]
+|-
+| 9
+| 67
+| [[College of the Holy Cross|Holy Cross]]
+|-
+| 10
+| 69
+| [[Northeastern University|Northeastern]]
+|-
+| 11
+| 86
+| [[Babson College|Babson]]
+|-
+| 12
+| 107
+| [[Smith College|Smith]]
+|-
+| 13
+| 117
+| [[Brandeis University|Brandeis]]
+|-
+| 14
+| 125
+| [[Olin College|Olin]]
+|-
+| 15
+| 182
+| [[Bentley University|Bentley]]
+|-
+| 16
+| 190
+| [[Worcester Polytechnic Institute|WPI]]
+|-
+| 17
+| 300
+| [[Mount Holyoke College|Mount Holyoke]]
+|-
+| 18
+| 340
+| [[Clark University|Clark]]
+|-
+| 19
+| 363
+| [[Wentworth Institute of Technology|Wentworth]]
+|-
+| 20
+| 364
+| [[Stonehill College|Stonehill]]
+|-
+| 21
+| 386
+| [[Emmanuel College (Massachusetts)|Emmanuel]]
+|-
+| 22
+| 399
+| [[Assumption University (Worcester)|Assumption]]
+|-
+| 23
+| 412
+| [[Simmons University|Simmons]]
+|-
+| 24
+| 491
+| [[Emerson College|Emerson]]
+|-
+|colspan="3"| *State rankings based on ''Forbes'' ranking
+|}
+{{col-end}}
+
+==See also==
+{{Portal|United States}}
+* [[List of college athletic programs in Massachusetts]]
+* [[List of engineering schools in Massachusetts]]
+* [[List of law schools in Massachusetts]]
+* [[List of colleges and universities in metropolitan Boston]]
+* [[Colleges of Worcester Consortium]]
+* [[Higher education in the United States]]
+* [[Lists of American institutions of higher education]]
+* [[List of recognized higher education accreditation organizations]]
+
+==Notes==
+{{Reflist|group="note"}}
+
+==References==
+{{Reflist|30em}}
+
+== External links ==
+*[https://www.mass.edu/system/campusdirectory.asp List of public institutions of higher learning in Massachusetts]
+*[https://nces.ed.gov/collegenavigator/?s=MA List of all colleges and universities in Massachusetts]
+
+{{Massachusetts State Collegiate Athletic Conference navbox}}
+{{Lists of colleges and universities in the United States}}
+{{Massachusetts}}
+{{Authority control}}
+
+[[Category:Universities and colleges in Massachusetts| ]]
+[[Category:Massachusetts education-related lists|Colleges and Universities]]
+[[Category:Lists of universities and colleges in the United States by state or territory|Massachusetts]]

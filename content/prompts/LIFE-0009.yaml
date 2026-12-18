@@ -6,11 +6,135 @@ family: life
 shape: recall
 slots: [1]
 status: draft
-lonePine: club-running
-notAnswers: []
+lonePine: dartmouth-forensic-union
+notAnswers: ["Dartmouth College Administration", "Dartmouth Faculty", "Harvard Undergraduate Council", "Yale Student Organizations"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["Dartmouth ", "The "], person: false, acronyms: true }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Dartmouth Outing Club", "The Dartmouth", "Student Assembly", "Ledyard Canoe Club", "Cabin and Trail", "Dartmouth Mountaineering Club", "Dartmouth Film Society", "Dartmouth Forensic Union", "Dartmouth Political Union", "Model UN", "Mock Trial", "Dartmouth Review", "Jack-O-Lantern", "WDCR", "Aegis", "Dartmouth Club Ski Team", "Dartmouth Coding Club", "DALI Lab", "Dartmouth Entrepreneurs Network", "Dartmouth Investment and Philanthropy Program", "Dartmouth Consulting Group", "Dartmouth Bhangra", "Dartmouth Aires", "Dartmouth Dance Ensemble", "Dartmouth Democrats", "Dartmouth College Republicans", "Hillel", "Chabad", "Al-Nur", "Native Americans at Dartmouth", "Afro-American Society", "La Alianza Latinx", "Dartmouth Asian Organization", "International Students Association", "Dartmouth Pre-Health Society", "Dartmouth Undergraduate Journal of Science", "Dartmouth Quiz Bowl", "Dartmouth Chess Club", "Dartmouth Formula Racing", "Dartmouth Rocketry", "Big Green Bus", "Sustainable Dartmouth", "Dartmouth Organic Farm Club", "Ski Patrol", "Dartmouth Cycling", "Dartmouth Outing Club Bait and Bullet", "Women in Business", "Club Running"]
+seed:
+  - "Dartmouth Outing Club | DOC"
+  - "The Dartmouth"
+  - "Student Assembly | Dartmouth Student Assembly"
+  - "Ledyard Canoe Club"
+  - "Cabin and Trail"
+  - "Dartmouth Mountaineering Club"
+  - "Dartmouth Film Society"
+  - "Dartmouth Forensic Union"
+  - "Dartmouth Political Union | DPU"
+  - "Model UN"
+  - "Mock Trial | Dartmouth Mock Trial"
+  - "Dartmouth Review"
+  - "Jack-O-Lantern | Dartmouth Jack-O-Lantern"
+  - "WDCR"
+  - "Aegis"
+  - "Dartmouth Club Ski Team"
+  - "Dartmouth Coding Club"
+  - "DALI Lab"
+  - "Dartmouth Entrepreneurs Network"
+  - "Dartmouth Investment and Philanthropy Program | DIPP"
+  - "Dartmouth Consulting Group | Dartmouth Consulting Club"
+  - "Dartmouth Bhangra"
+  - "Dartmouth Aires"
+  - "Dartmouth Dance Ensemble"
+  - "Dartmouth Democrats"
+  - "Dartmouth College Republicans"
+  - "Hillel | Dartmouth Hillel"
+  - "Chabad"
+  - "Al-Nur"
+  - "Native Americans at Dartmouth | Dartmouth Native Americans at Dartmouth"
+  - "Afro-American Society"
+  - "La Alianza Latinx"
+  - "Dartmouth Asian Organization"
+  - "International Students Association"
+  - "Dartmouth Pre-Health Society"
+  - "Dartmouth Undergraduate Journal of Science"
+  - "Dartmouth Quiz Bowl"
+  - "Dartmouth Chess Club"
+  - "Dartmouth Formula Racing"
+  - "Dartmouth Rocketry"
+  - "Big Green Bus | Dartmouth Big Green Bus"
+  - "Sustainable Dartmouth"
+  - "Dartmouth Organic Farm Club"
+  - "Ski Patrol | Dartmouth Ski Patrol"
+  - "Dartmouth Cycling | Dartmouth Cycling Club"
+  - "Dartmouth Outing Club Bait and Bullet"
+  - "Women in Business | Dartmouth Women in Business"
+  - "Club Running"
+  - "Dartmouth Finance Association | DFA"
+  - "Dartmouth Debate Team"
+  - "Dartmouth Entrepreneurs Forum"
+  - "Dartmouth Blockchain"
+  - "Dartmouth Women in Computer Science"
+  - "Dartmouth Computer Science Society"
+  - "Dartmouth Artificial Intelligence Club"
+  - "Dartmouth Data Science Club"
+  - "Dartmouth Robotics"
+  - "Dartmouth Design Collective"
+  - "Dartmouth Humanitarian Engineering"
+  - "Dartmouth Engineers Without Borders"
+  - "Dartmouth Sustainability Office Student Group"
+  - "Dartmouth Energy Alliance"
+  - "Dartmouth Environmental Conservation Organization"
+  - "Dartmouth Food Recovery Network"
+  - "Dartmouth Animal Welfare Club"
+  - "Dartmouth Amnesty International"
+  - "Dartmouth UNICEF"
+  - "Dartmouth GlobeMed"
+  - "Dartmouth Red Cross Club"
+  - "Dartmouth Habitat for Humanity"
+  - "Dartmouth Camp Kesem"
+  - "Dartmouth Circle K"
+  - "Dartmouth Programming Board"
+  - "Dartmouth Council on Student Organizations"
+  - "Dartmouth Greek Leadership Council"
+  - "Dartmouth Model United Nations"
+  - "Dartmouth Libertarians"
+  - "Dartmouth College Feminists"
+  - "Dartmouth LGBTQIA+ Student Advising"
+  - "Dartmouth African Students Association"
+  - "Dartmouth South Asian Student Association"
+  - "Dartmouth Chinese Students Association"
+  - "Dartmouth Korean Students Association"
+  - "Dartmouth Japanese Culture Club"
+  - "Dartmouth Caribbean Connection"
+  - "Dartmouth Muslim Students Association"
+  - "Dartmouth Jewish Student Association"
+  - "Dartmouth Christian Union"
+  - "Dartmouth Catholic Student Association"
+  - "Dartmouth InterVarsity Christian Fellowship"
+  - "Dartmouth Cru"
+  - "Dartmouth Buddhist Association"
+  - "Dartmouth Yoga Club"
+  - "Dartmouth Canoe Club"
+  - "Dartmouth Ultimate Frisbee Club"
+  - "Dartmouth Rugby Football Club"
+  - "Dartmouth Equestrian Team"
+  - "Dartmouth Sailing Team"
+  - "Dartmouth Club Tennis"
+  - "Dartmouth Table Tennis Club"
+  - "Dartmouth Figure Skating Club"
+  - "Dartmouth Ballroom Dance Team"
+  - "Dartmouth Swing Dance Club"
+  - "Dartmouth Photography Club"
+  - "Dartmouth Shakespeare Society"
+  - "Dartmouth Rude Mechanicals"
+  - "Dartmouth Dog Day Players"
+  - "Dartmouth Rockapellas"
+  - "Dartmouth Chamber Orchestra"
+  - "Dartmouth Gospel Choir"
+  - "Dartmouth Wind Ensemble"
+  - "Dartmouth Symphony Orchestra"
+  - "Dartmouth Literary Society"
+  - "Dartmouth Student Wellness Center Peer Support"
+  - "Dartmouth First-Generation Office"
+  - "Dartmouth Women in STEM"
+  - "Dartmouth Society of Physics Students"
+  - "Dartmouth Economics Society"
+  - "Dartmouth History Society"
+  - "Dartmouth Philosophy Club"
+  - "Dartmouth Pre-Law Society"
+  - "Dartmouth Public Health Society"
+  - "Dartmouth Neuroscience Society"
+  - "Dartmouth Quantitative Finance Club"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest:
   - { source: "student-organizations", kind: "page", pick: "links", maxWords: 8, url: "https://sites.dartmouth.edu/studentorganizations/organizations/" }
@@ -18,37 +142,36 @@ harvest:
   - { source: "student-groups", kind: "page", pick: "links", maxWords: 8, url: "https://home.dartmouth.edu/campus-life/student-groups-activities" }
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: club-running, canonical: "Club Running", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Club Running is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
-  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["Dartmouth Outing Clubs", "Outing Club", "Outing Clubs", "DOC"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-forensic-union, canonical: "Dartmouth Forensic Union", aliases: ["Dartmouth Forensic Unions", "Forensic Union", "Forensic Unions", "DFU"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Dartmouth Forensic Union is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: dartmouth-outing-club, canonical: "Dartmouth Outing Club", aliases: ["DOC", "Dartmouth Outing Clubs", "Outing Club", "Outing Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: the-dartmouth, canonical: "The Dartmouth", aliases: ["The Dartmouths", "Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: student-assembly, canonical: "Student Assembly", aliases: ["Student Assemblies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: student-assembly, canonical: "Student Assembly", aliases: ["Dartmouth Student Assembly", "Student Assemblies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: ledyard-canoe-club, canonical: "Ledyard Canoe Club", aliases: ["Ledyard Canoe Clubs", "LCC"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: cabin-and-trail, canonical: "Cabin and Trail", aliases: ["Cabin and Trails"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-mountaineering-club, canonical: "Dartmouth Mountaineering Club", aliases: ["Dartmouth Mountaineering Clubs", "Mountaineering Club", "Mountaineering Clubs", "DMC"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-film-society, canonical: "Dartmouth Film Society", aliases: ["Dartmouth Film Societies", "Film Society", "Film Societies", "DFS"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-forensic-union, canonical: "Dartmouth Forensic Union", aliases: ["Dartmouth Forensic Unions", "Forensic Union", "Forensic Unions", "DFU"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-political-union, canonical: "Dartmouth Political Union", aliases: ["Dartmouth Political Unions", "Political Union", "Political Unions", "DPU"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-political-union, canonical: "Dartmouth Political Union", aliases: ["DPU", "Dartmouth Political Unions", "Political Union", "Political Unions"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: model-un, canonical: "Model UN", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mock-trial, canonical: "Mock Trial", aliases: ["Mock Trials"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-review, canonical: "Dartmouth Review", aliases: ["Dartmouth Reviews", "Review", "Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: jack-o-lantern, canonical: "Jack-O-Lantern", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: wdcr, canonical: "WDCR", aliases: ["WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: aegis, canonical: "Aegis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-club-ski-team, canonical: "Dartmouth Club Ski Team", aliases: ["Dartmouth Club Ski Teams", "Club Ski Team", "Club Ski Teams", "DCST"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-coding-club, canonical: "Dartmouth Coding Club", aliases: ["Dartmouth Coding Clubs", "Coding Club", "Coding Clubs", "DCC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dali-lab, canonical: "DALI Lab", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-entrepreneurs-network, canonical: "Dartmouth Entrepreneurs Network", aliases: ["Dartmouth Entrepreneurs Networks", "Entrepreneurs Network", "Entrepreneurs Networks", "DEN"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-investment-and-philanthropy-program, canonical: "Dartmouth Investment and Philanthropy Program", aliases: ["Dartmouth Investment and Philanthropy Programs", "Investment and Philanthropy Program", "Investment & Philanthropy Program", "Investment and Philanthropy Programs", "DIPP"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-consulting-group, canonical: "Dartmouth Consulting Group", aliases: ["Dartmouth Consulting Groups", "Consulting Group", "Consulting Groups", "DCG"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-bhangra, canonical: "Dartmouth Bhangra", aliases: ["Dartmouth Bhangras", "Bhangra", "Bhangras"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-aires, canonical: "Dartmouth Aires", aliases: ["Dartmouth Aire", "Aires", "Aire"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-dance-ensemble, canonical: "Dartmouth Dance Ensemble", aliases: ["Dartmouth Dance Ensembles", "Dance Ensemble", "Dance Ensembles", "DDE"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-democrats, canonical: "Dartmouth Democrats", aliases: ["Dartmouth Democrat", "Democrats", "Democrat"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mock-trial, canonical: "Mock Trial", aliases: ["Dartmouth Mock Trial", "Mock Trials"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-review, canonical: "Dartmouth Review", aliases: ["Dartmouth Reviews", "Review", "Reviews"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: jack-o-lantern, canonical: "Jack-O-Lantern", aliases: ["Dartmouth Jack-O-Lantern"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wdcr, canonical: "WDCR", aliases: ["WDCRs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: aegis, canonical: "Aegis", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-club-ski-team, canonical: "Dartmouth Club Ski Team", aliases: ["Dartmouth Club Ski Teams", "Club Ski Team", "Club Ski Teams", "DCST"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-coding-club, canonical: "Dartmouth Coding Club", aliases: ["Dartmouth Coding Clubs", "Coding Club", "Coding Clubs", "DCC"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dali-lab, canonical: "DALI Lab", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-entrepreneurs-network, canonical: "Dartmouth Entrepreneurs Network", aliases: ["Dartmouth Entrepreneurs Networks", "Entrepreneurs Network", "Entrepreneurs Networks", "DEN"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-investment-and-philanthropy-program, canonical: "Dartmouth Investment and Philanthropy Program", aliases: ["DIPP", "Dartmouth Investment and Philanthropy Programs", "Investment and Philanthropy Program", "Investment & Philanthropy Program", "Investment and Philanthropy Programs"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-consulting-group, canonical: "Dartmouth Consulting Group", aliases: ["Dartmouth Consulting Club", "Dartmouth Consulting Groups", "Consulting Group", "Consulting Groups", "DCG"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-bhangra, canonical: "Dartmouth Bhangra", aliases: ["Dartmouth Bhangras", "Bhangra", "Bhangras"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-aires, canonical: "Dartmouth Aires", aliases: ["Dartmouth Aire", "Aires", "Aire"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-dance-ensemble, canonical: "Dartmouth Dance Ensemble", aliases: ["Dartmouth Dance Ensembles", "Dance Ensemble", "Dance Ensembles", "DDE"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-democrats, canonical: "Dartmouth Democrats", aliases: ["Dartmouth Democrat", "Democrats", "Democrat"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-college-republicans, canonical: "Dartmouth College Republicans", aliases: ["Dartmouth College Republican", "College Republicans", "College Republican", "DCR"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: hillel, canonical: "Hillel", aliases: ["Hillels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hillel, canonical: "Hillel", aliases: ["Dartmouth Hillel", "Hillels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: chabad, canonical: "Chabad", aliases: ["Chabads"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: al-nur, canonical: "Al-Nur", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: native-americans-at-dartmouth, canonical: "Native Americans at Dartmouth", aliases: ["Native Americans at Dartmouths", "NAD"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: native-americans-at-dartmouth, canonical: "Native Americans at Dartmouth", aliases: ["Dartmouth Native Americans at Dartmouth", "Native Americans at Dartmouths", "NAD"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: afro-american-society, canonical: "Afro-American Society", aliases: ["Afro-American Societies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: la-alianza-latinx, canonical: "La Alianza Latinx", aliases: ["La Alianza Latinxs", "LAL"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-asian-organization, canonical: "Dartmouth Asian Organization", aliases: ["Asian Organization", "DAO"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -58,11 +181,88 @@ answers:
   - { id: dartmouth-quiz-bowl, canonical: "Dartmouth Quiz Bowl", aliases: ["Dartmouth Quiz Bowls", "Quiz Bowl", "Quiz Bowls", "DQB"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-chess-club, canonical: "Dartmouth Chess Club", aliases: ["Dartmouth Chess Clubs", "Chess Club", "Chess Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: dartmouth-formula-racing, canonical: "Dartmouth Formula Racing", aliases: ["Formula Racing", "DFR"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-rocketry, canonical: "Dartmouth Rocketry", aliases: ["Dartmouth Rocketries", "Rocketry", "Rocketries"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: big-green-bus, canonical: "Big Green Bus", aliases: ["BGB"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: sustainable-dartmouth, canonical: "Sustainable Dartmouth", aliases: ["Sustainable Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-organic-farm-club, canonical: "Dartmouth Organic Farm Club", aliases: ["Dartmouth Organic Farm Clubs", "Organic Farm Club", "Organic Farm Clubs", "DOFC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: ski-patrol, canonical: "Ski Patrol", aliases: ["Ski Patrols"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-cycling, canonical: "Dartmouth Cycling", aliases: ["Cycling"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: dartmouth-outing-club-bait-and-bullet, canonical: "Dartmouth Outing Club Bait and Bullet", aliases: ["Dartmouth Outing Club Bait and Bullets", "Outing Club Bait and Bullet", "Outing Club Bait & Bullet", "Outing Club Bait and Bullets", "DOCBB"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: women-in-business, canonical: "Women in Business", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rocketry, canonical: "Dartmouth Rocketry", aliases: ["Dartmouth Rocketries", "Rocketry", "Rocketries"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: big-green-bus, canonical: "Big Green Bus", aliases: ["Dartmouth Big Green Bus", "BGB"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sustainable-dartmouth, canonical: "Sustainable Dartmouth", aliases: ["Sustainable Dartmouths"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-organic-farm-club, canonical: "Dartmouth Organic Farm Club", aliases: ["Dartmouth Organic Farm Clubs", "Organic Farm Club", "Organic Farm Clubs", "DOFC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: ski-patrol, canonical: "Ski Patrol", aliases: ["Dartmouth Ski Patrol", "Ski Patrols"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-cycling, canonical: "Dartmouth Cycling", aliases: ["Dartmouth Cycling Club", "Cycling"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-outing-club-bait-and-bullet, canonical: "Dartmouth Outing Club Bait and Bullet", aliases: ["Dartmouth Outing Club Bait and Bullets", "Outing Club Bait and Bullet", "Outing Club Bait & Bullet", "Outing Club Bait and Bullets", "DOCBB"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: women-in-business, canonical: "Women in Business", aliases: ["Dartmouth Women in Business"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: club-running, canonical: "Club Running", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-finance-association, canonical: "Dartmouth Finance Association", aliases: ["DFA", "Finance Association"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-debate-team, canonical: "Dartmouth Debate Team", aliases: ["Dartmouth Debate Teams", "Debate Team", "Debate Teams", "DDT"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-entrepreneurs-forum, canonical: "Dartmouth Entrepreneurs Forum", aliases: ["Dartmouth Entrepreneurs Forums", "Entrepreneurs Forum", "Entrepreneurs Forums", "DEF"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-blockchain, canonical: "Dartmouth Blockchain", aliases: ["Dartmouth Blockchains", "Blockchain", "Blockchains"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-women-in-computer-science, canonical: "Dartmouth Women in Computer Science", aliases: ["Dartmouth Women in Computer Sciences", "Women in Computer Science", "Women in Computer Sciences", "DWCS"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-computer-science-society, canonical: "Dartmouth Computer Science Society", aliases: ["Dartmouth Computer Science Societies", "Computer Science Society", "Computer Science Societies", "DCSS"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-artificial-intelligence-club, canonical: "Dartmouth Artificial Intelligence Club", aliases: ["Dartmouth Artificial Intelligence Clubs", "Artificial Intelligence Club", "Artificial Intelligence Clubs", "DAIC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-data-science-club, canonical: "Dartmouth Data Science Club", aliases: ["Dartmouth Data Science Clubs", "Data Science Club", "Data Science Clubs", "DDSC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-robotics, canonical: "Dartmouth Robotics", aliases: ["Robotics"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-design-collective, canonical: "Dartmouth Design Collective", aliases: ["Dartmouth Design Collectives", "Design Collective", "Design Collectives", "DDC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-humanitarian-engineering, canonical: "Dartmouth Humanitarian Engineering", aliases: ["Humanitarian Engineering", "DHE"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-engineers-without-borders, canonical: "Dartmouth Engineers Without Borders", aliases: ["Dartmouth Engineers Without Border", "Engineers Without Borders", "Engineers Without Border", "DEWB"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-sustainability-office-student-group, canonical: "Dartmouth Sustainability Office Student Group", aliases: ["Dartmouth Sustainability Office Student Groups", "Sustainability Office Student Group", "Sustainability Office Student Groups", "DSOSG"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-energy-alliance, canonical: "Dartmouth Energy Alliance", aliases: ["Dartmouth Energy Alliances", "Energy Alliance", "Energy Alliances", "DEA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-environmental-conservation-organizatio, canonical: "Dartmouth Environmental Conservation Organization", aliases: ["Environmental Conservation Organization", "DECO"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-food-recovery-network, canonical: "Dartmouth Food Recovery Network", aliases: ["Dartmouth Food Recovery Networks", "Food Recovery Network", "Food Recovery Networks", "DFRN"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-animal-welfare-club, canonical: "Dartmouth Animal Welfare Club", aliases: ["Dartmouth Animal Welfare Clubs", "Animal Welfare Club", "Animal Welfare Clubs", "DAWC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-amnesty-international, canonical: "Dartmouth Amnesty International", aliases: ["Dartmouth Amnesty Internationals", "Amnesty International", "Amnesty Internationals", "DAI"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-unicef, canonical: "Dartmouth UNICEF", aliases: ["Dartmouth UNICEFs", "UNICEF", "UNICEFs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-globemed, canonical: "Dartmouth GlobeMed", aliases: ["Dartmouth GlobeMeds", "GlobeMed", "GlobeMeds"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-red-cross-club, canonical: "Dartmouth Red Cross Club", aliases: ["Dartmouth Red Cross Clubs", "Red Cross Club", "Red Cross Clubs", "DRCC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-habitat-for-humanity, canonical: "Dartmouth Habitat for Humanity", aliases: ["Dartmouth Habitat for Humanities", "Habitat for Humanity", "Habitat for Humanities", "DHH"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-camp-kesem, canonical: "Dartmouth Camp Kesem", aliases: ["Dartmouth Camp Kesems", "Camp Kesem", "Camp Kesems", "DCK"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-circle-k, canonical: "Dartmouth Circle K", aliases: ["Circle K"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-programming-board, canonical: "Dartmouth Programming Board", aliases: ["Dartmouth Programming Boards", "Programming Board", "Programming Boards", "DPB"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-council-on-student-organizations, canonical: "Dartmouth Council on Student Organizations", aliases: ["Dartmouth Council on Student Organization", "Council on Student Organizations", "Council on Student Organization", "DCSO"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-greek-leadership-council, canonical: "Dartmouth Greek Leadership Council", aliases: ["Dartmouth Greek Leadership Councils", "Greek Leadership Council", "Greek Leadership Councils", "DGLC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-model-united-nations, canonical: "Dartmouth Model United Nations", aliases: ["Dartmouth Model United Nation", "Model United Nations", "Model United Nation", "DMUN"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-libertarians, canonical: "Dartmouth Libertarians", aliases: ["Dartmouth Libertarian", "Libertarians", "Libertarian"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-college-feminists, canonical: "Dartmouth College Feminists", aliases: ["Dartmouth College Feminist", "College Feminists", "College Feminist", "DCF"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-lgbtqia-student-advising, canonical: "Dartmouth LGBTQIA+ Student Advising", aliases: ["LGBTQIA+ Student Advising", "DLSA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-african-students-association, canonical: "Dartmouth African Students Association", aliases: ["African Students Association", "DASA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-south-asian-student-association, canonical: "Dartmouth South Asian Student Association", aliases: ["South Asian Student Association", "DSASA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-chinese-students-association, canonical: "Dartmouth Chinese Students Association", aliases: ["Chinese Students Association", "DCSA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-korean-students-association, canonical: "Dartmouth Korean Students Association", aliases: ["Korean Students Association", "DKSA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-japanese-culture-club, canonical: "Dartmouth Japanese Culture Club", aliases: ["Dartmouth Japanese Culture Clubs", "Japanese Culture Club", "Japanese Culture Clubs", "DJCC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-caribbean-connection, canonical: "Dartmouth Caribbean Connection", aliases: ["Caribbean Connection"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-muslim-students-association, canonical: "Dartmouth Muslim Students Association", aliases: ["Muslim Students Association", "DMSA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-jewish-student-association, canonical: "Dartmouth Jewish Student Association", aliases: ["Jewish Student Association", "DJSA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-christian-union, canonical: "Dartmouth Christian Union", aliases: ["Dartmouth Christian Unions", "Christian Union", "Christian Unions", "DCU"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-catholic-student-association, canonical: "Dartmouth Catholic Student Association", aliases: ["Catholic Student Association"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-intervarsity-christian-fellowship, canonical: "Dartmouth InterVarsity Christian Fellowship", aliases: ["Dartmouth InterVarsity Christian Fellowships", "InterVarsity Christian Fellowship", "InterVarsity Christian Fellowships", "DICF"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-cru, canonical: "Dartmouth Cru", aliases: ["Cru"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-buddhist-association, canonical: "Dartmouth Buddhist Association", aliases: ["Buddhist Association", "DBA"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-yoga-club, canonical: "Dartmouth Yoga Club", aliases: ["Dartmouth Yoga Clubs", "Yoga Club", "Yoga Clubs", "DYC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-canoe-club, canonical: "Dartmouth Canoe Club", aliases: ["Dartmouth Canoe Clubs", "Canoe Club", "Canoe Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-ultimate-frisbee-club, canonical: "Dartmouth Ultimate Frisbee Club", aliases: ["Dartmouth Ultimate Frisbee Clubs", "Ultimate Frisbee Club", "Ultimate Frisbee Clubs", "DUFC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rugby-football-club, canonical: "Dartmouth Rugby Football Club", aliases: ["Dartmouth Rugby Football Clubs", "Rugby Football Club", "Rugby Football Clubs", "DRFC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-equestrian-team, canonical: "Dartmouth Equestrian Team", aliases: ["Dartmouth Equestrian Teams", "Equestrian Team", "Equestrian Teams", "DET"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-sailing-team, canonical: "Dartmouth Sailing Team", aliases: ["Dartmouth Sailing Teams", "Sailing Team", "Sailing Teams", "DST"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-club-tennis, canonical: "Dartmouth Club Tennis", aliases: ["Club Tennis", "DCT"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-table-tennis-club, canonical: "Dartmouth Table Tennis Club", aliases: ["Dartmouth Table Tennis Clubs", "Table Tennis Club", "Table Tennis Clubs", "DTTC"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-figure-skating-club, canonical: "Dartmouth Figure Skating Club", aliases: ["Dartmouth Figure Skating Clubs", "Figure Skating Club", "Figure Skating Clubs", "DFSC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-ballroom-dance-team, canonical: "Dartmouth Ballroom Dance Team", aliases: ["Dartmouth Ballroom Dance Teams", "Ballroom Dance Team", "Ballroom Dance Teams", "DBDT"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-swing-dance-club, canonical: "Dartmouth Swing Dance Club", aliases: ["Dartmouth Swing Dance Clubs", "Swing Dance Club", "Swing Dance Clubs", "DSDC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-photography-club, canonical: "Dartmouth Photography Club", aliases: ["Dartmouth Photography Clubs", "Photography Club", "Photography Clubs", "DPC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-shakespeare-society, canonical: "Dartmouth Shakespeare Society", aliases: ["Dartmouth Shakespeare Societies", "Shakespeare Society", "Shakespeare Societies", "DSS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rude-mechanicals, canonical: "Dartmouth Rude Mechanicals", aliases: ["Dartmouth Rude Mechanical", "Rude Mechanicals", "Rude Mechanical", "DRM"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-dog-day-players, canonical: "Dartmouth Dog Day Players", aliases: ["Dartmouth Dog Day Player", "Dog Day Players", "Dog Day Player", "DDDP"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rockapellas, canonical: "Dartmouth Rockapellas", aliases: ["Dartmouth Rockapella", "Rockapellas", "Rockapella"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-chamber-orchestra, canonical: "Dartmouth Chamber Orchestra", aliases: ["Dartmouth Chamber Orchestras", "Chamber Orchestra", "Chamber Orchestras", "DCO"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-gospel-choir, canonical: "Dartmouth Gospel Choir", aliases: ["Dartmouth Gospel Choirs", "Gospel Choir", "Gospel Choirs", "DGC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-wind-ensemble, canonical: "Dartmouth Wind Ensemble", aliases: ["Dartmouth Wind Ensembles", "Wind Ensemble", "Wind Ensembles", "DWE"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-symphony-orchestra, canonical: "Dartmouth Symphony Orchestra", aliases: ["Dartmouth Symphony Orchestras", "Symphony Orchestra", "Symphony Orchestras", "DSO"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-literary-society, canonical: "Dartmouth Literary Society", aliases: ["Dartmouth Literary Societies", "Literary Society", "Literary Societies", "DLS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-student-wellness-center-peer-support, canonical: "Dartmouth Student Wellness Center Peer Support", aliases: ["Dartmouth Student Wellness Centre Peer Support", "Dartmouth Student Wellness Center Peer Supports", "Student Wellness Center Peer Support", "Student Wellness Centre Peer Support", "Student Wellness Center Peer Supports", "DSWCPS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-first-generation-office, canonical: "Dartmouth First-Generation Office", aliases: ["Dartmouth First-Generation Offices", "First-Generation Office", "First-Generation Offices", "DFO"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-women-in-stem, canonical: "Dartmouth Women in STEM", aliases: ["Dartmouth Women in STEMs", "Women in STEM", "Women in STEMs", "DWS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-society-of-physics-students, canonical: "Dartmouth Society of Physics Students", aliases: ["Dartmouth Society of Physics Student", "Society of Physics Students", "Society of Physics Student", "DSPS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-economics-society, canonical: "Dartmouth Economics Society", aliases: ["Dartmouth Economics Societies", "Economics Society", "Economics Societies", "DES"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-history-society, canonical: "Dartmouth History Society", aliases: ["Dartmouth History Societies", "History Society", "History Societies", "DHS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-philosophy-club, canonical: "Dartmouth Philosophy Club", aliases: ["Dartmouth Philosophy Clubs", "Philosophy Club", "Philosophy Clubs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-pre-law-society, canonical: "Dartmouth Pre-Law Society", aliases: ["Dartmouth Pre-Law Societies", "Pre-Law Society", "Pre-Law Societies"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-public-health-society, canonical: "Dartmouth Public Health Society", aliases: ["Dartmouth Public Health Societies", "Public Health Society", "Public Health Societies", "DPHS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-neuroscience-society, canonical: "Dartmouth Neuroscience Society", aliases: ["Dartmouth Neuroscience Societies", "Neuroscience Society", "Neuroscience Societies", "DNS"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-quantitative-finance-club, canonical: "Dartmouth Quantitative Finance Club", aliases: ["Dartmouth Quantitative Finance Clubs", "Quantitative Finance Club", "Quantitative Finance Clubs", "DQFC"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

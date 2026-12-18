@@ -1,0 +1,351 @@
+{{Short description|None}}
+{{Use American English|date=July 2025}}
+{{use mdy dates|date=January 2025}}
+[[File:Dartmouth College campus 2007-10-20 09.JPG|thumb|[[Dartmouth College]], the only Ivy League institution in New Hampshire]]
+
+This is a '''list of colleges and universities in the U.S. state of New Hampshire'''. For the purposes of this list, [[college]]s and [[University|universities]] are defined as [[Educational accreditation|accredited]],{{ref|a|[a]}} [[Academic degree|degree]]-granting, postsecondary institutions. Currently, there are several universities and one [[law school]], as well as a number of undergraduate associates and baccalaureate colleges, operating in the state. In addition, one out of state institution offer courses and degrees at locations in [[New Hampshire]], and twenty one academic institutions were formerly active in the state.
+
+The state's three public universities are administered by the [[University System of New Hampshire]].<ref>{{Cite web |title=Our Institutions |url=https://www.usnh.edu/our-institutions |access-date=2024-08-17 |website=University System of New Hampshire |language=en}}</ref> New Hampshire is also served by a network of seven public [[community college]]s. The oldest school in the state is [[Dartmouth College]], a member of the [[Ivy League]] and the only New Hampshire institution founded before the [[American Revolution]]. Enrollment sizes range from small [[liberal arts college]]s with fewer than 100 students to the flagship state school, the [[University of New Hampshire]] in [[Durham, New Hampshire|Durham]], which has over 14,000 on-campus students, and up to [[Southern New Hampshire University]], whose combined online and in-person enrollment is over 160,000.<ref name="snhu" />
+
+The [[New Hampshire College & University Council]] is a consortium of 19 of the state's public and private institutions of higher education.<ref>{{cite web|url=http://www.nhcuc.org/|title=New Hampshire College & University Council|access-date=March 23, 2018}}</ref>
+
+==Extant institutions==
+
+{| class="wikitable sortable plainrowheaders" style="text-align:left; width:100%"
+|-
+! Institution<ref name=ccsnh>{{cite web | url = http://www.ccsnh.edu/our-colleges | title = Our Colleges | publisher = Community College System of New Hampshire | access-date = August 19, 2014 }}</ref>
+! Location(s)<ref name =NHDoE>{{cite web| title=Colleges & Universities Approved to Operate in the State of New Hampshire| url=http://education.nh.gov/highered/colleges/documents/degreegrantingdirectory.pdf| publisher=NH Department of Education| access-date=May 23, 2019}}</ref>
+! Control<ref name="NHDoE"/>
+! Type{{ref|b|[b]}}
+! data-sort-type="number" | Enrollment
+! data-sort-type="number" | Founded
+|-
+| [[Great Bay Community College]]
+| [[Portsmouth, New Hampshire|Portsmouth]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name ="gbcc"/>
+| align="center" |1,462<ref name="gbcc">{{cite web |title=Great Bay Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183150 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1945<ref>{{cite web | url = http://greatbay.edu/about/history| title = History| publisher = Great Bay Community College| access-date = 2016-09-20}}</ref>
+|-
+| [[Lakes Region Community College]]
+| [[Laconia, New Hampshire|Laconia]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name="lrcc">{{cite web |title=Lakes Region Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183123 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |735<ref name ="lrcc"/>
+| align="center" |1967<ref>{{cite web | url = http://www.lrcc.edu/about-lrcc| title = About LRCC| publisher = Lakes Region Community College| access-date = 2016-09-20}}</ref>
+|-
+| [[Manchester Community College (New Hampshire)|Manchester Community College]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name ="mcc"/>
+| align="center" |2,081<ref name="mcc">{{cite web |title=Manchester Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183132 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1945<ref>{{cite web | url = http://www.mccnh.edu/about| title = About| publisher = Manchester Community College| access-date = 2016-09-20}}</ref>
+|-
+| [[Nashua Community College]]
+| [[Nashua, New Hampshire|Nashua]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name ="ncc"/>
+| align="center" |1,342<ref name="ncc">{{cite web |title=Nashua Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183141 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1970<ref>{{cite web | url = http://www.nashuacc.edu/about| title = About Us| publisher = Nashua Community College| access-date = 2016-09-20}}</ref>
+|-
+| [[NHTI, Concord's Community College]]
+| [[Concord, New Hampshire|Concord]]
+| align="center" | Public 
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name ="nhti"/>
+| align="center" |2,657<ref name="nhti">{{cite web |title=NHTI - Concord's Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183099 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1965<ref>{{cite web | url = https://www.nhti.edu/community-visitors/about-nhti| title = About NHTI| publisher = NHTI, Concord's Community College| access-date = 2016-09-20}}</ref>
+|-
+| [[River Valley Community College]]
+| [[Claremont, New Hampshire|Claremont]], [[Keene, New Hampshire|Keene]] and [[Lebanon, New Hampshire|Lebanon]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name = "rvcc"/>
+| align="center" |677<ref name="rvcc">{{cite web |title=River Valley Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183114 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1968<ref>{{cite web | url = http://www.rivervalley.edu/about-rvcc| title = About RVCC| publisher = River Valley Community College | access-date = 2016-09-20}}</ref>
+|-
+| [[White Mountains Community College]]
+| [[Berlin, New Hampshire|Berlin]] and [[Littleton, New Hampshire|Littleton]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Associates colleges|Associates college]]<ref name = wmcc/>
+| align="center" |577<ref name="wmcc">{{cite web |title=White Mountains Community College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&pg=2&id=183105 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1966<ref>{{cite web | url = http://www.wmcc.edu/about-wmcc/history| title = History | publisher = White Mountains Community College | access-date = 2016-09-20}}</ref>
+|-
+| [[Keene State College]]
+| [[Keene, New Hampshire|Keene]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = ksc/>
+| align="center" |2,848<ref name="ksc">{{cite web |title=Keene State College |url=https://nces.ed.gov/collegenavigator/?s=NH&l=92&ct=1&ic=1&id=183062 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1909<ref>{{cite web | url = http://www.keene.edu/aboutksc/ | title = Quick Facts | publisher = Keene State College | access-date = 2007-12-01 }}</ref>
+|-
+| [[Plymouth State University]]
+| [[Plymouth, New Hampshire|Plymouth]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = psu/>
+| align="center" |3,707<ref name="psu">{{cite web |title=Plymouth State University |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=1&ic=1&id=183080 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1871<ref>{{cite web | url = http://www.plymouth.edu/about/history.html | title = History of Plymouth State | publisher = Plymouth State University | access-date = 2007-12-01 | url-status = dead | archive-url = https://web.archive.org/web/20071106064646/http://www.plymouth.edu/about/history.html | archive-date = 2007-11-06 }}</ref>
+|-
+| [[University of New Hampshire]]
+| [[Durham, New Hampshire|Durham]]{{ref|d|[d]}}
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]<ref name = unh/>
+| align="center" |13,554<ref name="unh">{{cite web |title=University of New Hampshire - Main Campus |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=1&ic=1&id=183044 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1866<ref>{{cite web | url = http://www.learn2.unh.edu/about/grant.html | title = Land-, Sea- and Space-Grant Institution | publisher = University of New Hampshire | access-date = 2007-12-01 }}</ref>
+|-
+| [[University of New Hampshire at Manchester]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]<ref name = unhm/>
+| align="center" |2,141<ref name="unhm">{{cite web |title=University of New Hampshire at Manchester |url=http://nces.ed.gov/collegenavigator/?s=NH&ct=1&ic=1&id=183071 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref><ref>{{Cite web |title=University of New Hampshire College of Professional Studies Online |url=https://nces.ed.gov/collegenavigator/?q=university+of+new&s=NH&id=183257 |access-date=2024-08-19 |website=National Center for Education Statistics}}</ref><ref name=Foot01/>
+| align="center" |1985<ref>{{cite web|url=http://www.unhm.unh.edu/about.html |title=About the University of New Hampshire at Manchester |publisher=University of New Hampshire at Manchester |access-date=2007-12-01 |archive-url=https://web.archive.org/web/20071011145715/http://unhm.unh.edu/about.html |archive-date=2007-10-11 |url-status=dead }}</ref>
+|-
+| [[University of New Hampshire School of Law|University of New Hampshire Franklin Pierce School of Law]]
+| [[Concord, New Hampshire|Concord]]
+| align="center" | Public
+| [[Carnegie Classification of Institutions of Higher Education#Special-focus institutions|Law school]]<ref name = unhsl/>
+| align="center" |718<ref name="unhsl">{{cite web |title=University of New Hampshire - School of Law |url=http://nces.ed.gov/collegenavigator/?s=NH&ct=1&ic=1&id=182829 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1973<ref>{{cite web | url = http://law.unh.edu | title = UNH Law | publisher = Franklin Pierce Law Center | access-date = 2007-12-01 }}</ref>
+|-
+| [[Antioch University New England]]
+| [[Keene, New Hampshire|Keene]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = antioch/>
+| align="center" |992<ref name="antioch">{{cite web |title=Antioch University - New England |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=245865 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1964<ref>{{cite web | url = http://www.antiochne.edu/aboutane/history.cfm | title = ANE History | publisher = Antioch University New England | access-date = 2007-12-01 | url-status = dead | archive-url = https://web.archive.org/web/20070927225852/http://www.antiochne.edu/aboutane/history.cfm | archive-date = 2007-09-27 }}</ref>
+|-
+| [[Colby-Sawyer College]]
+| [[New London, New Hampshire|New London]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]<ref name = csc/>
+| align="center" |972<ref name="csc">{{cite web |title=Colby-Sawyer College |url=http://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=182634 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1837<ref>{{cite web | url = http://www.colby-sawyer.edu/about/story.html | title = Our Story | publisher = Colby-Sawyer College | access-date = 2007-12-01 | url-status = dead | archive-url = https://web.archive.org/web/20071225211558/http://www.colby-sawyer.edu/about/story.html | archive-date = 2007-12-25 }}</ref>
+|-
+| [[Dartmouth College]]
+| [[Hanover, New Hampshire|Hanover]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Doctorate-granting universities|Research university]]<ref name = dartmouth/>
+| align="center" |6,938<ref name="dartmouth">{{cite web |title=Dartmouth College |url=http://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=182670 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1769<ref>{{cite web|url=http://www.dartmouth.edu/home/about/facts.html |title=Facts |publisher=Dartmouth College |access-date=2007-12-01 |url-status=dead |archive-url=https://web.archive.org/web/20061126070000/http://www.dartmouth.edu/home/about/facts.html |archive-date=2006-11-26 }}</ref>
+|-
+| [[Franklin Pierce University]]
+| [[Rindge, New Hampshire|Rindge]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = fpu/>
+| align="center" |1,654<ref name="fpu">{{cite web |title=Franklin Pierce University |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=182795 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1962<ref>{{cite web|url=http://www.franklinpierce.edu/pages/ataglance/aboutfpc.html |title=About Franklin Pierce College |publisher=Franklin Pierce College |access-date=2007-12-01 |archive-url=https://web.archive.org/web/20071115024547/http://www.franklinpierce.edu/pages/ataglance/aboutfpc.html |archive-date=2007-11-15 |url-status=dead }}</ref>
+|-
+| [[Hellenic American University]]
+| [[Nashua, New Hampshire|Nashua]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Not classified|Not classified]]
+| align="center" |324
+| align="center" |2004<ref>{{cite web | url=http://www.hauniv.edu/?i=hau-uni.en.facts-and-figures | title = Facts Sheet | publisher = Hellenic American University | access-date = 2015-06-06 }}</ref>
+|-
+| [[New England College]]
+| [[Henniker, New Hampshire|Henniker]] 
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = nec/>
+| align="center" |3,275<ref name="nec">{{cite web |title=New England College |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1946<ref>{{cite web|url=http://www.nec.edu/home/servlet/faqservlet?action=AnswerACT&id=746 |title=NEC Presidential Search (Updated: 10/15/07) |publisher=New England College |access-date=2007-12-01 |archive-url=https://web.archive.org/web/20070703112329/http://www.nec.edu/home/servlet/faqservlet?action=AnswerACT&id=746 |archive-date=2007-07-03 |url-status=dead }}</ref>
+|-
+| [[Rivier University]]
+| [[Nashua, New Hampshire|Nashua]]
+| align="center" | Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = rivier/>
+| align="center" |2,777<ref name="rivier">{{cite web |title=Rivier University |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=183211 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1933<ref>{{cite web | url = http://www.rivier.edu/about/default.aspx?id=1465 | title = History | publisher = Rivier University | access-date = 2012-07-05 | url-status = dead | archive-url = https://web.archive.org/web/20120731182411/http://www.rivier.edu/about/default.aspx?id=1465 | archive-date = 2012-07-31 }}</ref>
+|-
+| [[Saint Anselm College]]
+| [[Goffstown, New Hampshire|Goffstown]]
+| align="center" | Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]<ref name = sac/>
+| align="center" |2,111<ref name="sac">{{cite web |title=Saint Anselm College |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=183239 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1889<ref>{{cite web|url=http://www.anselm.edu/about+us/facts+about+us/College+at+a+Glance.htm |title=About Us: College at a Glance |publisher=Saint Anselm College |access-date=2007-12-01 |archive-url=https://web.archive.org/web/20071028183558/http://www.anselm.edu/about%2Bus/facts%2Babout%2Bus/College%2Bat%2Ba%2BGlance.htm |archive-date=2007-10-28 |url-status=dead }}</ref>
+|-
+|[[St. Joseph Hospital (Nashua, New Hampshire)#St. Joseph School of Nursing|St. Joseph School of Nursing]]
+|[[Nashua, New Hampshire|Nashua]]
+| align="center" | Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+|[[Special-focus institution|Special-focus two-year institution]]<ref name = stjson/>
+| align="center" |95<ref name = stjson>{{cite web | url = https://nces.ed.gov/collegenavigator/?s=NH&l=92&id=183248| title = St. Joseph School of Nursing| publisher = National Center for Education Statistics| access-date = 2024-08-16}}</ref>
+| align="center" |1908<ref>{{cite web | url = https://sjson.edu/about-us/our-mission-values-history/ | title = Our Mission, Values & History | publisher = St. Joseph School of Nursing | access-date = 2024-08-16 }}</ref>
+|-
+| [[Southern New Hampshire University]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | Private
+| [[Carnegie Classification of Institutions of Higher Education#Master's colleges and universities|Master's university]]<ref name = snhu/>
+| align="center" |189,531<ref name="snhu">{{cite web |title=Southern New Hampshire University |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=183026 |access-date=2024-08-16 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1932<ref>{{cite web | url = http://www.snhu.edu/198.asp | title = History | publisher = Southern New Hampshire University | access-date = 2007-12-01 | archive-date = 2012-09-22 | archive-url = https://web.archive.org/web/20120922064639/http://www.snhu.edu/198.asp | url-status = dead }}</ref>
+|-
+| [[Thomas More College of Liberal Arts]]
+| [[Merrimack, New Hampshire|Merrimack]]
+| align="center" | Private<br /><small>([[Roman Catholic Church|Catholic]])</small>
+| [[Carnegie Classification of Institutions of Higher Education#Baccalaureate colleges|Baccalaureate college]]<ref name = thomas/>
+| align="center" |97<ref name="thomas">{{cite web |title=Thomas More College of Liberal Arts |url=https://nces.ed.gov/collegenavigator/?s=NH&ct=2+3&ic=1&id=183275 |access-date=2024-08-19 |publisher=National Center for Education Statistics}}</ref>
+| align="center" |1978<ref>{{cite web | url = http://www.thomasmorecollege.edu/index.php?/content/view/1/2/ | title = History & Purpose | publisher = Thomas M ore College of Liberal Arts | access-date = 2007-12-01 }}</ref>
+|-
+|[[Upper Valley Educators Institute]]
+|[[Lebanon, New Hampshire|Lebanon]]
+| align="center" |Private
+|[[Carnegie Classification of Institutions of Higher Education#Not classified|Not classified]]
+| align="center" |51<ref>{{Cite web |title=National Center for Education Statistics |url=https://nces.ed.gov/collegenavigator/?q=Upper+Valley+Educators+Institute&s=all&id=440004 |access-date=2026-08-13}}</ref>
+| align="center" |2010<ref>{{Cite web |title=About UVEI |url=https://uvei.edu/about-uvei/ |access-date=2026-08-13 |website=Upper Valley Educators Institute |language=en-US}}</ref>
+|}
+
+==Defunct institutions==
+{| class="wikitable sortable plainrowheaders" style="text-align:left; width:100%"
+|-
+! Institution
+! Location(s)<ref name="nhpec-closed">{{cite web | url = http://www.education.nh.gov/highered/closed/closed_c-u.htm| title = Closed School Transcripts: Closed Colleges & Universities | publisher = New Hampshire Postsecondary Education Commission | access-date = 2017-05-15 }}</ref>
+! data-sort-type="number" | Founded<ref name="nhpec-closed"/>
+! data-sort-type="number" | Closed<ref name="nhpec-closed"/>
+|-
+| [[American College of History & Legal Studies]]
+| [[Salem, New Hampshire|Salem]]
+| align="center" | 2010 
+| align="center" | 2015
+|-
+| [[Belknap College]]
+| [[Center Harbor, New Hampshire|Center Harbor]]
+| align="center" | 1963
+| align="center" | 1974
+|-
+| [[Canaan College]]
+| [[Canaan, New Hampshire|Canaan]]
+| align="center" | 1961
+| align="center" | 1973
+|-
+| [[Castle College (New Hampshire)|Castle College]]
+| [[Windham, New Hampshire|Windham]]
+| align="center" | 1963
+| align="center" | 1999
+|-
+| [[Chester College of New England]]
+| [[Chester, New Hampshire|Chester]]
+| align="center" | 1965
+| align="center" | 2012
+|-
+| [[Concord College (New Hampshire)|Concord College]]
+| [[Concord, New Hampshire|Concord]]
+| align="center" | 1887
+| align="center" | 1973
+|-
+| [[Daniel Webster College]]
+| [[Nashua, New Hampshire|Nashua]]
+| align="center" | 1965
+| align="center" | 2017
+|-
+| [[Franconia College]]
+| [[Franconia, New Hampshire|Franconia]]
+| align="center" | 1963
+| align="center" | 1978
+|-
+| [[Granite State College]]
+| Nine locations{{ref|c|[c]}}
+| align="center" |1972
+| align="center" |2023
+|-
+| [[Gunstock College]]
+| [[Gilford, New Hampshire|Gilford]]
+| align="center" | 1965
+| align="center" | 1969
+|-
+| [[Lebanon College]]
+| [[Lebanon, New Hampshire|Lebanon]]
+| align="center" |1956
+| align="center" |2014
+|-
+|[[Magdalen College of the Liberal Arts]]
+|[[Warner, New Hampshire|Warner]]
+| align="center" | 1974
+| align="center" | 2024
+|-
+| [[McIntosh College]]
+| [[Dover, New Hampshire|Dover]]
+| align="center" | 1896
+| align="center" | 2009
+|-
+| [[Mount Saint Mary College (New Hampshire)|Mount Saint Mary College]]
+| [[Manchester, New Hampshire|Manchester]]/[[Hooksett, New Hampshire|Hooksett]]
+| align="center" | 1893
+| align="center" | 1978
+|-
+| [[Mount Washington College]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | 1900
+| align="center" | 2016
+|-
+| [[Nathaniel Hawthorne College]]
+| [[Antrim, New Hampshire|Antrim]]
+| align="center" | 1962
+| align="center" | 1988
+|-
+| [[New Hampshire Institute of Art]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | 1898
+| align="center" | 2019
+|-
+| [[Notre Dame College (New Hampshire)|Notre Dame College]]
+| [[Manchester, New Hampshire|Manchester]]
+| align="center" | 1950
+| align="center" | 2002
+|-
+| [[Pierce College for Women]]
+| [[Concord, New Hampshire|Concord]]
+| align="center" | 1951
+| align="center" | 1972
+|-
+| [[St. Anthony College (Hudson, New Hampshire)|St. Anthony College]]
+| [[Hudson, New Hampshire|Hudson]]
+| align="center" | 1954
+| align="center" | 1979
+|-
+| [[St. John International University]]
+| [[Concord, New Hampshire|Concord]]/[[Turin]], Italy
+| align="center" | 2008
+| align="center" | 2014
+|}
+
+==Out-of-state institutions==
+*[[Massachusetts College of Pharmacy and Health Sciences]] offers a [[Doctor of Pharmacy]], [[Master of Physician Assistant Studies]], [[Master of Science in Occupational Therapy]], [[Master of Science in Nursing]], and a post-baccalaureate [[Bachelor of Science in Nursing]] at its location in [[Manchester, New Hampshire|Manchester]].<ref>{{cite web| url = https://www.mcphs.edu/Campuses/Manchester/Programs%20at%20this%20Campus| title = Manchester - Programs at this Campus| publisher = MCPHS University| access-date = 2016-10-11| url-status = dead| archive-url = https://web.archive.org/web/20161012081759/https://www.mcphs.edu/Campuses/Manchester/Programs%20at%20this%20Campus| archive-date = 2016-10-12}}</ref>
+
+==Unaccredited institutions==
+Three schools are recognized by the state as a degree-granting institution, but have not been accredited by a [[Higher education accreditation in the United States|recognized accrediting body]]:<ref>{{cite web|title=New Hampshire Higher Education Approved Colleges & Universities|publisher=New Hampshire Department of Education|url=https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/degreegrantingdirectory.pdf|access-date=February 4, 2026}}</ref>
+
+The following institution has candidacy status with [[New England Commission of Higher Education]] and are seeking full accreditation:
+* [[American University of Madaba]] — [[Concord, New Hamsphire]]<ref>{{cite web|title=Our Member Institutions|publisher=New England Commission of Higher Education|url=https://www.neche.org/institutions/american-university-of-madaba/|access-date=February 4, 2026}}</ref>
+
+The following two institutions do not currently have candidacy status with [[New England Commission of Higher Education]] or any other recognized accrediting body:
+* New England Aeronautical Institute - [[Portsmouth, NH]]
+* [[Signum University]] - [[Bedford, New Hampshire]]
+
+==See also==
+* [[Higher education in the United States]]
+* [[List of college athletic programs in New Hampshire]]
+* [[List of recognized higher education accreditation organizations]]
+* [[Lists of American institutions of higher education]]
+* [[Lists of universities and colleges]]
+* [[Lists of universities and colleges by country]]
+
+==Notes==
+{{refbegin}}
+
+*{{note|a|a}}Two institutions are approved to operate in New Hampshire, but lacking academic accreditation: [[Signum University]] (which has announced its intent to seek accreditation) and the [[Upper Valley Educators Institute]] (which has candidacy status with the [[New England Commission of Higher Education]]).
+*{{note|b|b}}The types listed here are as categorized in the [[Carnegie Classification of Institutions of Higher Education]].
+*{{note|c|c}}The nine locations were [[Claremont, New Hampshire|Claremont]], [[Concord, New Hampshire|Concord]], [[Conway, New Hampshire|Conway]], [[Lebanon, New Hampshire|Lebanon]], [[Littleton, New Hampshire|Littleton]], [[Manchester, New Hampshire|Manchester]], [[Nashua, New Hampshire|Nashua]], [[Portsmouth, New Hampshire|Portsmouth]], and [[Rochester, New Hampshire|Rochester]]<ref>{{cite web | url = http://www.granite.edu/about-gsc/facts-and-figures.aspx | title = Facts & Figures | publisher = Granite State College | access-date = 2007-12-01 | url-status = dead | archive-url = https://web.archive.org/web/20071223180404/http://www.granite.edu/about-gsc/facts-and-figures.aspx | archive-date = 2007-12-23 }}</ref><ref name = gsc>{{cite web | url = http://nces.ed.gov/collegenavigator/?s=NH&l=92&ct=1&ic=1&id=183257| title = Granite State College| publisher = National Center for Education Statistics| access-date = 2016-09-23}}</ref>
+*{{note|d|d}}The University of New Hampshire School of Law is in [[Concord, New Hampshire|Concord]], another [[University of New Hampshire at Manchester|branch campus]] is in [[Manchester, New Hampshire|Manchester]]
+{{refend}}
+
+==References==
+{{Reflist|refs=
+<ref name=Foot01>The University of New Hampshire College of Professional Studies is the formal name for the Manchester campus and its online program. The National Center for Education Statistics distinguishes between the online program (which it calls the University of New Hampshire College of Professional Studies Online) and on campus program (which it calls the University of New Hampshire at Manchester); enrollment figures for both are added together here.</ref>}}
+
+==External links==
+*[https://nces.ed.gov/collegenavigator/?s=NH US Department of Education listing of accredited institutions in New Hampshire]
+*[http://bbs.keyhole.com/ubb/ubbthreads.php?ubb=showflat&topic=853541 List of colleges and universities in New Hampshire viewable in Google Earth]
+{{Lists of colleges and universities in the United States}}
+{{Colleges and universities in New Hampshire}}
+
+{{Featured list}}
+
+{{DEFAULTSORT:List Of Colleges And Universities In New Hampshire}}
+[[Category:Universities and colleges in New Hampshire| ]]
+[[Category:Lists of universities and colleges in the United States by state or territory|New Hampshire]]
+[[Category:New Hampshire education-related lists|Universities and colleges]]

@@ -6,22 +6,70 @@ family: trad
 shape: recall
 slots: [2]
 status: draft
-lonePine: hums
-notAnswers: []
+lonePine: green-key-kickball-tournament
+notAnswers: ["Homecoming Bonfire", "Spring Fling", "First-Year Trips"]
 aliasRules: { stripSuffixes: [], stripPrefixes: ["the ", "Green Key "], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["the Green Key concert", "Block Party", "the Green Key Society", "Green Key Ball", "darties", "Programming Board concert", "Green Key weekend", "Hums"]
+seed:
+  - "the Green Key concert"
+  - "Block Party"
+  - "the Green Key Society"
+  - "Green Key Ball"
+  - "darties"
+  - "Programming Board concert"
+  - "Green Key weekend"
+  - "Hums"
+  - "Green Key Dance"
+  - "Green Key Formal"
+  - "Green Key Carnival"
+  - "Green Key Parade"
+  - "Green Key Comedy Show"
+  - "Green Key Music Festival"
+  - "Green Key Barbecue"
+  - "Green Key Block Party"
+  - "Green Key Beer Garden"
+  - "Green Key Outdoor Concert"
+  - "Green Key Student Performances"
+  - "Green Key Alumni Events"
+  - "Green Key Lawn Games"
+  - "Green Key Kickball Tournament"
+  - "Green Key Community Service"
+  - "Green Key Bonfire"
+  - "Green Key Talent Show"
+  - "Green Key A Cappella Show"
+  - "Green Key Carnival Games"
+  - "Green Key Greek Events"
+  - "Green Key Live Music"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
-harvest:
-  - { source: "history-traditions", kind: "page", pick: "bold", url: "https://admissions.dartmouth.edu/dartmouth-values/history-traditions" }
-  - { source: "wiki-dartmouth-college", kind: "wikipedia", page: "Dartmouth College", sections: ["Green Key", "Traditions"], pick: "links" }
+harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Hums is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: green-key-kickball-tournament, canonical: "Green Key Kickball Tournament", aliases: ["Green Key Kickball Tournaments", "Kickball Tournament", "Kickball Tournaments"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Green Key Kickball Tournament is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
   - { id: the-green-key-concert, canonical: "the Green Key concert", aliases: ["the Green Key concerts", "Green Key concerts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: block-party, canonical: "Block Party", aliases: ["Block Parties"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: the-green-key-society, canonical: "the Green Key Society", aliases: ["the Green Key Societies", "Green Key Societies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: green-key-ball, canonical: "Green Key Ball", aliases: ["Ball"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: darties, canonical: "Darties", aliases: ["Darty", "Dartie"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: programming-board-concert, canonical: "Programming Board concert", aliases: ["Programming Board concerts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: the-green-key-society, canonical: "the Green Key Society", aliases: ["the Green Key Societies", "Green Key Societies"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-ball, canonical: "Green Key Ball", aliases: ["Ball"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: darties, canonical: "Darties", aliases: ["Darty", "Dartie"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: programming-board-concert, canonical: "Programming Board concert", aliases: ["Programming Board concerts"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: green-key-weekend, canonical: "Green Key weekend", aliases: ["Green Key weekends", "weekend", "weekends"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hums, canonical: "Hums", aliases: ["Hum"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-dance, canonical: "Green Key Dance", aliases: ["Green Key Dances", "Dance", "Dances"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-formal, canonical: "Green Key Formal", aliases: ["Green Key Formals", "Formal", "Formals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-carnival, canonical: "Green Key Carnival", aliases: ["Green Key Carnivals", "Carnival", "Carnivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-parade, canonical: "Green Key Parade", aliases: ["Green Key Parades", "Parade", "Parades"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-comedy-show, canonical: "Green Key Comedy Show", aliases: ["Green Key Comedy Shows", "Comedy Show", "Comedy Shows"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-music-festival, canonical: "Green Key Music Festival", aliases: ["Green Key Music Festivals", "Music Festival", "Music Festivals"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-barbecue, canonical: "Green Key Barbecue", aliases: ["Green Key Barbecues", "Barbecue", "Barbecues"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-block-party, canonical: "Green Key Block Party", aliases: ["Green Key Block Parties"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-beer-garden, canonical: "Green Key Beer Garden", aliases: ["Green Key Beer Gardens", "Beer Garden", "Beer Gardens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-outdoor-concert, canonical: "Green Key Outdoor Concert", aliases: ["Green Key Outdoor Concerts", "Outdoor Concert", "Outdoor Concerts"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-student-performances, canonical: "Green Key Student Performances", aliases: ["Green Key Student Performance", "Student Performances", "Student Performance"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-alumni-events, canonical: "Green Key Alumni Events", aliases: ["Green Key Alumni Event", "Alumni Events", "Alumni Event"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-lawn-games, canonical: "Green Key Lawn Games", aliases: ["Green Key Lawn Game", "Lawn Games", "Lawn Game"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-community-service, canonical: "Green Key Community Service", aliases: ["Green Key Community Services", "Community Service", "Community Services"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-bonfire, canonical: "Green Key Bonfire", aliases: ["Green Key Bonfires", "Bonfire", "Bonfires"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-talent-show, canonical: "Green Key Talent Show", aliases: ["Green Key Talent Shows", "Talent Show", "Talent Shows"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-a-cappella-show, canonical: "Green Key A Cappella Show", aliases: ["Green Key A Cappella Shows", "A Cappella Show", "A Cappella Shows"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-carnival-games, canonical: "Green Key Carnival Games", aliases: ["Green Key Carnival Game", "Carnival Games", "Carnival Game"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-greek-events, canonical: "Green Key Greek Events", aliases: ["Green Key Greek Event", "Greek Events", "Greek Event"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: green-key-live-music, canonical: "Green Key Live Music", aliases: ["Green Key Live Musics", "Live Music", "Live Musics"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

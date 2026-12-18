@@ -6,28 +6,85 @@ family: people
 shape: recall
 slots: [3]
 status: draft
-lonePine: keasbey-scholarship
-notAnswers: []
+lonePine: yenching-academy-scholarship
+notAnswers: ["Nobel Prize", "Pulitzer Prize", "Academy Award", "MacArthur Fellowship"]
 aliasRules: { stripSuffixes: [" Scholarship", " Fellowship", " Scholars", " Prize"], stripPrefixes: [], person: false, acronyms: false }
 # Starter answers, most common first (order sets rarity). Add more with npm run content:add.
-seed: ["Rhodes Scholarship", "Fulbright", "Marshall Scholarship", "Truman Scholarship", "Goldwater Scholarship", "Gates Cambridge", "Schwarzman Scholars", "Mitchell Scholarship", "Udall Scholarship", "Churchill Scholarship", "Knight-Hennessy", "Watson Fellowship", "Luce Scholars", "Boren Scholarship", "Gilman Scholarship", "NSF Graduate Research Fellowship", "Soros Fellowship", "Pickering Fellowship", "Rangel Fellowship", "Phi Beta Kappa", "Senior Fellowship", "Presidential Scholars", "Stamps Scholars", "King Scholars", "Neukom Fellowship", "Critical Language Scholarship", "Beinecke Scholarship", "Davies-Jackson", "Keasbey Scholarship"]
+seed:
+  - "Rhodes Scholarship"
+  - "Fulbright"
+  - "Marshall Scholarship"
+  - "Truman Scholarship"
+  - "Goldwater Scholarship"
+  - "Gates Cambridge"
+  - "Schwarzman Scholars"
+  - "Mitchell Scholarship"
+  - "Udall Scholarship"
+  - "Churchill Scholarship"
+  - "Knight-Hennessy"
+  - "Watson Fellowship"
+  - "Luce Scholars"
+  - "Boren Scholarship"
+  - "Gilman Scholarship"
+  - "NSF Graduate Research Fellowship"
+  - "Soros Fellowship"
+  - "Pickering Fellowship"
+  - "Rangel Fellowship"
+  - "Phi Beta Kappa"
+  - "Senior Fellowship | Dartmouth Senior Fellowship"
+  - "Presidential Scholars"
+  - "Stamps Scholars"
+  - "King Scholars"
+  - "Neukom Fellowship | Dartmouth Neukom Fellowship"
+  - "Critical Language Scholarship"
+  - "Beinecke Scholarship"
+  - "Davies-Jackson"
+  - "Keasbey Scholarship"
+  - "Fulbright Scholarship"
+  - "Gates Cambridge Scholarship"
+  - "Knight-Hennessy Scholars"
+  - "National Science Foundation Graduate Research Fellowship | NSF GRFP"
+  - "Morris K. Udall Scholarship"
+  - "Harry S. Truman Scholarship"
+  - "Barry M. Goldwater Scholarship"
+  - "Charles B. Rangel International Affairs Fellowship"
+  - "Pickering Foreign Affairs Fellowship"
+  - "Paul and Daisy Soros Fellowship"
+  - "DAAD Scholarship"
+  - "Luce Scholars Program"
+  - "Yenching Academy Scholarship"
+  - "Princeton in Asia Fellowship"
+  - "Dartmouth Presidential Scholars Program"
+  - "Dartmouth First-Year Fellowship"
+  - "Dartmouth Rockefeller Leadership Fellowship"
+  - "Dartmouth Dickey Center Fellowship"
+  - "Dartmouth Stamps Scholars Program"
+  - "Dartmouth James O. Freedman Presidential Scholars Program"
+  - "Dartmouth Dean's Prize"
+  - "Dartmouth Thayer Prize"
+  - "Dartmouth Chase Peace Prize"
+  - "Dartmouth Porter Prize"
+  - "Dartmouth Ranny B. Cardozo Prize"
+  - "Dartmouth Barrett Cup"
+  - "Dartmouth Webster Prize"
+  - "Dartmouth Rassias Prize"
 # Where npm run content:populate looks. Each source is cited in sources.yaml.
 harvest: []
 answers:
   # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
-  - { id: keasbey-scholarship, canonical: "Keasbey Scholarship", aliases: ["Keasbey Scholarships", "Keasbey"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "Keasbey Scholarship is listed in Dartillion starter lists (editors’ suggestions; confirm against harvested sources).", sources: [dartillion-starter] } }
+  - { id: yenching-academy-scholarship, canonical: "Yenching Academy Scholarship", aliases: ["Yenching Academy Scholarships", "Yenching Academy", "Yenching Academies"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources.", fact: { text: "The Yenching Academy is a postgraduate college of Peking University in Beijing, China.", sources: [wiki-yenching-academy] } }
   - { id: rhodes-scholarship, canonical: "Rhodes Scholarship", aliases: ["Rhodes Scholarships", "Rhodes", "Rhode"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: fulbright, canonical: "Fulbright", aliases: ["Fulbrights"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: marshall-scholarship, canonical: "Marshall Scholarship", aliases: ["Marshall Scholarships", "Marshall", "Marshalls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: truman-scholarship, canonical: "Truman Scholarship", aliases: ["Truman Scholarships", "Truman", "Trumans"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: goldwater-scholarship, canonical: "Goldwater Scholarship", aliases: ["Goldwater Scholarships", "Goldwater", "Goldwaters"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gates-cambridge, canonical: "Gates Cambridge", aliases: ["Gates Cambridges"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: schwarzman-scholars, canonical: "Schwarzman Scholars", aliases: ["Schwarzman Scholar", "Schwarzman", "Schwarzmans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: mitchell-scholarship, canonical: "Mitchell Scholarship", aliases: ["Mitchell Scholarships", "Mitchell", "Mitchells"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: udall-scholarship, canonical: "Udall Scholarship", aliases: ["Udall Scholarships", "Udall", "Udalls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: churchill-scholarship, canonical: "Churchill Scholarship", aliases: ["Churchill Scholarships", "Churchill", "Churchills"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: knight-hennessy, canonical: "Knight-Hennessy", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: watson-fellowship, canonical: "Watson Fellowship", aliases: ["Watson Fellowships", "Watson", "Watsons"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: schwarzman-scholars, canonical: "Schwarzman Scholars", aliases: ["Schwarzman Scholar", "Schwarzman", "Schwarzmans"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: mitchell-scholarship, canonical: "Mitchell Scholarship", aliases: ["Mitchell Scholarships", "Mitchell", "Mitchells"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: udall-scholarship, canonical: "Udall Scholarship", aliases: ["Udall Scholarships", "Udall", "Udalls"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: churchill-scholarship, canonical: "Churchill Scholarship", aliases: ["Churchill Scholarships", "Churchill", "Churchills"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: knight-hennessy, canonical: "Knight-Hennessy", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: watson-fellowship, canonical: "Watson Fellowship", aliases: ["Watson Fellowships", "Watson", "Watsons"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: luce-scholars, canonical: "Luce Scholars", aliases: ["Luce Scholar", "Luce", "Luces"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: boren-scholarship, canonical: "Boren Scholarship", aliases: ["Boren Scholarships", "Boren", "Borens"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: gilman-scholarship, canonical: "Gilman Scholarship", aliases: ["Gilman Scholarships", "Gilman", "Gilmans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
@@ -36,11 +93,39 @@ answers:
   - { id: pickering-fellowship, canonical: "Pickering Fellowship", aliases: ["Pickering Fellowships", "Pickering"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: rangel-fellowship, canonical: "Rangel Fellowship", aliases: ["Rangel Fellowships", "Rangel", "Rangels"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: phi-beta-kappa, canonical: "Phi Beta Kappa", aliases: ["Phi Beta Kappas"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: senior-fellowship, canonical: "Senior Fellowship", aliases: ["Senior Fellowships", "Senior", "Seniors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: senior-fellowship, canonical: "Senior Fellowship", aliases: ["Dartmouth Senior Fellowship", "Senior Fellowships", "Senior", "Seniors"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: presidential-scholars, canonical: "Presidential Scholars", aliases: ["Presidential Scholar", "Presidential", "Presidentials"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: stamps-scholars, canonical: "Stamps Scholars", aliases: ["Stamps Scholar", "Stamps", "Stamp"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
   - { id: king-scholars, canonical: "King Scholars", aliases: ["King Scholar", "King"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: neukom-fellowship, canonical: "Neukom Fellowship", aliases: ["Neukom Fellowships", "Neukom", "Neukoms"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: critical-language-scholarship, canonical: "Critical Language Scholarship", aliases: ["Critical Language Scholarships", "Critical Language", "Critical Languages"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: beinecke-scholarship, canonical: "Beinecke Scholarship", aliases: ["Beinecke Scholarships", "Beinecke", "Beineckes"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
-  - { id: davies-jackson, canonical: "Davies-Jackson", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: neukom-fellowship, canonical: "Neukom Fellowship", aliases: ["Dartmouth Neukom Fellowship", "Neukom Fellowships", "Neukom", "Neukoms"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: critical-language-scholarship, canonical: "Critical Language Scholarship", aliases: ["Critical Language Scholarships", "Critical Language", "Critical Languages"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: beinecke-scholarship, canonical: "Beinecke Scholarship", aliases: ["Beinecke Scholarships", "Beinecke", "Beineckes"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: davies-jackson, canonical: "Davies-Jackson", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: keasbey-scholarship, canonical: "Keasbey Scholarship", aliases: ["Keasbey Scholarships", "Keasbey"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fulbright-scholarship, canonical: "Fulbright Scholarship", aliases: ["Fulbright Scholarships"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: gates-cambridge-scholarship, canonical: "Gates Cambridge Scholarship", aliases: ["Gates Cambridge Scholarships"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: knight-hennessy-scholars, canonical: "Knight-Hennessy Scholars", aliases: ["Knight-Hennessy Scholar"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: national-science-foundation-graduate-research-fe, canonical: "National Science Foundation Graduate Research Fellowship", aliases: ["NSF GRFP", "National Science Foundation Graduate Research Fellowships", "National Science Foundation Graduate Research", "National Science Foundation Graduate Researchs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: morris-k-udall-scholarship, canonical: "Morris K. Udall Scholarship", aliases: ["Morris K. Udall Scholarships", "Morris K. Udall", "Morris K. Udalls"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: harry-s-truman-scholarship, canonical: "Harry S. Truman Scholarship", aliases: ["Harry S. Truman Scholarships", "Harry S. Truman", "Harry S. Trumans"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barry-m-goldwater-scholarship, canonical: "Barry M. Goldwater Scholarship", aliases: ["Barry M. Goldwater Scholarships", "Barry M. Goldwater", "Barry M. Goldwaters"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: charles-b-rangel-international-affairs-fellowshi, canonical: "Charles B. Rangel International Affairs Fellowship", aliases: ["Charles B. Rangel International Affairs Fellowships", "Charles B. Rangel International Affairs", "Charles B. Rangel International Affair"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pickering-foreign-affairs-fellowship, canonical: "Pickering Foreign Affairs Fellowship", aliases: ["Pickering Foreign Affairs Fellowships", "Pickering Foreign Affairs", "Pickering Foreign Affair"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: paul-and-daisy-soros-fellowship, canonical: "Paul and Daisy Soros Fellowship", aliases: ["Paul and Daisy Soros Fellowships", "Paul and Daisy Soros", "Paul & Daisy Soros", "Paul and Daisy Soro"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: daad-scholarship, canonical: "DAAD Scholarship", aliases: ["DAAD Scholarships", "DAAD", "DAADs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: luce-scholars-program, canonical: "Luce Scholars Program", aliases: ["Luce Scholars Programs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: princeton-in-asia-fellowship, canonical: "Princeton in Asia Fellowship", aliases: ["Princeton in Asia Fellowships", "Princeton in Asia", "Princeton in Asias"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-presidential-scholars-program, canonical: "Dartmouth Presidential Scholars Program", aliases: ["Dartmouth Presidential Scholars Programs"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-first-year-fellowship, canonical: "Dartmouth First-Year Fellowship", aliases: ["Dartmouth First-Year Fellowships", "Dartmouth First-Year"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rockefeller-leadership-fellowship, canonical: "Dartmouth Rockefeller Leadership Fellowship", aliases: ["Dartmouth Rockefeller Leadership Fellowships", "Dartmouth Rockefeller Leadership", "Dartmouth Rockefeller Leaderships"], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-dickey-center-fellowship, canonical: "Dartmouth Dickey Center Fellowship", aliases: ["Dartmouth Dickey Centre Fellowship", "Dartmouth Dickey Center Fellowships", "Dartmouth Dickey Center", "Dartmouth Dickey Centre", "Dartmouth Dickey Centers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-stamps-scholars-program, canonical: "Dartmouth Stamps Scholars Program", aliases: ["Dartmouth Stamps Scholars Programs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-james-o-freedman-presidential-scholars, canonical: "Dartmouth James O. Freedman Presidential Scholars Program", aliases: ["Dartmouth James O. Freedman Presidential Scholars Programs"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-deans-prize, canonical: "Dartmouth Dean's Prize", aliases: ["Dartmouth Dean's Prizes", "Dartmouth Dean's"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-thayer-prize, canonical: "Dartmouth Thayer Prize", aliases: ["Dartmouth Thayer Prizes", "Dartmouth Thayer", "Dartmouth Thayers"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-chase-peace-prize, canonical: "Dartmouth Chase Peace Prize", aliases: ["Dartmouth Chase Peace Prizes", "Dartmouth Chase Peace", "Dartmouth Chase Peaces"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-porter-prize, canonical: "Dartmouth Porter Prize", aliases: ["Dartmouth Porter Prizes", "Dartmouth Porter", "Dartmouth Porters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-ranny-b-cardozo-prize, canonical: "Dartmouth Ranny B. Cardozo Prize", aliases: ["Dartmouth Ranny B. Cardozo Prizes", "Dartmouth Ranny B. Cardozo", "Dartmouth Ranny B. Cardozos"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-barrett-cup, canonical: "Dartmouth Barrett Cup", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-webster-prize, canonical: "Dartmouth Webster Prize", aliases: ["Dartmouth Webster Prizes", "Dartmouth Webster", "Dartmouth Websters"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: dartmouth-rassias-prize, canonical: "Dartmouth Rassias Prize", aliases: ["Dartmouth Rassias Prizes", "Dartmouth Rassias", "Dartmouth Rassia"], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }

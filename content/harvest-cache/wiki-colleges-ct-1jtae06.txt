@@ -1,0 +1,385 @@
+{{Short description|None}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=June 2013}}
+The following is a '''list of [[college]]s and [[University|universities]] in the [[U.S. state]] of  [[Connecticut]]'''.  This list includes all schools that grant degrees at an [[Associates degree|associates]] level or higher, and are either [[Educational accreditation|accredited]] or in the process of accreditation by a [[List of recognized accreditation associations of higher learning#United States|recognized accrediting agency]].
+
+The state's flagship public university is the multi-campus [[University of Connecticut]],<ref>{{cite book|title=Restoring America's Global Competitiveness Through Innovation|author1=Ben L. Kedia|author2=Subhash C. Jain|publisher=Edward Elgar Publishing|year=2013|page=200|isbn=9781781005958|url=https://books.google.com/books?id=4dUMAQAAQBAJ&pg=PA200}}</ref> which is also the largest higher education institution in the state, including [[UConn Health]]. The remainder of the state's public institutions constitute the [[Connecticut State Colleges & Universities]], comprising [[Connecticut State University System|four state universities]], twelve community colleges, and an online school, [[Charter Oak State College]].<ref>{{cite web|title=About CSCU|publisher=Connecticut State Colleges & Universities|url=https://www.ct.edu/about|access-date=2018-06-24}}</ref> Connecticut is also the home of one of the five federally-run [[United States service academies|service academies]], the [[United States Coast Guard Academy]].
+
+The oldest college in the state, founded in 1701, is [[Yale University]].<ref>{{cite news|title=World Reputation Rankings 2017: Navigating Yale University|newspaper=Times Higher Education|author1=Sara Tabin|author2=Gabriella Borter|date=June 15, 2017|url=https://www.timeshighereducation.com/student/blogs/world-reputation-rankings-2017-navigating-yale-university|access-date=2018-06-24}}</ref>
+
+==Institutions==
+
+{| class="wikitable sortable" style="text-align:center;"
+|-
+! School
+! Location
+! Control
+! [[Carnegie Classification]]
+! Enrollment<ref>{{cite web |title=College Navigator - Connecticut |url=https://nces.ed.gov/collegenavigator/?s=CT&ct=1+2+3 |website=nces.ed.gov |access-date=12 November 2024}}</ref><br /><small>(Fall 2024)</small>
+! Founded<ref>{{cite web|url=https://www.usnews.com/usnews/edu/college/tools/search.php|title=America's Best Colleges 2008|author=U.S. News & World Report|access-date=2007-09-29}}</ref>
+|----
+|align="left"|[[Albertus Magnus College]]
+|[[New Haven, Connecticut|New Haven]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|1,239
+|1925
+|----
+|align="left"|[[Central Connecticut State University]]
+|[[New Britain, Connecticut|New Britain]]
+|Public
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|9,997
+|1849
+|----
+|align="left"|[[Charter Oak State College]]
+|[[New Britain, Connecticut|New Britain]]
+|Public
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|2,012
+|1973
+|----
+|align="left"|[[Connecticut College]]
+|[[New London, Connecticut|New London]]
+|Private
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|1,990
+|1911
+|----
+|align="left"|[[Connecticut State Community College]]
+|Various
+|Public
+|[[Junior college|Associates college]]
+|36,315
+|2023
+|----
+|align="left"|[[Eastern Connecticut State University]]
+|[[Willimantic, Connecticut|Willimantic]]
+|Public
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|4,355
+|1889
+|----
+|align="left"|[[Fairfield University]]
+|[[Fairfield, Connecticut|Fairfield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|6,864
+|1942
+|----
+|align="left"|[[Goodwin University]]
+|[[East Hartford, Connecticut|East Hartford]]
+|Private
+|[[Carnegie Classification#Baccalaureate/associate's colleges|Baccalaureate/associate's college]]
+|2,970
+|1962
+|----
+|align="left"|[[Hartford International University for Religion and Peace]]
+|[[Hartford, Connecticut|Hartford]]
+|Private
+|[[Carnegie Classification#Master's colleges and universities|Masters university]]
+|109
+|1833<ref>{{cite web|author=Hartford Seminary|title=Our History|url=https://www.hartsem.edu/about/our-history/|access-date=2018-06-21}}</ref>
+|----
+|align="left"|[[Holy Apostles College and Seminary]]
+|[[Cromwell, Connecticut|Cromwell]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|719
+|1956
+|----
+|align="left"|[[Mitchell College]]
+|[[New London, Connecticut|New London]]
+|Private
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|442
+|1938
+|----
+|align="left"|[[Post University]]
+|[[Waterbury, Connecticut|Waterbury]]
+|Private<br /><small>([[For-profit school|for-profit]])</small>
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|16,178
+|1890<ref>{{cite web|author=Post University|title=History|url=https://www.post.edu/history.shtml|access-date=2007-10-08}}</ref>
+|----
+|align="left"|[[Quinnipiac University]]
+|[[Hamden, Connecticut|Hamden]]
+|Private
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|9,424
+|1929
+|----
+|align="left"|[[Sacred Heart University]]
+|[[Fairfield, Connecticut|Fairfield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|11,022
+|1963
+|----
+|align="left"|[[Southern Connecticut State University]]
+|[[New Haven, Connecticut|New Haven]]
+|Public
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|9,377
+|1893
+|----
+|align="left"|[[Trinity College (Connecticut)|Trinity College]]
+|[[Hartford, Connecticut|Hartford]]
+|Private
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|2,238
+|1823
+|----
+|align="left"|[[United States Coast Guard Academy]]
+|[[New London, Connecticut|New London]]
+|Public<br /><small>([[United States service academies|federal]])</small>
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|1,108
+|1876
+|----
+|align="left"|[[University of Bridgeport]]
+|[[Bridgeport, Connecticut|Bridgeport]]
+|Private
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|3,838
+|1927
+|----
+|align="left"|[[University of Connecticut]]
+|[[Storrs, Connecticut|Storrs]]
+|Public
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|33,554<ref>The enrollment count for University of Connecticut includes 477 at the Avery Point campus, 1,544 at the Hartford campus, 2,482 at the Stamford campus, and 745 at the Waterbury campus, which are listed as separate schools in IPEDS.</ref>
+|1881
+|----
+|align="left"|[[University of Hartford]]
+|[[West Hartford, Connecticut|West Hartford]]
+|Private
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|6,015
+|1877
+|----
+|align="left"|[[University of New Haven]]
+|[[West Haven, Connecticut|West Haven]]
+|Private
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|9,229
+|1920
+|----
+|align="left"|[[University of Saint Joseph (Connecticut)|University of Saint Joseph]]
+|[[West Hartford, Connecticut|West Hartford]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|1,952
+|1932
+|----
+|align="left"|[[Wesleyan University]]
+|[[Middletown, Connecticut|Middletown]]
+|Private
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate college]]
+|4,011
+|1831
+|----
+|align="left"|[[Western Connecticut State University]]
+|[[Danbury, Connecticut|Danbury]]
+|Public
+|[[Carnegie Classification#Master's Colleges and Universities|Masters university]]
+|4,169
+|1903
+|----
+|align="left"|[[Yale University]]
+|[[New Haven, Connecticut|New Haven]]
+|Private
+|[[Carnegie Classification#Doctorate-granting Universities|Doctoral university]]
+|15,564
+|1701
+|}
+
+==Unaccredited institutions==
+Institutions can be authorized by the Connecticut Office of Higher Education to offer academic degrees, but may not be currently accredited by a [[Higher education accreditation in the United States|recognized accrediting body]]:<ref>{{cite news |title=Colleges & Universities |publisher=Connecticut Office of Higher Education |url=https://portal.ct.gov/ohe |access-date=2018-06-24}}</ref><ref>{{Cite web |title=Authorization for private colleges |url=https://portal.ct.gov/ohe/knowledge-base/articles/for-institutions/authorization-for-private-colleges |access-date=2025-10-30 |website=CT.gov |language=en}}</ref><ref>{{Cite web |title=CT OHE Active Schools |url=https://veoci.com/v/p/181951/pages/ct-ohe-active-schools |access-date=February 4, 2026 |website=veoci.com/ |language=en}}</ref>
+
+*[[Novitiate and College of Humanities of the Legionaries of Christ#College of Humanities|Legion of Christ College of Humanities]] in [[Cheshire, Connecticut|Cheshire]]
+*[[International Institute for Astronautical Sciences]] in [[Groton, Connecticut|Groton]]<ref>{{Cite web |title=Wayback Machine |url=https://www.cga.ct.gov/2025/act/sa/pdf/2025SA-00005-R00SB-01424-SA.pdf |archive-url=https://web.archive.org/web/20250604190908/https://www.cga.ct.gov/2025/act/sa/pdf/2025SA-00005-R00SB-01424-SA.pdf |archive-date=2025-06-04 |access-date=2025-10-30 |website=www.cga.ct.gov}}</ref>
+*[[Arizona College of Nursing]] in [[Hartford, Connecticut]]
+*[[Lincoln Technical Institute]] in [[New Britain, Connecticut]]
+*[[St. Thomas Seminary]] in [[Bloomfield, Connecticut]]
+*[[The Norwalk Conservatory of the Arts]] in [[Norwalk. Connecticut]]
+
+==Out-of-state institutions==
+Several institutions based in other states offer, or have offered, degree programs at sites in Connecticut, under license from the state:<ref>{{cite web |title=Colleges & Universities |url=https://portal.ct.gov/ohe |access-date=2018-06-21 |publisher=Connecticut Office of Higher Education}}</ref>
+* The [[Robert Larner College of Medicine]] of the [[University of Vermont]] has a branch at the [[Western Connecticut Health Network]] facilities in [[Danbury, Connecticut|Danbury]] and Norwalk.<ref>{{cite web|title=Clinical Sites|publisher=Larner College of Medicine|url=https://www.med.uvm.edu/mededucation/clinicalsites|access-date=2018-06-21}}</ref>
+*[[Relay Graduate School of Education]] has a branch in [[New Haven, Connecticut]]
+
+==Defunct institutions==
+
+Connecticut once had five State Technical Colleges, separate from the system of 12 Community Colleges, before consolidation of the systems. For example, [[Three Rivers Community College (Connecticut)]] was formed from Mohegan Community College and Thames Valley State Technical College in the 1990s. Several private schools that once operated in the state have closed, discontinued their degree programs, or moved to other states:
+
+{| class="wikitable sortable" style="text-align:center;"
+|-
+! School
+! Location
+! Control
+! Type
+! Founded
+! Closed
+! Ref.
+|-
+|align="left"|[[Annhurst College]]
+|[[South Woodstock, Connecticut|South Woodstock]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Liberal arts college]]
+|1941
+|1980
+|<ref>{{cite news|title=Annhurst College closes with 36th graduation|newspaper=Hartford Courant|author=Mark McGrath|date=May 26, 1980|url=https://www.newspapers.com/clip/21190821/annhurst_college_closes_with_36th/|via=Newspapers.com}}</ref><ref>{{cite news|title=Annhurst College gets $359,679 federal grant|newspaper=Hartford Courant|date=May 26, 1967|url=https://www.newspapers.com/clip/21190863/annhurst_college_gets_359679_federal/|via=Newspapers.com}}</ref>
+|-
+|align="left"|[[Bais Binyomin Academy]]
+|[[Stamford, Connecticut|Stamford]]
+|Private<br /><small>([[Orthodox Jewish]])</small>
+|[[Beth midrash|Talmudic school]]
+|1976
+|2016
+|<ref>{{cite web|title=About Us|publisher=Bais Binyomin Academy|url=https://baisbinyominacademy.com/|access-date=2018-06-24}}</ref><ref>{{cite news|title=New learning center continues Jewish school tradition in Stamford|newspaper=Stamford Advocate|author=Nelson Oliveira|date=September 14, 2016|url=https://www.stamfordadvocate.com/printpromotion/article/New-learning-center-continues-Jewish-school-9223394.php|access-date=2018-06-24}}</ref><ref>{{cite news|title=State puts some colleges on its dishonor roll|newspaper=Hartford Courant|author=Robert A. Frahm|date=September 15, 2004|url=https://www.newspapers.com/clip/21247788/state_puts_some_colleges_on_its/|via=Newspapers.com}} ([https://www.newspapers.com/clip/21247771/colleges_place_on_dishonor_roll/ Part 2 of article])</ref>
+|-
+|Bridgeport Hospital School of Nursing
+|[[Bridgeport, Connecticut|Bridgeport]]
+|
+|[[Nursing school|Nursing School]]
+|
+|2017
+|<ref name=":0" />
+|-
+|align="left"|[[Lincoln College of New England]]
+|[[Southington, Connecticut|Southington]]
+|Private<br /><small>([[For-profit school|for-profit]])</small>
+|[[Carnegie Classification#Baccalaureate Colleges|Baccalaureate/associate's college]]
+|1966
+|2018
+|
+|-
+|align="left"|[[Litchfield Law School]]
+|[[Litchfield, Connecticut|Litchfield]]
+|Private
+|[[Law school in the United States|Law school]]
+|1773
+|1833
+|
+|-
+|align="left"|[[Longview College]]
+|[[Enfield, Connecticut|Enfield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Sisters' college]]
+|1944
+|1972
+|<ref>{{cite news|title=Longview College to close|newspaper=Hartford Courant|date=April 20, 1972|url=https://www.newspapers.com/clip/21168648/longview_college_to_close/|via=Newspapers.com}}</ref><ref name=schier>{{cite book|title=Catholic Women's Colleges in America|author1=Tracy Schier|author2=Cynthia Russett|publisher=JHU Press|year=2003|page=570|isbn=9780801877667|url=https://books.google.com/books?id=tW3tHiQTzKEC&pg=PT570}}</ref>
+|-
+|align="left"|[[Mount Sacred Heart College]]
+|[[Hamden, Connecticut|Hamden]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Sisters' college]]
+|1954
+|1997
+|<ref name=schier /><ref>{{cite book|title=The College Handbook|author=College Entrance Examination Board|year=1985|page=234|url=https://books.google.com/books?id=zcPjAAAAMAAJ&q=%22mount+sacred+heart+college%22}}</ref><ref>{{cite news|title=Sans Castle|newspaper=Connection: New England's Journal of Higher Education and Economic Development|date=Fall 1998|page=6|url=https://www.nebhe.org/info/journal/issues/Connection_Fall98.pdf|access-date=2018-06-22}}</ref>
+|-
+|align="left"|[[College of Notre Dame (Connecticut)|College of Notre Dame]]
+|[[Wilton, Connecticut|Wilton]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Sisters' college]]
+|1961
+|1972
+|<ref>{{cite news|title=Wilton college asks charter|newspaper=Bridgeport Post|date=March 25, 1965|url=https://www.newspapers.com/clip/21188944/wilton_college_asks_charter/|via=Newspapers.com}}</ref><ref>{{cite news|title=Dean of College of Notre Dame in Wilton dies|newspaper=Bridgeport Telegram|date=October 2, 1967|url=https://www.newspapers.com/clip/21188964/dean_of_college_of_notre_dame_in_wilton/|via=Newspapers.com}}</ref><ref>{{cite book|title=American Universities and Colleges: A Dictionary of Name Changes|author=Alice H. Songe|publisher=Scarecrow Press|year=1978|page=[https://archive.org/details/americanuniversi0000song/page/45 45]|url=https://archive.org/details/americanuniversi0000song|url-access=registration}}</ref>
+|-
+|align="left"|[[Paier College]]
+|[[Bridgeport, Connecticut|Bridgeport]]
+|Private<br /><small>([[For-profit school|for-profit]])</small>
+|[[Arts school]]
+|1946
+|2025
+|<ref name="WFSB">{{cite web |last1=Williams |first1=Cassidy |title=Paier College loses accreditation and will not reopen |url=https://www.wfsb.com/2025/04/15/paier-college-loses-accreditation-will-not-reopen/ |website=WFSB |access-date=April 15, 2025 |date=April 15, 2025}}</ref>
+|-
+|align="left"|[[Saint Alphonsus College]]
+|[[Suffield, Connecticut|Suffield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Seminary]]
+|1963
+|1990
+|<ref>{{cite news|title=Suffield to help find replacement for departing Lincoln Culinary Institute|newspaper=The Republican|location=Springfield, MA|author=Howard French|date=August 20, 2012|url=https://www.masslive.com/business-news/index.ssf/2012/08/suffield_to_help_find_replacement_for_de.html|access-date=2014-07-25}}</ref>
+|-
+|align="left"|[[Ukrainian Catholic Eparchy of Stamford#St. Basil College Seminary|St. Basil College Seminary]]
+|[[Stamford, Connecticut|Stamford]]
+|Private<br /><small>([[Ukrainian Greek Catholic Church|Ukrainian Catholic]])</small>
+|[[Seminary]]
+|1939
+|2009
+|<ref>{{cite web|author=St. Basil College Seminary|title=History of the Seminary|url=http://www.stbasilseminary.com/history.html|archive-url=https://web.archive.org/web/20120715074334/http://www.stbasilseminary.com/history.html|url-status=usurped|archive-date=2012-07-15|access-date=2018-06-24}}</ref><ref>{{cite web|title=Enrollment Headcount by Ethnic Categories|publisher=Connecticut Office of Higher Education|url=http://www.ctohe.org/HEWeb/EnrollmentHeadcountResults.asp?s_Facility=029370&s_RecordType=9&s_Year=&Enroll_EthnicOrder=Sorter_Facility|access-date=2018-06-24}}</ref>
+|-
+|align="left"|[[St. Thomas Seminary]]
+|[[Bloomfield, Connecticut|Bloomfield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Seminary]]
+|1897
+|1980
+|<ref>{{cite web|title=Closed School List|publisher=New England Association of Schools and Colleges|url=https://cihe.neasc.org/information-public/merged-closed-or-previously-accredited-institutions|access-date=2018-06-24}}</ref>
+|-
+|align="left"|[[St. Vincent's Medical Center (Bridgeport)#St. Vincent's College|St. Vincent's College]]
+|[[Bridgeport, Connecticut|Bridgeport]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Carnegie Classification#Special Focus Institutions|Health professions school]]
+|1991
+|2018
+|<ref name=":0">{{Cite web|title=How many colleges and universities have closed since 2016?|url=https://www.educationdive.com/news/how-many-colleges-and-universities-have-closed-since-2016/539379/|website=Education Dive|language=en-US|access-date=2020-05-14}}</ref>
+''Acquired by Sacred Heart University of Fairfield''
+|-
+|align="left"|[[Seat of Wisdom College]]
+|[[Litchfield, Connecticut|Litchfield]]
+|Private<br /><small>([[Roman Catholic|Catholic]])</small>
+|[[Sisters' college]]
+|1963
+|1967
+|<ref>{{cite news|title=Bill seeks expansion of Litchfield school|newspaper=Bridgeport Post|date=March 6, 1963|url=https://www.newspapers.com/clip/21189573/bill_seeks_expansion_of_litchfield/|via=Newspapers.com}}</ref><ref>{{cite news|title=Governor signs two measures|newspaper=Hartford Courant|date=April 30, 1963|url=https://www.newspapers.com/clip/21189585/governor_signs_two_measures/|via=Newspapers.com}}</ref><ref>{{cite web|title=Wisdom House History|publisher=Wisdom House|url=http://wisdomhouse.org/history.php|access-date=2018-06-22}}</ref>
+|-
+|align="left"|[[Silvermine College of Art]]
+|[[New Canaan, Connecticut|New Canaan]]
+|Private
+|[[Art school|School of art]]
+|1951
+|1971
+|<ref>{{cite news|title=Silvermine wins accreditation as fine arts college|newspaper=Bridgeport Post|date=March 22, 1964|url=https://www.newspapers.com/clip/21188477/silvermine_wins_accreditation_as_fine/|via=Newspapers.com}}</ref><ref>{{cite news|title=Art college to confer last degrees in June|newspaper=Hartford Courant|date=May 29, 1971|url=https://www.newspapers.com/clip/21188516/art_college_to_confer_last_degrees_in/|via=Newspapers.com}}</ref><ref>{{cite news|title=Enrollment on decline in colleges|newspaper=Hartford Courant|date=December 22, 1971|url=https://www.newspapers.com/clip/21188562/enrollment_on_decline_in_colleges/|via=Newspapers.com}}</ref>
+|-
+|align="left"|[[Wilcox College of Nursing]]
+|[[Middletown, Connecticut|Middletown]]
+|Private
+|[[Nursing school]]
+|1908
+|1997
+|<ref>{{cite news|title=Preserving 'worthwhile' past of nursing school, now that it's gone|newspaper=Hartford Courant|author=Carolyn Caprioglio|date=January 14, 1998|url=https://www.newspapers.com/clip/21189850/preserving_worthwhile_past_of_nursing/|via=Newspapers.com}}</ref>
+|-
+|}
+
+==Gallery==
+<gallery>
+File:RussellHouseSmaller.jpg|The [[Samuel Wadsworth Russell House]], [[Wesleyan University]]
+File:University of Connecticut School of Law - Hartford, CT - 2.jpg|University of Connecticut School of Law
+File:Capital Community College, Hartford CT.jpg|Capital Community College, Hartford
+File:trincollchapel.jpg|Trinity College Chapel
+File:Yale Law School in the Sterling Law Building.jpg|Yale Law School
+</gallery>
+
+==See also==
+{{Portal|Connecticut}}
+* [[List of college athletic programs in Connecticut]]
+* [[Higher education in the United States]]
+* [[Lists of American institutions of higher education]]
+{{clear}}
+
+==References and notes==
+;General
+*{{cite web|url=https://nces.ed.gov/ipeds/use-the-data|title=Integrated Postsecondary Education Data System|author=National Center for Education Statistics|access-date=2018-06-25}}
+
+;Specific
+{{Reflist}}
+
+{{Lists of colleges and universities in the United States}}
+{{Colleges and universities in Connecticut}}
+
+[[Category:Universities and colleges in Connecticut|*]]
+[[Category:Lists of universities and colleges in the United States by state or territory|Connecticut, List of colleges and universities in]]
+[[Category:Connecticut education-related lists|Universities and colleges]]

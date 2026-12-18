@@ -7,7 +7,7 @@ shape: recall
 slots: [4]
 status: sourced
 lonePine: orange
-notAnswers: [hanover, boston, burlington, concord, manchester, montpelier, dartmouth]
+notAnswers: ["hanover", "boston", "burlington", "concord", "manchester", "montpelier", "dartmouth", "Concord, NH", "Burlington, VT", "Manchester, NH", "Boston, MA"]
 typoTests:
   west leb: west-lebanon
   white river jct: white-river-junction
@@ -17,6 +17,45 @@ notes: >
   "Upper Valley" has no single legal boundary. Accepted answers appear in at
   least one regional, government or Dartmouth definition of the region;
   edge-of-region towns are marked hard_to_spot or niche.
+seed:
+  - "White River Junction, VT"
+  - "West Lebanon, NH"
+  - "Lyme, NH"
+  - "Enfield, NH"
+  - "Hanover Center, NH"
+  - "Etna, NH"
+  - "Thetford, VT"
+  - "Quechee, VT"
+  - "Wilder, VT"
+  - "Canaan, NH"
+  - "Plainfield, NH"
+  - "Fairlee, VT"
+  - "Orford, NH"
+  - "Piermont, NH"
+  - "Bradford, VT"
+  - "Newbury, VT"
+  - "Windsor, VT"
+  - "Claremont, NH"
+  - "Cornish, NH"
+  - "Grantham, NH"
+  - "Hartland, VT"
+  - "South Strafford, VT"
+  - "Sharon, VT"
+  - "Pomfret, VT"
+  - "Barnard, VT"
+  - "South Royalton, VT"
+  - "Grafton, NH"
+  - "New London, NH"
+  - "Springfield, VT"
+  - "Charlestown, NH"
+  - "Sunapee, NH"
+  - "Newport, NH"
+  - "Haverhill, NH"
+  - "West Fairlee, VT"
+  - "Vershire, VT"
+  - "Tunbridge, VT"
+  - "Chelsea, VT"
+  - "Bradford, NH"
 answers:
   - id: lebanon
     canonical: Lebanon
@@ -104,3 +143,42 @@ answers:
     fact:
       text: New Hampshire’s health department counts the town of Orange as part of its Upper Valley region.
       sources: [nh-dhhs-regions]
+  # --- Harvested by `npm run content:populate`. Regenerated on every run; edit above this line. ---
+  - { id: white-river-junction-vt, canonical: "White River Junction, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-lebanon-nh, canonical: "West Lebanon, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: lyme-nh, canonical: "Lyme, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: enfield-nh, canonical: "Enfield, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hanover-center-nh, canonical: "Hanover Center, NH", aliases: ["Hanover Centre, NH"], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: etna-nh, canonical: "Etna, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: thetford-vt, canonical: "Thetford, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: quechee-vt, canonical: "Quechee, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [campus_famous, media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: wilder-vt, canonical: "Wilder, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: canaan-nh, canonical: "Canaan, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: plainfield-nh, canonical: "Plainfield, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: fairlee-vt, canonical: "Fairlee, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: orford-nh, canonical: "Orford, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: piermont-nh, canonical: "Piermont, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bradford-vt, canonical: "Bradford, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: newbury-vt, canonical: "Newbury, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: windsor-vt, canonical: "Windsor, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: claremont-nh, canonical: "Claremont, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: cornish-nh, canonical: "Cornish, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grantham-nh, canonical: "Grantham, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: hartland-vt, canonical: "Hartland, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-strafford-vt, canonical: "South Strafford, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sharon-vt, canonical: "Sharon, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: pomfret-vt, canonical: "Pomfret, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: barnard-vt, canonical: "Barnard, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: south-royalton-vt, canonical: "South Royalton, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: grafton-nh, canonical: "Grafton, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: new-london-nh, canonical: "New London, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: springfield-vt, canonical: "Springfield, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: charlestown-nh, canonical: "Charlestown, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: sunapee-nh, canonical: "Sunapee, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [media_staple], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: newport-nh, canonical: "Newport, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: haverhill-nh, canonical: "Haverhill, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: west-fairlee-vt, canonical: "West Fairlee, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: vershire-vt, canonical: "Vershire, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: tunbridge-vt, canonical: "Tunbridge, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: chelsea-vt, canonical: "Chelsea, VT", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
+  - { id: bradford-nh, canonical: "Bradford, NH", aliases: [], sources: [dartillion-starter], verification: needs_check, signals: [niche], note: "On the starter list. Listed by 0 harvested sources." }
